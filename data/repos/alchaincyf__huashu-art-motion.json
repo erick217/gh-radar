@@ -23,7 +23,7 @@
   "details_at": "2026-11-26",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 758,
+  "forks": 764,
   "full_name": "alchaincyf/huashu-art-motion",
   "homepage": null,
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 468,
+    "gain7": 474,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 65.2,
+    "total": 65.3,
     "trending_days_30": 0,
     "velocity": 0.62
   },
@@ -78,7 +78,8 @@
     "2026-11-25": 7636,
     "2026-11-26": 7716,
     "2026-11-27": 7785,
-    "2026-11-28": 7836
+    "2026-11-28": 7836,
+    "2026-11-29": 7901
   },
   "topics": [
     "agent-skills",

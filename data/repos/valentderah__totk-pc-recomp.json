@@ -23,7 +23,7 @@
   "details_at": "2026-11-25",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 673,
+  "forks": 682,
   "full_name": "valentderah/totk-pc-recomp",
   "homepage": null,
   "install_hint": false,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 536,
+    "gain7": 522,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 69.2,
+    "total": 69.1,
     "trending_days_30": 0,
     "velocity": 0.63
   },
@@ -73,7 +73,8 @@
     "2026-11-25": 8255,
     "2026-11-26": 8315,
     "2026-11-27": 8359,
-    "2026-11-28": 8402
+    "2026-11-28": 8402,
+    "2026-11-29": 8470
   },
   "topics": [
     "game",

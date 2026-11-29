@@ -32,29 +32,29 @@
   "details_at": "2026-11-27",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 5856,
+  "forks": 5945,
   "full_name": "toeverything/AFFiNE",
   "homepage": "https://affine.pro",
   "install_hint": false,
   "language": "TypeScript",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "latest_release": "v2026.11.26-canary.905",
   "license": "NOASSERTION",
-  "pushed_at": "2026-11-28",
+  "pushed_at": "2026-11-29",
   "readme_chars": 16189,
   "readme_hash": "fbcfeb120992",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3658,
+    "gain7": 3601,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.86,
+    "persistence": 0.93,
     "practical": 1.0,
-    "total": 91.2,
-    "trending_days_30": 8,
+    "total": 92.5,
+    "trending_days_30": 9,
     "velocity": 0.83
   },
   "stars": {
@@ -65,7 +65,8 @@
     "2026-11-25": 78186,
     "2026-11-26": 78692,
     "2026-11-27": 79149,
-    "2026-11-28": 79606
+    "2026-11-28": 79606,
+    "2026-11-29": 80045
   },
   "topics": [
     "app",
@@ -111,6 +112,9 @@
     },
     "2026-11-28": {
       "daily": 474
+    },
+    "2026-11-29": {
+      "daily": 498
     }
   },
   "url": "https://github.com/toeverything/AFFiNE"

@@ -32,33 +32,34 @@
   "details_at": "2026-11-28",
   "first_seen": "2026-11-28",
   "fork": false,
-  "forks": 1633,
+  "forks": 2461,
   "full_name": "trustno1-coder/VIctory-NVIDIA",
   "homepage": null,
   "install_hint": false,
   "language": "Rust",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "latest_release": "v2026.11.28.01",
   "license": "GPL-3.0",
-  "pushed_at": "2026-11-28",
+  "pushed_at": "2026-11-29",
   "readme_chars": 21773,
   "readme_hash": "ac4a967a4f7d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4593,
+    "gain7": 7584,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 0.8,
-    "total": 73.8,
+    "total": 75.6,
     "trending_days_30": 0,
-    "velocity": 0.85
+    "velocity": 0.9
   },
   "stars": {
-    "2026-11-28": 4593
+    "2026-11-28": 4593,
+    "2026-11-29": 7584
   },
   "topics": [
     "compatibility-layer",

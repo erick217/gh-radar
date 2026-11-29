@@ -23,7 +23,7 @@
   "details_at": "2026-11-26",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 376,
+  "forks": 389,
   "full_name": "scenario-labs/skills",
   "homepage": "https://www.skills.sh/scenario-labs/skills",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 190,
+    "gain7": 265,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 72.4,
+    "total": 73.5,
     "trending_days_30": 2,
-    "velocity": 0.53
+    "velocity": 0.56
   },
   "stars": {
     "2026-11-05": 2635,
@@ -71,7 +71,8 @@
     "2026-11-25": 4021,
     "2026-11-26": 4033,
     "2026-11-27": 4052,
-    "2026-11-28": 4143
+    "2026-11-28": 4143,
+    "2026-11-29": 4233
   },
   "topics": [
     "3d-models",

@@ -23,7 +23,7 @@
   "details_at": "2026-11-23",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 2209,
+  "forks": 2212,
   "full_name": "hyprwm/Hyprland",
   "homepage": "https://hypr.land",
   "install_hint": false,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-08",
   "latest_release": "v0.57.2",
   "license": "BSD-3-Clause",
-  "pushed_at": "2026-11-26",
+  "pushed_at": "2026-11-28",
   "readme_chars": 4202,
   "readme_hash": "e38dfa4535ad",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 90,
+    "gain7": 89,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -46,7 +46,7 @@
     "practical": 1.0,
     "total": 76.7,
     "trending_days_30": 7,
-    "velocity": 0.46
+    "velocity": 0.45
   },
   "stars": {
     "2026-11-02": 39530,
@@ -74,7 +74,8 @@
     "2026-11-25": 40775,
     "2026-11-26": 40795,
     "2026-11-27": 40811,
-    "2026-11-28": 40820
+    "2026-11-28": 40820,
+    "2026-11-29": 40826
   },
   "topics": [
     "compositor",

@@ -1,0 +1,79 @@
+{
+  "ai": {
+    "at": "2026-11-29",
+    "category": "AI/模型推理与部署",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供完整构建脚本和运行说明，可生成推理 CLI、裸机镜像与训练程序，但需自行下载并导出模型权重。",
+    "summary": "用纯 x86-64 汇编实现 Qwen3 推理、裸机系统和 Mini-GPT 训练",
+    "tags": [
+      "汇编",
+      "LLM推理",
+      "裸机",
+      "Qwen3",
+      "AVX2"
+    ],
+    "usage": {
+      "completion_tokens": 330,
+      "cost_cny": 0.011834,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 4584,
+      "prompt_tokens": 5224,
+      "reasoning_tokens": 228,
+      "total_tokens": 5554
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-11-25",
+  "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+  "details_at": "2026-11-29",
+  "first_seen": "2026-11-29",
+  "fork": false,
+  "forks": 498,
+  "full_name": "alesha-pro/llm.asm",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Assembly",
+  "last_seen": "2026-11-29",
+  "latest_release": null,
+  "license": "MIT",
+  "pushed_at": "2026-11-29",
+  "readme_chars": 19279,
+  "readme_hash": "a41c5fa86b56",
+  "score": {
+    "excluded": null,
+    "flags": [
+      "新建且仅 1 名贡献者"
+    ],
+    "gain7": 3259,
+    "gain7_source": "age",
+    "health": 0.4,
+    "included": false,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 46.6,
+    "trending_days_30": 0,
+    "velocity": 0.82
+  },
+  "stars": {
+    "2026-11-29": 3259
+  },
+  "topics": [
+    "assembly",
+    "avx2",
+    "bare-metal",
+    "llm",
+    "machine-learning",
+    "nasm",
+    "osdev",
+    "qwen",
+    "transformer",
+    "x86-64"
+  ],
+  "trending": {},
+  "url": "https://github.com/alesha-pro/llm.asm"
+}

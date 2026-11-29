@@ -23,7 +23,7 @@
   "details_at": "2026-11-25",
   "first_seen": "2026-11-10",
   "fork": false,
-  "forks": 2243,
+  "forks": 2244,
   "full_name": "google-deepmind/mujoco",
   "homepage": "https://mujoco.org",
   "install_hint": true,
@@ -31,7 +31,7 @@
   "last_seen": "2026-11-17",
   "latest_release": "4.0.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-11-27",
+  "pushed_at": "2026-11-28",
   "readme_chars": 11013,
   "readme_hash": "2587c7dff469",
   "score": {
@@ -66,7 +66,8 @@
     "2026-11-25": 18478,
     "2026-11-26": 18495,
     "2026-11-27": 18523,
-    "2026-11-28": 18550
+    "2026-11-28": 18550,
+    "2026-11-29": 18571
   },
   "topics": [
     "mujoco",

@@ -23,7 +23,7 @@
   "details_at": "2026-11-23",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 56503,
+  "forks": 56543,
   "full_name": "public-apis/public-apis",
   "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-02",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-11-27",
+  "pushed_at": "2026-11-29",
   "readme_chars": 383577,
   "readme_hash": "6ff21d9a90ab",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1321,
+    "gain7": 1294,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 70.3,
+    "total": 70.2,
     "trending_days_30": 1,
-    "velocity": 0.73
+    "velocity": 0.72
   },
   "stars": {
     "2026-11-02": 495052,
@@ -74,7 +74,8 @@
     "2026-11-25": 501306,
     "2026-11-26": 501549,
     "2026-11-27": 501723,
-    "2026-11-28": 501868
+    "2026-11-28": 501868,
+    "2026-11-29": 501992
   },
   "topics": [
     "api",

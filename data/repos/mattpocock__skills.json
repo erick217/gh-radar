@@ -23,7 +23,7 @@
   "details_at": "2026-11-28",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 28145,
+  "forks": 28209,
   "full_name": "mattpocock/skills",
   "homepage": "https://aihero.dev/skills",
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5247,
+    "gain7": 5090,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 95.3,
+    "total": 95.2,
     "trending_days_30": 13,
     "velocity": 0.86
   },
@@ -76,7 +76,8 @@
     "2026-11-25": 332515,
     "2026-11-26": 333178,
     "2026-11-27": 333893,
-    "2026-11-28": 334449
+    "2026-11-28": 334449,
+    "2026-11-29": 335036
   },
   "topics": [],
   "trending": {

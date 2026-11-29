@@ -23,7 +23,7 @@
   "details_at": "2026-11-26",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 7676,
+  "forks": 7686,
   "full_name": "storytold/filmcraft",
   "homepage": "https://getartcraft.com/apps/filmcraft",
   "install_hint": false,
@@ -31,13 +31,13 @@
   "last_seen": "2026-10-29",
   "latest_release": "v0.20.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-11-28",
+  "pushed_at": "2026-11-29",
   "readme_chars": 39871,
   "readme_hash": "d39cab43ad7b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 403,
+    "gain7": 399,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -46,7 +46,7 @@
     "practical": 1.0,
     "total": 72.2,
     "trending_days_30": 0,
-    "velocity": 0.61
+    "velocity": 0.6
   },
   "stars": {
     "2026-10-29": 16807,
@@ -78,7 +78,8 @@
     "2026-11-25": 19007,
     "2026-11-26": 19056,
     "2026-11-27": 19100,
-    "2026-11-28": 19142
+    "2026-11-28": 19142,
+    "2026-11-29": 19200
   },
   "topics": [
     "art",

@@ -23,30 +23,30 @@
   "details_at": "2026-11-28",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 1479,
+  "forks": 1488,
   "full_name": "backnotprop/plannotator",
   "homepage": "https://plannotator.ai",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "latest_release": "v0.29.6",
   "license": "Apache-2.0",
-  "pushed_at": "2026-11-28",
+  "pushed_at": "2026-11-29",
   "readme_chars": 29471,
   "readme_hash": "6e0ff00f0e10",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1491,
+    "gain7": 1371,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 90.8,
-    "trending_days_30": 14,
-    "velocity": 0.74
+    "total": 90.5,
+    "trending_days_30": 15,
+    "velocity": 0.73
   },
   "stars": {
     "2026-11-14": 10889,
@@ -62,7 +62,8 @@
     "2026-11-25": 14984,
     "2026-11-26": 15153,
     "2026-11-27": 15328,
-    "2026-11-28": 15471
+    "2026-11-28": 15471,
+    "2026-11-29": 15607
   },
   "topics": [
     "agents",
@@ -122,6 +123,9 @@
     },
     "2026-11-28": {
       "weekly": 1596
+    },
+    "2026-11-29": {
+      "weekly": 1487
     }
   },
   "url": "https://github.com/backnotprop/plannotator"

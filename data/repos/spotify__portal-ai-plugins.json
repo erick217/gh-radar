@@ -23,7 +23,7 @@
   "details_at": "2026-11-25",
   "first_seen": "2026-11-04",
   "fork": false,
-  "forks": 262,
+  "forks": 263,
   "full_name": "spotify/portal-ai-plugins",
   "homepage": null,
   "install_hint": true,
@@ -72,7 +72,8 @@
     "2026-11-25": 3309,
     "2026-11-26": 3316,
     "2026-11-27": 3321,
-    "2026-11-28": 3321
+    "2026-11-28": 3321,
+    "2026-11-29": 3321
   },
   "topics": [],
   "trending": {

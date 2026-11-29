@@ -23,7 +23,7 @@
   "details_at": "2026-11-26",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 7853,
+  "forks": 7863,
   "full_name": "storytold/pdfcraft",
   "homepage": "https://getartcraft.com/apps/pdfcraft",
   "install_hint": false,
@@ -31,20 +31,20 @@
   "last_seen": "2026-10-29",
   "latest_release": "v0.22.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-11-27",
+  "pushed_at": "2026-11-29",
   "readme_chars": 44265,
   "readme_hash": "42b65d465b87",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 626,
+    "gain7": 611,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 73.8,
+    "total": 73.7,
     "trending_days_30": 0,
     "velocity": 0.65
   },
@@ -78,7 +78,8 @@
     "2026-11-25": 21722,
     "2026-11-26": 21821,
     "2026-11-27": 21916,
-    "2026-11-28": 21983
+    "2026-11-28": 21983,
+    "2026-11-29": 22041
   },
   "topics": [
     "document-processing",

@@ -20,10 +20,10 @@
   "contributors": 315,
   "created_at": "2018-12-24",
   "description": "Hunt down social media accounts by username across social networks",
-  "details_at": "2026-11-22",
+  "details_at": "2026-11-29",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 13537,
+  "forks": 13578,
   "full_name": "sherlock-project/sherlock",
   "homepage": "https://sherlockproject.xyz",
   "install_hint": true,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-17",
   "latest_release": "v0.16.2",
   "license": "MIT",
-  "pushed_at": "2026-11-28",
+  "pushed_at": "2026-11-29",
   "readme_chars": 5596,
   "readme_hash": "8ee844f6b440",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3480,
+    "gain7": 3437,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -68,7 +68,8 @@
     "2026-11-25": 117287,
     "2026-11-26": 117775,
     "2026-11-27": 118310,
-    "2026-11-28": 118681
+    "2026-11-28": 118681,
+    "2026-11-29": 119042
   },
   "topics": [
     "cli",

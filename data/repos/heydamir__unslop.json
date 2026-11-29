@@ -20,10 +20,10 @@
   "contributors": 10,
   "created_at": "2026-10-29",
   "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-  "details_at": "2026-11-22",
+  "details_at": "2026-11-29",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 1434,
+  "forks": 1468,
   "full_name": "heydamir/unslop",
   "homepage": null,
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3365,
+    "gain7": 3384,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
@@ -75,7 +75,8 @@
     "2026-11-25": 21439,
     "2026-11-26": 21895,
     "2026-11-27": 22358,
-    "2026-11-28": 22777
+    "2026-11-28": 22777,
+    "2026-11-29": 23270
   },
   "topics": [],
   "trending": {},

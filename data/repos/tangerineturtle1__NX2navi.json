@@ -28,7 +28,7 @@
   "homepage": null,
   "install_hint": false,
   "language": "C",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "latest_release": "v0.12.0",
   "license": "MIT",
   "pushed_at": "2026-11-16",
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 20,
+    "gain7": 17,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 57.8,
+    "total": 57.2,
     "trending_days_30": 0,
-    "velocity": 0.31
+    "velocity": 0.29
   },
   "stars": {
     "2026-11-12": 3347,
@@ -64,7 +64,8 @@
     "2026-11-25": 4358,
     "2026-11-26": 4366,
     "2026-11-27": 4361,
-    "2026-11-28": 4361
+    "2026-11-28": 4361,
+    "2026-11-29": 4359
   },
   "topics": [],
   "trending": {},

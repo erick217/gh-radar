@@ -23,7 +23,7 @@
   "details_at": "2026-11-27",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 282,
+  "forks": 283,
   "full_name": "t4t5/owly",
   "homepage": null,
   "install_hint": true,
@@ -31,20 +31,20 @@
   "last_seen": "2026-11-06",
   "latest_release": "v0.4.3",
   "license": "MIT",
-  "pushed_at": "2026-11-27",
+  "pushed_at": "2026-11-29",
   "readme_chars": 14136,
   "readme_hash": "6705c0060337",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 43,
+    "gain7": 42,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 64.4,
+    "total": 64.3,
     "trending_days_30": 0,
     "velocity": 0.38
   },
@@ -70,7 +70,8 @@
     "2026-11-25": 3428,
     "2026-11-26": 3430,
     "2026-11-27": 3435,
-    "2026-11-28": 3438
+    "2026-11-28": 3438,
+    "2026-11-29": 3444
   },
   "topics": [
     "airdrop",

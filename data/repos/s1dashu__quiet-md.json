@@ -32,21 +32,21 @@
   "details_at": "2026-11-28",
   "first_seen": "2026-11-28",
   "fork": false,
-  "forks": 259,
+  "forks": 263,
   "full_name": "s1dashu/quiet-md",
   "homepage": "https://quiet.md",
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "latest_release": "v0.2.0",
   "license": "MIT",
-  "pushed_at": "2026-11-27",
+  "pushed_at": "2026-11-28",
   "readme_chars": 19459,
   "readme_hash": "3c8edbcc5d27",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 779,
+    "gain7": 774,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
@@ -58,7 +58,8 @@
     "velocity": 0.67
   },
   "stars": {
-    "2026-11-28": 3003
+    "2026-11-28": 3003,
+    "2026-11-29": 3095
   },
   "topics": [],
   "trending": {},

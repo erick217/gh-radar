@@ -23,7 +23,7 @@
   "details_at": "2026-11-27",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 10708,
+  "forks": 10704,
   "full_name": "nvm-sh/nvm",
   "homepage": null,
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-19",
   "latest_release": "v0.41.0",
   "license": "MIT",
-  "pushed_at": "2026-11-27",
+  "pushed_at": "2026-11-29",
   "readme_chars": 64722,
   "readme_hash": "632a77273376",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 11,
+    "gain7": 0,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": true,
+    "included": false,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 62.6,
+    "total": 53.8,
     "trending_days_30": 2,
-    "velocity": 0.25
+    "velocity": 0.0
   },
   "stars": {
     "2026-11-13": 96067,
@@ -63,7 +63,8 @@
     "2026-11-25": 96302,
     "2026-11-26": 96329,
     "2026-11-27": 96345,
-    "2026-11-28": 96272
+    "2026-11-28": 96272,
+    "2026-11-29": 96266
   },
   "topics": [
     "bash",

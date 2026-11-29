@@ -23,7 +23,7 @@
   "details_at": "2026-11-26",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2863,
+  "forks": 2868,
   "full_name": "storytold/deckcraft",
   "homepage": "https://getartcraft.com/apps/slidecraft",
   "install_hint": false,
@@ -31,7 +31,7 @@
   "last_seen": "2026-11-05",
   "latest_release": "v0.19.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-11-27",
+  "pushed_at": "2026-11-29",
   "readme_chars": 24907,
   "readme_hash": "c837a7f06559",
   "score": {
@@ -78,7 +78,8 @@
     "2026-11-25": 4959,
     "2026-11-26": 4978,
     "2026-11-27": 4987,
-    "2026-11-28": 5004
+    "2026-11-28": 5004,
+    "2026-11-29": 5015
   },
   "topics": [],
   "trending": {},

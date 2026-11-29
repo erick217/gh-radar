@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "最近 7 天新收录"
-description: "近 7 天新进入 GitHub 热门项目雷达的 29 个开源项目。"
+description: "近 7 天新进入 GitHub 热门项目雷达的 28 个开源项目。"
 nav_active: new
 ---
 
@@ -9,40 +9,39 @@ nav_active: new
 <div class="wrap">
 <div class="section-head" style="margin-bottom:0">
 <a class="radar-back-link" href="index.html"><svg class="radar-icon" width="16" height="16" viewBox="0 0 256 256" fill="none" aria-hidden="true"><path d="M216 128H40M112 56L40 128L112 200" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg><span>返回首页概览</span></a>
-<h1>最近 7 天新收录（29）</h1>
-<p>更新于 2026-11-28 16:57（北京时间） · 按综合评分由高到低排序，支持搜索、语言筛选与点击表头排序。</p>
+<h1>最近 7 天新收录（28）</h1>
+<p>更新于 2026-11-29 16:45（北京时间） · 按综合评分由高到低排序，支持搜索、语言筛选与点击表头排序。</p>
 </div>
 </div>
 </section>
 
 | 项目 | 简介 | 分类 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | 可在个人电脑本地运行的开源 AI 个人助手，具备本地模型与长期记忆 | AI/Agent | 桌面应用 | TypeScript | 5.2k | +2.1k | 78 |  |
-| [n8n-io/nod](https://github.com/n8n-io/nod) | n8n 开源的本地个人 AI 代理，可操控浏览器和应用代你处理事务 | AI/Agent | 桌面应用 | TypeScript | 4.5k | +1.4k | 78 |  |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 用 AI 代理将应用中较慢的少量函数移植到 Rust，并验证行为一致。 | 开发工具/CLI工具 | CLI工具 | Rust | 4.6k | +1.8k | 78 |  |
-| [wquguru/cicada](https://github.com/wquguru/cicada) | 跨平台实时字幕、同声传译与 AI 会议纪要工具 | AI/AI应用 | 桌面应用 | Swift | 3.7k | +1.0k | 76 |  |
-| [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | 本地运行的私密 AI 会议笔记与转写桌面应用，无需会议机器人。 | AI/AI应用 | 桌面应用 | TypeScript | 3.8k | +978 | 75 |  |
-| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 让 AI 代理通过 Agent Skills 读写 Obsidian 笔记与开放格式。 | AI/Agent | 其他 | Shell | 54.4k | +950 | 75 |  |
-| [XinaTian/MROffice](https://github.com/XinaTian/MROffice) | 开源 AI 办公套件编辑器，支持文档表格演示 PDF，AI 可编辑 Office 文件。 | AI/AI应用 | Web应用 | TypeScript | 5.3k | +2.1k | 74 |  |
-| [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 为 NVIDIA RTX 显卡调优的 Xbox Series 兼容层，支持 DLSS 与帧生成。 | 其他/其他 | 其他 | Rust | 4.6k | +4.6k | 74 |  |
-| [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | 自托管福利资讯聚合雷达，多源采集并AI过滤后推送Telegram | 效率与自托管/自托管服务 | 自托管服务 | TypeScript | 3.1k | +1.3k | 74 |  |
-| [HolyArrs/HolyArrs](https://github.com/HolyArrs/HolyArrs) | 一体化自托管媒体管理应用，整合剧集、电影和音乐下载与整理。 | 效率与自托管/自托管服务 | 自托管服务 | Go | 3.0k | +1.1k | 73 |  |
-| [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap) | 将视频转为可编辑人体动作捕捉数据的 Windows 桌面应用 | 多媒体/音视频 | 桌面应用 | Python | 3.9k | +1.3k | 72 |  |
-| [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | 追踪GTA VI社区重编译与模拟器移植进展的静态网站 | 其他/其他 | Web应用 | JavaScript | 6.9k | +8.7k | 72 |  |
-| [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | 本地运行的AI视频切片工具，粘贴链接自动生成带字幕的9:16短视频。 | 多媒体/音视频 | Web应用 | Python | 3.0k | +2.3k | 72 |  |
-| [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) | 基于 Rust 的本地优先笔记应用，支持 Markdown 富文本与白板。 | 效率与自托管/笔记与知识管理 | 桌面应用 | Rust | 3.0k | +779 | 72 |  |
-| [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram) | 用一句话描述技术栈，生成带官方图标的架构图 | AI/Agent | 其他 | TypeScript | 3.0k | +773 | 72 |  |
-| [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook) | 离线生存知识库桌面应用，含手册视频地图和本地AI问答 | AI/RAG与知识库 | 桌面应用 | Python | 3.1k | +232 | 70 |  |
-| [imxieyi/Kernarium](https://github.com/imxieyi/Kernarium) | 在 iOS 上原生运行 Linux 内核的模拟器运行时，可运行 Android。 | 其他/其他 | 移动应用 | C++ | 3.2k | +352 | 68 |  |
-| [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | 为 Antigravity 桌面端提供主题配色、动效与界面增强的开源 UI 插件套件。 | 开发工具/编辑器与插件 | 其他 | JavaScript | 3.0k | +1.9k | 67 |  |
-| [Eynnzerr/TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | 基于 Shizuku 免 Root 检测并卸载安卓预装运营商遥测组件的工具 | 安全/安全工具 | 移动应用 | Kotlin | 3.7k | +1.7k | 66 |  |
-| [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | 用 Rust 在 PC 上运行 GTA VI 的兼容层实验，尚不可玩。 | 其他/其他 | 其他 | Rust | 13.9k | +4.8k | 65 |  |
+| [n8n-io/nod](https://github.com/n8n-io/nod) | n8n 开源的本地个人 AI 代理，可操控浏览器和应用代你处理事务 | AI/Agent | 桌面应用 | TypeScript | 5.0k | +3.1k | 85 |  |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 用 AI 代理将应用中较慢的少量函数移植到 Rust，并验证行为一致。 | 开发工具/CLI工具 | CLI工具 | Rust | 4.8k | +1.8k | 77 |  |
+| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 让 AI 代理通过 Agent Skills 读写 Obsidian 笔记与开放格式。 | AI/Agent | 其他 | Shell | 54.8k | +1.2k | 77 |  |
+| [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 为 NVIDIA RTX 显卡调优的 Xbox Series 兼容层，支持 DLSS 与帧生成。 | 其他/其他 | 其他 | Rust | 7.6k | +7.6k | 76 |  |
+| [wquguru/cicada](https://github.com/wquguru/cicada) | 跨平台实时字幕、同声传译与 AI 会议纪要工具 | AI/AI应用 | 桌面应用 | Swift | 3.8k | +959 | 75 |  |
+| [XinaTian/MROffice](https://github.com/XinaTian/MROffice) | 开源 AI 办公套件编辑器，支持文档表格演示 PDF，AI 可编辑 Office 文件。 | AI/AI应用 | Web应用 | TypeScript | 5.7k | +2.2k | 74 |  |
+| [pithings/unkernel](https://github.com/pithings/unkernel) | 将真实 Linux 内核编译为 WebAssembly，可在浏览器或终端快速启动 Shell | 开发工具/CLI工具 | CLI工具 | TypeScript | 3.7k | +1.5k | 74 |  |
+| [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | 自托管福利资讯聚合雷达，多源采集并AI过滤后推送Telegram | 效率与自托管/自托管服务 | 自托管服务 | TypeScript | 3.2k | +1.3k | 73 |  |
+| [HolyArrs/HolyArrs](https://github.com/HolyArrs/HolyArrs) | 一体化自托管媒体管理应用，整合剧集、电影和音乐下载与整理。 | 效率与自托管/自托管服务 | 自托管服务 | Go | 3.1k | +1.1k | 73 |  |
+| [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap) | 将视频转为可编辑人体动作捕捉数据的 Windows 桌面应用 | 多媒体/音视频 | 桌面应用 | Python | 4.0k | +1.2k | 72 |  |
+| [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) | 基于 Rust 的本地优先笔记应用，支持 Markdown 富文本与白板。 | 效率与自托管/笔记与知识管理 | 桌面应用 | Rust | 3.1k | +774 | 72 |  |
+| [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram) | 用一句话描述技术栈，生成带官方图标的架构图 | AI/Agent | 其他 | TypeScript | 3.0k | +748 | 71 |  |
+| [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | 本地运行的AI视频切片工具，粘贴链接自动生成带字幕的9:16短视频。 | 多媒体/音视频 | Web应用 | Python | 3.0k | +2.1k | 71 |  |
+| [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | 追踪GTA VI社区重编译与模拟器移植进展的静态网站 | 其他/其他 | Web应用 | JavaScript | 7.4k | +7.4k | 71 |  |
+| [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook) | 离线生存知识库桌面应用，含手册视频地图和本地AI问答 | AI/RAG与知识库 | 桌面应用 | Python | 3.1k | +221 | 70 |  |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 把本地编程智能体变成AI游戏工作室，可改模板并发布小游戏 | AI/Agent | Web应用 | TypeScript | 3.1k | +3.1k | 69 |  |
+| [imxieyi/Kernarium](https://github.com/imxieyi/Kernarium) | 在 iOS 上原生运行 Linux 内核的模拟器运行时，可运行 Android。 | 其他/其他 | 移动应用 | C++ | 3.2k | +338 | 68 |  |
+| [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | 为 Antigravity 桌面端提供主题配色、动效与界面增强的开源 UI 插件套件。 | 开发工具/编辑器与插件 | 其他 | JavaScript | 3.2k | +1.9k | 67 |  |
+| [Eynnzerr/TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | 基于 Shizuku 免 Root 检测并卸载安卓预装运营商遥测组件的工具 | 安全/安全工具 | 移动应用 | Kotlin | 3.9k | +1.6k | 66 |  |
 | [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN) | 国行 iOS 系统配置工具箱，可解锁 Apple 智能、eSIM 等。 | 其他/其他 | 移动应用 | Swift | 3.0k | +1.1k | 65 |  |
-| [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) | 将 Google 强制扫码验证降级回短信验证码的 Chrome 扩展。 | 安全/安全工具 | 浏览器插件 | JavaScript | 7.4k | +5.1k | 65 |  |
-| [xcl-dev/xcl](https://github.com/xcl-dev/xcl) | 将 Xbox Series 游戏代码原生运行于 Windows 的兼容层 | 其他/其他 | CLI工具 | Rust | 8.8k | +1.7k | 62 |  |
-| [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | 将《GTA VI》Xbox 版静态重编译到 Windows 的实验项目 | 其他/其他 | 其他 | Python | 3.0k | +3.0k | 61 |  |
-| [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | 光猫管理员凭据自查工具，通过 Telnet 解密配置提取账号密码，含多厂商适配 | 安全/安全工具 | CLI工具 | Python | 6.0k | +3.0k | 60 |  |
-| [apex-compute/ANR](https://github.com/apex-compute/ANR) | 为游戏提供神经帧生成、超分和光追降噪，并附带对比录制工具。 | AI/AI应用 | 其他 | C++ | 3.2k | +319 | 60 |  |
-| [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 在 arm64 Linux 中以内核模块运行 XNU，让 macOS 用户态与 Linux 并存。 | 其他/其他 | 其他 | C | 4.4k | +1.7k | 58 |  |
-| [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | 实验性分支，尝试在 Windows PC 上运行并渲染一款 Xbox Series 游戏。 | 其他/其他 | 其他 | Rust | 3.4k | +3.4k | 57 |  |
-| [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | 用于本地 LLM 推理性能调优与基准测试的 Agent 技能 | AI/模型推理与部署 | 其他 | Python | 2.9k | +1.7k | 55 |  |
+| [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | 用 Rust 在 PC 上运行 GTA VI 的兼容层实验，尚不可玩。 | 其他/其他 | 其他 | Rust | 14.2k | +4.1k | 65 |  |
+| [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) | 将 Google 强制扫码验证降级回短信验证码的 Chrome 扩展。 | 安全/安全工具 | 浏览器插件 | JavaScript | 7.7k | +4.6k | 64 |  |
+| [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | 将《GTA VI》Xbox 版静态重编译到 Windows 的实验项目 | 其他/其他 | 其他 | Python | 3.4k | +3.4k | 61 |  |
+| [xcl-dev/xcl](https://github.com/xcl-dev/xcl) | 将 Xbox Series 游戏代码原生运行于 Windows 的兼容层 | 其他/其他 | CLI工具 | Rust | 8.8k | +1.3k | 61 |  |
+| [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | 光猫管理员凭据自查工具，通过 Telnet 解密配置提取账号密码，含多厂商适配 | 安全/安全工具 | CLI工具 | Python | 6.1k | +2.5k | 60 |  |
+| [apex-compute/ANR](https://github.com/apex-compute/ANR) | 为游戏提供神经帧生成、超分和光追降噪，并附带对比录制工具。 | AI/AI应用 | 其他 | C++ | 3.2k | +294 | 60 |  |
+| [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 在 arm64 Linux 中以内核模块运行 XNU，让 macOS 用户态与 Linux 并存。 | 其他/其他 | 其他 | C | 4.7k | +1.8k | 58 |  |
+| [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | 用于本地 LLM 推理性能调优与基准测试的 Agent 技能 | AI/模型推理与部署 | 其他 | Python | 2.9k | +1.6k | 55 |  |

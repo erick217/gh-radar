@@ -32,29 +32,29 @@
   "details_at": "2026-11-27",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 2170,
+  "forks": 2244,
   "full_name": "Tracer-Cloud/opensre",
   "homepage": "https://opensre.com",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "latest_release": "v0.1.2026.11.27",
   "license": "Apache-2.0",
-  "pushed_at": "2026-11-28",
+  "pushed_at": "2026-11-29",
   "readme_chars": 22398,
   "readme_hash": "e44c7688b79d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2488,
+    "gain7": 2395,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.86,
+    "persistence": 0.93,
     "practical": 1.0,
-    "total": 89.8,
-    "trending_days_30": 8,
+    "total": 91.1,
+    "trending_days_30": 9,
     "velocity": 0.79
   },
   "stars": {
@@ -65,7 +65,8 @@
     "2026-11-25": 15324,
     "2026-11-26": 15639,
     "2026-11-27": 15963,
-    "2026-11-28": 16220
+    "2026-11-28": 16220,
+    "2026-11-29": 16497
   },
   "topics": [
     "alerting",
@@ -108,6 +109,9 @@
     },
     "2026-11-28": {
       "daily": 328
+    },
+    "2026-11-29": {
+      "daily": 272
     }
   },
   "url": "https://github.com/Tracer-Cloud/opensre"

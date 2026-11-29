@@ -32,21 +32,21 @@
   "details_at": "2026-11-28",
   "first_seen": "2026-11-21",
   "fork": false,
-  "forks": 336,
+  "forks": 347,
   "full_name": "FrigadeHQ/yogurt",
   "homepage": "https://yogurt.so",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "latest_release": "v0.3.82",
   "license": "MIT",
-  "pushed_at": "2026-11-28",
+  "pushed_at": "2026-11-29",
   "readme_chars": 11486,
   "readme_hash": "c045b395aff9",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 978,
+    "gain7": 960,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -55,7 +55,7 @@
     "practical": 1.0,
     "total": 75.3,
     "trending_days_30": 0,
-    "velocity": 0.7
+    "velocity": 0.69
   },
   "stars": {
     "2026-11-21": 2803,
@@ -64,7 +64,8 @@
     "2026-11-25": 3439,
     "2026-11-26": 3591,
     "2026-11-27": 3710,
-    "2026-11-28": 3781
+    "2026-11-28": 3781,
+    "2026-11-29": 3856
   },
   "topics": [
     "ai-meeting-assistant",

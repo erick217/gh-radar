@@ -17,10 +17,10 @@
     ]
   },
   "archived": false,
-  "contributors": 62,
+  "contributors": 67,
   "created_at": "2026-06-30",
   "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
-  "details_at": "2026-11-22",
+  "details_at": "2026-11-29",
   "first_seen": "2026-11-08",
   "fork": false,
   "forks": 163,
@@ -29,24 +29,24 @@
   "install_hint": false,
   "language": "Python",
   "last_seen": "2026-11-08",
-  "latest_release": "v0.39.0",
+  "latest_release": "v0.40.0",
   "license": "MIT",
   "pushed_at": "2026-11-26",
-  "readme_chars": 16725,
-  "readme_hash": "0b132d7610a0",
+  "readme_chars": 17619,
+  "readme_hash": "396dc2a6c21d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 27,
+    "gain7": 35,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.8,
-    "total": 60.2,
+    "total": 61.1,
     "trending_days_30": 1,
-    "velocity": 0.34
+    "velocity": 0.36
   },
   "stars": {
     "2026-11-08": 1103,
@@ -68,7 +68,8 @@
     "2026-11-25": 1417,
     "2026-11-26": 1422,
     "2026-11-27": 1426,
-    "2026-11-28": 1428
+    "2026-11-28": 1428,
+    "2026-11-29": 1442
   },
   "topics": [
     "coap-protocol",

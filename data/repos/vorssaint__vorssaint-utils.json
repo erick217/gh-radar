@@ -23,7 +23,7 @@
   "details_at": "2026-11-29",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 1950,
+  "forks": 1962,
   "full_name": "vorssaint/vorssaint-utils",
   "homepage": "https://vorssaint.com",
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1214,
+    "gain7": 1224,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -76,7 +76,8 @@
     "2026-11-26": 36427,
     "2026-11-27": 36615,
     "2026-11-28": 36760,
-    "2026-11-29": 36891
+    "2026-11-29": 36891,
+    "2026-11-30": 37043
   },
   "topics": [
     "alt-tab",

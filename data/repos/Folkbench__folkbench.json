@@ -23,7 +23,7 @@
   "details_at": "2026-11-26",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 24,
+  "forks": 27,
   "full_name": "Folkbench/folkbench",
   "homepage": "https://folkbench.com",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-10-31",
   "latest_release": "switch-v0.1.0-beta.10",
   "license": "NOASSERTION",
-  "pushed_at": "2026-11-28",
+  "pushed_at": "2026-11-29",
   "readme_chars": 27853,
   "readme_hash": "02305fcb9548",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1068,
+    "gain7": 1288,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 75.6,
+    "total": 76.3,
     "trending_days_30": 0,
-    "velocity": 0.7
+    "velocity": 0.72
   },
   "stars": {
     "2026-10-29": 3908,
@@ -79,7 +79,8 @@
     "2026-11-26": 3740,
     "2026-11-27": 3845,
     "2026-11-28": 4139,
-    "2026-11-29": 4417
+    "2026-11-29": 4417,
+    "2026-11-30": 4727
   },
   "topics": [
     "ai-coding",

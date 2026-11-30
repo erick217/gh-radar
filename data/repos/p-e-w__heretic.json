@@ -23,7 +23,7 @@
   "details_at": "2026-11-25",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 5923,
+  "forks": 6326,
   "full_name": "p-e-w/heretic",
   "homepage": "https://heretic-project.org",
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": "已归档",
     "flags": [],
-    "gain7": 1286,
+    "gain7": 1276,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": false,
@@ -74,7 +74,8 @@
     "2026-11-26": 43239,
     "2026-11-27": 43388,
     "2026-11-28": 43500,
-    "2026-11-29": 43815
+    "2026-11-29": 43815,
+    "2026-11-30": 43987
   },
   "topics": [
     "abliteration",

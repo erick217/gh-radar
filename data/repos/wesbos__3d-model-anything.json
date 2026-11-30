@@ -29,10 +29,10 @@
   "contributors": 1,
   "created_at": "2026-10-21",
   "description": "Capture iPhone LiDAR and photos, reconstruct editable Three.js rooms, and explore them in a browser.",
-  "details_at": "2026-11-23",
+  "details_at": "2026-11-30",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 476,
+  "forks": 479,
   "full_name": "wesbos/3d-model-anything",
   "homepage": "https://wesbos.github.io/3d-model-anything/",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 59,
+    "gain7": 63,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 45.5,
+    "total": 45.7,
     "trending_days_30": 0,
-    "velocity": 0.41
+    "velocity": 0.42
   },
   "stars": {
     "2026-11-16": 3028,
@@ -70,7 +70,8 @@
     "2026-11-26": 3145,
     "2026-11-27": 3154,
     "2026-11-28": 3165,
-    "2026-11-29": 3175
+    "2026-11-29": 3175,
+    "2026-11-30": 3190
   },
   "topics": [],
   "trending": {},

@@ -1,0 +1,68 @@
+{
+  "ai": {
+    "at": "2026-11-30",
+    "category": "移动与桌面/移动开发",
+    "form": "移动应用",
+    "is_practical": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "有 IPA 发布和文档，但项目已停止维护，构建需自备 MFi-v3 凭据并自签安装，普通用户难以直接上手。",
+    "summary": "用于开发调试的 iOS 本机虚拟外设定位模拟工具",
+    "tags": [
+      "iOS",
+      "定位模拟",
+      "iAP2",
+      "NMEA",
+      "外设注入"
+    ],
+    "usage": {
+      "completion_tokens": 1601,
+      "cost_cny": 0.025276,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 6221,
+      "prompt_tokens": 6861,
+      "reasoning_tokens": 1504,
+      "total_tokens": 8462
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-11-25",
+  "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+  "details_at": "2026-11-30",
+  "first_seen": "2026-11-30",
+  "fork": false,
+  "forks": 866,
+  "full_name": "Reukix/Reloc",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Swift",
+  "last_seen": "2026-11-30",
+  "latest_release": "v1.0.7",
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-11-30",
+  "readme_chars": 13943,
+  "readme_hash": "fcca75eac417",
+  "score": {
+    "excluded": null,
+    "flags": [
+      "新建且仅 1 名贡献者"
+    ],
+    "gain7": 3766,
+    "gain7_source": "age",
+    "health": 0.7,
+    "included": false,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.6,
+    "total": 46.6,
+    "trending_days_30": 0,
+    "velocity": 0.83
+  },
+  "stars": {
+    "2026-11-30": 3766
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/Reukix/Reloc"
+}

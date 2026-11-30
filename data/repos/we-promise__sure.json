@@ -22,29 +22,29 @@
   "details_at": "2026-11-25",
   "first_seen": "2026-11-11",
   "fork": false,
-  "forks": 1613,
+  "forks": 1582,
   "full_name": "we-promise/sure",
   "homepage": "https://sure.am",
   "install_hint": false,
   "language": "Ruby",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "latest_release": "v2026.11.23-alpha",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-11-29",
+  "pushed_at": "2026-11-30",
   "readme_chars": 7806,
   "readme_hash": "53e473a10465",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1173,
+    "gain7": 1087,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 90.0,
-    "trending_days_30": 18,
+    "total": 89.7,
+    "trending_days_30": 19,
     "velocity": 0.71
   },
   "stars": {
@@ -65,7 +65,8 @@
     "2026-11-26": 17990,
     "2026-11-27": 18143,
     "2026-11-28": 18257,
-    "2026-11-29": 18380
+    "2026-11-29": 18380,
+    "2026-11-30": 18505
   },
   "topics": [],
   "trending": {
@@ -122,6 +123,9 @@
     },
     "2026-11-29": {
       "weekly": 1285
+    },
+    "2026-11-30": {
+      "weekly": 1190
     }
   },
   "url": "https://github.com/we-promise/sure"

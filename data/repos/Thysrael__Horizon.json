@@ -23,7 +23,7 @@
   "details_at": "2026-11-26",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 2234,
+  "forks": 2257,
   "full_name": "Thysrael/Horizon",
   "homepage": "https://www.horizon1123.top",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 346,
+    "gain7": 485,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 65.6,
+    "total": 66.8,
     "trending_days_30": 1,
-    "velocity": 0.59
+    "velocity": 0.62
   },
   "stars": {
     "2026-11-05": 12736,
@@ -72,7 +72,8 @@
     "2026-11-26": 15149,
     "2026-11-27": 15167,
     "2026-11-28": 15186,
-    "2026-11-29": 15239
+    "2026-11-29": 15239,
+    "2026-11-30": 15468
   },
   "topics": [
     "aggregator",

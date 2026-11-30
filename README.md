@@ -12,30 +12,30 @@
 
 | 日期 | 总 Tokens | 花费 (¥) |
 |---|---|---|
+| 2026-11-30 | 24,954 | ¥0.0620 |
 | 2026-11-29 | 14,983 | ¥0.0321 |
 | 2026-11-28 | 51,155 | ¥0.1103 |
 | 2026-11-27 | 7,586 | ¥0.0194 |
 | 2026-11-26 | 9,381 | ¥0.0197 |
 | 2026-11-25 | 43,590 | ¥0.0984 |
 | 2026-11-23 | 11,238 | ¥0.0272 |
-| 2026-11-22 | 9,010 | ¥0.0202 |
 
-> 累计已记录 86 次 DeepSeek 分类，共消耗 371,171 tokens，合计费用 ¥0.8358（另有 221 个早期分类未记录接口 usage）。
+> 累计已记录 90 次 DeepSeek 分类，共消耗 396,125 tokens，合计费用 ¥0.8978（另有 221 个早期分类未记录接口 usage）。
 
-**本周增速 Top 10**（2026-11-29 更新，共收录 273 个，[查看全部分类](docs/index.md)）
+**本周增速 Top 10**（2026-11-30 更新，共收录 276 个，[查看全部分类](docs/index.md)）
 
 | 项目 | 简介 | 分类 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | AI/Agent | 桌面应用 | TypeScript | 83.3k | +13.1k | 98 |  |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 面向漏洞赏金与外部红队测试的 Claude Code 技能包，含 83 个技能与命令。 | 安全/安全工具 | 其他 | Python | 27.7k | +11.2k | 98 |  |
-| [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 为 NVIDIA RTX 显卡调优的 Xbox Series 兼容层，支持 DLSS 与帧生成。 | 其他/其他 | 其他 | Rust | 7.6k | +7.6k | 76 |  |
-| [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | 追踪GTA VI社区重编译与模拟器移植进展的静态网站 | 其他/其他 | Web应用 | JavaScript | 7.4k | +7.4k | 71 |  |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 为 AI Agent 提供网页抓取、爬虫和搜索的开源 API | AI/RAG与知识库 | 自托管服务 | TypeScript | 212.5k | +6.1k | 94 |  |
-| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | 跨平台多协议下载器，支持 HTTP、BT、流媒体等。 | 多媒体/下载工具 | 桌面应用 | Python | 20.7k | +6.1k | 94 |  |
-| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 把各类软件封装成 CLI，供 AI Agent 直接调用与编排 | AI/Agent | CLI工具 | Python | 67.7k | +5.5k | 95 |  |
-| [obra/superpowers](https://github.com/obra/superpowers) | 为编码智能体提供可组合技能与开发流程的框架 | AI/Agent | 框架 | Shell | 329.4k | +5.4k | 91 |  |
-| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 开源 AI 视频剪辑桌面工具，把长视频自动剪成多平台短视频。 | 多媒体/音视频 | 桌面应用 | Python | 18.3k | +5.3k | 94 |  |
-| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | 扫描 iOS/Android 项目，提前发现上架审核拒绝风险并给出修复建议。 | 开发工具/代码质量与构建 | CLI工具 | Shell | 8.8k | +5.3k | 94 |  |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | AI/Agent | 桌面应用 | TypeScript | 84.4k | +11.4k | 98 |  |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 面向漏洞赏金与外部红队测试的 Claude Code 技能包，含 83 个技能与命令。 | 安全/安全工具 | 其他 | Python | 29.2k | +10.6k | 98 |  |
+| [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 为 NVIDIA RTX 显卡调优的 Xbox Series 兼容层，支持 DLSS 与帧生成。 | 其他/其他 | 其他 | Rust | 10.0k | +10.0k | 77 |  |
+| [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | 追踪GTA VI社区重编译与模拟器移植进展的静态网站 | 其他/其他 | Web应用 | JavaScript | 7.8k | +6.4k | 70 |  |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 为 AI Agent 提供网页抓取、爬虫和搜索的开源 API | AI/RAG与知识库 | 自托管服务 | TypeScript | 213.3k | +5.9k | 96 |  |
+| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | 跨平台多协议下载器，支持 HTTP、BT、流媒体等。 | 多媒体/下载工具 | 桌面应用 | Python | 21.5k | +5.8k | 96 |  |
+| [obra/superpowers](https://github.com/obra/superpowers) | 为编码智能体提供可组合技能与开发流程的框架 | AI/Agent | 框架 | Shell | 330.2k | +5.8k | 92 |  |
+| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 把各类软件封装成 CLI，供 AI Agent 直接调用与编排 | AI/Agent | CLI工具 | Python | 68.5k | +5.4k | 95 |  |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 面向编码 Agent 的自然语言图表生成技能，输出自包含 HTML+SVG | AI/Agent | 其他 | HTML | 75.8k | +5.2k | 88 |  |
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 开源 AI 视频剪辑桌面工具，把长视频自动剪成多平台短视频。 | 多媒体/音视频 | 桌面应用 | Python | 19.1k | +5.1k | 95 |  |
 
 <!-- radar:end -->
 

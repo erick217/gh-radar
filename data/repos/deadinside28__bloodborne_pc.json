@@ -23,7 +23,7 @@
   "details_at": "2026-11-26",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1201,
+  "forks": 1203,
   "full_name": "deadinside28/bloodborne_pc",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 60,
+    "gain7": 58,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 49.0,
+    "total": 48.9,
     "trending_days_30": 0,
-    "velocity": 0.42
+    "velocity": 0.41
   },
   "stars": {
     "2026-10-29": 3736,
@@ -79,7 +79,8 @@
     "2026-11-26": 4215,
     "2026-11-27": 4227,
     "2026-11-28": 4230,
-    "2026-11-29": 4234
+    "2026-11-29": 4234,
+    "2026-11-30": 4239
   },
   "topics": [],
   "trending": {},

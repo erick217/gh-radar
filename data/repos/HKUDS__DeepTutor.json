@@ -23,7 +23,7 @@
   "details_at": "2026-11-26",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 7737,
+  "forks": 7765,
   "full_name": "HKUDS/DeepTutor",
   "homepage": "http://arxiv.org/abs/2604.26962",
   "install_hint": true,
@@ -31,21 +31,21 @@
   "last_seen": "2026-11-07",
   "latest_release": "v1.7.4",
   "license": "Apache-2.0",
-  "pushed_at": "2026-11-29",
+  "pushed_at": "2026-11-30",
   "readme_chars": 92647,
   "readme_hash": "84e78f6abf6c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2694,
+    "gain7": 2678,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.65,
+    "persistence": 0.58,
     "practical": 1.0,
-    "total": 85.9,
-    "trending_days_30": 5,
+    "total": 84.5,
+    "trending_days_30": 4,
     "velocity": 0.8
   },
   "stars": {
@@ -79,7 +79,8 @@
     "2026-11-26": 62997,
     "2026-11-27": 63597,
     "2026-11-28": 63910,
-    "2026-11-29": 64119
+    "2026-11-29": 64119,
+    "2026-11-30": 64429
   },
   "topics": [
     "ai-agents",

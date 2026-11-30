@@ -23,7 +23,7 @@
   "details_at": "2026-11-26",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 4106,
+  "forks": 4150,
   "full_name": "milind-soni/OpenMausBot",
   "homepage": "https://www.mausbot.com/",
   "install_hint": true,
@@ -37,15 +37,15 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2296,
+    "gain7": 2214,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 92.4,
-    "trending_days_30": 14,
+    "total": 92.2,
+    "trending_days_30": 13,
     "velocity": 0.78
   },
   "stars": {
@@ -79,7 +79,8 @@
     "2026-11-26": 27965,
     "2026-11-27": 28341,
     "2026-11-28": 28652,
-    "2026-11-29": 28910
+    "2026-11-29": 28910,
+    "2026-11-30": 29204
   },
   "topics": [
     "ai-agents",

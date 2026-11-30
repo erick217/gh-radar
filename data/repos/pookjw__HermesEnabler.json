@@ -23,12 +23,12 @@
   "details_at": "2026-11-27",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 210,
+  "forks": 214,
   "full_name": "pookjw/HermesEnabler",
   "homepage": null,
   "install_hint": false,
   "language": "Objective-C",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "latest_release": "1.6.3",
   "license": "MIT",
   "pushed_at": "2026-11-29",
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 248,
+    "gain7": 251,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -45,7 +45,7 @@
     "persistence": 1.0,
     "practical": 0.8,
     "total": 80.5,
-    "trending_days_30": 10,
+    "trending_days_30": 11,
     "velocity": 0.56
   },
   "stars": {
@@ -64,7 +64,8 @@
     "2026-11-26": 2529,
     "2026-11-27": 2557,
     "2026-11-28": 2593,
-    "2026-11-29": 2613
+    "2026-11-29": 2613,
+    "2026-11-30": 2668
   },
   "topics": [],
   "trending": {
@@ -97,6 +98,9 @@
     },
     "2026-11-29": {
       "weekly": 277
+    },
+    "2026-11-30": {
+      "weekly": 251
     }
   },
   "url": "https://github.com/pookjw/HermesEnabler"

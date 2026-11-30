@@ -23,7 +23,7 @@
   "details_at": "2026-11-26",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 131,
+  "forks": 134,
   "full_name": "modelflare-ai/AnyModelBot",
   "homepage": "https://anymodel.bot/",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 226,
+    "gain7": 337,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 70.2,
+    "total": 71.6,
     "trending_days_30": 0,
-    "velocity": 0.55
+    "velocity": 0.59
   },
   "stars": {
     "2026-11-12": 3311,
@@ -65,7 +65,8 @@
     "2026-11-26": 5010,
     "2026-11-27": 5005,
     "2026-11-28": 5018,
-    "2026-11-29": 5196
+    "2026-11-29": 5196,
+    "2026-11-30": 5318
   },
   "topics": [
     "ai-agent",

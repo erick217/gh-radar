@@ -1,0 +1,75 @@
+{
+  "ai": {
+    "at": "2026-11-30",
+    "category": "AI/MCP与工具集成",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 macOS/Windows/Linux 安装包和详细上手指南，已能端到端驱动真机，但项目仍处于 pre-alpha 阶段。",
+    "summary": "让 AI 代理通过 MCP 操作 iPhone/Android，关键步骤需人工审批",
+    "tags": [
+      "MCP",
+      "手机自动化",
+      "AI Agent",
+      "审批控制",
+      "跨平台"
+    ],
+    "usage": {
+      "completion_tokens": 372,
+      "cost_cny": 0.009962,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3480,
+      "prompt_tokens": 4120,
+      "reasoning_tokens": 274,
+      "total_tokens": 4492
+    }
+  },
+  "archived": false,
+  "contributors": 30,
+  "created_at": "2026-11-06",
+  "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
+  "details_at": "2026-11-30",
+  "first_seen": "2026-11-30",
+  "fork": false,
+  "forks": 308,
+  "full_name": "DIYgod/pinky",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Go",
+  "last_seen": "2026-11-30",
+  "latest_release": "v2026.1130.2",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-11-30",
+  "readme_chars": 87105,
+  "readme_hash": "3c1041cb6189",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 847,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 71.8,
+    "trending_days_30": 0,
+    "velocity": 0.68
+  },
+  "stars": {
+    "2026-11-30": 2903
+  },
+  "topics": [
+    "ai-agent",
+    "android",
+    "claude-code",
+    "ios",
+    "iphone",
+    "mcp",
+    "mcp-server",
+    "phone-automation"
+  ],
+  "trending": {},
+  "url": "https://github.com/DIYgod/pinky"
+}

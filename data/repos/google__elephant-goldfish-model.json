@@ -23,7 +23,7 @@
   "details_at": "2026-11-28",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 1752,
+  "forks": 1785,
   "full_name": "google/elephant-goldfish-model",
   "homepage": "https://egm.dev",
   "install_hint": false,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-17",
   "latest_release": "v0.1.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-11-25",
+  "pushed_at": "2026-11-30",
   "readme_chars": 9926,
   "readme_hash": "bd57f91db434",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1799,
+    "gain7": 1826,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -63,7 +63,8 @@
     "2026-11-26": 23097,
     "2026-11-27": 23266,
     "2026-11-28": 23466,
-    "2026-11-29": 23771
+    "2026-11-29": 23771,
+    "2026-11-30": 24101
   },
   "topics": [
     "agent-skills",

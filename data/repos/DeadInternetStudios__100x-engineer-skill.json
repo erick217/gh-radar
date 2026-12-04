@@ -1,0 +1,73 @@
+{
+  "ai": {
+    "at": "2026-12-04",
+    "category": "AI/Agent",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已有 v0.1.5 发布版，提供 Node 22+ 安装与 /100x-setup 等命令，文档覆盖安装、验证流程和配置，普通开发者可直接试用。",
+    "summary": "让编码智能体分块形式化验证并生成可交付代码的技能",
+    "tags": [
+      "编码智能体",
+      "形式化验证",
+      "Claude Code",
+      "Cursor",
+      "代码生成"
+    ],
+    "usage": {
+      "completion_tokens": 400,
+      "cost_cny": 0.010364,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3569,
+      "prompt_tokens": 4209,
+      "reasoning_tokens": 296,
+      "total_tokens": 4609
+    }
+  },
+  "archived": false,
+  "contributors": 5,
+  "created_at": "2026-11-23",
+  "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+  "details_at": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "fork": false,
+  "forks": 395,
+  "full_name": "DeadInternetStudios/100x-engineer-skill",
+  "homepage": null,
+  "install_hint": true,
+  "language": "JavaScript",
+  "last_seen": "2026-12-04",
+  "latest_release": "v0.1.5",
+  "license": "MIT",
+  "pushed_at": "2026-12-03",
+  "readme_chars": 30704,
+  "readme_hash": "3e2f4cd2632a",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2549,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 75.7,
+    "trending_days_30": 0,
+    "velocity": 0.79
+  },
+  "stars": {
+    "2026-12-04": 4006
+  },
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "formal-verification"
+  ],
+  "trending": {},
+  "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+}

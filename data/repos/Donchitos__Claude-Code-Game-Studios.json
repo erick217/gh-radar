@@ -20,10 +20,10 @@
   "contributors": 1,
   "created_at": "2026-02-12",
   "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
-  "details_at": "2026-11-26",
+  "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 5446,
+  "forks": 5507,
   "full_name": "Donchitos/Claude-Code-Game-Studios",
   "homepage": null,
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 822,
+    "gain7": 785,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
-    "persistence": 0.93,
+    "persistence": 0.72,
     "practical": 1.0,
-    "total": 79.8,
-    "trending_days_30": 9,
-    "velocity": 0.68
+    "total": 75.5,
+    "trending_days_30": 6,
+    "velocity": 0.67
   },
   "stars": {
     "2026-10-29": 28732,
@@ -80,7 +80,8 @@
     "2026-11-27": 41111,
     "2026-11-28": 41245,
     "2026-11-29": 41335,
-    "2026-11-30": 41487
+    "2026-11-30": 41487,
+    "2026-12-04": 41896
   },
   "topics": [
     "ai-agents",

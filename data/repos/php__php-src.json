@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 1715,
+  "contributors": 1723,
   "created_at": "2011-06-16",
   "description": "The PHP Interpreter",
-  "details_at": "2026-11-26",
+  "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 8544,
+  "forks": 8548,
   "full_name": "php/php-src",
   "homepage": "https://www.php.net",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-10-30",
   "latest_release": "php-8.6.0",
   "license": "BSD-3-Clause",
-  "pushed_at": "2026-11-30",
+  "pushed_at": "2026-12-03",
   "readme_chars": 5413,
   "readme_hash": "a8cbdf9c8d1b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 28,
+    "gain7": 16,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 62.9,
+    "total": 61.0,
     "trending_days_30": 0,
-    "velocity": 0.34
+    "velocity": 0.29
   },
   "stars": {
     "2026-10-29": 41710,
@@ -80,7 +80,8 @@
     "2026-11-27": 41874,
     "2026-11-28": 41872,
     "2026-11-29": 41876,
-    "2026-11-30": 41884
+    "2026-11-30": 41884,
+    "2026-12-04": 41890
   },
   "topics": [],
   "trending": {

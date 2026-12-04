@@ -17,27 +17,27 @@
     ]
   },
   "archived": false,
-  "contributors": 196,
+  "contributors": 201,
   "created_at": "2021-08-27",
   "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
-  "details_at": "2026-11-25",
+  "details_at": "2026-12-04",
   "first_seen": "2026-11-10",
   "fork": false,
-  "forks": 2246,
+  "forks": 2257,
   "full_name": "google-deepmind/mujoco",
   "homepage": "https://mujoco.org",
   "install_hint": true,
   "language": "C++",
   "last_seen": "2026-11-17",
-  "latest_release": "4.0.1",
+  "latest_release": "4.1.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-11-29",
+  "pushed_at": "2026-12-03",
   "readme_chars": 11013,
   "readme_hash": "2587c7dff469",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 181,
+    "gain7": 180,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -46,7 +46,7 @@
     "practical": 1.0,
     "total": 80.6,
     "trending_days_30": 8,
-    "velocity": 0.53
+    "velocity": 0.52
   },
   "stars": {
     "2026-11-10": 17095,
@@ -68,7 +68,8 @@
     "2026-11-27": 18523,
     "2026-11-28": 18550,
     "2026-11-29": 18571,
-    "2026-11-30": 18601
+    "2026-11-30": 18601,
+    "2026-12-04": 18703
   },
   "topics": [
     "mujoco",

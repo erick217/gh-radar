@@ -23,7 +23,7 @@
   "details_at": "2026-11-28",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 14789,
+  "forks": 15338,
   "full_name": "pingdotgg/t3code",
   "homepage": "https://t3.codes",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-11",
   "latest_release": "v0.1.14-nightly.20261128.5372",
   "license": "MIT",
-  "pushed_at": "2026-11-30",
+  "pushed_at": "2026-12-04",
   "readme_chars": 6673,
   "readme_hash": "60944e8295b6",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 11397,
+    "gain7": 7065,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 1.0,
+    "persistence": 0.79,
     "practical": 1.0,
-    "total": 98.0,
-    "trending_days_30": 11,
-    "velocity": 0.94
+    "total": 92.1,
+    "trending_days_30": 7,
+    "velocity": 0.89
   },
   "stars": {
     "2026-10-31": 33069,
@@ -78,7 +78,8 @@
     "2026-11-27": 81510,
     "2026-11-28": 82466,
     "2026-11-29": 83267,
-    "2026-11-30": 84445
+    "2026-11-30": 84445,
+    "2026-12-04": 88575
   },
   "topics": [
     "agent-orchestration",

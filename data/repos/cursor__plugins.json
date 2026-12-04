@@ -26,36 +26,36 @@
     }
   },
   "archived": false,
-  "contributors": 37,
+  "contributors": 39,
   "created_at": "2026-01-23",
   "description": "Cursor plugin specification and official plugins",
-  "details_at": "2026-11-25",
+  "details_at": "2026-12-04",
   "first_seen": "2026-11-18",
   "fork": false,
-  "forks": 2405,
+  "forks": 2532,
   "full_name": "cursor/plugins",
   "homepage": null,
   "install_hint": false,
   "language": "TypeScript",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-04",
   "latest_release": null,
   "license": null,
-  "pushed_at": "2026-11-30",
-  "readme_chars": 26293,
-  "readme_hash": "fae4d3a0a4f0",
+  "pushed_at": "2026-12-04",
+  "readme_chars": 27779,
+  "readme_hash": "a9436bddd1c2",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1900,
+    "gain7": 1507,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 0.6,
-    "total": 76.2,
-    "trending_days_30": 12,
-    "velocity": 0.76
+    "total": 75.4,
+    "trending_days_30": 13,
+    "velocity": 0.74
   },
   "stars": {
     "2026-11-18": 17010,
@@ -69,7 +69,8 @@
     "2026-11-27": 19879,
     "2026-11-28": 20074,
     "2026-11-29": 20246,
-    "2026-11-30": 20497
+    "2026-11-30": 20497,
+    "2026-12-04": 21386
   },
   "topics": [],
   "trending": {
@@ -108,6 +109,9 @@
     },
     "2026-11-30": {
       "daily": 175
+    },
+    "2026-12-04": {
+      "daily": 290
     }
   },
   "url": "https://github.com/cursor/plugins"

@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 5072,
+  "contributors": 5152,
   "created_at": "2024-11-30",
   "description": "A collection of MCP servers.",
-  "details_at": "2026-11-26",
+  "details_at": "2026-12-04",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 21255,
+  "forks": 21569,
   "full_name": "punkpeye/awesome-mcp-servers",
   "homepage": "https://glama.ai/mcp/servers",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-19",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-11-30",
-  "readme_chars": 495454,
-  "readme_hash": "2da75c8a8c09",
+  "pushed_at": "2026-12-03",
+  "readme_chars": 495504,
+  "readme_hash": "0927b817ceb3",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 262,
+    "gain7": 219,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": true,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 64.6,
+    "total": 64.0,
     "trending_days_30": 1,
-    "velocity": 0.56
+    "velocity": 0.54
   },
   "stars": {
     "2026-11-19": 98166,
@@ -68,7 +68,8 @@
     "2026-11-27": 98564,
     "2026-11-28": 98589,
     "2026-11-29": 98621,
-    "2026-11-30": 98663
+    "2026-11-30": 98663,
+    "2026-12-04": 98783
   },
   "topics": [
     "ai",

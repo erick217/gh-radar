@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-04",
+    "category": "其他/其他",
+    "form": "其他",
+    "is_practical": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "仅在 Tesla V100 上有较完整验证，多数 GPU 系列仍处于离线或部分 bring-up 阶段，且作为实验性内核驱动不适合普通用户直接替换官方驱动。",
+    "summary": "用 Rust 编写的开源 NVIDIA GPU Linux 内核驱动，目标是替代官方驱动",
+    "tags": [
+      "NVIDIA",
+      "Linux内核驱动",
+      "Rust",
+      "CUDA",
+      "GPU"
+    ],
+    "usage": {
+      "completion_tokens": 620,
+      "cost_cny": 0.013834,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 4424,
+      "prompt_tokens": 5064,
+      "reasoning_tokens": 523,
+      "total_tokens": 5684
+    }
+  },
+  "archived": false,
+  "contributors": 44,
+  "created_at": "2026-11-27",
+  "description": "",
+  "details_at": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "fork": false,
+  "forks": 823,
+  "full_name": "QuixiAI/nvdriver",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Rust",
+  "last_seen": "2026-12-04",
+  "latest_release": "v0.2.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-04",
+  "readme_chars": 44213,
+  "readme_hash": "deb022c8da6a",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 6344,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.4,
+    "total": 66.9,
+    "trending_days_30": 0,
+    "velocity": 0.88
+  },
+  "stars": {
+    "2026-12-04": 6344
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/QuixiAI/nvdriver"
+}

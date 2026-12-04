@@ -42,10 +42,10 @@
     "health": 1.0,
     "included": false,
     "is_resource": false,
-    "persistence": 0.44,
+    "persistence": 0.3,
     "practical": 1.0,
-    "total": 84.8,
-    "trending_days_30": 2,
+    "total": 82.0,
+    "trending_days_30": 0,
     "velocity": 0.89
   },
   "stars": {

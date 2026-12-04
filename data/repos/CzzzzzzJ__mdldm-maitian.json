@@ -1,0 +1,73 @@
+{
+  "ai": {
+    "at": "2026-12-04",
+    "category": "效率与自托管/自动化",
+    "form": "自托管服务",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供一行安装脚本、发布助手 Chrome 插件、可运行的大屏与守护进程，并有完整配置和命令文档，普通用户可按指南部署使用。",
+    "summary": "面向自媒体多平台发布与数据监控的自托管工作台",
+    "tags": [
+      "自媒体",
+      "多平台发布",
+      "自动化",
+      "数据看板",
+      "Chrome扩展"
+    ],
+    "usage": {
+      "completion_tokens": 339,
+      "cost_cny": 0.01431,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 5786,
+      "prompt_tokens": 6426,
+      "reasoning_tokens": 245,
+      "total_tokens": 6765
+    }
+  },
+  "archived": false,
+  "contributors": 9,
+  "created_at": "2026-11-14",
+  "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+  "details_at": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "fork": false,
+  "forks": 648,
+  "full_name": "CzzzzzzJ/mdldm-maitian",
+  "homepage": "https://maitian.mdldm.club",
+  "install_hint": false,
+  "language": "JavaScript",
+  "last_seen": "2026-12-04",
+  "latest_release": "v0.5.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-03",
+  "readme_chars": 16311,
+  "readme_hash": "ed1e94ac23d4",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 935,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 72.2,
+    "trending_days_30": 0,
+    "velocity": 0.69
+  },
+  "stars": {
+    "2026-12-04": 2672
+  },
+  "topics": [
+    "automation",
+    "chrome-extension",
+    "creator-tools",
+    "dashboard",
+    "feishu",
+    "social-media"
+  ],
+  "trending": {},
+  "url": "https://github.com/CzzzzzzJ/mdldm-maitian"
+}

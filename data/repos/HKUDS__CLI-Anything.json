@@ -29,15 +29,15 @@
   "contributors": 144,
   "created_at": "2026-03-08",
   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-  "details_at": "2026-11-26",
+  "details_at": "2026-12-04",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 6373,
+  "forks": 6615,
   "full_name": "HKUDS/CLI-Anything",
   "homepage": "https://clianything.cc/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-04",
   "latest_release": "v0.4.0",
   "license": "Apache-2.0",
   "pushed_at": "2026-11-20",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5412,
+    "gain7": 3936,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 95.4,
-    "trending_days_30": 11,
-    "velocity": 0.87
+    "total": 94.3,
+    "trending_days_30": 12,
+    "velocity": 0.84
   },
   "stars": {
     "2026-11-19": 60085,
@@ -68,7 +68,8 @@
     "2026-11-27": 66639,
     "2026-11-28": 67161,
     "2026-11-29": 67748,
-    "2026-11-30": 68499
+    "2026-11-30": 68499,
+    "2026-12-04": 70575
   },
   "topics": [],
   "trending": {
@@ -104,6 +105,9 @@
     },
     "2026-11-30": {
       "daily": 622
+    },
+    "2026-12-04": {
+      "daily": 585
     }
   },
   "url": "https://github.com/HKUDS/CLI-Anything"

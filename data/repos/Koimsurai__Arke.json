@@ -1,0 +1,72 @@
+{
+  "ai": {
+    "at": "2026-12-04",
+    "category": "移动与桌面/桌面应用",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已有 v0.11.1 发布版本，提供可下载的 Windows exe，README 包含完整功能与使用说明。",
+    "summary": "用 Rust 和 GPUI 构建的 Windows 文件资源管理器，界面流畅不卡顿。",
+    "tags": [
+      "Windows",
+      "文件管理器",
+      "Rust",
+      "GPUI"
+    ],
+    "usage": {
+      "completion_tokens": 213,
+      "cost_cny": 0.00844,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3355,
+      "prompt_tokens": 3995,
+      "reasoning_tokens": 121,
+      "total_tokens": 4208
+    }
+  },
+  "archived": false,
+  "contributors": 2,
+  "created_at": "2026-11-08",
+  "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+  "details_at": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "fork": false,
+  "forks": 180,
+  "full_name": "Koimsurai/Arke",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Rust",
+  "last_seen": "2026-12-04",
+  "latest_release": "v0.11.1",
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-12-03",
+  "readme_chars": 29440,
+  "readme_hash": "c7f438d9a271",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 948,
+    "gain7_source": "age",
+    "health": 0.85,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 68.5,
+    "trending_days_30": 0,
+    "velocity": 0.69
+  },
+  "stars": {
+    "2026-12-04": 3520
+  },
+  "topics": [
+    "file-explorer",
+    "file-manager",
+    "gpui",
+    "rust",
+    "windows",
+    "windows-11"
+  ],
+  "trending": {},
+  "url": "https://github.com/Koimsurai/Arke"
+}

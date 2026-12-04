@@ -16,13 +16,13 @@
     ]
   },
   "archived": false,
-  "contributors": 45,
+  "contributors": 51,
   "created_at": "2026-10-16",
   "description": "Agent harness for learning difficult things.",
-  "details_at": "2026-11-26",
+  "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1706,
+  "forks": 1846,
   "full_name": "amosblomqvist/learnharness",
   "homepage": "learnharness.ai",
   "install_hint": false,
@@ -30,22 +30,22 @@
   "last_seen": "2026-11-14",
   "latest_release": "v0.7.0",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-11-29",
+  "pushed_at": "2026-12-03",
   "readme_chars": 6610,
   "readme_hash": "9d9b9d2ec8e6",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2530,
+    "gain7": 2314,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 78.7,
+    "total": 78.4,
     "trending_days_30": 0,
-    "velocity": 0.79
+    "velocity": 0.78
   },
   "stars": {
     "2026-10-29": 3831,
@@ -79,7 +79,8 @@
     "2026-11-27": 12816,
     "2026-11-28": 13073,
     "2026-11-29": 13334,
-    "2026-11-30": 13760
+    "2026-11-30": 13760,
+    "2026-12-04": 15130
   },
   "topics": [],
   "trending": {},

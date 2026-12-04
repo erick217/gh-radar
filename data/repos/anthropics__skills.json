@@ -23,7 +23,7 @@
   "details_at": "2026-11-28",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 23710,
+  "forks": 23885,
   "full_name": "anthropics/skills",
   "homepage": null,
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-19",
   "latest_release": null,
   "license": null,
-  "pushed_at": "2026-11-16",
+  "pushed_at": "2026-12-03",
   "readme_chars": 5547,
   "readme_hash": "2a99fc86af74",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3346,
+    "gain7": 2828,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 0.6,
-    "total": 78.2,
-    "trending_days_30": 19,
-    "velocity": 0.82
+    "total": 77.6,
+    "trending_days_30": 15,
+    "velocity": 0.8
   },
   "stars": {
     "2026-10-31": 185521,
@@ -78,7 +78,8 @@
     "2026-11-27": 201240,
     "2026-11-28": 201661,
     "2026-11-29": 202059,
-    "2026-11-30": 202523
+    "2026-11-30": 202523,
+    "2026-12-04": 204068
   },
   "topics": [
     "agent-skills"

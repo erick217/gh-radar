@@ -1,0 +1,85 @@
+{
+  "ai": {
+    "at": "2026-12-04",
+    "category": "安全/安全工具",
+    "form": "自托管服务",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供Docker镜像与Compose启动、预编译发布及完整配置文档，可在授权隔离环境中直接部署使用。",
+    "summary": "基于LLM多智能体的自主渗透测试框架，支持多语言界面与报告。",
+    "tags": [
+      "渗透测试",
+      "LLM多智能体",
+      "安全工具",
+      "自主代理",
+      "Go"
+    ],
+    "usage": {
+      "completion_tokens": 472,
+      "cost_cny": 0.010036,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3117,
+      "prompt_tokens": 3757,
+      "reasoning_tokens": 381,
+      "total_tokens": 4229
+    }
+  },
+  "archived": false,
+  "contributors": 20,
+  "created_at": "2026-10-03",
+  "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+  "details_at": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "fork": false,
+  "forks": 4324,
+  "full_name": "jiwoochris/artex-global",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Go",
+  "last_seen": "2026-12-04",
+  "latest_release": "v0.3.15-global.1",
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-11-19",
+  "readme_chars": 33847,
+  "readme_hash": "1e28518c70c7",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 658,
+    "gain7_source": "trending-weekly",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 72.3,
+    "trending_days_30": 1,
+    "velocity": 0.66
+  },
+  "stars": {
+    "2026-12-04": 5824
+  },
+  "topics": [
+    "ai-agent",
+    "autonomous-agents",
+    "blue-team",
+    "cybersecurity",
+    "detection-engineering",
+    "i18n",
+    "korean",
+    "llm",
+    "penetration-testing",
+    "security",
+    "security-research",
+    "security-tools",
+    "sigma-rules",
+    "threat-detection"
+  ],
+  "trending": {
+    "2026-12-04": {
+      "weekly": 658
+    }
+  },
+  "url": "https://github.com/jiwoochris/artex-global"
+}

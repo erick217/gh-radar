@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-04",
+    "category": "AI/Agent",
+    "form": "库",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "可通过 npx skills 安装，附带可运行的库、模板、示例与渲染脚本，文档足以直接上手。",
+    "summary": "生成纸质立体书风格游戏、网页与动画的 Agent 技能",
+    "tags": [
+      "Agent Skill",
+      "three.js",
+      "纸艺风格",
+      "游戏场景",
+      "动画"
+    ],
+    "usage": {
+      "completion_tokens": 441,
+      "cost_cny": 0.007836,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2141,
+      "prompt_tokens": 2781,
+      "reasoning_tokens": 360,
+      "total_tokens": 3222
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-11-21",
+  "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+  "details_at": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "fork": false,
+  "forks": 252,
+  "full_name": "xikhar/papercraft",
+  "homepage": null,
+  "install_hint": true,
+  "language": "JavaScript",
+  "last_seen": "2026-12-04",
+  "latest_release": null,
+  "license": "MIT",
+  "pushed_at": "2026-11-28",
+  "readme_chars": 8057,
+  "readme_hash": "526c3a07bf42",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1495,
+    "gain7_source": "age",
+    "health": 0.4,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 58.8,
+    "trending_days_30": 0,
+    "velocity": 0.74
+  },
+  "stars": {
+    "2026-12-04": 2776
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/xikhar/papercraft"
+}

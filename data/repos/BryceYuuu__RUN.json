@@ -20,10 +20,10 @@
   "contributors": 1,
   "created_at": "2026-10-29",
   "description": "RUN · 润：中国护照持有人的海外移居手册。欧洲 36 国 110 条移民路线 + 13 个主要移民地区：数字游民签证、欧盟蓝卡、技术移民、留学转工作、创业自雇、投资居留，每条附官方来源，持续更新。",
-  "details_at": "2026-11-26",
+  "details_at": "2026-12-04",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 357,
+  "forks": 363,
   "full_name": "BryceYuuu/RUN",
   "homepage": null,
   "install_hint": false,
@@ -32,21 +32,21 @@
   "latest_release": null,
   "license": "CC-BY-SA-4.0",
   "pushed_at": "2026-11-26",
-  "readme_chars": 17237,
-  "readme_hash": "ae8cc963ac42",
+  "readme_chars": 17446,
+  "readme_hash": "8533063fb131",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 100,
+    "gain7": 97,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 48.3,
+    "total": 48.2,
     "trending_days_30": 0,
-    "velocity": 0.47
+    "velocity": 0.46
   },
   "stars": {
     "2026-11-05": 3815,
@@ -73,7 +73,8 @@
     "2026-11-27": 5088,
     "2026-11-28": 5099,
     "2026-11-29": 5103,
-    "2026-11-30": 5121
+    "2026-11-30": 5121,
+    "2026-12-04": 5185
   },
   "topics": [
     "china",

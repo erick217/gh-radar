@@ -32,7 +32,7 @@
   "details_at": "2026-11-29",
   "first_seen": "2026-11-15",
   "fork": false,
-  "forks": 1024,
+  "forks": 1069,
   "full_name": "RoutineMiku/apkstart",
   "homepage": null,
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-27",
   "latest_release": "v0.6.5",
   "license": "MIT",
-  "pushed_at": "2026-11-29",
+  "pushed_at": "2026-12-01",
   "readme_chars": 14702,
   "readme_hash": "87210de676e2",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1225,
+    "gain7": 1188,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 76.1,
+    "total": 76.0,
     "trending_days_30": 0,
-    "velocity": 0.72
+    "velocity": 0.71
   },
   "stars": {
     "2026-11-15": 4177,
@@ -72,7 +72,8 @@
     "2026-11-27": 10033,
     "2026-11-28": 10142,
     "2026-11-29": 10368,
-    "2026-11-30": 10564
+    "2026-11-30": 10564,
+    "2026-12-04": 11221
   },
   "topics": [
     "android",

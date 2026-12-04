@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-04",
+    "category": "效率与自托管/自动化",
+    "form": "浏览器插件",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可加载的 Chrome 扩展和带启动脚本的本地批量控制台，文档覆盖安装与操作流程，但需自备账号和外币卡，且存在合规与费用风险。",
+    "summary": "自动叠加 Google AI Pro 免费订阅的浏览器扩展与批量控制台",
+    "tags": [
+      "Google AI Pro",
+      "浏览器扩展",
+      "账号自动化",
+      "免费订阅",
+      "批量账号"
+    ],
+    "usage": {
+      "completion_tokens": 642,
+      "cost_cny": 0.009564,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2201,
+      "prompt_tokens": 2841,
+      "reasoning_tokens": 539,
+      "total_tokens": 3483
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-11-05",
+  "description": "",
+  "details_at": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "fork": false,
+  "forks": 752,
+  "full_name": "mmdoctor/google-pro-helper",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Python",
+  "last_seen": "2026-12-04",
+  "latest_release": null,
+  "license": null,
+  "pushed_at": "2026-11-05",
+  "readme_chars": 3934,
+  "readme_hash": "4da628ec4f79",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 609,
+    "gain7_source": "age",
+    "health": 0.4,
+    "included": false,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.6,
+    "total": 47.7,
+    "trending_days_30": 0,
+    "velocity": 0.65
+  },
+  "stars": {
+    "2026-12-04": 2524
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/mmdoctor/google-pro-helper"
+}

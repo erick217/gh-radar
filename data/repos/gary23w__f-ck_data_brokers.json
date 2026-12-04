@@ -1,0 +1,81 @@
+{
+  "ai": {
+    "at": "2026-12-04",
+    "category": "安全/安全工具",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可 pip 安装的 Python CLI，支持本地运行、自动写信与发送，文档完整，普通用户可直接上手。",
+    "summary": "用 Python 向数据经纪商批量发送删除与退出请求的隐私工具",
+    "tags": [
+      "隐私保护",
+      "数据删除",
+      "数据经纪商",
+      "CLI",
+      "MCP"
+    ],
+    "usage": {
+      "completion_tokens": 232,
+      "cost_cny": 0.00835,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3234,
+      "prompt_tokens": 3874,
+      "reasoning_tokens": 143,
+      "total_tokens": 4106
+    }
+  },
+  "archived": false,
+  "contributors": 14,
+  "created_at": "2026-11-26",
+  "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+  "details_at": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "fork": false,
+  "forks": 417,
+  "full_name": "gary23w/f-ck_data_brokers",
+  "homepage": "https://agent.garrettstimpson.ca/remove",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-04",
+  "latest_release": null,
+  "license": "MIT",
+  "pushed_at": "2026-12-04",
+  "readme_chars": 21862,
+  "readme_hash": "71ca265f1de6",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 3840,
+    "gain7_source": "age",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 69.7,
+    "trending_days_30": 0,
+    "velocity": 0.83
+  },
+  "stars": {
+    "2026-12-04": 4389
+  },
+  "topics": [
+    "ccpa",
+    "cli",
+    "data-brokers",
+    "data-deletion",
+    "gdpr",
+    "lgpd",
+    "mcp",
+    "mcp-server",
+    "opt-out",
+    "personal-data",
+    "pipeda",
+    "privacy",
+    "privacy-tools",
+    "python"
+  ],
+  "trending": {},
+  "url": "https://github.com/gary23w/f-ck_data_brokers"
+}

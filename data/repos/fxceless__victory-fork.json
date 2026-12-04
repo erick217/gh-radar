@@ -34,6 +34,7 @@
   "fork": false,
   "forks": 1014,
   "full_name": "fxceless/victory-fork",
+  "gone": true,
   "homepage": null,
   "install_hint": false,
   "language": "Rust",
@@ -44,7 +45,7 @@
   "readme_chars": 55938,
   "readme_hash": "f824d539a259",
   "score": {
-    "excluded": null,
+    "excluded": "仓库已不可访问",
     "flags": [],
     "gain7": 396,
     "gain7_source": "snapshot-partial",

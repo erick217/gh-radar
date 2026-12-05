@@ -1,0 +1,70 @@
+{
+  "ai": {
+    "at": "2026-12-05",
+    "category": "AI/Agent",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 macOS/Windows 安装包和可安装的 npm SDK，虽为公开测试但文档完整、可直接上手。",
+    "summary": "本地运行的 AI 桌面工作助手，可连接模型与工具执行任务",
+    "tags": [
+      "AI Agent",
+      "桌面应用",
+      "本地模型",
+      "沙箱",
+      "MCP"
+    ],
+    "usage": {
+      "completion_tokens": 258,
+      "cost_cny": 0.00832,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3115,
+      "prompt_tokens": 3755,
+      "reasoning_tokens": 174,
+      "total_tokens": 4013
+    }
+  },
+  "archived": false,
+  "contributors": 77,
+  "created_at": "2026-07-20",
+  "description": "",
+  "details_at": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "fork": false,
+  "forks": 2997,
+  "full_name": "andrewyng/openworker",
+  "homepage": "http://openworker.com",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-05",
+  "latest_release": "skills-v0.1.0-beta.2",
+  "license": "MIT",
+  "pushed_at": "2026-12-04",
+  "readme_chars": 13514,
+  "readme_hash": "128408c16261",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 891,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 73.4,
+    "trending_days_30": 1,
+    "velocity": 0.69
+  },
+  "stars": {
+    "2026-12-05": 20573
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-05": {
+      "daily": 297
+    }
+  },
+  "url": "https://github.com/andrewyng/openworker"
+}

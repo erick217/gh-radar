@@ -32,7 +32,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-18",
   "fork": false,
-  "forks": 752,
+  "forks": 754,
   "full_name": "paipiange/nvzhuang",
   "homepage": "https://paipiange.github.io/nvzhuang/",
   "install_hint": true,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 106,
+    "gain7": 108,
     "gain7_source": "snapshot",
     "health": 0.85,
     "included": true,
@@ -70,7 +70,8 @@
     "2026-11-28": 3075,
     "2026-11-29": 3086,
     "2026-11-30": 3105,
-    "2026-12-04": 3174
+    "2026-12-04": 3174,
+    "2026-12-05": 3183
   },
   "topics": [],
   "trending": {},

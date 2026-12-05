@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 18,
+  "contributors": 19,
   "created_at": "2026-05-01",
   "description": "紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据",
-  "details_at": "2026-11-28",
+  "details_at": "2026-12-05",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 4037,
+  "forks": 4054,
   "full_name": "Renhuai123/ziwei-doushu",
   "homepage": "https://ouranic.cn/?from=gh-about",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-08",
   "latest_release": "v4.0-13d",
   "license": "MIT",
-  "pushed_at": "2026-12-04",
-  "readme_chars": 29942,
-  "readme_hash": "98dd1c798915",
+  "pushed_at": "2026-12-05",
+  "readme_chars": 106634,
+  "readme_hash": "6887b53c90e4",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 896,
+    "gain7": 867,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 76.4,
+    "total": 76.3,
     "trending_days_30": 1,
-    "velocity": 0.69
+    "velocity": 0.68
   },
   "stars": {
     "2026-10-31": 11577,
@@ -79,7 +79,8 @@
     "2026-11-28": 19958,
     "2026-11-29": 20009,
     "2026-11-30": 20318,
-    "2026-12-04": 20739
+    "2026-12-04": 20739,
+    "2026-12-05": 20825
   },
   "topics": [
     "bazi",

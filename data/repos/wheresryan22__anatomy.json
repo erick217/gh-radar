@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2589,
+  "forks": 2610,
   "full_name": "wheresryan22/anatomy",
   "homepage": "https://skills.wheresryan.sh/anatomy",
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 889,
+    "gain7": 893,
     "gain7_source": "snapshot",
     "health": 0.8,
     "included": true,
@@ -81,7 +81,8 @@
     "2026-11-28": 29577,
     "2026-11-29": 29698,
     "2026-11-30": 29845,
-    "2026-12-04": 30330
+    "2026-12-04": 30330,
+    "2026-12-05": 30470
   },
   "topics": [
     "agent-skill",

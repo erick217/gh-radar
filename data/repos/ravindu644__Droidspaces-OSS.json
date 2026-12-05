@@ -1,0 +1,79 @@
+{
+  "ai": {
+    "at": "2026-12-05",
+    "category": "运维与云原生/容器与编排",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可安装的 APK、Linux CLI 二进制和完整安装文档，但使用需 Root 权限及支持的内核。",
+    "summary": "在已 Root 的 Android 或 Linux 上原生运行完整 Linux 发行版容器",
+    "tags": [
+      "Android",
+      "容器运行时",
+      "LXC",
+      "Linux",
+      "Root"
+    ],
+    "usage": {
+      "completion_tokens": 382,
+      "cost_cny": 0.007636,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2277,
+      "prompt_tokens": 2917,
+      "reasoning_tokens": 291,
+      "total_tokens": 3299
+    }
+  },
+  "archived": false,
+  "contributors": 64,
+  "created_at": "2026-02-18",
+  "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+  "details_at": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "fork": false,
+  "forks": 404,
+  "full_name": "ravindu644/Droidspaces-OSS",
+  "homepage": "https://www.droidspaces.org",
+  "install_hint": false,
+  "language": "Kotlin",
+  "last_seen": "2026-12-05",
+  "latest_release": "v7.2.0",
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-05",
+  "readme_chars": 7817,
+  "readme_hash": "8df77c4c5336",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 405,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 70.6,
+    "trending_days_30": 1,
+    "velocity": 0.61
+  },
+  "stars": {
+    "2026-12-05": 3222
+  },
+  "topics": [
+    "android",
+    "containerization",
+    "docker",
+    "droidspaces",
+    "kernelsu",
+    "lxc",
+    "namespaces",
+    "rooting"
+  ],
+  "trending": {
+    "2026-12-05": {
+      "daily": 135
+    }
+  },
+  "url": "https://github.com/ravindu644/Droidspaces-OSS"
+}

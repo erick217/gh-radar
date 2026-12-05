@@ -1,0 +1,76 @@
+{
+  "ai": {
+    "at": "2026-12-05",
+    "category": "多媒体/音视频",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 v1.0.4 安装包，支持 Windows 和 Linux，README 提供完整功能与使用说明，可直接安装使用。",
+    "summary": "用 Rust 编写的原生 YouTube 桌面客户端，内置去广告与 SponsorBlock。",
+    "tags": [
+      "YouTube客户端",
+      "Rust",
+      "桌面应用",
+      "去广告",
+      "SponsorBlock"
+    ],
+    "usage": {
+      "completion_tokens": 209,
+      "cost_cny": 0.007902,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3102,
+      "prompt_tokens": 3742,
+      "reasoning_tokens": 115,
+      "total_tokens": 3951
+    }
+  },
+  "archived": false,
+  "contributors": 30,
+  "created_at": "2026-11-22",
+  "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
+  "details_at": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "fork": false,
+  "forks": 237,
+  "full_name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Rust",
+  "last_seen": "2026-12-05",
+  "latest_release": "v1.0.4",
+  "license": "MIT",
+  "pushed_at": "2026-12-03",
+  "readme_chars": 21097,
+  "readme_hash": "df2af70a4222",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1213,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 73.1,
+    "trending_days_30": 0,
+    "velocity": 0.72
+  },
+  "stars": {
+    "2026-12-05": 2253
+  },
+  "topics": [
+    "dearrow",
+    "desktop-app",
+    "gpui",
+    "mpv",
+    "rust",
+    "sponsorblock",
+    "windows",
+    "youtube",
+    "youtube-client"
+  ],
+  "trending": {},
+  "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop"
+}

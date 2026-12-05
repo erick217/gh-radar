@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-05",
+    "category": "移动与桌面/桌面应用",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已提供 v0.2.4 Windows 安装包和上手文档，可实际安装运行，但项目仍不稳定且兼容性有限。",
+    "summary": "让 Windows 用户以独立窗口运行 macOS 应用的虚拟化桌面集成工具",
+    "tags": [
+      "macOS",
+      "Windows",
+      "虚拟化",
+      "WSL",
+      "桌面集成"
+    ],
+    "usage": {
+      "completion_tokens": 444,
+      "cost_cny": 0.007634,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2028,
+      "prompt_tokens": 2668,
+      "reasoning_tokens": 352,
+      "total_tokens": 3112
+    }
+  },
+  "archived": false,
+  "contributors": 3,
+  "created_at": "2026-12-02",
+  "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+  "details_at": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "fork": false,
+  "forks": 214,
+  "full_name": "mxhm11cr/WSM",
+  "homepage": null,
+  "install_hint": false,
+  "language": "C++",
+  "last_seen": "2026-12-05",
+  "latest_release": "v0.2.4",
+  "license": null,
+  "pushed_at": "2026-12-04",
+  "readme_chars": 7955,
+  "readme_hash": "f9250bf79156",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 3418,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.6,
+    "total": 68.8,
+    "trending_days_30": 0,
+    "velocity": 0.82
+  },
+  "stars": {
+    "2026-12-05": 3418
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/mxhm11cr/WSM"
+}

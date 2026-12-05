@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2046,
+  "forks": 2056,
   "full_name": "storytold/figcraft",
   "homepage": "https://getartcraft.com/apps/figcraft",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 257,
+    "gain7": 270,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 70.6,
+    "total": 70.8,
     "trending_days_30": 0,
-    "velocity": 0.56
+    "velocity": 0.57
   },
   "stars": {
     "2026-10-29": 3784,
@@ -81,7 +81,8 @@
     "2026-11-28": 5484,
     "2026-11-29": 5519,
     "2026-11-30": 5560,
-    "2026-12-04": 5714
+    "2026-12-04": 5714,
+    "2026-12-05": 5754
   },
   "topics": [
     "design",

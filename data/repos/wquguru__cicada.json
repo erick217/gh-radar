@@ -32,7 +32,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-25",
   "fork": false,
-  "forks": 687,
+  "forks": 700,
   "full_name": "wquguru/cicada",
   "homepage": "https://cicada.indaloop.app",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-30",
   "latest_release": "v1.11.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-11-30",
+  "pushed_at": "2026-12-05",
   "readme_chars": 21039,
   "readme_hash": "f8e7f9eefa1d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 613,
+    "gain7": 560,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 73.7,
+    "total": 73.4,
     "trending_days_30": 0,
-    "velocity": 0.65
+    "velocity": 0.64
   },
   "stars": {
     "2026-11-25": 3218,
@@ -64,7 +64,8 @@
     "2026-11-28": 3657,
     "2026-11-29": 3766,
     "2026-11-30": 3872,
-    "2026-12-04": 4156
+    "2026-12-04": 4156,
+    "2026-12-05": 4217
   },
   "topics": [
     "android",

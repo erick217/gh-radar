@@ -22,7 +22,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-11",
   "fork": false,
-  "forks": 1606,
+  "forks": 1678,
   "full_name": "we-promise/sure",
   "homepage": "https://sure.am",
   "install_hint": false,
@@ -30,13 +30,13 @@
   "last_seen": "2026-12-04",
   "latest_release": "v2026.11.30",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-04",
+  "pushed_at": "2026-12-05",
   "readme_chars": 7806,
   "readme_hash": "53e473a10465",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 879,
+    "gain7": 883,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -45,7 +45,7 @@
     "practical": 1.0,
     "total": 89.0,
     "trending_days_30": 20,
-    "velocity": 0.68
+    "velocity": 0.69
   },
   "stars": {
     "2026-11-11": 12283,
@@ -67,7 +67,8 @@
     "2026-11-28": 18257,
     "2026-11-29": 18380,
     "2026-11-30": 18505,
-    "2026-12-04": 19022
+    "2026-12-04": 19022,
+    "2026-12-05": 19140
   },
   "topics": [],
   "trending": {

@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 6514,
+  "forks": 6517,
   "full_name": "microsoft/VibeVoice",
   "homepage": "https://microsoft.github.io/VibeVoice/",
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 100,
+    "gain7": 94,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 56.2,
+    "total": 56.0,
     "trending_days_30": 1,
-    "velocity": 0.47
+    "velocity": 0.46
   },
   "stars": {
     "2026-11-06": 56256,
@@ -73,7 +73,8 @@
     "2026-11-28": 57600,
     "2026-11-29": 57622,
     "2026-11-30": 57636,
-    "2026-12-04": 57685
+    "2026-12-04": 57685,
+    "2026-12-05": 57694
   },
   "topics": [],
   "trending": {

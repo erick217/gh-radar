@@ -32,21 +32,21 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 395,
+  "forks": 419,
   "full_name": "DeadInternetStudios/100x-engineer-skill",
   "homepage": null,
   "install_hint": true,
   "language": "JavaScript",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-05",
   "latest_release": "v0.1.5",
   "license": "MIT",
-  "pushed_at": "2026-12-03",
+  "pushed_at": "2026-12-04",
   "readme_chars": 30704,
   "readme_hash": "3e2f4cd2632a",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2549,
+    "gain7": 2532,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
@@ -58,7 +58,8 @@
     "velocity": 0.79
   },
   "stars": {
-    "2026-12-04": 4006
+    "2026-12-04": 4006,
+    "2026-12-05": 4341
   },
   "topics": [
     "agent-skills",

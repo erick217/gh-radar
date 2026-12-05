@@ -1,0 +1,91 @@
+{
+  "ai": {
+    "at": "2026-12-05",
+    "category": "AI/Agent",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 macOS/Windows/Linux 桌面版与移动端，发布版本和上手文档齐全，可直接下载使用。",
+    "summary": "开源 AI Agent IDE，可编排多机器人并行工作并远程控制。",
+    "tags": [
+      "AI Agent",
+      "智能体编排",
+      "IDE",
+      "并行工作树",
+      "远程协作"
+    ],
+    "usage": {
+      "completion_tokens": 292,
+      "cost_cny": 0.009792,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3715,
+      "prompt_tokens": 4355,
+      "reasoning_tokens": 208,
+      "total_tokens": 4647
+    }
+  },
+  "archived": false,
+  "contributors": 946,
+  "created_at": "2026-03-17",
+  "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+  "details_at": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "fork": false,
+  "forks": 10107,
+  "full_name": "stablyai/orca",
+  "homepage": "https://orca.dev",
+  "install_hint": true,
+  "language": "TypeScript",
+  "last_seen": "2026-12-05",
+  "latest_release": "v1.4.291",
+  "license": "MIT",
+  "pushed_at": "2026-12-05",
+  "readme_chars": 21707,
+  "readme_hash": "9a32335c0409",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 14211,
+    "gain7_source": "trending-weekly",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 83.2,
+    "trending_days_30": 1,
+    "velocity": 0.97
+  },
+  "stars": {
+    "2026-12-05": 157143
+  },
+  "topics": [
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex",
+    "ghostty",
+    "grok-bot",
+    "hermes-agent",
+    "mobile-app",
+    "muse",
+    "openclaw",
+    "opencode",
+    "orchestration",
+    "pi",
+    "runtime",
+    "swarm",
+    "terminal",
+    "worktrees",
+    "yc-backed"
+  ],
+  "trending": {
+    "2026-12-05": {
+      "weekly": 14211
+    }
+  },
+  "url": "https://github.com/stablyai/orca"
+}

@@ -19,11 +19,11 @@
   "archived": false,
   "contributors": 1,
   "created_at": "2026-10-29",
-  "description": "RUN · 润：中国护照持有人的海外移居手册。欧洲 36 国 110 条移民路线 + 13 个主要移民地区：数字游民签证、欧盟蓝卡、技术移民、留学转工作、创业自雇、投资居留，每条附官方来源，持续更新。",
+  "description": "RUN · 润：中国护照持有人的海外移居手册。欧洲 36 国 111 条移民路线 + 13 个主要移民地区：数字游民签证、欧盟蓝卡、技术移民、留学转工作、创业自雇、投资居留，每条附官方来源，持续更新。",
   "details_at": "2026-12-04",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 363,
+  "forks": 365,
   "full_name": "BryceYuuu/RUN",
   "homepage": null,
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-27",
   "latest_release": null,
   "license": "CC-BY-SA-4.0",
-  "pushed_at": "2026-11-26",
+  "pushed_at": "2026-12-04",
   "readme_chars": 17446,
   "readme_hash": "8533063fb131",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 97,
+    "gain7": 124,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 48.2,
+    "total": 49.1,
     "trending_days_30": 0,
-    "velocity": 0.46
+    "velocity": 0.49
   },
   "stars": {
     "2026-11-05": 3815,
@@ -74,7 +74,8 @@
     "2026-11-28": 5099,
     "2026-11-29": 5103,
     "2026-11-30": 5121,
-    "2026-12-04": 5185
+    "2026-12-04": 5185,
+    "2026-12-05": 5223
   },
   "topics": [
     "china",

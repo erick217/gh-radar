@@ -1,0 +1,81 @@
+{
+  "ai": {
+    "at": "2026-12-05",
+    "category": "AI/AI应用",
+    "form": "框架",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可直接安装的 npm 包、CLI 脚手架、多框架运行时与文档，能立即集成使用。",
+    "summary": "面向大模型的生成式 UI 框架，用紧凑语言流式渲染模型生成的界面。",
+    "tags": [
+      "生成式UI",
+      "LLM",
+      "流式渲染",
+      "React",
+      "TypeScript"
+    ],
+    "usage": {
+      "completion_tokens": 253,
+      "cost_cny": 0.007792,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2871,
+      "prompt_tokens": 3511,
+      "reasoning_tokens": 165,
+      "total_tokens": 3764
+    }
+  },
+  "archived": false,
+  "contributors": 62,
+  "created_at": "2024-12-02",
+  "description": "The Open Standard for Generative UI",
+  "details_at": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "fork": false,
+  "forks": 1238,
+  "full_name": "thesysdev/openui",
+  "homepage": "https://www.openui.com",
+  "install_hint": true,
+  "language": "TypeScript",
+  "last_seen": "2026-12-05",
+  "latest_release": "@openuidev/react-lang@1.2.1",
+  "license": "MIT",
+  "pushed_at": "2026-12-05",
+  "readme_chars": 16631,
+  "readme_hash": "d65ef178bec3",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 693,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 72.5,
+    "trending_days_30": 1,
+    "velocity": 0.66
+  },
+  "stars": {
+    "2026-12-05": 17535
+  },
+  "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript",
+    "langchain",
+    "llm",
+    "mastra",
+    "react"
+  ],
+  "trending": {
+    "2026-12-05": {
+      "daily": 231
+    }
+  },
+  "url": "https://github.com/thesysdev/openui"
+}

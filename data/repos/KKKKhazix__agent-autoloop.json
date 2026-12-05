@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 1298,
+  "forks": 1309,
   "full_name": "KKKKhazix/agent-autoloop",
   "homepage": null,
   "install_hint": true,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-30",
   "latest_release": "v1.11.4",
   "license": "MIT",
-  "pushed_at": "2026-12-04",
+  "pushed_at": "2026-12-05",
   "readme_chars": 11828,
   "readme_hash": "7fddc8eb85fa",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 391,
+    "gain7": 393,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -73,7 +73,8 @@
     "2026-11-28": 6742,
     "2026-11-29": 6806,
     "2026-11-30": 6889,
-    "2026-12-04": 7082
+    "2026-12-04": 7082,
+    "2026-12-05": 7135
   },
   "topics": [
     "ai-agents",

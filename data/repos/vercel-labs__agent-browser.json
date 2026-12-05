@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 3861,
+  "forks": 3873,
   "full_name": "vercel-labs/agent-browser",
   "homepage": "https://agent-browser.dev",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-19",
   "latest_release": "v0.45.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-03",
+  "pushed_at": "2026-12-05",
   "readme_chars": 8856,
   "readme_hash": "f095d795925f",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1113,
+    "gain7": 1190,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 89.8,
+    "total": 90.0,
     "trending_days_30": 12,
-    "velocity": 0.71
+    "velocity": 0.72
   },
   "stars": {
     "2026-11-06": 46123,
@@ -73,7 +73,8 @@
     "2026-11-28": 54384,
     "2026-11-29": 54542,
     "2026-11-30": 54715,
-    "2026-12-04": 55352
+    "2026-12-04": 55352,
+    "2026-12-05": 55574
   },
   "topics": [],
   "trending": {

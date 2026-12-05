@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 452,
+  "forks": 460,
   "full_name": "scenario-labs/skills",
   "homepage": "https://www.skills.sh/scenario-labs/skills",
   "install_hint": true,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-06",
   "latest_release": "skills-v0.63.0",
   "license": "MIT",
-  "pushed_at": "2026-12-02",
+  "pushed_at": "2026-12-04",
   "readme_chars": 74992,
   "readme_hash": "f08a3292fd6e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 666,
+    "gain7": 668,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -74,7 +74,8 @@
     "2026-11-28": 4143,
     "2026-11-29": 4233,
     "2026-11-30": 4276,
-    "2026-12-04": 4718
+    "2026-12-04": 4718,
+    "2026-12-05": 4811
   },
   "topics": [
     "3d-models",

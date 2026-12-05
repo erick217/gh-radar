@@ -23,7 +23,7 @@
   "details_at": "2026-11-29",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 2012,
+  "forks": 2027,
   "full_name": "vorssaint/vorssaint-utils",
   "homepage": "https://vorssaint.com",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-01",
   "latest_release": "v3.4.5",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-03",
+  "pushed_at": "2026-12-04",
   "readme_chars": 18058,
   "readme_hash": "160182e4cad3",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 806,
+    "gain7": 775,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 74.7,
+    "total": 74.5,
     "trending_days_30": 0,
-    "velocity": 0.68
+    "velocity": 0.67
   },
   "stars": {
     "2026-11-01": 32046,
@@ -78,7 +78,8 @@
     "2026-11-28": 36760,
     "2026-11-29": 36891,
     "2026-11-30": 37043,
-    "2026-12-04": 37421
+    "2026-12-04": 37421,
+    "2026-12-05": 37535
   },
   "topics": [
     "alt-tab",

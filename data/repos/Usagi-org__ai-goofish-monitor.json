@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-04",
   "fork": false,
-  "forks": 3442,
+  "forks": 3444,
   "full_name": "Usagi-org/ai-goofish-monitor",
   "homepage": null,
   "install_hint": true,
@@ -42,10 +42,10 @@
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.44,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 75.6,
-    "trending_days_30": 2,
+    "total": 74.2,
+    "trending_days_30": 1,
     "velocity": 0.62
   },
   "stars": {
@@ -75,7 +75,8 @@
     "2026-11-28": 21123,
     "2026-11-29": 21180,
     "2026-11-30": 21284,
-    "2026-12-04": 21530
+    "2026-12-04": 21530,
+    "2026-12-05": 21595
   },
   "topics": [
     "ai",

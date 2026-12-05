@@ -32,7 +32,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 5992,
+  "forks": 5998,
   "full_name": "sveltejs/svelte",
   "homepage": "https://svelte.dev",
   "install_hint": false,
@@ -45,19 +45,17 @@
   "readme_hash": "389453e15f3c",
   "score": {
     "excluded": null,
-    "flags": [
-      "单日暴涨"
-    ],
-    "gain7": 223,
+    "flags": [],
+    "gain7": 381,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": false,
+    "included": true,
     "is_resource": false,
-    "persistence": 0.21,
+    "persistence": 0.51,
     "practical": 0.8,
-    "total": 54.3,
+    "total": 72.2,
     "trending_days_30": 3,
-    "velocity": 0.55
+    "velocity": 0.6
   },
   "stars": {
     "2026-11-17": 89150,
@@ -73,7 +71,8 @@
     "2026-11-28": 89862,
     "2026-11-29": 89945,
     "2026-11-30": 90006,
-    "2026-12-04": 90203
+    "2026-12-04": 90203,
+    "2026-12-05": 90243
   },
   "topics": [
     "compiler",

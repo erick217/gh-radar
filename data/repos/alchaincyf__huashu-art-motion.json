@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 795,
+  "forks": 801,
   "full_name": "alchaincyf/huashu-art-motion",
   "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
   "install_hint": true,
@@ -31,20 +31,20 @@
   "last_seen": "2026-11-04",
   "latest_release": "v1.3.1",
   "license": "MIT",
-  "pushed_at": "2026-11-28",
+  "pushed_at": "2026-12-05",
   "readme_chars": 12189,
   "readme_hash": "0c5ce82221fa",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 410,
+    "gain7": 425,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 64.8,
+    "total": 64.9,
     "trending_days_30": 0,
     "velocity": 0.61
   },
@@ -81,7 +81,8 @@
     "2026-11-28": 7836,
     "2026-11-29": 7901,
     "2026-11-30": 7969,
-    "2026-12-04": 8195
+    "2026-12-04": 8195,
+    "2026-12-05": 8261
   },
   "topics": [
     "agent-skills",

@@ -1,0 +1,91 @@
+{
+  "ai": {
+    "at": "2026-12-05",
+    "category": "安全/安全工具",
+    "form": "自托管服务",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "项目有正式发布版本、自托管部署文档和 CLII/SDK，可直接部署使用。",
+    "summary": "开源安全基础设施平台，统一管理密钥、证书、特权访问和 AI 凭证。",
+    "tags": [
+      "密钥管理",
+      "证书管理",
+      "特权访问管理",
+      "KMS",
+      "自托管"
+    ],
+    "usage": {
+      "completion_tokens": 390,
+      "cost_cny": 0.009518,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3186,
+      "prompt_tokens": 3826,
+      "reasoning_tokens": 305,
+      "total_tokens": 4216
+    }
+  },
+  "archived": false,
+  "contributors": 297,
+  "created_at": "2022-08-05",
+  "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+  "details_at": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "fork": false,
+  "forks": 2618,
+  "full_name": "Infisical/infisical",
+  "homepage": "https://infisical.com",
+  "install_hint": true,
+  "language": "TypeScript",
+  "last_seen": "2026-12-05",
+  "latest_release": "v0.167.23",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-05",
+  "readme_chars": 20190,
+  "readme_hash": "03a480b524d9",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 198,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 68.1,
+    "trending_days_30": 1,
+    "velocity": 0.53
+  },
+  "stars": {
+    "2026-12-05": 31532
+  },
+  "topics": [
+    "acme",
+    "agents",
+    "ai-agents",
+    "certificate-management",
+    "devsecops",
+    "environment-variables",
+    "kubernetes",
+    "open-source",
+    "pam",
+    "pki",
+    "postgres",
+    "private-ca",
+    "privileged-access-management",
+    "secret-management",
+    "secret-manager",
+    "secrets",
+    "secrets-management",
+    "security",
+    "security-tools",
+    "vault"
+  ],
+  "trending": {
+    "2026-12-05": {
+      "daily": 66
+    }
+  },
+  "url": "https://github.com/Infisical/infisical"
+}

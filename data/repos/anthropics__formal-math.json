@@ -1,0 +1,70 @@
+{
+  "ai": {
+    "at": "2026-12-05",
+    "category": "其他/其他",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "各子项目均为自包含 Lake 工程，附固定工具链、构建说明和 CI 校验，可本地构建复现验证。",
+    "summary": "Anthropic 发布的 Lean 4 机器验证数学形式化项目合集。",
+    "tags": [
+      "Lean 4",
+      "形式化验证",
+      "数学证明",
+      "定理证明",
+      "Palomar"
+    ],
+    "usage": {
+      "completion_tokens": 500,
+      "cost_cny": 0.007288,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1631,
+      "prompt_tokens": 2271,
+      "reasoning_tokens": 409,
+      "total_tokens": 2771
+    }
+  },
+  "archived": false,
+  "contributors": 10,
+  "created_at": "2026-08-06",
+  "description": "",
+  "details_at": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "fork": false,
+  "forks": 254,
+  "full_name": "anthropics/formal-math",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Lean",
+  "last_seen": "2026-12-05",
+  "latest_release": null,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-02",
+  "readme_chars": 5308,
+  "readme_hash": "a9f224836940",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 761,
+    "gain7_source": "trending-weekly",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 0.8,
+    "total": 61.4,
+    "trending_days_30": 1,
+    "velocity": 0.67
+  },
+  "stars": {
+    "2026-12-05": 1967
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-05": {
+      "weekly": 761
+    }
+  },
+  "url": "https://github.com/anthropics/formal-math"
+}

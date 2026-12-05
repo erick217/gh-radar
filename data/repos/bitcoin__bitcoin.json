@@ -1,0 +1,76 @@
+{
+  "ai": {
+    "at": "2026-12-05",
+    "category": "其他/其他",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "有官方二进制发布和完整文档，可直接安装运行全节点。",
+    "summary": "比特币核心客户端，用于下载验证区块链并管理钱包。",
+    "tags": [
+      "比特币",
+      "全节点",
+      "加密货币",
+      "密码学",
+      "P2P"
+    ],
+    "usage": {
+      "completion_tokens": 1500,
+      "cost_cny": 0.01392,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 947,
+      "prompt_tokens": 1587,
+      "reasoning_tokens": 1432,
+      "total_tokens": 3087
+    }
+  },
+  "archived": false,
+  "contributors": 1381,
+  "created_at": "2010-12-19",
+  "description": "Bitcoin Core integration/staging tree",
+  "details_at": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "fork": false,
+  "forks": 39573,
+  "full_name": "bitcoin/bitcoin",
+  "homepage": "https://bitcoincore.org/en/download",
+  "install_hint": false,
+  "language": "C++",
+  "last_seen": "2026-12-05",
+  "latest_release": "v31.3",
+  "license": "MIT",
+  "pushed_at": "2026-12-04",
+  "readme_chars": 3489,
+  "readme_hash": "86f4f2a7275e",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 147,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 67.1,
+    "trending_days_30": 1,
+    "velocity": 0.5
+  },
+  "stars": {
+    "2026-12-05": 91139
+  },
+  "topics": [
+    "bitcoin",
+    "c-plus-plus",
+    "cryptocurrency",
+    "cryptography",
+    "p2p"
+  ],
+  "trending": {
+    "2026-12-05": {
+      "daily": 49
+    }
+  },
+  "url": "https://github.com/bitcoin/bitcoin"
+}

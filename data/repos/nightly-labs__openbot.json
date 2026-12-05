@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1358,
+  "forks": 1397,
   "full_name": "nightly-labs/openbot",
   "homepage": "https://openbot.run/",
   "install_hint": true,
@@ -31,20 +31,20 @@
   "last_seen": "2026-11-07",
   "latest_release": "v0.83.0",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-04",
+  "pushed_at": "2026-12-05",
   "readme_chars": 71174,
   "readme_hash": "d46b7b08d2ce",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2593,
+    "gain7": 2456,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 80.2,
+    "total": 80.0,
     "trending_days_30": 1,
     "velocity": 0.79
   },
@@ -81,7 +81,8 @@
     "2026-11-28": 11953,
     "2026-11-29": 12359,
     "2026-11-30": 12764,
-    "2026-12-04": 14055
+    "2026-12-04": 14055,
+    "2026-12-05": 14409
   },
   "topics": [
     "ai-agents",

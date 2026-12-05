@@ -1,0 +1,83 @@
+{
+  "ai": {
+    "at": "2026-12-05",
+    "category": "安全/安全工具",
+    "form": "自托管服务",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 Docker 一键安装、交互式 CLI、完整文档和 PyPI SDK，已有正式发布版本，可按文档部署使用。",
+    "summary": "自主红队攻击代理，用 LLM 驱动渗透测试与攻击链执行。",
+    "tags": [
+      "红队",
+      "渗透测试",
+      "AI Agent",
+      "LLM",
+      "安全工具"
+    ],
+    "usage": {
+      "completion_tokens": 480,
+      "cost_cny": 0.010692,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3413,
+      "prompt_tokens": 4053,
+      "reasoning_tokens": 389,
+      "total_tokens": 4533
+    }
+  },
+  "archived": false,
+  "contributors": 24,
+  "created_at": "2025-06-06",
+  "description": "Autonomous Hacking Agent for Red Team",
+  "details_at": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "fork": false,
+  "forks": 1487,
+  "full_name": "BitterSecurity/Decepticon",
+  "homepage": "https://decepticon.red",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-05",
+  "latest_release": "v2.2.2",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-05",
+  "readme_chars": 17145,
+  "readme_hash": "4f395ef9dc6e",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 84,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 65.1,
+    "trending_days_30": 1,
+    "velocity": 0.45
+  },
+  "stars": {
+    "2026-12-05": 7362
+  },
+  "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "autonomous-exploit-testing",
+    "cybersecurity",
+    "generative-ai",
+    "hacking",
+    "langchain",
+    "langgraph",
+    "llm",
+    "pentest",
+    "pentesting"
+  ],
+  "trending": {
+    "2026-12-05": {
+      "daily": 28
+    }
+  },
+  "url": "https://github.com/BitterSecurity/Decepticon"
+}

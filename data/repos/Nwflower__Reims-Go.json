@@ -1,0 +1,77 @@
+{
+  "ai": {
+    "at": "2026-12-05",
+    "category": "移动与桌面/桌面应用",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 GitHub Releases 可执行文件、快速开始文档和命令行，可直接安装使用。",
+    "summary": "在 Windows 上运行带 GPU 加速的 macOS 虚拟机桌面工具",
+    "tags": [
+      "macOS虚拟机",
+      "GPU加速",
+      "Windows",
+      "QEMU",
+      "Vulkan"
+    ],
+    "usage": {
+      "completion_tokens": 255,
+      "cost_cny": 0.008024,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2979,
+      "prompt_tokens": 3619,
+      "reasoning_tokens": 174,
+      "total_tokens": 3874
+    }
+  },
+  "archived": false,
+  "contributors": 16,
+  "created_at": "2026-11-28",
+  "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+  "details_at": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "fork": false,
+  "forks": 211,
+  "full_name": "Nwflower/Reims-Go",
+  "homepage": "reims.dev",
+  "install_hint": false,
+  "language": "Go",
+  "last_seen": "2026-12-05",
+  "latest_release": "runtime-6a1f03f",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-05",
+  "readme_chars": 9351,
+  "readme_hash": "143de13f691f",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2411,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 75.5,
+    "trending_days_30": 0,
+    "velocity": 0.79
+  },
+  "stars": {
+    "2026-12-05": 2411
+  },
+  "topics": [
+    "golang",
+    "gpu-acceleration",
+    "macos",
+    "qemu",
+    "reims-vgpu",
+    "virtual-machine",
+    "vulkan",
+    "wails",
+    "whpx",
+    "windows"
+  ],
+  "trending": {},
+  "url": "https://github.com/Nwflower/Reims-Go"
+}

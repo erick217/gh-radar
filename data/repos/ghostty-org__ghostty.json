@@ -23,7 +23,7 @@
   "details_at": "2026-11-30",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 4004,
+  "forks": 4012,
   "full_name": "ghostty-org/ghostty",
   "homepage": "https://ghostty.org",
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 289,
+    "gain7": 322,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 75.2,
-    "trending_days_30": 3,
-    "velocity": 0.57
+    "total": 74.2,
+    "trending_days_30": 2,
+    "velocity": 0.58
   },
   "stars": {
     "2026-11-02": 63234,
@@ -77,7 +77,8 @@
     "2026-11-28": 64562,
     "2026-11-29": 64596,
     "2026-11-30": 64631,
-    "2026-12-04": 64811
+    "2026-12-04": 64811,
+    "2026-12-05": 64884
   },
   "topics": [],
   "trending": {

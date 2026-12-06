@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-06",
+    "category": "其他/其他",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "发布页提供可直接解压运行的 FULL 包（含 larp.exe、配置脚本）及中文文档与故障排查指南，用户自备游戏文件即可上手。",
+    "summary": "用 D3D12 兼容层让某款 Xbox Series 游戏在 Windows 上原生运行",
+    "tags": [
+      "兼容层",
+      "D3D12",
+      "Xbox",
+      "游戏",
+      "Windows"
+    ],
+    "usage": {
+      "completion_tokens": 449,
+      "cost_cny": 0.011384,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3883,
+      "prompt_tokens": 4523,
+      "reasoning_tokens": 338,
+      "total_tokens": 4972
+    }
+  },
+  "archived": false,
+  "contributors": 35,
+  "created_at": "2026-12-05",
+  "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+  "details_at": "2026-12-06",
+  "first_seen": "2026-12-06",
+  "fork": false,
+  "forks": 576,
+  "full_name": "gamingwithhomie/larp",
+  "homepage": null,
+  "install_hint": false,
+  "language": "HLSL",
+  "last_seen": "2026-12-06",
+  "latest_release": "v1.1.6",
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-06",
+  "readme_chars": 12642,
+  "readme_hash": "1bdae2425307",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 3324,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.8,
+    "total": 72.7,
+    "trending_days_30": 0,
+    "velocity": 0.82
+  },
+  "stars": {
+    "2026-12-06": 3324
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/gamingwithhomie/larp"
+}

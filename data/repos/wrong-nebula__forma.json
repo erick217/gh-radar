@@ -32,34 +32,35 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 674,
+  "forks": 822,
   "full_name": "wrong-nebula/forma",
   "homepage": null,
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "latest_release": "v0.4.4",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-04",
+  "pushed_at": "2026-12-05",
   "readme_chars": 18375,
   "readme_hash": "81a38e5126b9",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 8301,
+    "gain7": 10408,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 1.0,
-    "total": 79.9,
+    "total": 80.7,
     "trending_days_30": 0,
-    "velocity": 0.91
+    "velocity": 0.93
   },
   "stars": {
     "2026-12-04": 5270,
-    "2026-12-05": 8301
+    "2026-12-05": 8301,
+    "2026-12-06": 10408
   },
   "topics": [
     "3d",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-11",
   "fork": false,
-  "forks": 317,
+  "forks": 319,
   "full_name": "tokio-rs/topcoat",
   "homepage": null,
   "install_hint": false,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 86,
+    "gain7": 89,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.8,
-    "total": 64.2,
+    "total": 64.3,
     "trending_days_30": 1,
     "velocity": 0.45
   },
@@ -69,7 +69,8 @@
     "2026-11-29": 7336,
     "2026-11-30": 7346,
     "2026-12-04": 7404,
-    "2026-12-05": 7419
+    "2026-12-05": 7419,
+    "2026-12-06": 7425
   },
   "topics": [],
   "trending": {

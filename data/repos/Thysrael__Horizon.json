@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 2289,
+  "forks": 2294,
   "full_name": "Thysrael/Horizon",
   "homepage": "https://www.horizon1123.top",
   "install_hint": true,
@@ -31,21 +31,21 @@
   "last_seen": "2026-11-05",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-05",
+  "pushed_at": "2026-12-06",
   "readme_chars": 25768,
   "readme_hash": "9f9d1215217c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 502,
+    "gain7": 492,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.3,
     "practical": 1.0,
-    "total": 66.9,
-    "trending_days_30": 1,
+    "total": 65.4,
+    "trending_days_30": 0,
     "velocity": 0.63
   },
   "stars": {
@@ -75,7 +75,8 @@
     "2026-11-29": 15239,
     "2026-11-30": 15468,
     "2026-12-04": 15645,
-    "2026-12-05": 15688
+    "2026-12-05": 15688,
+    "2026-12-06": 15731
   },
   "topics": [
     "aggregator",

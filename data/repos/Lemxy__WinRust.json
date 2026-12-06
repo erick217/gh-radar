@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-06",
+    "category": "移动与桌面/桌面应用",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可下载的安装器 exe 与最新 v0.8.0 发布版，支持安装、试用和卸载，文档覆盖安装与回滚流程，可直接上手。",
+    "summary": "用 Rust 重写 Windows 任务栏、文件管理器与搜索的轻量桌面壳。",
+    "tags": [
+      "Windows",
+      "Rust",
+      "桌面壳",
+      "文件管理器",
+      "任务栏"
+    ],
+    "usage": {
+      "completion_tokens": 335,
+      "cost_cny": 0.009604,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3449,
+      "prompt_tokens": 4089,
+      "reasoning_tokens": 230,
+      "total_tokens": 4424
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-11-17",
+  "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+  "details_at": "2026-12-06",
+  "first_seen": "2026-12-06",
+  "fork": false,
+  "forks": 162,
+  "full_name": "Lemxy/WinRust",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Rust",
+  "last_seen": "2026-12-06",
+  "latest_release": "v0.8.0",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-03",
+  "readme_chars": 23429,
+  "readme_hash": "fedb737e2847",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1010,
+    "gain7_source": "age",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.8,
+    "total": 61.0,
+    "trending_days_30": 0,
+    "velocity": 0.7
+  },
+  "stars": {
+    "2026-12-06": 2742
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/Lemxy/WinRust"
+}

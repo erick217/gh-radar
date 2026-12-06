@@ -1,9 +1,14 @@
 {
- "billed_count": 122,
+ "billed_count": 130,
  "unbilled_count": 221,
- "total_tokens": 538087,
- "cost_cny": 1.230026,
+ "total_tokens": 575352,
+ "cost_cny": 1.312956,
  "daily": [
+  {
+   "date": "2026-12-06",
+   "total_tokens": 37265,
+   "cost_cny": 0.08293
+  },
   {
    "date": "2026-12-05",
    "total_tokens": 60784,

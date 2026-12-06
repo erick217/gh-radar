@@ -32,34 +32,35 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 660,
+  "forks": 664,
   "full_name": "CzzzzzzJ/mdldm-maitian",
   "homepage": "https://maitian.mdldm.club",
   "install_hint": false,
   "language": "JavaScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "latest_release": "v0.5.0",
   "license": "MIT",
-  "pushed_at": "2026-12-04",
+  "pushed_at": "2026-12-05",
   "readme_chars": 16311,
   "readme_hash": "ed1e94ac23d4",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 909,
+    "gain7": 876,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 1.0,
-    "total": 72.1,
+    "total": 71.9,
     "trending_days_30": 0,
-    "velocity": 0.69
+    "velocity": 0.68
   },
   "stars": {
     "2026-12-04": 2672,
-    "2026-12-05": 2728
+    "2026-12-05": 2728,
+    "2026-12-06": 2753
   },
   "topics": [
     "automation",

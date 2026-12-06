@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 2097,
+  "forks": 2112,
   "full_name": "vercel-labs/agent-desktop",
   "homepage": "https://agent-browser.dev/desktop",
   "install_hint": true,
@@ -37,15 +37,15 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 973,
+    "gain7": 964,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.79,
+    "persistence": 0.72,
     "practical": 1.0,
-    "total": 85.1,
-    "trending_days_30": 7,
+    "total": 83.7,
+    "trending_days_30": 6,
     "velocity": 0.69
   },
   "stars": {
@@ -77,7 +77,8 @@
     "2026-11-29": 27285,
     "2026-11-30": 27467,
     "2026-12-04": 27961,
-    "2026-12-05": 28135
+    "2026-12-05": 28135,
+    "2026-12-06": 28249
   },
   "topics": [
     "accessibility",

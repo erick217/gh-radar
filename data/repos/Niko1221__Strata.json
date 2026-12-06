@@ -1,0 +1,69 @@
+{
+  "ai": {
+    "at": "2026-12-06",
+    "category": "AI/模型推理与部署",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 Windows/Linux/Mac 安装包和终端安装脚本，最新 Release 可直接下载使用，并有硬件与安装文档。",
+    "summary": "一键在消费级电脑本地运行大模型的推理引擎与桌面应用。",
+    "tags": [
+      "本地大模型",
+      "推理引擎",
+      "一键安装",
+      "消费级硬件"
+    ],
+    "usage": {
+      "completion_tokens": 284,
+      "cost_cny": 0.010748,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 4225,
+      "prompt_tokens": 4865,
+      "reasoning_tokens": 196,
+      "total_tokens": 5149
+    }
+  },
+  "archived": false,
+  "contributors": 437,
+  "created_at": "2026-09-24",
+  "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+  "details_at": "2026-12-06",
+  "first_seen": "2026-12-06",
+  "fork": false,
+  "forks": 6064,
+  "full_name": "Niko1221/Strata",
+  "homepage": null,
+  "install_hint": false,
+  "language": "C++",
+  "last_seen": "2026-12-06",
+  "latest_release": "v0.2.28",
+  "license": "MIT",
+  "pushed_at": "2026-12-05",
+  "readme_chars": 14824,
+  "readme_hash": "f41df17086d9",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2412,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 0.8,
+    "total": 72.9,
+    "trending_days_30": 1,
+    "velocity": 0.79
+  },
+  "stars": {
+    "2026-12-06": 52409
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-06": {
+      "daily": 804
+    }
+  },
+  "url": "https://github.com/Niko1221/Strata"
+}

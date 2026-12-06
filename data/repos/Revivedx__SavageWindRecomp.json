@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 334,
+  "forks": 340,
   "full_name": "Revivedx/SavageWindRecomp",
   "homepage": null,
   "install_hint": false,
@@ -31,7 +31,7 @@
   "last_seen": "2026-11-14",
   "latest_release": "nightly",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-05",
+  "pushed_at": "2026-12-06",
   "readme_chars": 10125,
   "readme_hash": "f69245da70e1",
   "score": {
@@ -74,7 +74,8 @@
     "2026-11-29": 5322,
     "2026-11-30": 5400,
     "2026-12-04": 5572,
-    "2026-12-05": 5633
+    "2026-12-05": 5633,
+    "2026-12-06": 5680
   },
   "topics": [],
   "trending": {},

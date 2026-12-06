@@ -28,11 +28,11 @@
   "archived": false,
   "contributors": 30,
   "created_at": "2026-11-22",
-  "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
+  "description": "Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
   "details_at": "2026-12-05",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 237,
+  "forks": 243,
   "full_name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
   "homepage": null,
   "install_hint": true,
@@ -40,25 +40,26 @@
   "last_seen": "2026-12-05",
   "latest_release": "v1.0.4",
   "license": "MIT",
-  "pushed_at": "2026-12-03",
+  "pushed_at": "2026-12-05",
   "readme_chars": 21097,
   "readme_hash": "df2af70a4222",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1213,
+    "gain7": 1160,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 1.0,
-    "total": 73.1,
+    "total": 72.9,
     "trending_days_30": 0,
-    "velocity": 0.72
+    "velocity": 0.71
   },
   "stars": {
-    "2026-12-05": 2253
+    "2026-12-05": 2253,
+    "2026-12-06": 2321
   },
   "topics": [
     "dearrow",

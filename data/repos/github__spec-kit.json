@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 13835,
+  "forks": 13840,
   "full_name": "github/spec-kit",
   "homepage": "https://github.github.com/spec-kit/",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1423,
+    "gain7": 1254,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.44,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 79.5,
-    "trending_days_30": 2,
-    "velocity": 0.73
+    "total": 77.6,
+    "trending_days_30": 1,
+    "velocity": 0.72
   },
   "stars": {
     "2026-11-05": 147523,
@@ -75,7 +75,8 @@
     "2026-11-29": 152786,
     "2026-11-30": 153020,
     "2026-12-04": 153697,
-    "2026-12-05": 153865
+    "2026-12-05": 153865,
+    "2026-12-06": 154040
   },
   "topics": [
     "ai",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 2997,
+  "forks": 3048,
   "full_name": "andrewyng/openworker",
   "homepage": "http://openworker.com",
   "install_hint": true,
@@ -58,7 +58,8 @@
     "velocity": 0.69
   },
   "stars": {
-    "2026-12-05": 20573
+    "2026-12-05": 20573,
+    "2026-12-06": 21012
   },
   "topics": [],
   "trending": {

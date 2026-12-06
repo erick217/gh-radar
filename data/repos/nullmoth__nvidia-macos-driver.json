@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 463,
+  "forks": 468,
   "full_name": "nullmoth/nvidia-macos-driver",
   "homepage": "https://nullmothsystems.com",
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 91,
+    "gain7": 88,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 67.0,
+    "total": 66.9,
     "trending_days_30": 0,
-    "velocity": 0.46
+    "velocity": 0.45
   },
   "stars": {
     "2026-10-29": 3875,
@@ -82,7 +82,8 @@
     "2026-11-29": 4560,
     "2026-11-30": 4581,
     "2026-12-04": 4617,
-    "2026-12-05": 4640
+    "2026-12-05": 4640,
+    "2026-12-06": 4648
   },
   "topics": [
     "kext",

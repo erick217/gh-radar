@@ -1,0 +1,77 @@
+{
+  "ai": {
+    "at": "2026-12-06",
+    "category": "AI/模型推理与部署",
+    "form": "自托管服务",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 DMG、Homebrew 和源码安装方式，含 CLI、管理面板与 OpenAI 兼容接口，文档完整可直接部署使用。",
+    "summary": "面向 Apple Silicon 的本地 LLM 推理服务器，支持连续批处理与 SSD KV 缓存。",
+    "tags": [
+      "LLM推理",
+      "Apple Silicon",
+      "OpenAI API",
+      "KV缓存",
+      "macOS"
+    ],
+    "usage": {
+      "completion_tokens": 371,
+      "cost_cny": 0.009782,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3394,
+      "prompt_tokens": 4034,
+      "reasoning_tokens": 270,
+      "total_tokens": 4405
+    }
+  },
+  "archived": false,
+  "contributors": 421,
+  "created_at": "2026-02-13",
+  "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+  "details_at": "2026-12-06",
+  "first_seen": "2026-12-06",
+  "fork": false,
+  "forks": 2364,
+  "full_name": "jundot/omlx",
+  "homepage": "https://omlx.ai",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-06",
+  "latest_release": "v0.8.5",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-06",
+  "readme_chars": 28438,
+  "readme_hash": "be72c6cab7bd",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 243,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 68.8,
+    "trending_days_30": 1,
+    "velocity": 0.56
+  },
+  "stars": {
+    "2026-12-06": 24573
+  },
+  "topics": [
+    "apple-silicon",
+    "inference-server",
+    "llm",
+    "macos",
+    "mlx",
+    "openai-api"
+  ],
+  "trending": {
+    "2026-12-06": {
+      "daily": 81
+    }
+  },
+  "url": "https://github.com/jundot/omlx"
+}

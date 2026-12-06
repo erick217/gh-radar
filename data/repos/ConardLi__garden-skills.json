@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 1824,
+  "forks": 1829,
   "full_name": "ConardLi/garden-skills",
   "homepage": "https://github.com/ConardLi/garden-skills",
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 320,
+    "gain7": 322,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -74,7 +74,8 @@
     "2026-11-29": 15987,
     "2026-11-30": 16040,
     "2026-12-04": 16206,
-    "2026-12-05": 16259
+    "2026-12-05": 16259,
+    "2026-12-06": 16309
   },
   "topics": [
     "agent",

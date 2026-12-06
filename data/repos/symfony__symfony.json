@@ -22,7 +22,7 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 9982,
+  "forks": 9981,
   "full_name": "symfony/symfony",
   "homepage": "https://symfony.com",
   "install_hint": false,
@@ -30,22 +30,22 @@
   "last_seen": "2026-11-07",
   "latest_release": "v8.2.0",
   "license": "MIT",
-  "pushed_at": "2026-12-05",
+  "pushed_at": "2026-12-06",
   "readme_chars": 4086,
   "readme_hash": "dbc2d6a7625b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 68,
+    "gain7": 51,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 67.4,
+    "total": 66.4,
     "trending_days_30": 1,
-    "velocity": 0.43
+    "velocity": 0.4
   },
   "stars": {
     "2026-11-07": 31479,
@@ -72,7 +72,8 @@
     "2026-11-29": 31482,
     "2026-11-30": 31489,
     "2026-12-04": 31526,
-    "2026-12-05": 31537
+    "2026-12-05": 31537,
+    "2026-12-06": 31533
   },
   "topics": [
     "bundle",

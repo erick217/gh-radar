@@ -12,30 +12,30 @@
 
 | 日期 | 总 Tokens | 花费 (¥) |
 |---|---|---|
+| 2026-12-06 | 37,265 | ¥0.0829 |
 | 2026-12-05 | 60,784 | ¥0.1456 |
 | 2026-12-04 | 81,178 | ¥0.1866 |
 | 2026-11-30 | 24,954 | ¥0.0620 |
 | 2026-11-29 | 14,983 | ¥0.0321 |
 | 2026-11-28 | 51,155 | ¥0.1103 |
 | 2026-11-27 | 7,586 | ¥0.0194 |
-| 2026-11-26 | 9,381 | ¥0.0197 |
 
-> 累计已记录 122 次 DeepSeek 分类，共消耗 538,087 tokens，合计费用 ¥1.2300（另有 221 个早期分类未记录接口 usage）。
+> 累计已记录 130 次 DeepSeek 分类，共消耗 575,352 tokens，合计费用 ¥1.3130（另有 221 个早期分类未记录接口 usage）。
 
-**本周增速 Top 10**（2026-12-05 更新，共收录 293 个，[查看全部分类](docs/index.md)）
+**本周增速 Top 10**（2026-12-06 更新，共收录 300 个，[查看全部分类](docs/index.md)）
 
 | 项目 | 简介 | 分类 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 157.1k | +14.2k | 83 |  |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 面向漏洞赏金与外部红队测试的 Claude Code 技能包，含 83 个技能与命令。 | 安全/安全工具 | 其他 | Python | 35.5k | +8.9k | 97 |  |
-| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 面向AI代理的纯Rust无头3D建模引擎，提供CLI、WASM与MCP服务 | AI/MCP与工具集成 | CLI工具 | Rust | 8.3k | +8.3k | 80 |  |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | AI/Agent | 桌面应用 | TypeScript | 89.8k | +7.3k | 91 |  |
-| [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | 用 Rust 编写的开源 NVIDIA GPU Linux 内核驱动，目标是替代官方驱动 | 其他/其他 | 其他 | Rust | 6.7k | +5.9k | 67 |  |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 为编码智能体提供可组合的工程技能，涵盖需求对齐、TDD与架构改进。 | AI/Agent | 其他 | Shell | 339.9k | +5.4k | 95 |  |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 为 AI Agent 提供网页抓取、爬虫和搜索的开源 API | AI/RAG与知识库 | 自托管服务 | TypeScript | 217.0k | +5.1k | 95 |  |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 38.5k | +4.9k | 70 |  |
-| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 面向编码智能体的网页设计技能，避免生成千篇一律的 AI 风格页面。 | AI/Agent | 其他 | CSS | 67.0k | +4.8k | 80 |  |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 面向编码 Agent 的自然语言图表生成技能，输出自包含 HTML+SVG | AI/Agent | 其他 | HTML | 79.3k | +4.7k | 87 |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 159.0k | +14.5k | 85 |  |
+| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 面向AI代理的纯Rust无头3D建模引擎，提供CLI、WASM与MCP服务 | AI/MCP与工具集成 | CLI工具 | Rust | 10.4k | +10.4k | 81 |  |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 面向漏洞赏金与外部红队测试的 Claude Code 技能包，含 83 个技能与命令。 | 安全/安全工具 | 其他 | Python | 35.6k | +7.9k | 97 |  |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | AI/Agent | 桌面应用 | TypeScript | 90.6k | +7.3k | 89 |  |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 为编码智能体提供可组合的工程技能，涵盖需求对齐、TDD与架构改进。 | AI/Agent | 其他 | Shell | 340.8k | +5.7k | 96 |  |
+| [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | 用 Rust 编写的开源 NVIDIA GPU Linux 内核驱动，目标是替代官方驱动 | 其他/其他 | 其他 | Rust | 7.1k | +5.6k | 66 |  |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 39.2k | +5.0k | 77 |  |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 为 AI Agent 提供网页抓取、爬虫和搜索的开源 API | AI/RAG与知识库 | 自托管服务 | TypeScript | 217.4k | +4.8k | 95 |  |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 面向编码智能体的网页设计技能，避免生成千篇一律的 AI 风格页面。 | AI/Agent | 其他 | CSS | 67.5k | +4.8k | 79 |  |
+| [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | Jane Street 的 AI Agent 技能合集，目前含苏格拉底式导师技能。 | AI/Agent | 资源列表 |  | 16.9k | +4.7k | 65 |  |
 
 <!-- radar:end -->
 

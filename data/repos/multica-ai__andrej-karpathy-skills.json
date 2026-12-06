@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 23700,
+  "forks": 23721,
   "full_name": "multica-ai/andrej-karpathy-skills",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2261,
+    "gain7": 1951,
     "gain7_source": "snapshot",
     "health": 0.3,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.44,
     "practical": 0.6,
-    "total": 57.0,
-    "trending_days_30": 3,
-    "velocity": 0.78
+    "total": 55.1,
+    "trending_days_30": 2,
+    "velocity": 0.77
   },
   "stars": {
     "2026-10-29": 226249,
@@ -82,7 +82,8 @@
     "2026-11-29": 236898,
     "2026-11-30": 237325,
     "2026-12-04": 238305,
-    "2026-12-05": 238629
+    "2026-12-05": 238629,
+    "2026-12-06": 238849
   },
   "topics": [],
   "trending": {

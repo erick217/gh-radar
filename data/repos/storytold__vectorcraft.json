@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 5807,
+  "forks": 5822,
   "full_name": "storytold/vectorcraft",
   "homepage": "https://getartcraft.com/apps/vectorcraft",
   "install_hint": false,
@@ -31,20 +31,20 @@
   "last_seen": "2026-10-29",
   "latest_release": "v0.25.2",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-05",
+  "pushed_at": "2026-12-06",
   "readme_chars": 29058,
   "readme_hash": "b49976fe487b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 171,
+    "gain7": 174,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 69.2,
+    "total": 69.3,
     "trending_days_30": 0,
     "velocity": 0.52
   },
@@ -82,7 +82,8 @@
     "2026-11-29": 12186,
     "2026-11-30": 12209,
     "2026-12-04": 12305,
-    "2026-12-05": 12329
+    "2026-12-05": 12329,
+    "2026-12-06": 12360
   },
   "topics": [
     "art",

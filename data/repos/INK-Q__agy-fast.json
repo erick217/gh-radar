@@ -32,34 +32,35 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 207,
+  "forks": 217,
   "full_name": "INK-Q/agy-fast",
   "homepage": null,
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "latest_release": "v0.3.4",
   "license": "MIT",
-  "pushed_at": "2026-12-01",
+  "pushed_at": "2026-12-06",
   "readme_chars": 43951,
   "readme_hash": "c5a37266f456",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1783,
+    "gain7": 1752,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 1.0,
-    "total": 74.5,
+    "total": 74.4,
     "trending_days_30": 0,
-    "velocity": 0.76
+    "velocity": 0.75
   },
   "stars": {
     "2026-12-04": 3699,
-    "2026-12-05": 4075
+    "2026-12-05": 4075,
+    "2026-12-06": 4255
   },
   "topics": [
     "ai-agent",

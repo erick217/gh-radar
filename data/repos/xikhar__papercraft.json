@@ -32,12 +32,12 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 273,
+  "forks": 299,
   "full_name": "xikhar/papercraft",
   "homepage": null,
   "install_hint": true,
   "language": "JavaScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-11-28",
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1471,
+    "gain7": 1499,
     "gain7_source": "age",
     "health": 0.4,
     "included": true,
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-04": 2776,
-    "2026-12-05": 2942
+    "2026-12-05": 2942,
+    "2026-12-06": 3213
   },
   "topics": [],
   "trending": {},

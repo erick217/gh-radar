@@ -1,0 +1,87 @@
+{
+  "ai": {
+    "at": "2026-12-06",
+    "category": "效率与自托管/自托管服务",
+    "form": "Web应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供完整源码、快速启动步骤和部署文档，配置 Supabase 与 WhatsApp Business API 后即可运行使用。",
+    "summary": "可自托管的 WhatsApp CRM 模板，含共享收件箱、销售管道与自动化",
+    "tags": [
+      "WhatsApp CRM",
+      "自托管",
+      "Next.js",
+      "Supabase",
+      "开源"
+    ],
+    "usage": {
+      "completion_tokens": 409,
+      "cost_cny": 0.0098,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3251,
+      "prompt_tokens": 3891,
+      "reasoning_tokens": 316,
+      "total_tokens": 4300
+    }
+  },
+  "archived": false,
+  "contributors": 24,
+  "created_at": "2026-04-16",
+  "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+  "details_at": "2026-12-06",
+  "first_seen": "2026-12-06",
+  "fork": false,
+  "forks": 7376,
+  "full_name": "ArnasDon/wacrm",
+  "homepage": "https://wacrm.tech",
+  "install_hint": true,
+  "language": "TypeScript",
+  "last_seen": "2026-12-06",
+  "latest_release": null,
+  "license": "MIT",
+  "pushed_at": "2026-12-04",
+  "readme_chars": 10608,
+  "readme_hash": "81ffde010b98",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 501,
+    "gain7_source": "trending-daily",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 63.9,
+    "trending_days_30": 1,
+    "velocity": 0.63
+  },
+  "stars": {
+    "2026-12-06": 3362
+  },
+  "topics": [
+    "crm",
+    "crm-template",
+    "mcp-server",
+    "nextjs",
+    "no-code",
+    "open-source-crm",
+    "sales-pipeline",
+    "self-hosted",
+    "shared-inbox",
+    "supabase",
+    "team-inbox",
+    "typescript",
+    "whatsapp",
+    "whatsapp-business-api",
+    "whatsapp-cloud-api",
+    "whatsapp-crm"
+  ],
+  "trending": {
+    "2026-12-06": {
+      "daily": 167
+    }
+  },
+  "url": "https://github.com/ArnasDon/wacrm"
+}

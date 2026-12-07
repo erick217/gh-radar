@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-10",
   "fork": false,
-  "forks": 5090,
+  "forks": 5093,
   "full_name": "garrytan/gbrain",
   "homepage": null,
   "install_hint": false,
@@ -31,20 +31,20 @@
   "last_seen": "2026-11-10",
   "latest_release": "v0.60.801.0",
   "license": "MIT",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-07",
   "readme_chars": 11663,
   "readme_hash": "7ed13082a717",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 251,
+    "gain7": 266,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.8,
-    "total": 67.9,
+    "total": 68.1,
     "trending_days_30": 1,
     "velocity": 0.56
   },
@@ -71,7 +71,8 @@
     "2026-11-30": 33747,
     "2026-12-04": 33859,
     "2026-12-05": 33909,
-    "2026-12-06": 33957
+    "2026-12-06": 33957,
+    "2026-12-07": 34013
   },
   "topics": [],
   "trending": {

@@ -26,36 +26,36 @@
     }
   },
   "archived": false,
-  "contributors": 26,
+  "contributors": 29,
   "created_at": "2026-01-16",
   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-  "details_at": "2026-11-30",
+  "details_at": "2026-12-07",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 1931,
+  "forks": 1924,
   "full_name": "google-labs-code/stitch-skills",
   "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "latest_release": "v1.0",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-05",
-  "readme_chars": 11129,
-  "readme_hash": "b68988b9a1e9",
+  "readme_chars": 17412,
+  "readme_hash": "3046fc3ce73c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2829,
+    "gain7": 2492,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 93.1,
-    "trending_days_30": 17,
-    "velocity": 0.8
+    "total": 92.6,
+    "trending_days_30": 18,
+    "velocity": 0.79
   },
   "stars": {
     "2026-11-16": 9484,
@@ -74,7 +74,8 @@
     "2026-11-30": 14583,
     "2026-12-04": 16152,
     "2026-12-05": 16577,
-    "2026-12-06": 16827
+    "2026-12-06": 16827,
+    "2026-12-07": 17075
   },
   "topics": [],
   "trending": {
@@ -141,6 +142,9 @@
     },
     "2026-12-06": {
       "weekly": 2930
+    },
+    "2026-12-07": {
+      "weekly": 2853
     }
   },
   "url": "https://github.com/google-labs-code/stitch-skills"

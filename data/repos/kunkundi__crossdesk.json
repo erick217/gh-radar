@@ -1,0 +1,85 @@
+{
+  "ai": {
+    "at": "2026-12-07",
+    "category": "效率与自托管/自托管服务",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已有多个平台的正式发布包和网站下载入口，包含桌面端、移动端及 Web 客户端，文档覆盖安装与使用，可直接上手。",
+    "summary": "轻量级跨平台远程桌面软件，支持浏览器、移动端和命令行访问。",
+    "tags": [
+      "远程桌面",
+      "跨平台",
+      "WebRTC",
+      "自托管",
+      "远程控制"
+    ],
+    "usage": {
+      "completion_tokens": 273,
+      "cost_cny": 0.009336,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3563,
+      "prompt_tokens": 4203,
+      "reasoning_tokens": 174,
+      "total_tokens": 4476
+    }
+  },
+  "archived": false,
+  "contributors": 32,
+  "created_at": "2023-11-20",
+  "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+  "details_at": "2026-12-07",
+  "first_seen": "2026-12-07",
+  "fork": false,
+  "forks": 1355,
+  "full_name": "kunkundi/crossdesk",
+  "homepage": "https://www.crossdesk.cn",
+  "install_hint": true,
+  "language": "C++",
+  "last_seen": "2026-12-07",
+  "latest_release": "v1.7.8-20261201",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-07",
+  "readme_chars": 34343,
+  "readme_hash": "9ba9d068ebeb",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2822,
+    "gain7_source": "trending-weekly",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 77.5,
+    "trending_days_30": 1,
+    "velocity": 0.8
+  },
+  "stars": {
+    "2026-12-07": 12237
+  },
+  "topics": [
+    "cli",
+    "cplusplus",
+    "dsh-plugin",
+    "libdatachannel",
+    "mcp",
+    "remote-control",
+    "remote-desktop",
+    "rtc",
+    "rtp",
+    "slint",
+    "video-streaming",
+    "web-client",
+    "webrtc",
+    "xmake"
+  ],
+  "trending": {
+    "2026-12-07": {
+      "weekly": 2822
+    }
+  },
+  "url": "https://github.com/kunkundi/crossdesk"
+}

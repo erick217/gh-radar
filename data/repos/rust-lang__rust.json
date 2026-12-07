@@ -23,7 +23,7 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 16648,
+  "forks": 16650,
   "full_name": "rust-lang/rust",
   "homepage": "https://www.rust-lang.org",
   "install_hint": false,
@@ -31,7 +31,7 @@
   "last_seen": "2026-11-07",
   "latest_release": "1.100.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-07",
   "readme_chars": 3304,
   "readme_hash": "ca1b4af10977",
   "score": {
@@ -74,7 +74,8 @@
     "2026-11-30": 122620,
     "2026-12-04": 122592,
     "2026-12-05": 122349,
-    "2026-12-06": 122430
+    "2026-12-06": 122430,
+    "2026-12-07": 122529
   },
   "topics": [
     "compiler",

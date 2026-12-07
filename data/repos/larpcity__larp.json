@@ -32,35 +32,36 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 576,
-  "full_name": "gamingwithhomie/larp",
+  "forks": 1306,
+  "full_name": "larpcity/larp",
   "homepage": null,
   "install_hint": false,
   "language": "HLSL",
   "last_seen": "2026-12-06",
   "latest_release": "v1.1.6",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-07",
   "readme_chars": 12642,
   "readme_hash": "1bdae2425307",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3324,
+    "gain7": 7231,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 0.8,
-    "total": 72.7,
+    "total": 75.4,
     "trending_days_30": 0,
-    "velocity": 0.82
+    "velocity": 0.9
   },
   "stars": {
-    "2026-12-06": 3324
+    "2026-12-06": 3324,
+    "2026-12-07": 7231
   },
   "topics": [],
   "trending": {},
-  "url": "https://github.com/gamingwithhomie/larp"
+  "url": "https://github.com/larpcity/larp"
 }

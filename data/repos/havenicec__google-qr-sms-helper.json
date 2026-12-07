@@ -29,10 +29,10 @@
   "contributors": 1,
   "created_at": "2026-10-26",
   "description": "Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.",
-  "details_at": "2026-11-30",
+  "details_at": "2026-12-07",
   "first_seen": "2026-11-23",
   "fork": false,
-  "forks": 1478,
+  "forks": 1493,
   "full_name": "havenicec/google-qr-sms-helper",
   "homepage": null,
   "install_hint": false,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2620,
+    "gain7": 2477,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 62.3,
+    "total": 62.1,
     "trending_days_30": 0,
     "velocity": 0.79
   },
@@ -67,7 +67,8 @@
     "2026-11-30": 8050,
     "2026-12-04": 9600,
     "2026-12-05": 10108,
-    "2026-12-06": 10303
+    "2026-12-06": 10303,
+    "2026-12-07": 10527
   },
   "topics": [
     "browser-automation",

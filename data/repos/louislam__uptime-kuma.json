@@ -23,7 +23,7 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 8929,
+  "forks": 8935,
   "full_name": "louislam/uptime-kuma",
   "homepage": "https://uptime.kuma.pet",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-15",
   "latest_release": "3.0.0-beta.4",
   "license": "MIT",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-07",
   "readme_chars": 8349,
   "readme_hash": "96b43defaf50",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 235,
+    "gain7": 247,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 73.1,
+    "total": 73.3,
     "trending_days_30": 2,
-    "velocity": 0.55
+    "velocity": 0.56
   },
   "stars": {
     "2026-11-14": 94140,
@@ -67,7 +67,8 @@
     "2026-11-30": 95046,
     "2026-12-04": 95175,
     "2026-12-05": 95223,
-    "2026-12-06": 95251
+    "2026-12-06": 95251,
+    "2026-12-07": 95293
   },
   "topics": [
     "docker",

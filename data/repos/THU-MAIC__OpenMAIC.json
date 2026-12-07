@@ -22,7 +22,7 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 7038,
+  "forks": 7054,
   "full_name": "THU-MAIC/OpenMAIC",
   "homepage": null,
   "install_hint": true,
@@ -30,13 +30,13 @@
   "last_seen": "2026-11-01",
   "latest_release": "v1.6.1",
   "license": "MIT",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-07",
   "readme_chars": 55662,
   "readme_hash": "805da4278e39",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 767,
+    "gain7": 779,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -79,7 +79,8 @@
     "2026-11-30": 45155,
     "2026-12-04": 45660,
     "2026-12-05": 45772,
-    "2026-12-06": 45825
+    "2026-12-06": 45825,
+    "2026-12-07": 45934
   },
   "topics": [],
   "trending": {

@@ -22,7 +22,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 228,
+  "forks": 230,
   "full_name": "T-Auto/dsh-ops",
   "homepage": null,
   "install_hint": true,
@@ -36,16 +36,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 86,
+    "gain7": 73,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 66.8,
+    "total": 66.2,
     "trending_days_30": 0,
-    "velocity": 0.45
+    "velocity": 0.43
   },
   "stars": {
     "2026-10-29": 4753,
@@ -82,7 +82,8 @@
     "2026-11-30": 6086,
     "2026-12-04": 6128,
     "2026-12-05": 6138,
-    "2026-12-06": 6152
+    "2026-12-06": 6152,
+    "2026-12-07": 6159
   },
   "topics": [
     "dsh",

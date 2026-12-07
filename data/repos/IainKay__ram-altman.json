@@ -32,7 +32,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 72,
+  "forks": 71,
   "full_name": "IainKay/ram-altman",
   "homepage": "https://ram-altman.lol",
   "install_hint": false,
@@ -46,21 +46,22 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 558,
-    "gain7_source": "age",
-    "health": 0.4,
-    "included": true,
+    "gain7": 12,
+    "gain7_source": "snapshot-partial",
+    "health": 0.2,
+    "included": false,
     "is_resource": false,
-    "persistence": 0.15,
+    "persistence": 0.3,
     "practical": 1.0,
-    "total": 55.4,
+    "total": 40.1,
     "trending_days_30": 0,
-    "velocity": 0.64
+    "velocity": 0.26
   },
   "stars": {
     "2026-12-04": 2468,
     "2026-12-05": 2467,
-    "2026-12-06": 2470
+    "2026-12-06": 2470,
+    "2026-12-07": 2473
   },
   "topics": [
     "bash",

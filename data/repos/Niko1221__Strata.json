@@ -31,12 +31,12 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 6064,
+  "forks": 6367,
   "full_name": "Niko1221/Strata",
   "homepage": null,
   "install_hint": false,
   "language": "C++",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "latest_release": "v0.2.28",
   "license": "MIT",
   "pushed_at": "2026-12-05",
@@ -45,24 +45,28 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2412,
+    "gain7": 3510,
     "gain7_source": "trending-daily",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 0.8,
-    "total": 72.9,
-    "trending_days_30": 1,
-    "velocity": 0.79
+    "total": 75.7,
+    "trending_days_30": 2,
+    "velocity": 0.82
   },
   "stars": {
-    "2026-12-06": 52409
+    "2026-12-06": 52409,
+    "2026-12-07": 55187
   },
   "topics": [],
   "trending": {
     "2026-12-06": {
       "daily": 804
+    },
+    "2026-12-07": {
+      "daily": 1170
     }
   },
   "url": "https://github.com/Niko1221/Strata"

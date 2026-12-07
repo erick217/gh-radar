@@ -1,0 +1,70 @@
+{
+  "ai": {
+    "at": "2026-12-07",
+    "category": "AI/Agent",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 SKILL.md、模板和可选脚本，并给出多种 Agent 客户端的安装方式，可直接上手使用",
+    "summary": "将流程、想法或现有目录设计成文件夹式 Agent 工作区",
+    "tags": [
+      "Agent Skills",
+      "工作区",
+      "文件夹结构",
+      "上下文工程",
+      "工作流"
+    ],
+    "usage": {
+      "completion_tokens": 416,
+      "cost_cny": 0.005736,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1191,
+      "prompt_tokens": 1831,
+      "reasoning_tokens": 323,
+      "total_tokens": 2247
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-07-18",
+  "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+  "details_at": "2026-12-07",
+  "first_seen": "2026-12-07",
+  "fork": false,
+  "forks": 711,
+  "full_name": "RinDig/icm-architect",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Python",
+  "last_seen": "2026-12-07",
+  "latest_release": null,
+  "license": "MIT",
+  "pushed_at": "2026-10-24",
+  "readme_chars": 3995,
+  "readme_hash": "512644cc488f",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 8169,
+    "gain7_source": "trending-daily",
+    "health": 0.2,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 0.8,
+    "total": 57.2,
+    "trending_days_30": 1,
+    "velocity": 0.91
+  },
+  "stars": {
+    "2026-12-07": 7789
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-07": {
+      "daily": 2723
+    }
+  },
+  "url": "https://github.com/RinDig/icm-architect"
+}

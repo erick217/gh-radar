@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1359,
+  "forks": 1363,
   "full_name": "jhaizhou-ops/d2r-mobile",
   "homepage": null,
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 47,
+    "gain7": 45,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 64.7,
+    "total": 64.5,
     "trending_days_30": 0,
     "velocity": 0.39
   },
@@ -83,7 +83,8 @@
     "2026-11-30": 5406,
     "2026-12-04": 5428,
     "2026-12-05": 5436,
-    "2026-12-06": 5442
+    "2026-12-06": 5442,
+    "2026-12-07": 5451
   },
   "topics": [
     "android",

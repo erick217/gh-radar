@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 9778,
+  "forks": 9793,
   "full_name": "ruvnet/ruflo",
   "homepage": "https://cognitum.one/ruPro",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-10-31",
   "latest_release": "v3.82.0",
   "license": "MIT",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-07",
   "readme_chars": 36743,
   "readme_hash": "f377a1fb1130",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 289,
+    "gain7": 354,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.0,
+    "total": 71.8,
     "trending_days_30": 0,
-    "velocity": 0.57
+    "velocity": 0.59
   },
   "stars": {
     "2026-10-29": 80076,
@@ -83,7 +83,8 @@
     "2026-11-30": 82682,
     "2026-12-04": 82832,
     "2026-12-05": 82879,
-    "2026-12-06": 82915
+    "2026-12-06": 82915,
+    "2026-12-07": 83036
   },
   "topics": [
     "agent-memory",

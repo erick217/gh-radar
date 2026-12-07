@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-30",
   "fork": false,
-  "forks": 2644,
+  "forks": 2657,
   "full_name": "anhao/ai-pose-gallery-zh",
   "homepage": "https://ai-pose-gallery.anhao.app",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 603,
+    "gain7": 517,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 66.1,
+    "total": 65.6,
     "trending_days_30": 0,
-    "velocity": 0.65
+    "velocity": 0.63
   },
   "stars": {
     "2026-10-30": 3483,
@@ -82,7 +82,8 @@
     "2026-11-30": 9757,
     "2026-12-04": 10107,
     "2026-12-05": 10180,
-    "2026-12-06": 10226
+    "2026-12-06": 10226,
+    "2026-12-07": 10274
   },
   "topics": [
     "ai-art",

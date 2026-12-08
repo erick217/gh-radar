@@ -32,7 +32,7 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 255,
+  "forks": 274,
   "full_name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
   "homepage": null,
   "install_hint": true,
@@ -40,27 +40,28 @@
   "last_seen": "2026-12-07",
   "latest_release": "v1.0.4",
   "license": "MIT",
-  "pushed_at": "2026-12-05",
+  "pushed_at": "2026-12-07",
   "readme_chars": 21097,
   "readme_hash": "df2af70a4222",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1144,
-    "gain7_source": "age",
+    "gain7": 866,
+    "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.15,
+    "persistence": 0.3,
     "practical": 1.0,
-    "total": 72.9,
+    "total": 74.9,
     "trending_days_30": 0,
-    "velocity": 0.71
+    "velocity": 0.68
   },
   "stars": {
     "2026-12-05": 2253,
     "2026-12-06": 2321,
-    "2026-12-07": 2452
+    "2026-12-07": 2452,
+    "2026-12-08": 2624
   },
   "topics": [
     "dearrow",

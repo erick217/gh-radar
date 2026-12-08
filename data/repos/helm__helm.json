@@ -1,0 +1,76 @@
+{
+  "ai": {
+    "at": "2026-12-08",
+    "category": "运维与云原生/容器与编排",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "有稳定的 v4 正式版和多平台安装方式，文档完整，可直接用于生产环境的 Kubernetes 应用部署",
+    "summary": "Kubernetes 的包管理器，用 Chart 打包、安装和升级应用",
+    "tags": [
+      "Kubernetes",
+      "Helm",
+      "包管理",
+      "Chart",
+      "部署"
+    ],
+    "usage": {
+      "completion_tokens": 89,
+      "cost_cny": 0.003398,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1330,
+      "prompt_tokens": 1970,
+      "reasoning_tokens": 0,
+      "total_tokens": 2059
+    }
+  },
+  "archived": false,
+  "contributors": 1048,
+  "created_at": "2015-10-06",
+  "description": "The Kubernetes Package Manager",
+  "details_at": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "fork": false,
+  "forks": 7971,
+  "full_name": "helm/helm",
+  "homepage": "https://helm.sh",
+  "install_hint": true,
+  "language": "Go",
+  "last_seen": "2026-12-08",
+  "latest_release": "v4.3.3",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-07",
+  "readme_chars": 4410,
+  "readme_hash": "beb58de72758",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 51,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 63.4,
+    "trending_days_30": 1,
+    "velocity": 0.4
+  },
+  "stars": {
+    "2026-12-08": 30648
+  },
+  "topics": [
+    "chart",
+    "charts",
+    "cncf",
+    "helm",
+    "kubernetes"
+  ],
+  "trending": {
+    "2026-12-08": {
+      "daily": 17
+    }
+  },
+  "url": "https://github.com/helm/helm"
+}

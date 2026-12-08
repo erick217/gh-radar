@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 4807,
+  "forks": 4810,
   "full_name": "storytold/effectcraft",
   "homepage": "https://getartcraft.com/apps/effectcraft",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-10-30",
   "latest_release": "v0.26.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "readme_chars": 27640,
   "readme_hash": "d0af76692ca1",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 220,
+    "gain7": 248,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 70.1,
+    "total": 70.5,
     "trending_days_30": 0,
-    "velocity": 0.55
+    "velocity": 0.56
   },
   "stars": {
     "2026-10-29": 8134,
@@ -84,7 +84,8 @@
     "2026-12-04": 9513,
     "2026-12-05": 9558,
     "2026-12-06": 9590,
-    "2026-12-07": 9616
+    "2026-12-07": 9616,
+    "2026-12-08": 9644
   },
   "topics": [
     "art",

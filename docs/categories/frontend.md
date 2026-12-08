@@ -18,23 +18,23 @@ description: "前端分类下的热门开源项目，共收录 10 个。"
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [sveltejs/svelte](https://github.com/sveltejs/svelte) | 将声明式组件编译为高效 JavaScript 的前端框架 | 框架 | JavaScript | 90.3k | +321 | 72 |  |
-| [angular/angular](https://github.com/angular/angular) | 基于 TypeScript 的 Web 应用开发框架，用于构建移动端和桌面端应用 | 框架 | TypeScript | 101.8k | +183 | 71 |  |
-| [jquery/jquery](https://github.com/jquery/jquery) | 经典 JavaScript DOM 操作与 Ajax 库，简化跨浏览器前端开发 | 库 | JavaScript | 60.2k | +105 | 69 |  |
-| [solidjs/solid](https://github.com/solidjs/solid) | 基于细粒度响应式的声明式 JavaScript UI 框架 | 框架 | TypeScript | 37.1k | +79 | 68 |  |
-| [anomalyco/rune](https://github.com/anomalyco/rune) | Rust 编写的原生 GPU UI 框架，支持多平台与无头渲染。 | 框架 | Rust | 9.8k | +867 | 67 |  |
+| [sveltejs/svelte](https://github.com/sveltejs/svelte) | 将声明式组件编译为高效 JavaScript 的前端框架 | 框架 | JavaScript | 90.3k | +329 | 72 |  |
+| [angular/angular](https://github.com/angular/angular) | 基于 TypeScript 的 Web 应用开发框架，用于构建移动端和桌面端应用 | 框架 | TypeScript | 101.8k | +142 | 68 |  |
+| [solidjs/solid](https://github.com/solidjs/solid) | 基于细粒度响应式的声明式 JavaScript UI 框架 | 框架 | TypeScript | 37.1k | +91 | 68 |  |
+| [anomalyco/rune](https://github.com/anomalyco/rune) | Rust 编写的原生 GPU UI 框架，支持多平台与无头渲染。 | 框架 | Rust | 9.9k | +1.0k | 68 |  |
+| [jquery/jquery](https://github.com/jquery/jquery) | 经典 JavaScript DOM 操作与 Ajax 库，简化跨浏览器前端开发 | 库 | JavaScript | 60.2k | +80 | 68 |  |
 
 <h2 class="radar-sub-heading">UI组件（4）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [meta/astryx](https://github.com/meta/astryx) | Meta 开源的可定制 React 设计系统，含 150+ 组件与主题 | 库 | TypeScript | 35.3k | +1.3k | 90 |  |
-| [vercel-labs/ui](https://github.com/vercel-labs/ui) | 面向 Agent 构建界面的无头 UI 行为库，支持多框架。 | 库 | TypeScript | 8.7k | +636 | 74 |  |
-| [dream-num/univer](https://github.com/dream-num/univer) | 开源 Office SDK，帮助开发者在应用中嵌入表格和文档编辑与计算能力。<br>提醒：单日暴涨 | 库 | TypeScript | 32.6k | +354 | 70 |  |
-| [obsidianmd/pele](https://github.com/obsidianmd/pele) | 同步将 Mermaid 文本渲染为 SVG 的轻量无依赖库 | 库 | TypeScript | 5.0k | +87 | 62 |  |
+| [meta/astryx](https://github.com/meta/astryx) | Meta 开源的可定制 React 设计系统，含 150+ 组件与主题 | 库 | TypeScript | 35.5k | +1.5k | 91 |  |
+| [dream-num/univer](https://github.com/dream-num/univer) | 开源 Office SDK，帮助开发者在应用中嵌入表格和文档编辑与计算能力。 | 库 | TypeScript | 32.6k | +382 | 86 |  |
+| [vercel-labs/ui](https://github.com/vercel-labs/ui) | 面向 Agent 构建界面的无头 UI 行为库，支持多框架。 | 库 | TypeScript | 8.8k | +700 | 74 |  |
+| [obsidianmd/pele](https://github.com/obsidianmd/pele) | 同步将 Mermaid 文本渲染为 SVG 的轻量无依赖库 | 库 | TypeScript | 5.0k | +90 | 62 |  |
 
 <h2 class="radar-sub-heading">构建与工程化（1）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | 实用类优先的 CSS 框架，用原子类快速构建自定义界面 | 框架 | TypeScript | 99.2k | +219 | 68 |  |
+| [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | 实用类优先的 CSS 框架，用原子类快速构建自定义界面 | 框架 | TypeScript | 99.2k | +246 | 68 |  |

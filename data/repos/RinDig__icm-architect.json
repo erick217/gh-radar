@@ -32,12 +32,12 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 711,
+  "forks": 909,
   "full_name": "RinDig/icm-architect",
   "homepage": null,
   "install_hint": false,
   "language": "Python",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-10-24",
@@ -51,19 +51,23 @@
     "health": 0.2,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 0.8,
-    "total": 57.2,
-    "trending_days_30": 1,
+    "total": 58.6,
+    "trending_days_30": 2,
     "velocity": 0.91
   },
   "stars": {
-    "2026-12-07": 7789
+    "2026-12-07": 7789,
+    "2026-12-08": 9565
   },
   "topics": [],
   "trending": {
     "2026-12-07": {
       "daily": 2723
+    },
+    "2026-12-08": {
+      "daily": 1704
     }
   },
   "url": "https://github.com/RinDig/icm-architect"

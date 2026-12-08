@@ -32,7 +32,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 507,
+  "forks": 510,
   "full_name": "jamesondh/chimera-vocal-synth",
   "homepage": "https://chimera.audio",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 356,
+    "gain7": 401,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.8,
+    "total": 72.2,
     "trending_days_30": 0,
-    "velocity": 0.59
+    "velocity": 0.61
   },
   "stars": {
     "2026-11-20": 2826,
@@ -71,7 +71,8 @@
     "2026-12-04": 3779,
     "2026-12-05": 3835,
     "2026-12-06": 3875,
-    "2026-12-07": 3905
+    "2026-12-07": 3905,
+    "2026-12-08": 3950
   },
   "topics": [],
   "trending": {},

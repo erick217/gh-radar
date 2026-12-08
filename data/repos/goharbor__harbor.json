@@ -1,0 +1,83 @@
+{
+  "ai": {
+    "at": "2026-12-08",
+    "category": "运维与云原生/容器与编排",
+    "form": "自托管服务",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供稳定 Release，支持 Docker Compose 和 Helm 部署，且有完整安装与使用文档，可直接搭建使用。",
+    "summary": "企业级容器镜像与 OCI 制品仓库，支持权限、扫描与签名",
+    "tags": [
+      "容器镜像仓库",
+      "OCI",
+      "云原生",
+      "镜像扫描",
+      "自托管"
+    ],
+    "usage": {
+      "completion_tokens": 283,
+      "cost_cny": 0.00806,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2885,
+      "prompt_tokens": 3525,
+      "reasoning_tokens": 191,
+      "total_tokens": 3808
+    }
+  },
+  "archived": false,
+  "contributors": 505,
+  "created_at": "2016-01-28",
+  "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+  "details_at": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "fork": false,
+  "forks": 5470,
+  "full_name": "goharbor/harbor",
+  "homepage": "https://goharbor.io",
+  "install_hint": true,
+  "language": "Go",
+  "last_seen": "2026-12-08",
+  "latest_release": "v2.15.5",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-07",
+  "readme_chars": 10588,
+  "readme_hash": "ed91fd71da8d",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 66,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 64.3,
+    "trending_days_30": 1,
+    "velocity": 0.42
+  },
+  "stars": {
+    "2026-12-08": 29892
+  },
+  "topics": [
+    "cloud-native",
+    "cncf",
+    "cncf-project",
+    "container",
+    "container-management",
+    "container-registry",
+    "containers",
+    "docker",
+    "hacktoberfest",
+    "helm",
+    "kubernetes",
+    "registry"
+  ],
+  "trending": {
+    "2026-12-08": {
+      "daily": 22
+    }
+  },
+  "url": "https://github.com/goharbor/harbor"
+}

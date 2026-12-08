@@ -32,15 +32,15 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 1355,
+  "forks": 1395,
   "full_name": "kunkundi/crossdesk",
   "homepage": "https://www.crossdesk.cn",
   "install_hint": true,
   "language": "C++",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "latest_release": "v1.7.8-20261201",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "readme_chars": 34343,
   "readme_hash": "9ba9d068ebeb",
   "score": {
@@ -51,14 +51,15 @@
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 1.0,
-    "total": 77.5,
-    "trending_days_30": 1,
+    "total": 78.9,
+    "trending_days_30": 2,
     "velocity": 0.8
   },
   "stars": {
-    "2026-12-07": 12237
+    "2026-12-07": 12237,
+    "2026-12-08": 12631
   },
   "topics": [
     "cli",
@@ -79,6 +80,9 @@
   "trending": {
     "2026-12-07": {
       "weekly": 2822
+    },
+    "2026-12-08": {
+      "weekly": 2738
     }
   },
   "url": "https://github.com/kunkundi/crossdesk"

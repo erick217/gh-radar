@@ -32,12 +32,12 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 152,
+  "forks": 172,
   "full_name": "openai/mcpfs",
   "homepage": null,
   "install_hint": false,
   "language": "Rust",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "latest_release": null,
   "license": "Apache-2.0",
   "pushed_at": "2026-12-01",
@@ -45,22 +45,21 @@
   "readme_hash": "6559e7c5075b",
   "score": {
     "excluded": null,
-    "flags": [
-      "新建且仅 1 名贡献者"
-    ],
-    "gain7": 2762,
+    "flags": [],
+    "gain7": 3095,
     "gain7_source": "age",
     "health": 0.4,
     "included": false,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 0.4,
-    "total": 34.0,
+    "total": 49.4,
     "trending_days_30": 0,
-    "velocity": 0.8
+    "velocity": 0.81
   },
   "stars": {
-    "2026-12-07": 2762
+    "2026-12-07": 2762,
+    "2026-12-08": 3095
   },
   "topics": [],
   "trending": {},

@@ -1,0 +1,77 @@
+{
+  "ai": {
+    "at": "2026-12-08",
+    "category": "运维与云原生/监控与日志",
+    "form": "自托管服务",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "项目成熟，提供安装文档、单机二进制和 Helm 等部署方式，可直接用于日志收集与查询。",
+    "summary": "受 Prometheus 启发的可扩展日志聚合系统，低成本存储与查询日志。",
+    "tags": [
+      "日志聚合",
+      "可观测性",
+      "Prometheus",
+      "Grafana",
+      "云原生"
+    ],
+    "usage": {
+      "completion_tokens": 234,
+      "cost_cny": 0.007122,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2612,
+      "prompt_tokens": 3252,
+      "reasoning_tokens": 140,
+      "total_tokens": 3486
+    }
+  },
+  "archived": false,
+  "contributors": 1393,
+  "created_at": "2018-04-16",
+  "description": "Like Prometheus, but for logs.",
+  "details_at": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "fork": false,
+  "forks": 4248,
+  "full_name": "grafana/loki",
+  "homepage": "https://grafana.com/oss/loki",
+  "install_hint": false,
+  "language": "Go",
+  "last_seen": "2026-12-08",
+  "latest_release": "v4.0.0-rc.6",
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-12-08",
+  "readme_chars": 8813,
+  "readme_hash": "374e8f3b6f31",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 84,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 65.1,
+    "trending_days_30": 1,
+    "velocity": 0.45
+  },
+  "stars": {
+    "2026-12-08": 29417
+  },
+  "topics": [
+    "cloudnative",
+    "grafana",
+    "hacktoberfest",
+    "logging",
+    "loki",
+    "prometheus"
+  ],
+  "trending": {
+    "2026-12-08": {
+      "daily": 28
+    }
+  },
+  "url": "https://github.com/grafana/loki"
+}

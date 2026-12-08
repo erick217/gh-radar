@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2719,
+  "forks": 2721,
   "full_name": "storytold/soundcraft",
   "homepage": "https://getartcraft.com/apps/soundcraft",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-05",
   "latest_release": "v0.21.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "readme_chars": 31183,
   "readme_hash": "0fd8031a4792",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 87,
+    "gain7": 102,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 66.8,
+    "total": 67.4,
     "trending_days_30": 0,
-    "velocity": 0.45
+    "velocity": 0.47
   },
   "stars": {
     "2026-10-29": 3882,
@@ -84,7 +84,8 @@
     "2026-12-04": 4669,
     "2026-12-05": 4685,
     "2026-12-06": 4695,
-    "2026-12-07": 4713
+    "2026-12-07": 4713,
+    "2026-12-08": 4728
   },
   "topics": [],
   "trending": {},

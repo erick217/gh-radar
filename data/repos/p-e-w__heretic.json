@@ -23,12 +23,12 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 9040,
+  "forks": 9194,
   "full_name": "p-e-w/heretic",
   "homepage": "https://heretic-project.org",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "latest_release": "v2.1.0",
   "license": "AGPL-3.0",
   "pushed_at": "2026-11-28",
@@ -37,15 +37,15 @@
   "score": {
     "excluded": "已归档",
     "flags": [],
-    "gain7": 2180,
+    "gain7": 2357,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": false,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.58,
     "practical": 1.0,
-    "total": 82.4,
-    "trending_days_30": 3,
+    "total": 84.0,
+    "trending_days_30": 4,
     "velocity": 0.78
   },
   "stars": {
@@ -79,7 +79,8 @@
     "2026-12-04": 45305,
     "2026-12-05": 45578,
     "2026-12-06": 45779,
-    "2026-12-07": 46167
+    "2026-12-07": 46167,
+    "2026-12-08": 46344
   },
   "topics": [
     "abliteration",
@@ -105,6 +106,9 @@
     },
     "2026-12-07": {
       "weekly": 2057
+    },
+    "2026-12-08": {
+      "weekly": 2245
     }
   },
   "url": "https://github.com/p-e-w/heretic"

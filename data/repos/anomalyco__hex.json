@@ -23,7 +23,7 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 720,
+  "forks": 737,
   "full_name": "anomalyco/hex",
   "homepage": "https://anoma.ly/hex",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-11",
   "latest_release": "ios-typing-lm-v1",
   "license": "MIT",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "readme_chars": 7073,
   "readme_hash": "a2eecbe39d5e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 656,
+    "gain7": 786,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 75.3,
+    "total": 76.0,
     "trending_days_30": 1,
-    "velocity": 0.66
+    "velocity": 0.67
   },
   "stars": {
     "2026-11-02": 3624,
@@ -80,7 +80,8 @@
     "2026-12-04": 9558,
     "2026-12-05": 9666,
     "2026-12-06": 9728,
-    "2026-12-07": 9832
+    "2026-12-07": 9832,
+    "2026-12-08": 9962
   },
   "topics": [
     "dictation",

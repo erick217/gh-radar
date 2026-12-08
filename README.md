@@ -12,30 +12,30 @@
 
 | 日期 | 总 Tokens | 花费 (¥) |
 |---|---|---|
+| 2026-12-08 | 49,071 | ¥0.1053 |
 | 2026-12-07 | 26,690 | ¥0.0582 |
 | 2026-12-06 | 37,265 | ¥0.0829 |
 | 2026-12-05 | 60,784 | ¥0.1456 |
 | 2026-12-04 | 81,178 | ¥0.1866 |
 | 2026-11-30 | 24,954 | ¥0.0620 |
 | 2026-11-29 | 14,983 | ¥0.0321 |
-| 2026-11-28 | 51,155 | ¥0.1103 |
 
-> 累计已记录 136 次 DeepSeek 分类，共消耗 602,042 tokens，合计费用 ¥1.3712（另有 221 个早期分类未记录接口 usage）。
+> 累计已记录 150 次 DeepSeek 分类，共消耗 651,113 tokens，合计费用 ¥1.4765（另有 221 个早期分类未记录接口 usage）。
 
-**本周增速 Top 10**（2026-12-07 更新，共收录 302 个，[查看全部分类](docs/index.md)）
+**本周增速 Top 10**（2026-12-08 更新，共收录 315 个，[查看全部分类](docs/index.md)）
 
 | 项目 | 简介 | 分类 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 面向AI代理的纯Rust无头3D建模引擎，提供CLI、WASM与MCP服务 | AI/MCP与工具集成 | CLI工具 | Rust | 11.9k | +15.5k | 85 |  |
-| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 161.8k | +15.2k | 86 |  |
-| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 将流程、想法或现有目录设计成文件夹式 Agent 工作区 | AI/Agent | 其他 | Python | 7.8k | +8.2k | 57 |  |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | AI/Agent | 桌面应用 | TypeScript | 91.7k | +7.2k | 88 |  |
-| [larpcity/larp](https://github.com/larpcity/larp) | 用 D3D12 兼容层让某款 Xbox Series 游戏在 Windows 上原生运行 | 其他/其他 | 其他 | HLSL | 7.2k | +7.2k | 75 |  |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 面向漏洞赏金与外部红队测试的 Claude Code 技能包，含 83 个技能与命令。 | 安全/安全工具 | 其他 | Python | 36.1k | +6.9k | 96 |  |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 收集各品牌设计系统的 DESIGN.md，供 AI 编码代理生成一致 UI。 | 学习资源/资源合集 | 资源列表 |  | 136.3k | +5.9k | 75 |  |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 为编码智能体提供可组合的工程技能，涵盖需求对齐、TDD与架构改进。 | AI/Agent | 其他 | Shell | 341.6k | +5.7k | 94 |  |
-| [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | Jane Street 的 AI Agent 技能合集，目前含苏格拉底式导师技能。 | AI/Agent | 资源列表 |  | 17.4k | +5.0k | 66 |  |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 39.9k | +5.0k | 77 |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 165.3k | +19.0k | 91 |  |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 面向AI代理的纯Rust无头3D建模引擎，提供CLI、WASM与MCP服务 | AI/MCP与工具集成 | CLI工具 | Rust | 13.4k | +14.2k | 85 |  |
+| [larpcity/larp](https://github.com/larpcity/larp) | 用 D3D12 兼容层让某款 Xbox Series 游戏在 Windows 上原生运行 | 其他/其他 | 其他 | HLSL | 10.6k | +10.6k | 77 |  |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | AI/Agent | 桌面应用 | TypeScript | 93.0k | +8.5k | 87 |  |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | 面向大模型的生成式 UI 框架，用紧凑语言流式渲染模型生成的界面。 | AI/AI应用 | 框架 | TypeScript | 21.2k | +8.5k | 89 |  |
+| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 将流程、想法或现有目录设计成文件夹式 Agent 工作区 | AI/Agent | 其他 | Python | 9.6k | +8.2k | 59 |  |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 收集各品牌设计系统的 DESIGN.md，供 AI 编码代理生成一致 UI。 | 学习资源/资源合集 | 资源列表 |  | 137.2k | +7.8k | 81 |  |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 面向漏洞赏金与外部红队测试的 Claude Code 技能包，含 83 个技能与命令。 | 安全/安全工具 | 其他 | Python | 36.6k | +7.3k | 96 |  |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 为编码智能体提供可组合的工程技能，涵盖需求对齐、TDD与架构改进。 | AI/Agent | 其他 | Shell | 342.5k | +6.6k | 93 |  |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 40.6k | +5.8k | 78 |  |
 
 <!-- radar:end -->
 

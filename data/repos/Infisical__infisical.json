@@ -32,35 +32,36 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 2848,
+  "forks": 2951,
   "full_name": "Infisical/infisical",
   "homepage": "https://infisical.com",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "latest_release": "v0.167.23",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "readme_chars": 20190,
   "readme_hash": "03a480b524d9",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2106,
-    "gain7_source": "trending-daily",
+    "gain7": 4095,
+    "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.36,
+    "persistence": 0.58,
     "practical": 1.0,
-    "total": 79.2,
-    "trending_days_30": 3,
-    "velocity": 0.77
+    "total": 86.0,
+    "trending_days_30": 4,
+    "velocity": 0.84
   },
   "stars": {
     "2026-12-05": 31532,
     "2026-12-06": 32180,
-    "2026-12-07": 32794
+    "2026-12-07": 32794,
+    "2026-12-08": 33287
   },
   "topics": [
     "acme",
@@ -93,6 +94,9 @@
     },
     "2026-12-07": {
       "daily": 702
+    },
+    "2026-12-08": {
+      "weekly": 1977
     }
   },
   "url": "https://github.com/Infisical/infisical"

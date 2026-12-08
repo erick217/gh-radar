@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1397,
+  "forks": 1401,
   "full_name": "elayadesign/ai-design-skills",
   "homepage": null,
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 404,
+    "gain7": 450,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 59.7,
+    "total": 60.1,
     "trending_days_30": 0,
-    "velocity": 0.61
+    "velocity": 0.62
   },
   "stars": {
     "2026-10-29": 11792,
@@ -84,7 +84,8 @@
     "2026-12-04": 17157,
     "2026-12-05": 17246,
     "2026-12-06": 17309,
-    "2026-12-07": 17362
+    "2026-12-07": 17362,
+    "2026-12-08": 17408
   },
   "topics": [],
   "trending": {

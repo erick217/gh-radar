@@ -32,7 +32,7 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 7555,
+  "forks": 7641,
   "full_name": "ArnasDon/wacrm",
   "homepage": "https://wacrm.tech",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-07",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-04",
+  "pushed_at": "2026-12-07",
   "readme_chars": 10608,
   "readme_hash": "81ffde010b98",
   "score": {
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-06": 3362,
-    "2026-12-07": 3753
+    "2026-12-07": 3753,
+    "2026-12-08": 3881
   },
   "topics": [
     "crm",

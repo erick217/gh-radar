@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 21253,
+  "forks": 21266,
   "full_name": "garrytan/gstack",
   "homepage": null,
   "install_hint": false,
@@ -31,7 +31,7 @@
   "last_seen": "2026-11-06",
   "latest_release": "v1.107.0.0",
   "license": "MIT",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "readme_chars": 17233,
   "readme_hash": "f7ca3ab5bf4e",
   "score": {
@@ -77,7 +77,8 @@
     "2026-12-04": 143393,
     "2026-12-05": 142551,
     "2026-12-06": 142638,
-    "2026-12-07": 142767
+    "2026-12-07": 142767,
+    "2026-12-08": 142882
   },
   "topics": [
     "agent-skills",

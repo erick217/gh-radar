@@ -32,7 +32,7 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 1135,
+  "forks": 1130,
   "full_name": "martin-olivier/airgorah",
   "homepage": "https://crates.io/crates/airgorah",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-15",
   "latest_release": "v0.9.0",
   "license": "MIT",
-  "pushed_at": "2026-12-01",
+  "pushed_at": "2026-12-07",
   "readme_chars": 2726,
   "readme_hash": "d88b220d8092",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 196,
+    "gain7": 212,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 72.5,
+    "total": 72.7,
     "trending_days_30": 2,
-    "velocity": 0.53
+    "velocity": 0.54
   },
   "stars": {
     "2026-11-14": 5653,
@@ -77,7 +77,8 @@
     "2026-12-04": 7375,
     "2026-12-05": 7396,
     "2026-12-06": 7412,
-    "2026-12-07": 7444
+    "2026-12-07": 7444,
+    "2026-12-08": 7460
   },
   "topics": [
     "gui",

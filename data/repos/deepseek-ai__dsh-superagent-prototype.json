@@ -23,7 +23,7 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 3203,
+  "forks": 3205,
   "full_name": "deepseek-ai/dsh-superagent-prototype",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 396,
+    "gain7": 447,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.4,
-    "total": 40.1,
+    "total": 40.6,
     "trending_days_30": 0,
-    "velocity": 0.6
+    "velocity": 0.62
   },
   "stars": {
     "2026-11-01": 3887,
@@ -81,7 +81,8 @@
     "2026-12-04": 25104,
     "2026-12-05": 25157,
     "2026-12-06": 25197,
-    "2026-12-07": 25252
+    "2026-12-07": 25252,
+    "2026-12-08": 25303
   },
   "topics": [],
   "trending": {},

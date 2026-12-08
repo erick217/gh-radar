@@ -32,28 +32,28 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 971,
-  "full_name": "wrong-nebula/forma",
+  "forks": 1083,
+  "full_name": "wrong-nebula/sculta",
   "homepage": null,
   "install_hint": true,
   "language": "Rust",
   "last_seen": "2026-12-07",
   "latest_release": "v0.4.4",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "readme_chars": 18375,
   "readme_hash": "81a38e5126b9",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 15493,
+    "gain7": 14206,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 85.1,
+    "total": 84.8,
     "trending_days_30": 0,
     "velocity": 0.97
   },
@@ -61,7 +61,8 @@
     "2026-12-04": 5270,
     "2026-12-05": 8301,
     "2026-12-06": 10408,
-    "2026-12-07": 11910
+    "2026-12-07": 11910,
+    "2026-12-08": 13388
   },
   "topics": [
     "3d",
@@ -74,5 +75,5 @@
     "step"
   ],
   "trending": {},
-  "url": "https://github.com/wrong-nebula/forma"
+  "url": "https://github.com/wrong-nebula/sculta"
 }

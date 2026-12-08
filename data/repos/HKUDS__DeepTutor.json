@@ -19,11 +19,11 @@
   "archived": false,
   "contributors": 410,
   "created_at": "2025-12-28",
-  "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+  "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 7948,
+  "forks": 7982,
   "full_name": "HKUDS/DeepTutor",
   "homepage": "http://arxiv.org/abs/2604.26962",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-07",
   "latest_release": "v1.7.5",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-08",
   "readme_chars": 98384,
   "readme_hash": "74e488c69d77",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1634,
+    "gain7": 1961,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.3,
     "practical": 1.0,
-    "total": 78.6,
-    "trending_days_30": 1,
-    "velocity": 0.75
+    "total": 77.8,
+    "trending_days_30": 0,
+    "velocity": 0.77
   },
   "stars": {
     "2026-10-29": 49253,
@@ -84,7 +84,8 @@
     "2026-12-04": 65439,
     "2026-12-05": 65675,
     "2026-12-06": 65838,
-    "2026-12-07": 66063
+    "2026-12-07": 66063,
+    "2026-12-08": 66390
   },
   "topics": [
     "ai-agents",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 1274,
+  "forks": 1291,
   "full_name": "mromidev/claude-animated-shorts",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 798,
+    "gain7": 898,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 50.6,
+    "total": 51.0,
     "trending_days_30": 0,
-    "velocity": 0.67
+    "velocity": 0.69
   },
   "stars": {
     "2026-11-14": 3367,
@@ -68,7 +68,8 @@
     "2026-12-04": 6120,
     "2026-12-05": 6252,
     "2026-12-06": 6336,
-    "2026-12-07": 6437
+    "2026-12-07": 6437,
+    "2026-12-08": 6537
   },
   "topics": [],
   "trending": {},

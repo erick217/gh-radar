@@ -32,30 +32,30 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-11-29",
   "fork": false,
-  "forks": 909,
+  "forks": 943,
   "full_name": "nexu-io/opengame",
   "homepage": null,
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "latest_release": null,
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "readme_chars": 48552,
   "readme_hash": "3bbf8d6fb177",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2039,
+    "gain7": 2277,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 70.4,
+    "total": 70.8,
     "trending_days_30": 0,
-    "velocity": 0.77
+    "velocity": 0.78
   },
   "stars": {
     "2026-11-29": 3142,
@@ -63,7 +63,8 @@
     "2026-12-04": 5223,
     "2026-12-05": 5563,
     "2026-12-06": 5710,
-    "2026-12-07": 5948
+    "2026-12-07": 5948,
+    "2026-12-08": 6186
   },
   "topics": [
     "agent-skills",

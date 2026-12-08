@@ -1,0 +1,77 @@
+{
+  "ai": {
+    "at": "2026-12-08",
+    "category": "运维与云原生/CI/CD",
+    "form": "框架",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已有正式发布版本和完整快速入门文档，被生产环境广泛使用，可直接部署使用。",
+    "summary": "面向 Kubernetes 的 GitOps 持续交付工具，自动同步集群配置。",
+    "tags": [
+      "GitOps",
+      "Kubernetes",
+      "持续交付",
+      "Helm",
+      "Kustomize"
+    ],
+    "usage": {
+      "completion_tokens": 344,
+      "cost_cny": 0.006472,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1847,
+      "prompt_tokens": 2487,
+      "reasoning_tokens": 247,
+      "total_tokens": 2831
+    }
+  },
+  "archived": false,
+  "contributors": 240,
+  "created_at": "2020-04-24",
+  "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+  "details_at": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "fork": false,
+  "forks": 843,
+  "full_name": "fluxcd/flux2",
+  "homepage": "https://fluxcd.io",
+  "install_hint": false,
+  "language": "Go",
+  "last_seen": "2026-12-08",
+  "latest_release": "v2.10.1",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-07",
+  "readme_chars": 6251,
+  "readme_hash": "65bf0204994b",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 15,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 59.2,
+    "trending_days_30": 1,
+    "velocity": 0.28
+  },
+  "stars": {
+    "2026-12-08": 8600
+  },
+  "topics": [
+    "continuous-delivery",
+    "gitops",
+    "gitops-toolkit",
+    "helm",
+    "kubernetes",
+    "kustomize"
+  ],
+  "trending": {
+    "2026-12-08": {
+      "daily": 5
+    }
+  },
+  "url": "https://github.com/fluxcd/flux2"
+}

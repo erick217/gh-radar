@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 291,
+  "forks": 292,
   "full_name": "t4t5/owly",
   "homepage": null,
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-06",
   "latest_release": "v0.5.0",
   "license": "MIT",
-  "pushed_at": "2026-12-02",
+  "pushed_at": "2026-12-08",
   "readme_chars": 14294,
   "readme_hash": "399bc9969b5e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 26,
+    "gain7": 27,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 62.6,
+    "total": 62.8,
     "trending_days_30": 0,
-    "velocity": 0.33
+    "velocity": 0.34
   },
   "stars": {
     "2026-11-06": 3292,
@@ -76,11 +76,13 @@
     "2026-12-04": 3460,
     "2026-12-05": 3464,
     "2026-12-06": 3465,
-    "2026-12-07": 3469
+    "2026-12-07": 3469,
+    "2026-12-08": 3470
   },
   "topics": [
     "airdrop",
     "awdl",
+    "linux",
     "omarchy",
     "owl"
   ],

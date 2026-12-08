@@ -23,7 +23,7 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 11689,
+  "forks": 11698,
   "full_name": "openssl/openssl",
   "homepage": "https://openssl-library.org/",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-07",
   "latest_release": "openssl-4.1.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "readme_chars": 8577,
   "readme_hash": "f87a6922d168",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 72,
+    "gain7": 82,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.3,
     "practical": 1.0,
-    "total": 67.6,
-    "trending_days_30": 1,
-    "velocity": 0.43
+    "total": 66.6,
+    "trending_days_30": 0,
+    "velocity": 0.45
   },
   "stars": {
     "2026-11-07": 31335,
@@ -75,7 +75,8 @@
     "2026-12-04": 31618,
     "2026-12-05": 31632,
     "2026-12-06": 31645,
-    "2026-12-07": 31653
+    "2026-12-07": 31653,
+    "2026-12-08": 31663
   },
   "topics": [
     "cryptography",

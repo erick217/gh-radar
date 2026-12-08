@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-30",
   "fork": false,
-  "forks": 497,
+  "forks": 508,
   "full_name": "Leonxlnx/earshot",
   "homepage": "https://leonxlnx.github.io/earshot-site/",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 498,
+    "gain7": 575,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 73.0,
+    "total": 73.5,
     "trending_days_30": 0,
-    "velocity": 0.63
+    "velocity": 0.64
   },
   "stars": {
     "2026-10-30": 3265,
@@ -83,7 +83,8 @@
     "2026-12-04": 6408,
     "2026-12-05": 6476,
     "2026-12-06": 6537,
-    "2026-12-07": 6610
+    "2026-12-07": 6610,
+    "2026-12-08": 6687
   },
   "topics": [
     "ai-agents",

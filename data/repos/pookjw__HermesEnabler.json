@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 220,
+  "forks": 219,
   "full_name": "pookjw/HermesEnabler",
   "homepage": null,
   "install_hint": false,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 152,
+    "gain7": 156,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 0.8,
-    "total": 78.8,
+    "total": 78.9,
     "trending_days_30": 12,
     "velocity": 0.51
   },
@@ -69,7 +69,8 @@
     "2026-12-04": 2783,
     "2026-12-05": 2806,
     "2026-12-06": 2813,
-    "2026-12-07": 2820
+    "2026-12-07": 2820,
+    "2026-12-08": 2824
   },
   "topics": [],
   "trending": {

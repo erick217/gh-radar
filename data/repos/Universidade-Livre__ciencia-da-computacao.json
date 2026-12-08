@@ -32,7 +32,7 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 1777,
+  "forks": 1778,
   "full_name": "Universidade-Livre/ciencia-da-computacao",
   "homepage": null,
   "install_hint": false,
@@ -46,21 +46,22 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 177,
-    "gain7_source": "trending-daily",
+    "gain7": 189,
+    "gain7_source": "snapshot-partial",
     "health": 0.3,
     "included": false,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.37,
     "practical": 0.8,
-    "total": 46.2,
+    "total": 49.4,
     "trending_days_30": 1,
-    "velocity": 0.52
+    "velocity": 0.53
   },
   "stars": {
     "2026-12-05": 21372,
     "2026-12-06": 21406,
-    "2026-12-07": 21428
+    "2026-12-07": 21428,
+    "2026-12-08": 21453
   },
   "topics": [
     "awesome-list",

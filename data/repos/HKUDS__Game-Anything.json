@@ -1,0 +1,77 @@
+{
+  "ai": {
+    "at": "2026-12-08",
+    "category": "AI/Agent",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可安装的 ga CLI、游戏模板和 16 个可运行游戏，文档覆盖安装、开发与发布流程，普通开发者可直接上手。",
+    "summary": "把学习主题变成可玩浏览器游戏的 AI 智能体工具链",
+    "tags": [
+      "Agent",
+      "游戏化学习",
+      "浏览器游戏",
+      "教育",
+      "Vibe Coding"
+    ],
+    "usage": {
+      "completion_tokens": 406,
+      "cost_cny": 0.009938,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3332,
+      "prompt_tokens": 3972,
+      "reasoning_tokens": 315,
+      "total_tokens": 4378
+    }
+  },
+  "archived": false,
+  "contributors": 4,
+  "created_at": "2026-12-06",
+  "description": "Game-Anything: Play Games. Learn Anything",
+  "details_at": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "fork": false,
+  "forks": 333,
+  "full_name": "HKUDS/Game-Anything",
+  "homepage": "https://agx.cool",
+  "install_hint": true,
+  "language": "JavaScript",
+  "last_seen": "2026-12-08",
+  "latest_release": null,
+  "license": "MIT",
+  "pushed_at": "2026-12-07",
+  "readme_chars": 37642,
+  "readme_hash": "5ee13a5f0ad4",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 3190,
+    "gain7_source": "age",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 69.0,
+    "trending_days_30": 0,
+    "velocity": 0.81
+  },
+  "stars": {
+    "2026-12-08": 3190
+  },
+  "topics": [
+    "agentic-ai",
+    "ai-agents",
+    "browser-games",
+    "edtech",
+    "game-based-learning",
+    "game-development",
+    "game-generation",
+    "llm",
+    "reinforcement-learning",
+    "rl-environment"
+  ],
+  "trending": {},
+  "url": "https://github.com/HKUDS/Game-Anything"
+}

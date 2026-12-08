@@ -32,38 +32,43 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 697,
+  "forks": 856,
   "full_name": "jesdga95/basalt",
   "homepage": "https://basalt.jgulfo.com",
   "install_hint": true,
   "language": "C++",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "latest_release": "v0.7.1",
   "license": "MIT",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "readme_chars": 9178,
   "readme_hash": "2003a126f6cc",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 912,
-    "gain7_source": "trending-daily",
+    "gain7": 1296,
+    "gain7_source": "trending-weekly",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 1.0,
-    "total": 73.5,
-    "trending_days_30": 1,
-    "velocity": 0.69
+    "total": 76.1,
+    "trending_days_30": 2,
+    "velocity": 0.72
   },
   "stars": {
-    "2026-12-07": 3694
+    "2026-12-07": 3694,
+    "2026-12-08": 4355
   },
   "topics": [],
   "trending": {
     "2026-12-07": {
       "daily": 304
+    },
+    "2026-12-08": {
+      "daily": 616,
+      "weekly": 1296
     }
   },
   "url": "https://github.com/jesdga95/basalt"

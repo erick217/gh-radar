@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 366,
+  "forks": 370,
   "full_name": "BryceYuuu/RUN",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 116,
+    "gain7": 137,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 48.8,
+    "total": 49.4,
     "trending_days_30": 0,
-    "velocity": 0.48
+    "velocity": 0.5
   },
   "stars": {
     "2026-11-05": 3815,
@@ -77,7 +77,8 @@
     "2026-12-04": 5185,
     "2026-12-05": 5223,
     "2026-12-06": 5233,
-    "2026-12-07": 5237
+    "2026-12-07": 5237,
+    "2026-12-08": 5258
   },
   "topics": [
     "china",

@@ -23,15 +23,15 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 37957,
+  "forks": 37970,
   "full_name": "nodejs/node",
   "homepage": "https://nodejs.org",
   "install_hint": false,
   "language": "JavaScript",
-  "last_seen": "2026-11-13",
+  "last_seen": "2026-12-08",
   "latest_release": "v26.14.0",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "readme_chars": 43266,
   "readme_hash": "bd46b62993f3",
   "score": {
@@ -42,10 +42,10 @@
     "health": 1.0,
     "included": false,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 52.4,
-    "trending_days_30": 1,
+    "total": 53.8,
+    "trending_days_30": 2,
     "velocity": 0.0
   },
   "stars": {
@@ -69,7 +69,8 @@
     "2026-12-04": 123839,
     "2026-12-05": 123568,
     "2026-12-06": 123599,
-    "2026-12-07": 123662
+    "2026-12-07": 123662,
+    "2026-12-08": 123674
   },
   "topics": [
     "javascript",
@@ -85,6 +86,9 @@
   "trending": {
     "2026-11-13": {
       "daily": 62
+    },
+    "2026-12-08": {
+      "daily": 79
     }
   },
   "url": "https://github.com/nodejs/node"

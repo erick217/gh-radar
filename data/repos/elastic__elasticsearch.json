@@ -1,0 +1,74 @@
+{
+  "ai": {
+    "at": "2026-12-08",
+    "category": "数据/数据库",
+    "form": "自托管服务",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "有正式发布版本，提供安装包、Docker 本地启动脚本和完整 REST API 文档，可直接部署使用。",
+    "summary": "分布式搜索与分析引擎，支持全文检索、向量搜索和日志分析。",
+    "tags": [
+      "搜索引擎",
+      "全文检索",
+      "向量搜索",
+      "分布式",
+      "Java"
+    ],
+    "usage": {
+      "completion_tokens": 237,
+      "cost_cny": 0.007194,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2636,
+      "prompt_tokens": 3276,
+      "reasoning_tokens": 154,
+      "total_tokens": 3513
+    }
+  },
+  "archived": false,
+  "contributors": 2593,
+  "created_at": "2010-02-08",
+  "description": "Free and Open Source, Distributed, RESTful Search Engine",
+  "details_at": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "fork": false,
+  "forks": 26143,
+  "full_name": "elastic/elasticsearch",
+  "homepage": "https://www.elastic.co/products/elasticsearch",
+  "install_hint": true,
+  "language": "Java",
+  "last_seen": "2026-12-08",
+  "latest_release": "v9.6.0",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-08",
+  "readme_chars": 10268,
+  "readme_hash": "c6a71154d964",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 120,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 66.3,
+    "trending_days_30": 1,
+    "velocity": 0.48
+  },
+  "stars": {
+    "2026-12-08": 79003
+  },
+  "topics": [
+    "elasticsearch",
+    "java",
+    "search-engine"
+  ],
+  "trending": {
+    "2026-12-08": {
+      "daily": 40
+    }
+  },
+  "url": "https://github.com/elastic/elasticsearch"
+}

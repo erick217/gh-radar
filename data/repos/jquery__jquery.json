@@ -32,7 +32,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 20638,
+  "forks": 20639,
   "full_name": "jquery/jquery",
   "homepage": "https://jquery.com",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-19",
   "latest_release": "4.1.0",
   "license": "MIT",
-  "pushed_at": "2026-12-02",
+  "pushed_at": "2026-12-07",
   "readme_chars": 15042,
   "readme_hash": "1cba7f73ac99",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 105,
+    "gain7": 80,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 68.9,
+    "total": 67.9,
     "trending_days_30": 1,
-    "velocity": 0.47
+    "velocity": 0.44
   },
   "stars": {
     "2026-11-19": 60078,
@@ -72,7 +72,8 @@
     "2026-12-04": 60159,
     "2026-12-05": 60167,
     "2026-12-06": 60178,
-    "2026-12-07": 60198
+    "2026-12-07": 60198,
+    "2026-12-08": 60173
   },
   "topics": [
     "jquery"

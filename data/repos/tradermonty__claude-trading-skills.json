@@ -23,7 +23,7 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 1562,
+  "forks": 1538,
   "full_name": "tradermonty/claude-trading-skills",
   "homepage": "https://tradermonty.github.io/claude-trading-skills/",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-12-04",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "readme_chars": 47222,
   "readme_hash": "2bfdb53b95b9",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 967,
+    "gain7": 1081,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 81.8,
+    "total": 82.2,
     "trending_days_30": 17,
-    "velocity": 0.69
+    "velocity": 0.71
   },
   "stars": {
     "2026-11-14": 4619,
@@ -68,7 +68,8 @@
     "2026-12-04": 9658,
     "2026-12-05": 9818,
     "2026-12-06": 9962,
-    "2026-12-07": 10117
+    "2026-12-07": 10117,
+    "2026-12-08": 10231
   },
   "topics": [],
   "trending": {

@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 3651,
+  "forks": 3654,
   "full_name": "storytold/cadcraft",
   "homepage": null,
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-05",
   "latest_release": "v0.21.0-nightly.20261202.46783602376.1.g5f751ee30d04",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "readme_chars": 37075,
   "readme_hash": "b53f06cab5a8",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 211,
+    "gain7": 241,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 65.9,
+    "total": 66.4,
     "trending_days_30": 0,
-    "velocity": 0.54
+    "velocity": 0.55
   },
   "stars": {
     "2026-10-29": 7159,
@@ -84,7 +84,8 @@
     "2026-12-04": 8753,
     "2026-12-05": 8785,
     "2026-12-06": 8802,
-    "2026-12-07": 8836
+    "2026-12-07": 8836,
+    "2026-12-08": 8866
   },
   "topics": [],
   "trending": {},

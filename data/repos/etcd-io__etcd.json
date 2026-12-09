@@ -23,7 +23,7 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 10653,
+  "forks": 10656,
   "full_name": "etcd-io/etcd",
   "homepage": "https://etcd.io",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-07",
   "latest_release": "v3.7.4",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-09",
   "readme_chars": 10197,
   "readme_hash": "e778dbc85713",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 28,
+    "gain7": 30,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 62.9,
+    "total": 63.1,
     "trending_days_30": 0,
-    "velocity": 0.34
+    "velocity": 0.35
   },
   "stars": {
     "2026-11-07": 52643,
@@ -76,7 +76,8 @@
     "2026-12-05": 52698,
     "2026-12-06": 52700,
     "2026-12-07": 52699,
-    "2026-12-08": 52713
+    "2026-12-08": 52713,
+    "2026-12-09": 52715
   },
   "topics": [
     "cncf",

@@ -32,36 +32,37 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 1670,
+  "forks": 1716,
   "full_name": "thesysdev/openui",
   "homepage": "https://www.openui.com",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "latest_release": "@openuidev/react-lang@1.2.1",
   "license": "MIT",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 16631,
   "readme_hash": "d65ef178bec3",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 8463,
+    "gain7": 7668,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 88.6,
-    "trending_days_30": 4,
-    "velocity": 0.91
+    "total": 89.6,
+    "trending_days_30": 5,
+    "velocity": 0.9
   },
   "stars": {
     "2026-12-05": 17535,
     "2026-12-06": 18568,
     "2026-12-07": 19888,
-    "2026-12-08": 21162
+    "2026-12-08": 21162,
+    "2026-12-09": 21917
   },
   "topics": [
     "ag-ui",
@@ -89,6 +90,9 @@
     },
     "2026-12-08": {
       "daily": 1182
+    },
+    "2026-12-09": {
+      "weekly": 5688
     }
   },
   "url": "https://github.com/thesysdev/openui"

@@ -18,30 +18,30 @@ description: "其他分类下的热门开源项目，共收录 27 个。"
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 比特币核心客户端，用于下载验证区块链并管理钱包。 | 其他 | C++ | 92.2k | +2.4k | 84 |  |
-| [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | 通用物理仿真引擎，用于机器人、生物力学与强化学习研究。 | 库 | C++ | 18.8k | +211 | 81 |  |
-| [pookjw/HermesEnabler](https://github.com/pookjw/HermesEnabler) | 在任意 Apple Watch 上启用 Hermès 表盘的侧载应用 | 移动应用 | Objective-C | 2.8k | +156 | 79 |  |
-| [larpcity/larp](https://github.com/larpcity/larp) | 用 D3D12 兼容层让某款 Xbox Series 游戏在 Windows 上原生运行 | 其他 | HLSL | 10.6k | +10.6k | 77 |  |
-| [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) | 基于倪海厦《天纪》体系的紫微斗数开源排盘引擎，含排盘算法、四化、格局知识库与命盘解读数据集 | 库 | TypeScript | 21.0k | +677 | 75 |  |
-| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 在 iPhone/iPad 上原生运行自备 Switch 游戏的 macOS 图形化构建工具 | 桌面应用 | Swift | 9.5k | +641 | 74 |  |
-| [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) | 把 Switch 游戏重编译为 ARM64，在 iPhone/iPad/Mac 原生运行。 | 桌面应用 | C# | 4.7k | +599 | 74 |  |
-| [net-merge/net-merge](https://github.com/net-merge/net-merge) | 把 Wi-Fi、以太网和手机热点等多条网络同时叠加使用，提升下载速度 | 桌面应用 | Go | 4.7k | +318 | 71 |  |
-| [igawa6/peanuts-native](https://github.com/igawa6/peanuts-native) | 把自有 Switch 游戏转成 Android 原生应用，支持双屏掌机副屏伴侣 | 移动应用 | C | 2.7k | +947 | 71 |  |
-| [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) | 生成可在光盘盘面显示图像并刻录的 CD/DVD/BD 工具 | 桌面应用 | C# | 11.6k | +505 | 69 |  |
-| [anthropics/formal-math](https://github.com/anthropics/formal-math) | Anthropic 发布的 Lean 4 机器验证数学形式化项目合集。 | 其他 | Lean | 2.3k | +714 | 68 |  |
-| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 将《王国之泪》静态重编译为 Windows/Linux 原生版，需自备游戏文件 | 桌面应用 | C | 8.9k | +399 | 68 |  |
-| [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) | 将《塞尔达传说：旷野之息》静态重编译为 Windows/Linux 原生应用 | 桌面应用 | C | 5.8k | +365 | 68 |  |
-| [imxieyi/Kernarium](https://github.com/imxieyi/Kernarium) | 在 iOS 上原生运行 Linux 内核的模拟器运行时，可运行 Android。 | 移动应用 | C++ | 3.5k | +318 | 67 |  |
-| [zortos293/Lichii](https://github.com/zortos293/Lichii) | 实验性开源 Nintendo Switch / Switch 2 模拟器，基于 yuzu 等分支开发 | 桌面应用 | C++ | 10.7k | +297 | 67 |  |
-| [huami1314/GestaltX](https://github.com/huami1314/GestaltX) | iOS 27 上的 MobileGestalt 编辑器，可修改区域码与设备功能开关。 | 移动应用 | Swift | 9.4k | +278 | 67 |  |
-| [nullmoth/nvidia-macos-driver](https://github.com/nullmoth/nvidia-macos-driver) | 为 macOS 提供 NVIDIA GeForce 显卡的 Metal 驱动 | 其他 | Rust | 4.7k | +83 | 67 |  |
-| [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | 用 Rust 编写的开源 NVIDIA GPU Linux 内核驱动，目标是替代官方驱动 | 其他 | Rust | 7.7k | +2.3k | 66 |  |
-| [HeyPuter/everything](https://github.com/HeyPuter/everything) | 开源重建 Office、Photoshop、Slack 等商业软件的多应用合集 | Web应用 | JavaScript | 10.6k | +560 | 66 |  |
-| [ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames) | 将Switch游戏原生移植到Apple芯片的技术项目 | 其他 | C | 8.6k | +169 | 65 |  |
-| [jhaizhou-ops/d2r-mobile](https://github.com/jhaizhou-ops/d2r-mobile) | 将 Switch 版《暗黑破坏神 II：狱火重生》移植到手机和 Mac 的开源兼容层 | 移动应用 | C | 5.5k | +52 | 65 |  |
-| [seedds/nxnative](https://github.com/seedds/nxnative) | 将 Switch 游戏 NSP 转为可侧载 IPA，在 iPhone/iPad/Mac 原生运行 | CLI工具 | Objective-C | 17.4k | +402 | 65 |  |
-| [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | 追踪GTA VI社区重编译与模拟器移植进展的静态网站 | Web应用 | JavaScript | 8.9k | +1.1k | 64 |  |
-| [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 在 arm64 Linux 中以内核模块运行 XNU，让 macOS 用户态与 Linux 并存。 | 其他 | C | 5.9k | +1.1k | 64 |  |
-| [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN) | 国行 iOS 系统配置工具箱，可解锁 Apple 智能、eSIM 等。 | 移动应用 | Swift | 3.3k | +249 | 63 |  |
-| [t4t5/owly](https://github.com/t4t5/owly) | 在 Linux 上通过 Wi-Fi 实现与 iPhone 的 AirDrop 文件互传。 | CLI工具 | Rust | 3.5k | +27 | 63 |  |
-| [JustAResearcher/gpu-unlock-ada](https://github.com/JustAResearcher/gpu-unlock-ada) | 本地生成固件解锁 RTX 4090 等 Ada 显卡张量性能的 Linux 内核模块。 | 其他 | C | 5.0k | +44 | 60 |  |
+| [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 比特币核心客户端，用于下载验证区块链并管理钱包。 | 其他 | C++ | 92.3k | +1.9k | 85 |  |
+| [larpcity/larp](https://github.com/larpcity/larp) | 用 D3D12 兼容层让某款 Xbox Series 游戏在 Windows 上原生运行 | 其他 | HLSL | 13.2k | +23.1k | 82 |  |
+| [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | 通用物理仿真引擎，用于机器人、生物力学与强化学习研究。 | 库 | C++ | 18.8k | +243 | 82 |  |
+| [pookjw/HermesEnabler](https://github.com/pookjw/HermesEnabler) | 在任意 Apple Watch 上启用 Hermès 表盘的侧载应用 | 移动应用 | Objective-C | 2.8k | +164 | 79 |  |
+| [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) | 基于倪海厦《天纪》体系的紫微斗数开源排盘引擎，含排盘算法、四化、格局知识库与命盘解读数据集 | 库 | TypeScript | 21.1k | +747 | 74 |  |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 在 iPhone/iPad 上原生运行自备 Switch 游戏的 macOS 图形化构建工具 | 桌面应用 | Swift | 9.6k | +702 | 74 |  |
+| [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) | 把 Switch 游戏重编译为 ARM64，在 iPhone/iPad/Mac 原生运行。 | 桌面应用 | C# | 4.8k | +667 | 74 |  |
+| [net-merge/net-merge](https://github.com/net-merge/net-merge) | 把 Wi-Fi、以太网和手机热点等多条网络同时叠加使用，提升下载速度 | 桌面应用 | Go | 4.8k | +353 | 72 |  |
+| [igawa6/peanuts-native](https://github.com/igawa6/peanuts-native) | 把自有 Switch 游戏转成 Android 原生应用，支持双屏掌机副屏伴侣 | 移动应用 | C | 2.8k | +928 | 71 |  |
+| [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) | 生成可在光盘盘面显示图像并刻录的 CD/DVD/BD 工具 | 桌面应用 | C# | 11.7k | +585 | 70 |  |
+| [anthropics/formal-math](https://github.com/anthropics/formal-math) | Anthropic 发布的 Lean 4 机器验证数学形式化项目合集。 | 其他 | Lean | 2.4k | +677 | 70 |  |
+| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 将《王国之泪》静态重编译为 Windows/Linux 原生版，需自备游戏文件 | 桌面应用 | C | 9.0k | +434 | 68 |  |
+| [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) | 将《塞尔达传说：旷野之息》静态重编译为 Windows/Linux 原生应用 | 桌面应用 | C | 5.8k | +399 | 68 |  |
+| [imxieyi/Kernarium](https://github.com/imxieyi/Kernarium) | 在 iOS 上原生运行 Linux 内核的模拟器运行时，可运行 Android。 | 移动应用 | C++ | 3.6k | +346 | 68 |  |
+| [zortos293/Lichii](https://github.com/zortos293/Lichii) | 实验性开源 Nintendo Switch / Switch 2 模拟器，基于 yuzu 等分支开发 | 桌面应用 | C++ | 10.8k | +336 | 68 |  |
+| [huami1314/GestaltX](https://github.com/huami1314/GestaltX) | iOS 27 上的 MobileGestalt 编辑器，可修改区域码与设备功能开关。 | 移动应用 | Swift | 9.5k | +298 | 67 |  |
+| [nullmoth/nvidia-macos-driver](https://github.com/nullmoth/nvidia-macos-driver) | 为 macOS 提供 NVIDIA GeForce 显卡的 Metal 驱动 | 其他 | Rust | 4.7k | +95 | 67 |  |
+| [HeyPuter/everything](https://github.com/HeyPuter/everything) | 开源重建 Office、Photoshop、Slack 等商业软件的多应用合集 | Web应用 | JavaScript | 10.7k | +613 | 66 |  |
+| [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | 用 Rust 编写的开源 NVIDIA GPU Linux 内核驱动，目标是替代官方驱动 | 其他 | Rust | 7.8k | +2.0k | 66 |  |
+| [ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames) | 将Switch游戏原生移植到Apple芯片的技术项目 | 其他 | C | 8.6k | +187 | 66 |  |
+| [jhaizhou-ops/d2r-mobile](https://github.com/jhaizhou-ops/d2r-mobile) | 将 Switch 版《暗黑破坏神 II：狱火重生》移植到手机和 Mac 的开源兼容层 | 移动应用 | C | 5.5k | +58 | 65 |  |
+| [seedds/nxnative](https://github.com/seedds/nxnative) | 将 Switch 游戏 NSP 转为可侧载 IPA，在 iPhone/iPad/Mac 原生运行 | CLI工具 | Objective-C | 17.5k | +447 | 65 |  |
+| [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | 追踪GTA VI社区重编译与模拟器移植进展的静态网站 | Web应用 | JavaScript | 9.0k | +1.2k | 64 |  |
+| [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 在 arm64 Linux 中以内核模块运行 XNU，让 macOS 用户态与 Linux 并存。 | 其他 | C | 6.0k | +1.2k | 64 |  |
+| [t4t5/owly](https://github.com/t4t5/owly) | 在 Linux 上通过 Wi-Fi 实现与 iPhone 的 AirDrop 文件互传。 | CLI工具 | Rust | 3.5k | +32 | 63 |  |
+| [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN) | 国行 iOS 系统配置工具箱，可解锁 Apple 智能、eSIM 等。 | 移动应用 | Swift | 3.3k | +264 | 63 |  |
+| [JustAResearcher/gpu-unlock-ada](https://github.com/JustAResearcher/gpu-unlock-ada) | 本地生成固件解锁 RTX 4090 等 Ada 显卡张量性能的 Linux 内核模块。 | 其他 | C | 5.0k | +50 | 60 |  |

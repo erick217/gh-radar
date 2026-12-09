@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 2290,
+  "forks": 2291,
   "full_name": "The-PR-Agent/pr-agent",
   "homepage": "https://www.pr-agent.ai",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 188,
+    "gain7": 211,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 73.7,
-    "trending_days_30": 3,
-    "velocity": 0.53
+    "total": 72.7,
+    "trending_days_30": 2,
+    "velocity": 0.54
   },
   "stars": {
     "2026-11-05": 14926,
@@ -78,7 +78,8 @@
     "2026-12-05": 16878,
     "2026-12-06": 16902,
     "2026-12-07": 16928,
-    "2026-12-08": 16953
+    "2026-12-08": 16953,
+    "2026-12-09": 16976
   },
   "topics": [
     "ai",

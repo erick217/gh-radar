@@ -1,0 +1,91 @@
+{
+  "ai": {
+    "at": "2026-12-09",
+    "category": "AI/AI应用",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 Windows、Linux、macOS、Android 安装包，含模型管理与一键安装向导，文档足以直接上手使用。",
+    "summary": "集聊天、图像视频生成与编码代理于一体的本地 AI 桌面应用",
+    "tags": [
+      "本地AI",
+      "桌面应用",
+      "AI聊天",
+      "图像生成",
+      "编码代理"
+    ],
+    "usage": {
+      "completion_tokens": 231,
+      "cost_cny": 0.009138,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3632,
+      "prompt_tokens": 4272,
+      "reasoning_tokens": 145,
+      "total_tokens": 4503
+    }
+  },
+  "archived": false,
+  "contributors": 11,
+  "created_at": "2026-03-24",
+  "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+  "details_at": "2026-12-09",
+  "first_seen": "2026-12-09",
+  "fork": false,
+  "forks": 909,
+  "full_name": "PurpleDoubleD/locally-uncensored",
+  "homepage": "https://locallyuncensored.com",
+  "install_hint": true,
+  "language": "TypeScript",
+  "last_seen": "2026-12-09",
+  "latest_release": "v3.1.6",
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-12-09",
+  "readme_chars": 28268,
+  "readme_hash": "b53628284fb9",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1389,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 75.0,
+    "trending_days_30": 1,
+    "velocity": 0.73
+  },
+  "stars": {
+    "2026-12-09": 5781
+  },
+  "topics": [
+    "agent",
+    "ai-chat",
+    "ai-studio",
+    "all-in-one",
+    "coding-agent",
+    "desktop-app",
+    "flux",
+    "image-generation",
+    "linux",
+    "llm",
+    "local-ai",
+    "local-llm",
+    "open-source",
+    "privacy",
+    "self-hosted",
+    "stable-diffusion",
+    "uncensored",
+    "uncensored-ai",
+    "video-generation",
+    "windows"
+  ],
+  "trending": {
+    "2026-12-09": {
+      "daily": 463
+    }
+  },
+  "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+}

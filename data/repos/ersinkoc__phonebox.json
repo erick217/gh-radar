@@ -32,7 +32,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-18",
   "fork": false,
-  "forks": 1391,
+  "forks": 1427,
   "full_name": "ersinkoc/phonebox",
   "homepage": "https://ersinkoc.github.io/phonebox/",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-06",
   "latest_release": "v0.10.10",
   "license": "MIT",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 20214,
   "readme_hash": "74a461df8c91",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4788,
+    "gain7": 5295,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 80.9,
+    "total": 81.3,
     "trending_days_30": 0,
-    "velocity": 0.86
+    "velocity": 0.87
   },
   "stars": {
     "2026-11-18": 2853,
@@ -74,7 +74,8 @@
     "2026-12-05": 12127,
     "2026-12-06": 12616,
     "2026-12-07": 13334,
-    "2026-12-08": 13945
+    "2026-12-08": 13945,
+    "2026-12-09": 14452
   },
   "topics": [
     "android",

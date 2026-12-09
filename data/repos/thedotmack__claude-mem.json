@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 10664,
+  "forks": 10683,
   "full_name": "thedotmack/claude-mem",
   "homepage": "https://claude-mem.ai",
   "install_hint": true,
@@ -31,21 +31,21 @@
   "last_seen": "2026-11-11",
   "latest_release": "v17.2.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 25756,
   "readme_hash": "36879bfcf508",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1450,
+    "gain7": 1567,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 80.9,
-    "trending_days_30": 3,
+    "total": 79.8,
+    "trending_days_30": 2,
     "velocity": 0.74
   },
   "stars": {
@@ -85,7 +85,8 @@
     "2026-12-05": 121800,
     "2026-12-06": 121907,
     "2026-12-07": 122075,
-    "2026-12-08": 122191
+    "2026-12-08": 122191,
+    "2026-12-09": 122308
   },
   "topics": [
     "ai",

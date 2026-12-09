@@ -32,33 +32,34 @@
   "details_at": "2026-12-08",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 26143,
+  "forks": 26182,
   "full_name": "elastic/elasticsearch",
   "homepage": "https://www.elastic.co/products/elasticsearch",
   "install_hint": true,
   "language": "Java",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "latest_release": "v9.6.0",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 10268,
   "readme_hash": "c6a71154d964",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 120,
+    "gain7": 588,
     "gain7_source": "trending-daily",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 1.0,
-    "total": 66.3,
-    "trending_days_30": 1,
-    "velocity": 0.48
+    "total": 73.3,
+    "trending_days_30": 2,
+    "velocity": 0.64
   },
   "stars": {
-    "2026-12-08": 79003
+    "2026-12-08": 79003,
+    "2026-12-09": 79201
   },
   "topics": [
     "elasticsearch",
@@ -68,6 +69,9 @@
   "trending": {
     "2026-12-08": {
       "daily": 40
+    },
+    "2026-12-09": {
+      "daily": 196
     }
   },
   "url": "https://github.com/elastic/elasticsearch"

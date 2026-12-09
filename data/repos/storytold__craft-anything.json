@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 9933,
+  "forks": 10042,
   "full_name": "storytold/craft-anything",
   "homepage": null,
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-29",
   "latest_release": "v0.6.1-nightly.20261201.46600519308.1.g5eb87e3054d1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 28007,
   "readme_hash": "04b9fa011a15",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4319,
+    "gain7": 4856,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 72.6,
+    "total": 73.0,
     "trending_days_30": 0,
-    "velocity": 0.85
+    "velocity": 0.86
   },
   "stars": {
     "2026-11-03": 5391,
@@ -80,7 +80,8 @@
     "2026-12-05": 48821,
     "2026-12-06": 49314,
     "2026-12-07": 49784,
-    "2026-12-08": 50313
+    "2026-12-08": 50313,
+    "2026-12-09": 50850
   },
   "topics": [],
   "trending": {},

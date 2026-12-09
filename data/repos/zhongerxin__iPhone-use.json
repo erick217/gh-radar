@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 512,
+  "forks": 513,
   "full_name": "zhongerxin/iPhone-use",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 29,
+    "gain7": 34,
     "gain7_source": "snapshot",
     "health": 0.8,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 54.0,
+    "total": 54.6,
     "trending_days_30": 0,
-    "velocity": 0.34
+    "velocity": 0.36
   },
   "stars": {
     "2026-10-29": 4760,
@@ -85,7 +85,8 @@
     "2026-12-05": 5154,
     "2026-12-06": 5162,
     "2026-12-07": 5164,
-    "2026-12-08": 5166
+    "2026-12-08": 5166,
+    "2026-12-09": 5171
   },
   "topics": [],
   "trending": {},

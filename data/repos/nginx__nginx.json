@@ -32,7 +32,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 8620,
+  "forks": 8577,
   "full_name": "nginx/nginx",
   "homepage": "https://nginx.org/",
   "install_hint": true,
@@ -45,17 +45,15 @@
   "readme_hash": "57321023b551",
   "score": {
     "excluded": null,
-    "flags": [
-      "单日暴涨"
-    ],
-    "gain7": 506,
+    "flags": [],
+    "gain7": 515,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.7,
+    "persistence": 1.0,
     "practical": 1.0,
-    "total": 71.0,
+    "total": 87.1,
     "trending_days_30": 11,
     "velocity": 0.63
   },
@@ -74,7 +72,8 @@
     "2026-12-05": 34417,
     "2026-12-06": 34425,
     "2026-12-07": 34422,
-    "2026-12-08": 34438
+    "2026-12-08": 34438,
+    "2026-12-09": 34447
   },
   "topics": [
     "content-cache",

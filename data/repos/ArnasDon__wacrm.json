@@ -32,35 +32,36 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 7641,
+  "forks": 7692,
   "full_name": "ArnasDon/wacrm",
   "homepage": "https://wacrm.tech",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-09",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-09",
   "readme_chars": 10608,
   "readme_hash": "81ffde010b98",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1071,
-    "gain7_source": "trending-daily",
+    "gain7": 1440,
+    "gain7_source": "snapshot-partial",
     "health": 0.7,
     "included": true,
     "is_resource": false,
-    "persistence": 0.29,
+    "persistence": 0.51,
     "practical": 1.0,
-    "total": 68.0,
-    "trending_days_30": 2,
-    "velocity": 0.7
+    "total": 73.4,
+    "trending_days_30": 3,
+    "velocity": 0.73
   },
   "stars": {
     "2026-12-06": 3362,
     "2026-12-07": 3753,
-    "2026-12-08": 3881
+    "2026-12-08": 3881,
+    "2026-12-09": 3979
   },
   "topics": [
     "crm",
@@ -86,6 +87,9 @@
     },
     "2026-12-07": {
       "daily": 357
+    },
+    "2026-12-09": {
+      "weekly": 1051
     }
   },
   "url": "https://github.com/ArnasDon/wacrm"

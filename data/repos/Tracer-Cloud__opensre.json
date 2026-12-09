@@ -32,7 +32,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 2363,
+  "forks": 2335,
   "full_name": "Tracer-Cloud/opensre",
   "homepage": "https://opensre.com",
   "install_hint": true,
@@ -40,22 +40,20 @@
   "last_seen": "2026-12-04",
   "latest_release": "v0.1.2026.12.4",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 22398,
   "readme_hash": "e44c7688b79d",
   "score": {
     "excluded": null,
-    "flags": [
-      "单日暴涨"
-    ],
-    "gain7": 1483,
+    "flags": [],
+    "gain7": 1515,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.7,
+    "persistence": 1.0,
     "practical": 1.0,
-    "total": 74.8,
+    "total": 90.9,
     "trending_days_30": 11,
     "velocity": 0.74
   },
@@ -74,7 +72,8 @@
     "2026-12-05": 18231,
     "2026-12-06": 18254,
     "2026-12-07": 18282,
-    "2026-12-08": 18320
+    "2026-12-08": 18320,
+    "2026-12-09": 18352
   },
   "topics": [
     "alerting",

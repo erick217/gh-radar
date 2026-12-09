@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 5303,
+  "forks": 5315,
   "full_name": "storytold/wordcraft",
   "homepage": "https://getartcraft.com/apps/wordcraft",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-05",
   "latest_release": "v0.19.1-nightly.20261201.46596124955.1.g14112e713779",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 35696,
   "readme_hash": "9f799ee3f92f",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 298,
+    "gain7": 341,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.1,
+    "total": 71.6,
     "trending_days_30": 0,
-    "velocity": 0.58
+    "velocity": 0.59
   },
   "stars": {
     "2026-10-29": 16534,
@@ -85,7 +85,8 @@
     "2026-12-05": 18983,
     "2026-12-06": 19018,
     "2026-12-07": 19052,
-    "2026-12-08": 19091
+    "2026-12-08": 19091,
+    "2026-12-09": 19134
   },
   "topics": [],
   "trending": {},

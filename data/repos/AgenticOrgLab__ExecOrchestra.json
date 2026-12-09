@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-09",
+    "category": "AI/Agent",
+    "form": "框架",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供完整的安装、配置与任务运行脚本及文档，普通开发者可按步骤部署使用。",
+    "summary": "异构资源编排框架，将工具、模型、技能与智能体组合为可执行工作流。",
+    "tags": [
+      "智能体编排",
+      "异构资源",
+      "工作流",
+      "工具调用",
+      "Python"
+    ],
+    "usage": {
+      "completion_tokens": 287,
+      "cost_cny": 0.009032,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3355,
+      "prompt_tokens": 3995,
+      "reasoning_tokens": 204,
+      "total_tokens": 4282
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-11-12",
+  "description": "Heterogeneous Resource Routing and Orchestration",
+  "details_at": "2026-12-09",
+  "first_seen": "2026-12-09",
+  "fork": false,
+  "forks": 20,
+  "full_name": "AgenticOrgLab/ExecOrchestra",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-09",
+  "latest_release": null,
+  "license": null,
+  "pushed_at": "2026-12-09",
+  "readme_chars": 14010,
+  "readme_hash": "b0a451a0ed25",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 833,
+    "gain7_source": "age",
+    "health": 0.4,
+    "included": false,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.8,
+    "total": 52.8,
+    "trending_days_30": 0,
+    "velocity": 0.68
+  },
+  "stars": {
+    "2026-12-09": 3212
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/AgenticOrgLab/ExecOrchestra"
+}

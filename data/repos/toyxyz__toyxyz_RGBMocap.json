@@ -32,7 +32,7 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-11-23",
   "fork": false,
-  "forks": 659,
+  "forks": 668,
   "full_name": "toyxyz/toyxyz_RGBMocap",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 805,
+    "gain7": 888,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 70.7,
+    "total": 71.0,
     "trending_days_30": 0,
-    "velocity": 0.68
+    "velocity": 0.69
   },
   "stars": {
     "2026-11-23": 3052,
@@ -69,7 +69,8 @@
     "2026-12-05": 4700,
     "2026-12-06": 4768,
     "2026-12-07": 4834,
-    "2026-12-08": 4929
+    "2026-12-08": 4929,
+    "2026-12-09": 5012
   },
   "topics": [],
   "trending": {},

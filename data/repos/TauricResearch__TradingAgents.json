@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 24066,
+  "forks": 24060,
   "full_name": "TauricResearch/TradingAgents",
   "homepage": "https://tauric.ai",
   "install_hint": true,
@@ -31,20 +31,20 @@
   "last_seen": "2026-12-05",
   "latest_release": "v1.0.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-04",
+  "pushed_at": "2026-12-08",
   "readme_chars": 7098,
   "readme_hash": "c7d60b6fc387",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1606,
+    "gain7": 1707,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 78.5,
+    "total": 78.7,
     "trending_days_30": 1,
     "velocity": 0.75
   },
@@ -85,7 +85,8 @@
     "2026-12-05": 125357,
     "2026-12-06": 125510,
     "2026-12-07": 125677,
-    "2026-12-08": 125777
+    "2026-12-08": 125777,
+    "2026-12-09": 125878
   },
   "topics": [
     "agent",

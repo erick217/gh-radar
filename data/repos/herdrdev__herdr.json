@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 4422,
+  "forks": 4434,
   "full_name": "herdrdev/herdr",
   "homepage": "https://herdr.dev",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1179,
+    "gain7": 1346,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 77.4,
+    "total": 77.9,
     "trending_days_30": 1,
-    "velocity": 0.71
+    "velocity": 0.73
   },
   "stars": {
     "2026-11-12": 50444,
@@ -71,7 +71,8 @@
     "2026-12-05": 54279,
     "2026-12-06": 54374,
     "2026-12-07": 54569,
-    "2026-12-08": 54778
+    "2026-12-08": 54778,
+    "2026-12-09": 54945
   },
   "topics": [
     "agent",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 8599,
+  "forks": 8601,
   "full_name": "karpathy/nanochat",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 205,
+    "gain7": 229,
     "gain7_source": "snapshot",
     "health": 0.3,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 48.3,
+    "total": 48.7,
     "trending_days_30": 0,
-    "velocity": 0.54
+    "velocity": 0.55
   },
   "stars": {
     "2026-11-03": 60061,
@@ -80,7 +80,8 @@
     "2026-12-05": 61102,
     "2026-12-06": 61127,
     "2026-12-07": 61154,
-    "2026-12-08": 61190
+    "2026-12-08": 61190,
+    "2026-12-09": 61214
   },
   "topics": [],
   "trending": {

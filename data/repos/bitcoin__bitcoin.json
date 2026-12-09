@@ -32,36 +32,37 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 39894,
+  "forks": 39866,
   "full_name": "bitcoin/bitcoin",
   "homepage": "https://bitcoincore.org/en/download",
   "install_hint": false,
   "language": "C++",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "latest_release": "v31.3",
   "license": "MIT",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 3489,
   "readme_hash": "86f4f2a7275e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2436,
+    "gain7": 1946,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 84.2,
-    "trending_days_30": 4,
-    "velocity": 0.79
+    "total": 84.8,
+    "trending_days_30": 5,
+    "velocity": 0.76
   },
   "stars": {
     "2026-12-05": 91139,
     "2026-12-06": 91382,
     "2026-12-07": 91930,
-    "2026-12-08": 92183
+    "2026-12-08": 92183,
+    "2026-12-09": 92251
   },
   "topics": [
     "bitcoin",
@@ -83,6 +84,9 @@
     },
     "2026-12-08": {
       "weekly": 1243
+    },
+    "2026-12-09": {
+      "weekly": 1486
     }
   },
   "url": "https://github.com/bitcoin/bitcoin"

@@ -23,30 +23,30 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 5244,
+  "forks": 5276,
   "full_name": "ChromeDevTools/chrome-devtools-mcp",
   "homepage": "https://developer.chrome.com/docs/devtools/agents",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "latest_release": "chrome-devtools-mcp-v1.15.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 9792,
   "readme_hash": "4a5b34439216",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2090,
+    "gain7": 2719,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 92.0,
-    "trending_days_30": 21,
-    "velocity": 0.77
+    "total": 92.9,
+    "trending_days_30": 22,
+    "velocity": 0.8
   },
   "stars": {
     "2026-11-14": 56139,
@@ -69,7 +69,8 @@
     "2026-12-05": 60733,
     "2026-12-06": 61114,
     "2026-12-07": 61549,
-    "2026-12-08": 61984
+    "2026-12-08": 61984,
+    "2026-12-09": 62613
   },
   "topics": [
     "browser",
@@ -144,6 +145,9 @@
     },
     "2026-12-08": {
       "daily": 400
+    },
+    "2026-12-09": {
+      "daily": 577
     }
   },
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"

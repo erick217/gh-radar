@@ -23,7 +23,7 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 744,
+  "forks": 746,
   "full_name": "ranxianglei/billion-context",
   "homepage": null,
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-11",
   "latest_release": "v0.1.218",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 85887,
   "readme_hash": "fe17739989aa",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 427,
+    "gain7": 463,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.44,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 75.2,
-    "trending_days_30": 2,
-    "velocity": 0.61
+    "total": 74.1,
+    "trending_days_30": 1,
+    "velocity": 0.62
   },
   "stars": {
     "2026-11-08": 4736,
@@ -75,7 +75,8 @@
     "2026-12-05": 9062,
     "2026-12-06": 9097,
     "2026-12-07": 9142,
-    "2026-12-08": 9192
+    "2026-12-08": 9192,
+    "2026-12-09": 9228
   },
   "topics": [],
   "trending": {

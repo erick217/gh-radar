@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 210,
+  "forks": 212,
   "full_name": "expo/exact",
   "homepage": null,
   "install_hint": false,
@@ -31,20 +31,20 @@
   "last_seen": "2026-11-30",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 46231,
   "readme_hash": "8288fa3aab57",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 676,
+    "gain7": 711,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.4,
-    "total": 54.5,
+    "total": 54.7,
     "trending_days_30": 0,
     "velocity": 0.66
   },
@@ -70,7 +70,8 @@
     "2026-12-05": 5931,
     "2026-12-06": 5963,
     "2026-12-07": 5999,
-    "2026-12-08": 6042
+    "2026-12-08": 6042,
+    "2026-12-09": 6077
   },
   "topics": [
     "ai-agents",

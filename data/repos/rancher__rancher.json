@@ -32,33 +32,34 @@
   "details_at": "2026-12-08",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 3257,
+  "forks": 3280,
   "full_name": "rancher/rancher",
   "homepage": "http://rancher.com",
   "install_hint": true,
   "language": "Go",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "latest_release": "v2.16.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 3863,
   "readme_hash": "402c6df1c82a",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 6,
+    "gain7": 504,
     "gain7_source": "trending-daily",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 1.0,
-    "total": 56.3,
-    "trending_days_30": 1,
-    "velocity": 0.2
+    "total": 72.8,
+    "trending_days_30": 2,
+    "velocity": 0.63
   },
   "stars": {
-    "2026-12-08": 26137
+    "2026-12-08": 26137,
+    "2026-12-09": 26302
   },
   "topics": [
     "cattle",
@@ -71,6 +72,9 @@
   "trending": {
     "2026-12-08": {
       "daily": 2
+    },
+    "2026-12-09": {
+      "daily": 168
     }
   },
   "url": "https://github.com/rancher/rancher"

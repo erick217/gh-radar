@@ -32,7 +32,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 887,
+  "forks": 860,
   "full_name": "mjmirza/app-store-compliance",
   "homepage": "https://mjmirza.github.io/app-store-compliance/",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2109,
+    "gain7": 2212,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 92.1,
+    "total": 92.2,
     "trending_days_30": 12,
-    "velocity": 0.77
+    "velocity": 0.78
   },
   "stars": {
     "2026-11-20": 2218,
@@ -72,7 +72,8 @@
     "2026-12-05": 11162,
     "2026-12-06": 11295,
     "2026-12-07": 11382,
-    "2026-12-08": 11511
+    "2026-12-08": 11511,
+    "2026-12-09": 11614
   },
   "topics": [
     "accessibility",

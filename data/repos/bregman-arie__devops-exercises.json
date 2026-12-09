@@ -23,7 +23,7 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 20720,
+  "forks": 20725,
   "full_name": "bregman-arie/devops-exercises",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 77,
+    "gain7": 94,
     "gain7_source": "snapshot",
     "health": 0.3,
     "included": false,
     "is_resource": true,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 48.9,
+    "total": 49.6,
     "trending_days_30": 0,
-    "velocity": 0.44
+    "velocity": 0.46
   },
   "stars": {
     "2026-11-01": 86125,
@@ -82,7 +82,8 @@
     "2026-12-05": 87071,
     "2026-12-06": 87080,
     "2026-12-07": 87086,
-    "2026-12-08": 87094
+    "2026-12-08": 87094,
+    "2026-12-09": 87111
   },
   "topics": [
     "ansible",

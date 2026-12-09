@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 757,
+  "forks": 761,
   "full_name": "GoogleChrome/modern-web-guidance-src",
   "homepage": "https://goo.gle/modern-web-guidance",
   "install_hint": true,
@@ -31,20 +31,20 @@
   "last_seen": "2026-12-04",
   "latest_release": "audit-data",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-09",
   "readme_chars": 114697,
   "readme_hash": "68e3f4d6c57b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 909,
+    "gain7": 939,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 89.1,
+    "total": 89.2,
     "trending_days_30": 19,
     "velocity": 0.69
   },
@@ -71,7 +71,8 @@
     "2026-12-05": 12644,
     "2026-12-06": 12693,
     "2026-12-07": 12727,
-    "2026-12-08": 12774
+    "2026-12-08": 12774,
+    "2026-12-09": 12804
   },
   "topics": [],
   "trending": {

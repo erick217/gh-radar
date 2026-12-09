@@ -32,40 +32,44 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 309,
+  "forks": 296,
   "full_name": "figma/mcp-server-guide",
   "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",
   "install_hint": false,
   "language": "Python",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-09",
   "latest_release": null,
   "license": null,
-  "pushed_at": "2026-12-03",
+  "pushed_at": "2026-12-09",
   "readme_chars": 18083,
   "readme_hash": "df9631eb9d29",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 42,
-    "gain7_source": "trending-daily",
+    "gain7": 114,
+    "gain7_source": "snapshot-partial",
     "health": 0.7,
-    "included": false,
+    "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.44,
     "practical": 0.8,
-    "total": 51.2,
-    "trending_days_30": 1,
-    "velocity": 0.38
+    "total": 59.1,
+    "trending_days_30": 2,
+    "velocity": 0.48
   },
   "stars": {
     "2026-12-06": 2460,
     "2026-12-07": 2484,
-    "2026-12-08": 2494
+    "2026-12-08": 2494,
+    "2026-12-09": 2509
   },
   "topics": [],
   "trending": {
     "2026-12-06": {
       "daily": 14
+    },
+    "2026-12-09": {
+      "weekly": 256
     }
   },
   "url": "https://github.com/figma/mcp-server-guide"

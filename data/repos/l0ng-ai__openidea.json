@@ -23,7 +23,7 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 1293,
+  "forks": 1321,
   "full_name": "l0ng-ai/openidea",
   "homepage": "https://openidea.sh",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-19",
   "latest_release": "v0.1.58",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 3339,
   "readme_hash": "d580e4d4581d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2773,
+    "gain7": 3035,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 79.0,
+    "total": 79.3,
     "trending_days_30": 0,
-    "velocity": 0.8
+    "velocity": 0.81
   },
   "stars": {
     "2026-11-02": 4153,
@@ -81,7 +81,8 @@
     "2026-12-05": 12752,
     "2026-12-06": 12974,
     "2026-12-07": 13247,
-    "2026-12-08": 13486
+    "2026-12-08": 13486,
+    "2026-12-09": 13748
   },
   "topics": [
     "code-editor",

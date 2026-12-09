@@ -23,7 +23,7 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 2433,
+  "forks": 2468,
   "full_name": "wangzan101/Mika",
   "homepage": "https://mikaphone.com",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-27",
   "latest_release": "v0.1.55",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 21486,
   "readme_hash": "0d6182134950",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 667,
+    "gain7": 774,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 74.0,
+    "total": 74.5,
     "trending_days_30": 0,
-    "velocity": 0.66
+    "velocity": 0.67
   },
   "stars": {
     "2026-11-02": 4479,
@@ -81,7 +81,8 @@
     "2026-12-05": 10793,
     "2026-12-06": 10853,
     "2026-12-07": 10933,
-    "2026-12-08": 11008
+    "2026-12-08": 11008,
+    "2026-12-09": 11115
   },
   "topics": [
     "accessibility",

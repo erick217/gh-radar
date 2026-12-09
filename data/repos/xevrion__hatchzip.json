@@ -32,7 +32,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 131,
+  "forks": 134,
   "full_name": "xevrion/hatchzip",
   "homepage": "https://hatchzip.dev",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-19",
   "latest_release": "v0.1.13",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 49597,
   "readme_hash": "50e537fef163",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 269,
+    "gain7": 301,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 70.8,
+    "total": 71.2,
     "trending_days_30": 0,
-    "velocity": 0.57
+    "velocity": 0.58
   },
   "stars": {
     "2026-11-17": 2950,
@@ -75,7 +75,8 @@
     "2026-12-05": 3372,
     "2026-12-06": 3388,
     "2026-12-07": 3461,
-    "2026-12-08": 3529
+    "2026-12-08": 3529,
+    "2026-12-09": 3561
   },
   "topics": [
     "7z",

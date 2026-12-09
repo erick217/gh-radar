@@ -32,30 +32,30 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-11-29",
   "fork": false,
-  "forks": 983,
+  "forks": 1000,
   "full_name": "alesha-pro/llm.asm",
   "homepage": null,
   "install_hint": true,
   "language": "Assembly",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-08",
   "readme_chars": 20767,
   "readme_hash": "7db06601d8ef",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2769,
+    "gain7": 2907,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.5,
+    "total": 71.7,
     "trending_days_30": 0,
-    "velocity": 0.8
+    "velocity": 0.81
   },
   "stars": {
     "2026-11-29": 3259,
@@ -64,7 +64,8 @@
     "2026-12-05": 5914,
     "2026-12-06": 6206,
     "2026-12-07": 6482,
-    "2026-12-08": 6660
+    "2026-12-08": 6660,
+    "2026-12-09": 6798
   },
   "topics": [
     "assembly",

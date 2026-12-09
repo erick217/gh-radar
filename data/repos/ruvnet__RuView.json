@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-10",
   "fork": false,
-  "forks": 13866,
+  "forks": 13878,
   "full_name": "ruvnet/RuView",
   "homepage": "https://cognitum.one",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-10",
   "latest_release": "v3899",
   "license": "MIT",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 76349,
   "readme_hash": "ec1ea289b342",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 893,
+    "gain7": 1038,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 76.4,
+    "total": 76.9,
     "trending_days_30": 1,
-    "velocity": 0.69
+    "velocity": 0.7
   },
   "stars": {
     "2026-11-10": 103710,
@@ -73,7 +73,8 @@
     "2026-12-05": 106157,
     "2026-12-06": 106260,
     "2026-12-07": 106371,
-    "2026-12-08": 106469
+    "2026-12-08": 106469,
+    "2026-12-09": 106614
   },
   "topics": [
     "claude",

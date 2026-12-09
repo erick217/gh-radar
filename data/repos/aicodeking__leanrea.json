@@ -36,19 +36,17 @@
   "readme_hash": "b3f047841e85",
   "score": {
     "excluded": null,
-    "flags": [
-      "单日暴涨"
-    ],
-    "gain7": 795,
+    "flags": [],
+    "gain7": 811,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": false,
     "is_resource": false,
-    "persistence": 0.0,
+    "persistence": 0.3,
     "practical": 1.0,
-    "total": 38.6,
+    "total": 54.7,
     "trending_days_30": 0,
-    "velocity": 0.67
+    "velocity": 0.68
   },
   "stars": {
     "2026-10-29": 3535,
@@ -87,7 +85,8 @@
     "2026-12-05": 5369,
     "2026-12-06": 5387,
     "2026-12-07": 5396,
-    "2026-12-08": 5423
+    "2026-12-08": 5423,
+    "2026-12-09": 5439
   },
   "topics": [],
   "trending": {},

@@ -32,7 +32,7 @@
   "details_at": "2026-12-08",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 843,
+  "forks": 868,
   "full_name": "fluxcd/flux2",
   "homepage": "https://fluxcd.io",
   "install_hint": false,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-08",
   "latest_release": "v2.10.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-09",
   "readme_chars": 6251,
   "readme_hash": "65bf0204994b",
   "score": {
@@ -58,7 +58,8 @@
     "velocity": 0.28
   },
   "stars": {
-    "2026-12-08": 8600
+    "2026-12-08": 8600,
+    "2026-12-09": 8782
   },
   "topics": [
     "continuous-delivery",

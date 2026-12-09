@@ -32,7 +32,7 @@
   "details_at": "2026-12-08",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 14837,
+  "forks": 14922,
   "full_name": "rohitg00/ai-engineering-from-scratch",
   "homepage": "https://aiengineeringfromscratch.com",
   "install_hint": true,
@@ -58,7 +58,8 @@
     "velocity": 0.66
   },
   "stars": {
-    "2026-12-08": 82136
+    "2026-12-08": 82136,
+    "2026-12-09": 82754
   },
   "topics": [
     "agents",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 805,
+  "forks": 806,
   "full_name": "mmdoctor/google-pro-helper",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 524,
+    "gain7": 444,
     "gain7_source": "snapshot-partial",
     "health": 0.2,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 45.1,
+    "total": 44.6,
     "trending_days_30": 0,
-    "velocity": 0.63
+    "velocity": 0.62
   },
   "stars": {
     "2026-12-04": 2524,
@@ -63,7 +63,8 @@
     "2026-12-06": 2754,
     "2026-12-07": 2825,
     "2026-12-08": 2881,
-    "2026-12-09": 2898
+    "2026-12-09": 2898,
+    "2026-12-10": 2905
   },
   "topics": [],
   "trending": {},

@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 761,
+  "forks": 763,
   "full_name": "GoogleChrome/modern-web-guidance-src",
   "homepage": "https://goo.gle/modern-web-guidance",
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 939,
+    "gain7": 951,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -72,7 +72,8 @@
     "2026-12-06": 12693,
     "2026-12-07": 12727,
     "2026-12-08": 12774,
-    "2026-12-09": 12804
+    "2026-12-09": 12804,
+    "2026-12-10": 12816
   },
   "topics": [],
   "trending": {

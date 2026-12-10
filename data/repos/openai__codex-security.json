@@ -31,20 +31,20 @@
   "last_seen": "2026-11-19",
   "latest_release": "npm-v0.12.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-10",
   "readme_chars": 10370,
   "readme_hash": "b5ce1f2c9189",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 150,
+    "gain7": 157,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.72,
     "practical": 1.0,
-    "total": 77.1,
+    "total": 77.3,
     "trending_days_30": 6,
     "velocity": 0.51
   },
@@ -72,7 +72,8 @@
     "2026-12-06": 14590,
     "2026-12-07": 14599,
     "2026-12-08": 14619,
-    "2026-12-09": 14640
+    "2026-12-09": 14640,
+    "2026-12-10": 14647
   },
   "topics": [
     "ai-security",

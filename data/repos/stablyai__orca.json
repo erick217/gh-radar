@@ -32,37 +32,38 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 10816,
+  "forks": 10921,
   "full_name": "stablyai/orca",
   "homepage": "https://orca.dev",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "latest_release": "v1.4.291",
   "license": "MIT",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-10",
   "readme_chars": 21707,
   "readme_hash": "9a32335c0409",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 19758,
+    "gain7": 18091,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.65,
+    "persistence": 0.72,
     "practical": 1.0,
-    "total": 93.0,
-    "trending_days_30": 5,
-    "velocity": 1.0
+    "total": 94.0,
+    "trending_days_30": 6,
+    "velocity": 0.99
   },
   "stars": {
     "2026-12-05": 157143,
     "2026-12-06": 158961,
     "2026-12-07": 161797,
     "2026-12-08": 165285,
-    "2026-12-09": 168433
+    "2026-12-09": 168433,
+    "2026-12-10": 170065
   },
   "topics": [
     "agent-ide",
@@ -101,6 +102,9 @@
     },
     "2026-12-09": {
       "weekly": 17137
+    },
+    "2026-12-10": {
+      "weekly": 17969
     }
   },
   "url": "https://github.com/stablyai/orca"

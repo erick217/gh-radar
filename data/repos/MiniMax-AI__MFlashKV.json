@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-10",
+    "category": "AI/模型推理与部署",
+    "form": "库",
+    "is_practical": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "需要特定 Hopper/Ascend 950 硬件、加载内核模块并独占 NVMe，且无通用安装包，普通开发者难以直接使用。",
+    "summary": "让 GPU/NPU 内核直接通过 NVMe 读写 4KiB 数据块的 C++ 库",
+    "tags": [
+      "NVMe",
+      "GPU直连存储",
+      "CUDA",
+      "Ascend",
+      "C++"
+    ],
+    "usage": {
+      "completion_tokens": 1006,
+      "cost_cny": 0.015284,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3605,
+      "prompt_tokens": 4245,
+      "reasoning_tokens": 903,
+      "total_tokens": 5251
+    }
+  },
+  "archived": false,
+  "contributors": 3,
+  "created_at": "2026-12-05",
+  "description": "",
+  "details_at": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "fork": false,
+  "forks": 264,
+  "full_name": "MiniMax-AI/MFlashKV",
+  "homepage": null,
+  "install_hint": false,
+  "language": "C++",
+  "last_seen": "2026-12-10",
+  "latest_release": null,
+  "license": "MIT",
+  "pushed_at": "2026-12-09",
+  "readme_chars": 12011,
+  "readme_hash": "c4d73256c6af",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2682,
+    "gain7_source": "age",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.4,
+    "total": 56.4,
+    "trending_days_30": 0,
+    "velocity": 0.8
+  },
+  "stars": {
+    "2026-12-10": 2682
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/MiniMax-AI/MFlashKV"
+}

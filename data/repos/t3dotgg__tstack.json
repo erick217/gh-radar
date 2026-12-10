@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 382,
+  "forks": 383,
   "full_name": "t3dotgg/tstack",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 138,
+    "gain7": 148,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 49.4,
+    "total": 49.7,
     "trending_days_30": 0,
-    "velocity": 0.5
+    "velocity": 0.51
   },
   "stars": {
     "2026-11-06": 3119,
@@ -78,7 +78,8 @@
     "2026-12-06": 4548,
     "2026-12-07": 4572,
     "2026-12-08": 4587,
-    "2026-12-09": 4602
+    "2026-12-09": 4602,
+    "2026-12-10": 4612
   },
   "topics": [],
   "trending": {},

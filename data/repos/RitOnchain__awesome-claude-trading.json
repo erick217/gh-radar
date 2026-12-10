@@ -1,0 +1,69 @@
+{
+  "ai": {
+    "at": "2026-12-10",
+    "category": "学习资源/资源合集",
+    "form": "资源列表",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "虽为资源合集，但提供系统教程、100条提示词和13个可运行Python回测，内容质量足以上手实践。",
+    "summary": "面向Claude的量化交易学习资源合集，含策略、教程与回测代码",
+    "tags": [
+      "量化交易",
+      "Claude",
+      "学习资源",
+      "回测",
+      "Awesome"
+    ],
+    "usage": {
+      "completion_tokens": 433,
+      "cost_cny": 0.011342,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3926,
+      "prompt_tokens": 4566,
+      "reasoning_tokens": 340,
+      "total_tokens": 4999
+    }
+  },
+  "archived": false,
+  "contributors": 2,
+  "created_at": "2026-12-08",
+  "description": "Curated list of awesome Claude trading resources.",
+  "details_at": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "fork": false,
+  "forks": 562,
+  "full_name": "RitOnchain/awesome-claude-trading",
+  "homepage": "https://x.com/RitOnchain",
+  "install_hint": false,
+  "language": "Python",
+  "last_seen": "2026-12-10",
+  "latest_release": null,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-09",
+  "readme_chars": 11955,
+  "readme_hash": "3c279f5933d5",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 3829,
+    "gain7_source": "age",
+    "health": 0.55,
+    "included": true,
+    "is_resource": true,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 65.9,
+    "trending_days_30": 0,
+    "velocity": 0.83
+  },
+  "stars": {
+    "2026-12-10": 3829
+  },
+  "topics": [
+    "algorithmic-trading",
+    "claude"
+  ],
+  "trending": {},
+  "url": "https://github.com/RitOnchain/awesome-claude-trading"
+}

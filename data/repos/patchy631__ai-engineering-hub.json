@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 145,
+    "gain7": 153,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": true,
     "is_resource": true,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 56.1,
+    "total": 56.3,
     "trending_days_30": 0,
-    "velocity": 0.5
+    "velocity": 0.51
   },
   "stars": {
     "2026-11-02": 40623,
@@ -82,7 +82,8 @@
     "2026-12-06": 42307,
     "2026-12-07": 42312,
     "2026-12-08": 42327,
-    "2026-12-09": 42341
+    "2026-12-09": 42341,
+    "2026-12-10": 42349
   },
   "topics": [
     "agents",

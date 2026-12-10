@@ -18,10 +18,10 @@ description: "运维与云原生分类下的热门开源项目，共收录 12 �
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [libracoder/kiri](https://github.com/libracoder/kiri) | 轻量快速的容器运行时，兼容 Docker CLI，可替代 Docker Desktop。 | 桌面应用 | Rust | 16.9k | +2.5k | 79 |  |
-| [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | 在已 Root 的 Android 或 Linux 上原生运行完整 Linux 发行版容器 | 其他 | Kotlin | 3.6k | +637 | 75 |  |
-| [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) | 面向普通用户的现代化 Docker 容器管理 Web 界面 | 自托管服务 | Go | 10.9k | +204 | 74 |  |
-| [rancher/rancher](https://github.com/rancher/rancher) | 开源容器管理平台，用于统一部署和运维 Kubernetes 集群 | 自托管服务 | Go | 26.3k | +504 | 73 |  |
+| [libracoder/kiri](https://github.com/libracoder/kiri) | 轻量快速的容器运行时，兼容 Docker CLI，可替代 Docker Desktop。 | 桌面应用 | Rust | 17.2k | +2.7k | 79 |  |
+| [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | 在已 Root 的 Android 或 Linux 上原生运行完整 Linux 发行版容器 | 其他 | Kotlin | 3.6k | +542 | 75 |  |
+| [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) | 面向普通用户的现代化 Docker 容器管理 Web 界面 | 自托管服务 | Go | 10.9k | +223 | 74 |  |
+| [rancher/rancher](https://github.com/rancher/rancher) | 开源容器管理平台，用于统一部署和运维 Kubernetes 集群 | 自托管服务 | Go | 26.4k | +507 | 74 |  |
 | [goharbor/harbor](https://github.com/goharbor/harbor) | 企业级容器镜像与 OCI 制品仓库，支持权限、扫描与签名 | 自托管服务 | Go | 30.1k | +66 | 64 |  |
 | [helm/helm](https://github.com/helm/helm) | Kubernetes 的包管理器，用 Chart 打包、安装和升级应用 | CLI工具 | Go | 30.8k | +51 | 63 |  |
 
@@ -29,9 +29,9 @@ description: "运维与云原生分类下的热门开源项目，共收录 12 �
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | 自托管网站与服务可用性监控工具，支持多种检测与通知。 | 自托管服务 | JavaScript | 95.4k | +323 | 74 |  |
-| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 开源的指标监控与时序数据库系统，采集、查询并告警 | 自托管服务 | Go | 68.5k | +450 | 74 |  |
-| [shanselman/gputaskman](https://github.com/shanselman/gputaskman) | 终端里的 GPU 任务管理器，按进程查看显存与 LLM 缓存占用。 | CLI工具 | Python | 4.1k | +136 | 68 |  |
+| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | 自托管网站与服务可用性监控工具，支持多种检测与通知。 | 自托管服务 | JavaScript | 95.4k | +341 | 74 |  |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 开源的指标监控与时序数据库系统，采集、查询并告警 | 自托管服务 | Go | 68.5k | +451 | 74 |  |
+| [shanselman/gputaskman](https://github.com/shanselman/gputaskman) | 终端里的 GPU 任务管理器，按进程查看显存与 LLM 缓存占用。 | CLI工具 | Python | 4.1k | +142 | 68 |  |
 | [grafana/loki](https://github.com/grafana/loki) | 受 Prometheus 启发的可扩展日志聚合系统，低成本存储与查询日志。 | 自托管服务 | Go | 29.6k | +84 | 65 |  |
 
 <h2 class="radar-sub-heading">CI/CD（2）</h2>

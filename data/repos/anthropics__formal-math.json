@@ -32,12 +32,12 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 291,
+  "forks": 293,
   "full_name": "anthropics/formal-math",
   "homepage": null,
   "install_hint": false,
   "language": "Lean",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "latest_release": null,
   "license": "Apache-2.0",
   "pushed_at": "2026-12-02",
@@ -46,23 +46,24 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 677,
+    "gain7": 595,
     "gain7_source": "snapshot-partial",
     "health": 0.7,
     "included": true,
     "is_resource": false,
-    "persistence": 0.65,
+    "persistence": 0.72,
     "practical": 0.8,
-    "total": 69.5,
-    "trending_days_30": 5,
-    "velocity": 0.66
+    "total": 70.5,
+    "trending_days_30": 6,
+    "velocity": 0.65
   },
   "stars": {
     "2026-12-05": 1967,
     "2026-12-06": 2065,
     "2026-12-07": 2176,
     "2026-12-08": 2273,
-    "2026-12-09": 2354
+    "2026-12-09": 2354,
+    "2026-12-10": 2392
   },
   "topics": [],
   "trending": {
@@ -80,6 +81,9 @@
     },
     "2026-12-09": {
       "weekly": 804
+    },
+    "2026-12-10": {
+      "weekly": 750
     }
   },
   "url": "https://github.com/anthropics/formal-math"

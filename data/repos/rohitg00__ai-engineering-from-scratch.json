@@ -32,7 +32,7 @@
   "details_at": "2026-12-08",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 14922,
+  "forks": 14930,
   "full_name": "rohitg00/ai-engineering-from-scratch",
   "homepage": "https://aiengineeringfromscratch.com",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-08",
   "latest_release": "v2026.12.1",
   "license": "MIT",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 122882,
   "readme_hash": "0b465485307e",
   "score": {
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-08": 82136,
-    "2026-12-09": 82754
+    "2026-12-09": 82754,
+    "2026-12-10": 82844
   },
   "topics": [
     "agents",

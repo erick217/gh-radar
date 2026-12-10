@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 32,
+    "gain7": 36,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 63.4,
+    "total": 63.8,
     "trending_days_30": 0,
-    "velocity": 0.35
+    "velocity": 0.36
   },
   "stars": {
     "2026-11-06": 3292,
@@ -78,7 +78,8 @@
     "2026-12-06": 3465,
     "2026-12-07": 3469,
     "2026-12-08": 3470,
-    "2026-12-09": 3475
+    "2026-12-09": 3475,
+    "2026-12-10": 3479
   },
   "topics": [
     "airdrop",

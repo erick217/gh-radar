@@ -32,7 +32,7 @@
   "details_at": "2026-12-08",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 829,
+  "forks": 831,
   "full_name": "zeux/meshoptimizer",
   "homepage": "https://meshoptimizer.org/",
   "install_hint": false,
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-08": 9225,
-    "2026-12-09": 9398
+    "2026-12-09": 9398,
+    "2026-12-10": 9422
   },
   "topics": [
     "compression",

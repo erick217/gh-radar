@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 158,
+  "forks": 159,
   "full_name": "obsidianmd/pele",
   "homepage": "https://pele.run",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 98,
+    "gain7": 100,
     "gain7_source": "snapshot",
     "health": 0.8,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 62.2,
+    "total": 62.3,
     "trending_days_30": 0,
-    "velocity": 0.46
+    "velocity": 0.47
   },
   "stars": {
     "2026-10-29": 3853,
@@ -86,7 +86,8 @@
     "2026-12-06": 4993,
     "2026-12-07": 5003,
     "2026-12-08": 5006,
-    "2026-12-09": 5014
+    "2026-12-09": 5014,
+    "2026-12-10": 5016
   },
   "topics": [
     "charts",

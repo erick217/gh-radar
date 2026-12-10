@@ -23,7 +23,7 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 13837,
+  "forks": 13842,
   "full_name": "sherlock-project/sherlock",
   "homepage": "https://sherlockproject.xyz",
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2657,
+    "gain7": 2748,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.72,
     "practical": 1.0,
-    "total": 87.3,
+    "total": 87.4,
     "trending_days_30": 6,
     "velocity": 0.8
   },
@@ -76,7 +76,8 @@
     "2026-12-06": 121436,
     "2026-12-07": 121760,
     "2026-12-08": 121956,
-    "2026-12-09": 122097
+    "2026-12-09": 122097,
+    "2026-12-10": 122188
   },
   "topics": [
     "cli",

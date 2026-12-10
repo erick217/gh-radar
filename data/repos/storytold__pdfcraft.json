@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 8003,
+  "forks": 8008,
   "full_name": "storytold/pdfcraft",
   "homepage": "https://getartcraft.com/apps/pdfcraft",
   "install_hint": false,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 681,
+    "gain7": 719,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 74.1,
+    "total": 74.3,
     "trending_days_30": 0,
     "velocity": 0.66
   },
@@ -86,7 +86,8 @@
     "2026-12-06": 22595,
     "2026-12-07": 22689,
     "2026-12-08": 22759,
-    "2026-12-09": 22812
+    "2026-12-09": 22812,
+    "2026-12-10": 22850
   },
   "topics": [
     "document-processing",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 3980,
+  "forks": 3986,
   "full_name": "cjpais/Handy",
   "homepage": "https://handy.computer",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-02",
   "latest_release": "v0.10.2",
   "license": "MIT",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "readme_chars": 29115,
   "readme_hash": "c415dd8cdf7e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1104,
+    "gain7": 1197,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 75.8,
+    "total": 76.1,
     "trending_days_30": 0,
-    "velocity": 0.71
+    "velocity": 0.72
   },
   "stars": {
     "2026-11-02": 36856,
@@ -82,7 +82,8 @@
     "2026-12-06": 41553,
     "2026-12-07": 41652,
     "2026-12-08": 41778,
-    "2026-12-09": 41902
+    "2026-12-09": 41902,
+    "2026-12-10": 41995
   },
   "topics": [
     "accessibility",

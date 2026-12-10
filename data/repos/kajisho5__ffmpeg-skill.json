@@ -32,7 +32,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 1167,
+  "forks": 1179,
   "full_name": "kajisho5/ffmpeg-skill",
   "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2523,
+    "gain7": 2722,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 92.7,
+    "total": 93.0,
     "trending_days_30": 12,
-    "velocity": 0.79
+    "velocity": 0.8
   },
   "stars": {
     "2026-11-17": 7346,
@@ -76,7 +76,8 @@
     "2026-12-06": 14586,
     "2026-12-07": 14860,
     "2026-12-08": 15113,
-    "2026-12-09": 15344
+    "2026-12-09": 15344,
+    "2026-12-10": 15543
   },
   "topics": [
     "agent-skills",

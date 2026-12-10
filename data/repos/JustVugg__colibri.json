@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 6690,
+  "forks": 6701,
   "full_name": "JustVugg/colibri",
   "homepage": "https://justvugg.github.io/colibri",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1500,
+    "gain7": 1609,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 76.8,
+    "total": 77.1,
     "trending_days_30": 0,
-    "velocity": 0.74
+    "velocity": 0.75
   },
   "stars": {
     "2026-11-03": 46796,
@@ -81,7 +81,8 @@
     "2026-12-06": 54996,
     "2026-12-07": 55152,
     "2026-12-08": 55354,
-    "2026-12-09": 55565
+    "2026-12-09": 55565,
+    "2026-12-10": 55674
   },
   "topics": [],
   "trending": {

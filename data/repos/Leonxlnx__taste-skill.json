@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 8656,
+  "forks": 8669,
   "full_name": "Leonxlnx/taste-skill",
   "homepage": "https://tasteskill.dev",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4123,
+    "gain7": 4365,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 80.4,
+    "total": 80.6,
     "trending_days_30": 0,
-    "velocity": 0.84
+    "velocity": 0.85
   },
   "stars": {
     "2026-10-29": 105155,
@@ -86,7 +86,8 @@
     "2026-12-06": 126121,
     "2026-12-07": 126560,
     "2026-12-08": 126989,
-    "2026-12-09": 127431
+    "2026-12-09": 127431,
+    "2026-12-10": 127673
   },
   "topics": [
     "agent-skills",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1148,
+  "forks": 1150,
   "full_name": "rehan-remade/universal-modder",
   "homepage": null,
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-10-29",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-10",
   "readme_chars": 24216,
   "readme_hash": "b0a488607a8e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 161,
+    "gain7": 171,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 61.5,
+    "total": 61.7,
     "trending_days_30": 0,
-    "velocity": 0.51
+    "velocity": 0.52
   },
   "stars": {
     "2026-10-29": 9177,
@@ -86,7 +86,8 @@
     "2026-12-06": 10069,
     "2026-12-07": 10089,
     "2026-12-08": 10103,
-    "2026-12-09": 10116
+    "2026-12-09": 10116,
+    "2026-12-10": 10126
   },
   "topics": [
     "age-of-empires",

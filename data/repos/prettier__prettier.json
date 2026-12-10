@@ -32,7 +32,7 @@
   "details_at": "2026-12-08",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 5122,
+  "forks": 5118,
   "full_name": "prettier/prettier",
   "homepage": "https://prettier.io",
   "install_hint": false,
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-08": 52533,
-    "2026-12-09": 52804
+    "2026-12-09": 52804,
+    "2026-12-10": 52801
   },
   "topics": [
     "angular",

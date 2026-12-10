@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1022,
+  "forks": 1028,
   "full_name": "Fei-Craft/DS-Bot",
   "homepage": "https://dsbot.app",
   "install_hint": true,
@@ -31,20 +31,20 @@
   "last_seen": "2026-11-05",
   "latest_release": "v0.4.6",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-10",
   "readme_chars": 20391,
   "readme_hash": "13fbdadb5037",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 761,
+    "gain7": 794,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 74.5,
+    "total": 74.6,
     "trending_days_30": 0,
     "velocity": 0.67
   },
@@ -86,7 +86,8 @@
     "2026-12-06": 9884,
     "2026-12-07": 9973,
     "2026-12-08": 10063,
-    "2026-12-09": 10151
+    "2026-12-09": 10151,
+    "2026-12-10": 10184
   },
   "topics": [
     "bot",

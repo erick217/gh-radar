@@ -40,7 +40,7 @@
   "last_seen": "2026-12-08",
   "latest_release": "v4.0.0-rc.6",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-10",
   "readme_chars": 8813,
   "readme_hash": "374e8f3b6f31",
   "score": {
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-08": 29417,
-    "2026-12-09": 29621
+    "2026-12-09": 29621,
+    "2026-12-10": 29632
   },
   "topics": [
     "cloudnative",

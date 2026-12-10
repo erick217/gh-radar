@@ -37,7 +37,7 @@
   "homepage": "https://noniv.github.io/abyssal-garden/",
   "install_hint": true,
   "language": "JavaScript",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-11-14",
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 149,
+    "gain7": 160,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 45.7,
+    "total": 46.0,
     "trending_days_30": 0,
     "velocity": 0.51
   },
@@ -69,7 +69,8 @@
     "2026-12-06": 3217,
     "2026-12-07": 3227,
     "2026-12-08": 3243,
-    "2026-12-09": 3256
+    "2026-12-09": 3256,
+    "2026-12-10": 3267
   },
   "topics": [],
   "trending": {},

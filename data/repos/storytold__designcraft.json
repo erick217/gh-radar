@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 3718,
+  "forks": 3719,
   "full_name": "storytold/designcraft",
   "homepage": "https://getartcraft.com/apps/designcraft",
   "install_hint": false,
@@ -31,7 +31,7 @@
   "last_seen": "2026-10-30",
   "latest_release": "v0.22.0-nightly.20261201.46556283982.1.ga6b58c813537",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-10",
   "readme_chars": 29158,
   "readme_hash": "6adb08c1700c",
   "score": {
@@ -86,7 +86,8 @@
     "2026-12-06": 5511,
     "2026-12-07": 5522,
     "2026-12-08": 5538,
-    "2026-12-09": 5544
+    "2026-12-09": 5544,
+    "2026-12-10": 5544
   },
   "topics": [
     "art",

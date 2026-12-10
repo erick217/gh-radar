@@ -32,36 +32,37 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 2605,
+  "forks": 2619,
   "full_name": "jundot/omlx",
   "homepage": "https://omlx.ai",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "latest_release": "v0.8.5",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-10",
   "readme_chars": 28438,
   "readme_hash": "be72c6cab7bd",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1533,
+    "gain7": 1265,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 82.5,
-    "trending_days_30": 4,
-    "velocity": 0.74
+    "total": 83.2,
+    "trending_days_30": 5,
+    "velocity": 0.72
   },
   "stars": {
     "2026-12-06": 24573,
     "2026-12-07": 24874,
     "2026-12-08": 25103,
-    "2026-12-09": 25230
+    "2026-12-09": 25230,
+    "2026-12-10": 25296
   },
   "topics": [
     "apple-silicon",
@@ -83,6 +84,9 @@
     },
     "2026-12-09": {
       "weekly": 1007
+    },
+    "2026-12-10": {
+      "weekly": 1097
     }
   },
   "url": "https://github.com/jundot/omlx"

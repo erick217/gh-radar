@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 37999,
+  "forks": 37998,
   "full_name": "nodejs/node",
   "homepage": "https://nodejs.org",
   "install_hint": false,
@@ -71,7 +71,8 @@
     "2026-12-06": 123599,
     "2026-12-07": 123662,
     "2026-12-08": 123674,
-    "2026-12-09": 123798
+    "2026-12-09": 123798,
+    "2026-12-10": 123716
   },
   "topics": [
     "javascript",

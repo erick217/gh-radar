@@ -1,0 +1,71 @@
+{
+  "ai": {
+    "at": "2026-12-10",
+    "category": "安全/安全工具",
+    "form": "CLI工具",
+    "is_practical": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "项目仍处 alpha 阶段，需编写 Lean 规格与证明，尚未成为普通开发者可直接依赖的可信验证工具。",
+    "summary": "用 Lean 4 对 Rust 程序（含 unsafe 代码）做形式化验证的工具。",
+    "tags": [
+      "Rust",
+      "Lean 4",
+      "形式化验证",
+      "unsafe",
+      "程序正确性"
+    ],
+    "usage": {
+      "completion_tokens": 710,
+      "cost_cny": 0.012034,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3164,
+      "prompt_tokens": 3804,
+      "reasoning_tokens": 614,
+      "total_tokens": 4514
+    }
+  },
+  "archived": false,
+  "contributors": 4,
+  "created_at": "2026-11-24",
+  "description": "Formal verification for Rust programs in Lean 4",
+  "details_at": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "fork": false,
+  "forks": 71,
+  "full_name": "google/anneal",
+  "homepage": "https://anneal.rs",
+  "install_hint": false,
+  "language": "Lean",
+  "last_seen": "2026-12-10",
+  "latest_release": "anneal-v0.2.0-alpha.17",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-10",
+  "readme_chars": 12645,
+  "readme_hash": "88fcf4c555c0",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1256,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.6,
+    "total": 65.2,
+    "trending_days_30": 0,
+    "velocity": 0.72
+  },
+  "stars": {
+    "2026-12-10": 2870
+  },
+  "topics": [
+    "formal-verification",
+    "lean4",
+    "rust",
+    "verification"
+  ],
+  "trending": {},
+  "url": "https://github.com/google/anneal"
+}

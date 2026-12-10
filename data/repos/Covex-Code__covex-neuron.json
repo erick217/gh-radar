@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-10",
+    "category": "AI/模型推理与部署",
+    "form": "库",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可安装的插件、启动命令和模型部署文档，但需 AWS Trainium 硬件环境才能实际运行。",
+    "summary": "面向 AWS Trainium 的 vLLM 推理插件优化分支，提升模型服务吞吐。",
+    "tags": [
+      "vLLM",
+      "AWS Trainium",
+      "模型推理",
+      "吞吐优化",
+      "Neuron SDK"
+    ],
+    "usage": {
+      "completion_tokens": 367,
+      "cost_cny": 0.0102,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3619,
+      "prompt_tokens": 4259,
+      "reasoning_tokens": 273,
+      "total_tokens": 4626
+    }
+  },
+  "archived": false,
+  "contributors": 24,
+  "created_at": "2026-12-05",
+  "description": "",
+  "details_at": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "fork": false,
+  "forks": 1221,
+  "full_name": "Covex-Code/covex-neuron",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-10",
+  "latest_release": null,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-09",
+  "readme_chars": 10542,
+  "readme_hash": "9579fbffc280",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2427,
+    "gain7_source": "age",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 68.0,
+    "trending_days_30": 0,
+    "velocity": 0.79
+  },
+  "stars": {
+    "2026-12-10": 2427
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/Covex-Code/covex-neuron"
+}

@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 264,
+    "gain7": 279,
     "gain7_source": "snapshot",
     "health": 0.85,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 63.0,
+    "total": 63.2,
     "trending_days_30": 0,
-    "velocity": 0.56
+    "velocity": 0.57
   },
   "stars": {
     "2026-11-28": 2951,
@@ -66,7 +66,8 @@
     "2026-12-06": 3261,
     "2026-12-07": 3278,
     "2026-12-08": 3295,
-    "2026-12-09": 3310
+    "2026-12-09": 3310,
+    "2026-12-10": 3325
   },
   "topics": [
     "apple-intelligence",

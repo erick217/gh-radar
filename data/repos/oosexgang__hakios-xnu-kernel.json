@@ -40,20 +40,20 @@
   "last_seen": "2026-11-20",
   "latest_release": null,
   "license": null,
-  "pushed_at": "2026-12-03",
+  "pushed_at": "2026-12-09",
   "readme_chars": 5372,
   "readme_hash": "ceffd4942949",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 101,
+    "gain7": 109,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.4,
-    "total": 47.8,
+    "total": 48.1,
     "trending_days_30": 0,
     "velocity": 0.47
   },
@@ -73,7 +73,8 @@
     "2026-12-06": 2977,
     "2026-12-07": 2983,
     "2026-12-08": 2988,
-    "2026-12-09": 2994
+    "2026-12-09": 2994,
+    "2026-12-10": 3002
   },
   "topics": [],
   "trending": {},

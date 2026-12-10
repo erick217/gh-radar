@@ -23,7 +23,7 @@
   "details_at": "2026-12-04",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 20149,
+  "forks": 20168,
   "full_name": "paperclipai/paperclip",
   "homepage": "https://paperclip.ing",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-03",
   "latest_release": "v2026.1202.0",
   "license": "MIT",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-10",
   "readme_chars": 34249,
   "readme_hash": "0c5223da14dd",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2319,
+    "gain7": 2448,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 78.4,
+    "total": 78.6,
     "trending_days_30": 0,
-    "velocity": 0.78
+    "velocity": 0.79
   },
   "stars": {
     "2026-11-03": 110594,
@@ -81,7 +81,8 @@
     "2026-12-06": 119816,
     "2026-12-07": 120088,
     "2026-12-08": 120368,
-    "2026-12-09": 120633
+    "2026-12-09": 120633,
+    "2026-12-10": 120762
   },
   "topics": [
     "acpx",

@@ -18,37 +18,37 @@ description: "多媒体分类下的热门开源项目，共收录 24 个。"
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 开源 AI 视频剪辑桌面工具，把长视频自动剪成多平台短视频。 | 桌面应用 | Python | 23.5k | +4.5k | 95 |  |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 用 HTML/CSS 和可定位动画确定性渲染 MP4 视频的框架。 | 框架 | TypeScript | 97.8k | +4.8k | 81 |  |
-| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | 逐镜拆解视频是实拍、AI生成还是代码制作，并给出复刻方案 | CLI工具 | Python | 17.4k | +2.5k | 79 |  |
-| [Minireel/HGhub](https://github.com/Minireel/HGhub) | 黄果短剧第三方跨平台客户端，支持沉浸式竖屏播放。 | 桌面应用 | Rust | 13.6k | +1.1k | 76 |  |
-| [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) | 用 Rust 编写的原生 YouTube 桌面客户端，内置去广告与 SponsorBlock。 | 桌面应用 | Rust | 2.7k | +749 | 74 |  |
-| [storytold/filmcraft](https://github.com/storytold/filmcraft) | 纯 Rust 编写的开源非线性视频编辑器，支持剪辑、调色与音频处理。 | 桌面应用 | Rust | 19.7k | +436 | 72 |  |
-| [jamesondh/chimera-vocal-synth](https://github.com/jamesondh/chimera-vocal-synth) | 基于物理建模的浏览器人声合成器，可唱、说和口技 | Web应用 | Rust | 4.0k | +426 | 72 |  |
-| [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) | Windows实时GPU视频增强播放器，支持超分、降噪与补帧 | 桌面应用 | C++ | 7.1k | +533 | 72 |  |
-| [storytold/effectcraft](https://github.com/storytold/effectcraft) | 纯 Rust 编写的开源动态图形与视觉合成软件，支持关键帧动画与特效渲染。 | 桌面应用 | Rust | 9.7k | +295 | 71 |  |
-| [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap) | 将视频转为可编辑人体动作捕捉数据的 Windows 桌面应用 | 桌面应用 | Python | 5.0k | +888 | 71 |  |
-| [mpv-player/mpv](https://github.com/mpv-player/mpv) | 命令行媒体播放器，支持多种音视频格式、编解码器与字幕。 | CLI工具 | C | 38.5k | +144 | 69 |  |
-| [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | 本地运行的AI视频切片工具，粘贴链接自动生成带字幕的9:16短视频。 | Web应用 | Python | 3.4k | +332 | 68 |  |
-| [storytold/soundcraft](https://github.com/storytold/soundcraft) | 纯 Rust 编写的开源数字音频工作站，支持录音、编辑、混音与插件。 | 桌面应用 | Rust | 4.7k | +113 | 68 |  |
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 开源 AI 视频剪辑桌面工具，把长视频自动剪成多平台短视频。 | 桌面应用 | Python | 23.6k | +4.6k | 95 |  |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 用 HTML/CSS 和可定位动画确定性渲染 MP4 视频的框架。 | 框架 | TypeScript | 98.0k | +5.1k | 81 |  |
+| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | 逐镜拆解视频是实拍、AI生成还是代码制作，并给出复刻方案 | CLI工具 | Python | 17.5k | +2.6k | 79 |  |
+| [Minireel/HGhub](https://github.com/Minireel/HGhub) | 黄果短剧第三方跨平台客户端，支持沉浸式竖屏播放。 | 桌面应用 | Rust | 13.6k | +1.2k | 76 |  |
+| [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) | 用 Rust 编写的原生 YouTube 桌面客户端，内置去广告与 SponsorBlock。 | 桌面应用 | Rust | 2.7k | +636 | 74 |  |
+| [storytold/filmcraft](https://github.com/storytold/filmcraft) | 纯 Rust 编写的开源非线性视频编辑器，支持剪辑、调色与音频处理。 | 桌面应用 | Rust | 19.7k | +457 | 73 |  |
+| [jamesondh/chimera-vocal-synth](https://github.com/jamesondh/chimera-vocal-synth) | 基于物理建模的浏览器人声合成器，可唱、说和口技 | Web应用 | Rust | 4.0k | +452 | 73 |  |
+| [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) | Windows实时GPU视频增强播放器，支持超分、降噪与补帧 | 桌面应用 | C++ | 7.1k | +563 | 72 |  |
+| [storytold/effectcraft](https://github.com/storytold/effectcraft) | 纯 Rust 编写的开源动态图形与视觉合成软件，支持关键帧动画与特效渲染。 | 桌面应用 | Rust | 9.7k | +308 | 71 |  |
+| [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap) | 将视频转为可编辑人体动作捕捉数据的 Windows 桌面应用 | 桌面应用 | Python | 5.1k | +927 | 71 |  |
+| [mpv-player/mpv](https://github.com/mpv-player/mpv) | 命令行媒体播放器，支持多种音视频格式、编解码器与字幕。 | CLI工具 | C | 38.5k | +151 | 69 |  |
+| [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | 本地运行的AI视频切片工具，粘贴链接自动生成带字幕的9:16短视频。 | Web应用 | Python | 3.5k | +349 | 68 |  |
+| [storytold/soundcraft](https://github.com/storytold/soundcraft) | 纯 Rust 编写的开源数字音频工作站，支持录音、编辑、混音与插件。 | 桌面应用 | Rust | 4.7k | +117 | 68 |  |
 
 <h2 class="radar-sub-heading">图像（8）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [storytold/photocraft](https://github.com/storytold/photocraft) | 用纯 Rust 编写的开源照片编辑器，支持图层、蒙版与 PSD。 | 桌面应用 | Rust | 83.8k | +1.6k | 77 |  |
-| [Arekejoker/qwen21-nsfw-pose-skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) | Qwen-Image 本地出图技能包，含提示词配方与 136 姿势控制 | 其他 | JavaScript | 5.4k | +639 | 74 |  |
-| [storytold/lightcraft](https://github.com/storytold/lightcraft) | 纯 Rust 编写的开源非破坏性照片库与 RAW 修图工具 | 桌面应用 | Rust | 16.9k | +273 | 71 |  |
-| [storytold/vectorcraft](https://github.com/storytold/vectorcraft) | 纯 Rust 编写的开源矢量绘图软件，支持桌面与浏览器。 | 桌面应用 | Rust | 12.4k | +232 | 70 |  |
+| [storytold/photocraft](https://github.com/storytold/photocraft) | 用纯 Rust 编写的开源照片编辑器，支持图层、蒙版与 PSD。 | 桌面应用 | Rust | 83.9k | +1.7k | 77 |  |
+| [Arekejoker/qwen21-nsfw-pose-skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) | Qwen-Image 本地出图技能包，含提示词配方与 136 姿势控制 | 其他 | JavaScript | 5.4k | +649 | 74 |  |
+| [storytold/lightcraft](https://github.com/storytold/lightcraft) | 纯 Rust 编写的开源非破坏性照片库与 RAW 修图工具 | 桌面应用 | Rust | 16.9k | +290 | 71 |  |
+| [storytold/vectorcraft](https://github.com/storytold/vectorcraft) | 纯 Rust 编写的开源矢量绘图软件，支持桌面与浏览器。 | 桌面应用 | Rust | 12.5k | +244 | 70 |  |
 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | 优化三角网格以减小体积并提升渲染效率的 C/C++ 库 | 库 | C++ | 9.4k | +180 | 68 |  |
 | [storytold/designcraft](https://github.com/storytold/designcraft) | 用纯 Rust 编写的开源桌面排版与页面布局编辑器，支持多平台和 Web。 | 桌面应用 | Rust | 5.5k | +100 | 67 |  |
-| [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 244 个代码实现的像素特效库，可导出精灵表并配 Claude Code 技能 | 库 | JavaScript | 12.0k | +1.9k | 66 |  |
-| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 中文汉化的 AI 姿势参考图库，含 1439 组图片与静态画廊。 | Web应用 | TypeScript | 10.4k | +602 | 66 |  |
+| [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 244 个代码实现的像素特效库，可导出精灵表并配 Claude Code 技能 | 库 | JavaScript | 12.1k | +2.0k | 67 |  |
+| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 中文汉化的 AI 姿势参考图库，含 1439 组图片与静态画廊。 | Web应用 | TypeScript | 10.4k | +626 | 66 |  |
 
 <h2 class="radar-sub-heading">下载工具（3）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | 跨平台多协议下载器，支持 HTTP、BT、流媒体等。 | 桌面应用 | Python | 25.2k | +3.7k | 94 |  |
-| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 纯 Rust 编写的跨平台开源下载管理器，支持多线程加速、BT 与浏览器集成 | 桌面应用 | Rust | 22.8k | +3.2k | 80 |  |
-| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | Rust 编写的快速可断点续传 Telegram 下载、上传与导出工具 | CLI工具 | Rust | 2.9k | +1.6k | 74 |  |
+| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | 跨平台多协议下载器，支持 HTTP、BT、流媒体等。 | 桌面应用 | Python | 25.3k | +3.7k | 94 |  |
+| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 纯 Rust 编写的跨平台开源下载管理器，支持多线程加速、BT 与浏览器集成 | 桌面应用 | Rust | 23.1k | +3.4k | 80 |  |
+| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | Rust 编写的快速可断点续传 Telegram 下载、上传与导出工具 | CLI工具 | Rust | 2.9k | +1.1k | 76 |  |

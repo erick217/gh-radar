@@ -32,7 +32,7 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 2014,
+  "forks": 2018,
   "full_name": "ag-ui-protocol/ag-ui",
   "homepage": "https://ag-ui.com",
   "install_hint": true,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 566,
+    "gain7": 588,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 87.4,
+    "total": 87.5,
     "trending_days_30": 17,
     "velocity": 0.64
   },
@@ -79,7 +79,8 @@
     "2026-12-06": 22671,
     "2026-12-07": 22715,
     "2026-12-08": 22751,
-    "2026-12-09": 22781
+    "2026-12-09": 22781,
+    "2026-12-10": 22803
   },
   "topics": [
     "ag-ui-protocol",

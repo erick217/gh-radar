@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 144,
+    "gain7": 151,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 68.6,
+    "total": 68.8,
     "trending_days_30": 0,
-    "velocity": 0.5
+    "velocity": 0.51
   },
   "stars": {
     "2026-11-07": 37936,
@@ -77,7 +77,8 @@
     "2026-12-06": 38456,
     "2026-12-07": 38479,
     "2026-12-08": 38493,
-    "2026-12-09": 38511
+    "2026-12-09": 38511,
+    "2026-12-10": 38518
   },
   "topics": [
     "audio",

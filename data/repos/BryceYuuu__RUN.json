@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 142,
+    "gain7": 145,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 49.5,
+    "total": 49.6,
     "trending_days_30": 0,
     "velocity": 0.5
   },
@@ -79,7 +79,8 @@
     "2026-12-06": 5233,
     "2026-12-07": 5237,
     "2026-12-08": 5258,
-    "2026-12-09": 5263
+    "2026-12-09": 5263,
+    "2026-12-10": 5266
   },
   "topics": [
     "china",

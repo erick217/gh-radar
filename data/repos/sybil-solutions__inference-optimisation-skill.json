@@ -32,12 +32,12 @@
   "details_at": "2026-12-05",
   "first_seen": "2026-11-28",
   "fork": false,
-  "forks": 319,
+  "forks": 321,
   "full_name": "sybil-solutions/inference-optimisation-skill",
   "homepage": null,
   "install_hint": false,
   "language": "Python",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-04",
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 339,
+    "gain7": 349,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 52.6,
+    "total": 52.7,
     "trending_days_30": 0,
     "velocity": 0.59
   },
@@ -66,7 +66,8 @@
     "2026-12-06": 3253,
     "2026-12-07": 3269,
     "2026-12-08": 3288,
-    "2026-12-09": 3325
+    "2026-12-09": 3325,
+    "2026-12-10": 3335
   },
   "topics": [
     "agent-skill",

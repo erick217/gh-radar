@@ -23,7 +23,7 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 4043,
+  "forks": 4041,
   "full_name": "ghostty-org/ghostty",
   "homepage": "https://ghostty.org",
   "install_hint": false,
@@ -31,20 +31,20 @@
   "last_seen": "2026-11-06",
   "latest_release": "tip",
   "license": "MIT",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-10",
   "readme_chars": 10678,
   "readme_hash": "69493b0ee866",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 457,
+    "gain7": 481,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 72.7,
+    "total": 72.8,
     "trending_days_30": 0,
     "velocity": 0.62
   },
@@ -82,7 +82,8 @@
     "2026-12-06": 64929,
     "2026-12-07": 64990,
     "2026-12-08": 65049,
-    "2026-12-09": 65088
+    "2026-12-09": 65088,
+    "2026-12-10": 65112
   },
   "topics": [],
   "trending": {

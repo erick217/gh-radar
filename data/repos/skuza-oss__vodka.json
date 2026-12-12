@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-12",
+    "category": "其他/其他",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可下载的安装包和便携版，并有较完整的启动与配置文档；需自备游戏且仅支持 NVIDIA RTX 显卡。",
+    "summary": "Windows 上的 Xbox Series 游戏兼容层与启动器，用于提升帧率并简化 PC 配置。",
+    "tags": [
+      "Xbox兼容层",
+      "D3D12",
+      "游戏启动器",
+      "HLSL",
+      "Windows"
+    ],
+    "usage": {
+      "completion_tokens": 330,
+      "cost_cny": 0.010238,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3786,
+      "prompt_tokens": 4426,
+      "reasoning_tokens": 228,
+      "total_tokens": 4756
+    }
+  },
+  "archived": false,
+  "contributors": 9,
+  "created_at": "2026-12-06",
+  "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+  "details_at": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "fork": false,
+  "forks": 479,
+  "full_name": "skuza-oss/vodka",
+  "homepage": null,
+  "install_hint": false,
+  "language": "HLSL",
+  "last_seen": "2026-12-12",
+  "latest_release": "v0.6.3",
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-12",
+  "readme_chars": 23451,
+  "readme_hash": "5b575e5dd701",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 4887,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.8,
+    "total": 74.0,
+    "trending_days_30": 0,
+    "velocity": 0.86
+  },
+  "stars": {
+    "2026-12-12": 4887
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/skuza-oss/vodka"
+}

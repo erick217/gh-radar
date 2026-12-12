@@ -29,10 +29,10 @@
   "contributors": 28,
   "created_at": "2026-01-02",
   "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-27",
   "fork": false,
-  "forks": 4036,
+  "forks": 4062,
   "full_name": "obsidianmd/obsidian-skills",
   "homepage": null,
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2533,
+    "gain7": 2009,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.65,
     "practical": 1.0,
-    "total": 85.7,
+    "total": 84.9,
     "trending_days_30": 5,
-    "velocity": 0.79
+    "velocity": 0.77
   },
   "stars": {
     "2026-11-27": 54151,
@@ -68,7 +68,8 @@
     "2026-12-07": 56948,
     "2026-12-08": 57279,
     "2026-12-09": 57539,
-    "2026-12-10": 57708
+    "2026-12-10": 57708,
+    "2026-12-12": 58298
   },
   "topics": [
     "agents",

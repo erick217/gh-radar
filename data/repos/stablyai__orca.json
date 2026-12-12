@@ -26,36 +26,36 @@
     }
   },
   "archived": false,
-  "contributors": 946,
+  "contributors": 1072,
   "created_at": "2026-03-17",
   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-  "details_at": "2026-12-05",
+  "details_at": "2026-12-12",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 10921,
+  "forks": 11426,
   "full_name": "stablyai/orca",
   "homepage": "https://orca.dev",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-10",
-  "latest_release": "v1.4.291",
+  "last_seen": "2026-12-12",
+  "latest_release": "v1.4.308",
   "license": "MIT",
-  "pushed_at": "2026-12-10",
-  "readme_chars": 21707,
-  "readme_hash": "9a32335c0409",
+  "pushed_at": "2026-12-12",
+  "readme_chars": 21759,
+  "readme_hash": "0d943078ea6d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 18091,
-    "gain7_source": "snapshot-partial",
+    "gain7": 20073,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.72,
+    "persistence": 0.79,
     "practical": 1.0,
-    "total": 94.0,
-    "trending_days_30": 6,
-    "velocity": 0.99
+    "total": 95.8,
+    "trending_days_30": 7,
+    "velocity": 1.0
   },
   "stars": {
     "2026-12-05": 157143,
@@ -63,7 +63,8 @@
     "2026-12-07": 161797,
     "2026-12-08": 165285,
     "2026-12-09": 168433,
-    "2026-12-10": 170065
+    "2026-12-10": 170065,
+    "2026-12-12": 177216
   },
   "topics": [
     "agent-ide",
@@ -105,6 +106,9 @@
     },
     "2026-12-10": {
       "weekly": 17969
+    },
+    "2026-12-12": {
+      "weekly": 19578
     }
   },
   "url": "https://github.com/stablyai/orca"

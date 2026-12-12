@@ -26,36 +26,36 @@
     }
   },
   "archived": false,
-  "contributors": 297,
+  "contributors": 301,
   "created_at": "2022-08-05",
   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-  "details_at": "2026-12-05",
+  "details_at": "2026-12-12",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 2923,
+  "forks": 2876,
   "full_name": "Infisical/infisical",
   "homepage": "https://infisical.com",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-10",
-  "latest_release": "v0.167.23",
+  "last_seen": "2026-12-12",
+  "latest_release": "v0.167.26",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-12",
   "readme_chars": 20190,
   "readme_hash": "03a480b524d9",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2814,
-    "gain7_source": "snapshot-partial",
+    "gain7": 2311,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.72,
+    "persistence": 0.79,
     "practical": 1.0,
-    "total": 87.5,
-    "trending_days_30": 6,
-    "velocity": 0.8
+    "total": 88.2,
+    "trending_days_30": 7,
+    "velocity": 0.78
   },
   "stars": {
     "2026-12-05": 31532,
@@ -63,7 +63,8 @@
     "2026-12-07": 32794,
     "2026-12-08": 33287,
     "2026-12-09": 33458,
-    "2026-12-10": 33542
+    "2026-12-10": 33542,
+    "2026-12-12": 33843
   },
   "topics": [
     "acme",
@@ -105,6 +106,9 @@
     },
     "2026-12-10": {
       "weekly": 2562
+    },
+    "2026-12-12": {
+      "weekly": 2684
     }
   },
   "url": "https://github.com/Infisical/infisical"

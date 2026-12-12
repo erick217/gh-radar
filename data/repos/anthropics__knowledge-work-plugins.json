@@ -20,10 +20,10 @@
   "contributors": 33,
   "created_at": "2026-01-23",
   "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 4227,
+  "forks": 4246,
   "full_name": "anthropics/knowledge-work-plugins",
   "homepage": null,
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-10-31",
   "latest_release": null,
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-09",
-  "readme_chars": 6059,
-  "readme_hash": "306e32da15b7",
+  "pushed_at": "2026-12-11",
+  "readme_chars": 6488,
+  "readme_hash": "31f848f3f4de",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 426,
+    "gain7": 319,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 60.9,
+    "total": 59.9,
     "trending_days_30": 0,
-    "velocity": 0.61
+    "velocity": 0.58
   },
   "stars": {
     "2026-10-29": 33774,
@@ -87,7 +87,8 @@
     "2026-12-07": 37696,
     "2026-12-08": 37730,
     "2026-12-09": 37771,
-    "2026-12-10": 37807
+    "2026-12-10": 37807,
+    "2026-12-12": 37934
   },
   "topics": [],
   "trending": {

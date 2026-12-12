@@ -20,10 +20,10 @@
   "contributors": 27,
   "created_at": "2026-02-19",
   "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 8669,
+  "forks": 8720,
   "full_name": "Leonxlnx/taste-skill",
   "homepage": "https://tasteskill.dev",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-06",
   "latest_release": "v2.5.1",
   "license": "MIT",
-  "pushed_at": "2026-12-04",
+  "pushed_at": "2026-12-11",
   "readme_chars": 20603,
   "readme_hash": "53dbb79d19e3",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4365,
+    "gain7": 2850,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 80.6,
+    "total": 79.1,
     "trending_days_30": 0,
-    "velocity": 0.85
+    "velocity": 0.8
   },
   "stars": {
     "2026-10-29": 105155,
@@ -87,7 +87,8 @@
     "2026-12-07": 126560,
     "2026-12-08": 126989,
     "2026-12-09": 127431,
-    "2026-12-10": 127673
+    "2026-12-10": 127673,
+    "2026-12-12": 128582
   },
   "topics": [
     "agent-skills",

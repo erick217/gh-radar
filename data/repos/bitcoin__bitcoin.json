@@ -26,36 +26,36 @@
     }
   },
   "archived": false,
-  "contributors": 1381,
+  "contributors": 1384,
   "created_at": "2010-12-19",
   "description": "Bitcoin Core integration/staging tree",
-  "details_at": "2026-12-05",
+  "details_at": "2026-12-12",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 39869,
+  "forks": 39809,
   "full_name": "bitcoin/bitcoin",
   "homepage": "https://bitcoincore.org/en/download",
   "install_hint": false,
   "language": "C++",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "latest_release": "v31.3",
   "license": "MIT",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-12",
   "readme_chars": 3489,
   "readme_hash": "86f4f2a7275e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1597,
-    "gain7_source": "snapshot-partial",
+    "gain7": 1242,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.72,
+    "persistence": 0.79,
     "practical": 1.0,
-    "total": 85.5,
-    "trending_days_30": 6,
-    "velocity": 0.74
+    "total": 86.0,
+    "trending_days_30": 7,
+    "velocity": 0.72
   },
   "stars": {
     "2026-12-05": 91139,
@@ -63,7 +63,8 @@
     "2026-12-07": 91930,
     "2026-12-08": 92183,
     "2026-12-09": 92251,
-    "2026-12-10": 92280
+    "2026-12-10": 92280,
+    "2026-12-12": 92381
   },
   "topics": [
     "bitcoin",
@@ -91,6 +92,9 @@
     },
     "2026-12-10": {
       "weekly": 1541
+    },
+    "2026-12-12": {
+      "weekly": 1547
     }
   },
   "url": "https://github.com/bitcoin/bitcoin"

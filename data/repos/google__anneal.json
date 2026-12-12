@@ -32,33 +32,34 @@
   "details_at": "2026-12-10",
   "first_seen": "2026-12-10",
   "fork": false,
-  "forks": 71,
+  "forks": 141,
   "full_name": "google/anneal",
   "homepage": "https://anneal.rs",
   "install_hint": false,
   "language": "Lean",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "latest_release": "anneal-v0.2.0-alpha.17",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-12",
   "readme_chars": 12645,
   "readme_hash": "88fcf4c555c0",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1256,
+    "gain7": 1733,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 0.6,
-    "total": 65.2,
+    "total": 66.4,
     "trending_days_30": 0,
-    "velocity": 0.72
+    "velocity": 0.75
   },
   "stars": {
-    "2026-12-10": 2870
+    "2026-12-10": 2870,
+    "2026-12-12": 4457
   },
   "topics": [
     "formal-verification",

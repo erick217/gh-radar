@@ -20,10 +20,10 @@
   "contributors": 56,
   "created_at": "2025-10-13",
   "description": "The best ChatGPT that $100 can buy.",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 8595,
+  "forks": 8611,
   "full_name": "karpathy/nanochat",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 245,
+    "gain7": 172,
     "gain7_source": "snapshot",
     "health": 0.3,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 49.0,
+    "total": 47.7,
     "trending_days_30": 0,
-    "velocity": 0.56
+    "velocity": 0.52
   },
   "stars": {
     "2026-11-03": 60061,
@@ -82,7 +82,8 @@
     "2026-12-07": 61154,
     "2026-12-08": 61190,
     "2026-12-09": 61214,
-    "2026-12-10": 61230
+    "2026-12-10": 61230,
+    "2026-12-12": 61274
   },
   "topics": [],
   "trending": {

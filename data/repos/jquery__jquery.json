@@ -29,10 +29,10 @@
   "contributors": 349,
   "created_at": "2009-04-03",
   "description": "jQuery JavaScript Library",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 20631,
+  "forks": 20626,
   "full_name": "jquery/jquery",
   "homepage": "https://jquery.com",
   "install_hint": true,
@@ -75,7 +75,8 @@
     "2026-12-07": 60198,
     "2026-12-08": 60173,
     "2026-12-09": 60170,
-    "2026-12-10": 60066
+    "2026-12-10": 60066,
+    "2026-12-12": 60057
   },
   "topics": [
     "jquery"

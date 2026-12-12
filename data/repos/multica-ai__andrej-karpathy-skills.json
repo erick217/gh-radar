@@ -20,10 +20,10 @@
   "contributors": 7,
   "created_at": "2026-01-27",
   "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 23810,
+  "forks": 23898,
   "full_name": "multica-ai/andrej-karpathy-skills",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2414,
+    "gain7": 1847,
     "gain7_source": "snapshot",
     "health": 0.3,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 53.0,
+    "total": 52.1,
     "trending_days_30": 0,
-    "velocity": 0.79
+    "velocity": 0.76
   },
   "stars": {
     "2026-10-29": 226249,
@@ -87,7 +87,8 @@
     "2026-12-07": 239076,
     "2026-12-08": 239335,
     "2026-12-09": 239608,
-    "2026-12-10": 239739
+    "2026-12-10": 239739,
+    "2026-12-12": 240476
   },
   "topics": [],
   "trending": {

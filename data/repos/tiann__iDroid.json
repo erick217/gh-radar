@@ -1,0 +1,70 @@
+{
+  "ai": {
+    "at": "2026-12-12",
+    "category": "其他/其他",
+    "form": "移动应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布可下载的 APK（v0.6）并内置首启引导，普通用户可安装运行；但需 8GB 内存与约 50GB 存储，且项目自述功能尚不完整。",
+    "summary": "在安卓手机上以普通应用方式原生运行未修改的 iOS，无需 root 或刷机",
+    "tags": [
+      "Android",
+      "iOS",
+      "虚拟机",
+      "兼容层",
+      "arm64"
+    ],
+    "usage": {
+      "completion_tokens": 393,
+      "cost_cny": 0.008768,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2799,
+      "prompt_tokens": 3439,
+      "reasoning_tokens": 283,
+      "total_tokens": 3832
+    }
+  },
+  "archived": false,
+  "contributors": 50,
+  "created_at": "2026-12-09",
+  "description": "Open an app. You're in iOS.",
+  "details_at": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "fork": false,
+  "forks": 1020,
+  "full_name": "tiann/iDroid",
+  "homepage": "https://idroid.run/",
+  "install_hint": true,
+  "language": "C++",
+  "last_seen": "2026-12-12",
+  "latest_release": "v0.6",
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-12",
+  "readme_chars": 9772,
+  "readme_hash": "5690050aed54",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 9581,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 80.4,
+    "trending_days_30": 0,
+    "velocity": 0.93
+  },
+  "stars": {
+    "2026-12-12": 9581
+  },
+  "topics": [
+    "android",
+    "ios",
+    "virtual-machine"
+  ],
+  "trending": {},
+  "url": "https://github.com/tiann/iDroid"
+}

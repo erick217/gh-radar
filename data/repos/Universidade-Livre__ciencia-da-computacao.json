@@ -29,10 +29,10 @@
   "contributors": 34,
   "created_at": "2021-06-27",
   "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-  "details_at": "2026-12-05",
+  "details_at": "2026-12-12",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 1761,
+  "forks": 1770,
   "full_name": "Universidade-Livre/ciencia-da-computacao",
   "homepage": null,
   "install_hint": false,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 160,
-    "gain7_source": "snapshot-partial",
+    "gain7": 148,
+    "gain7_source": "snapshot",
     "health": 0.3,
     "included": false,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.8,
-    "total": 48.9,
+    "total": 48.6,
     "trending_days_30": 1,
     "velocity": 0.51
   },
@@ -63,7 +63,8 @@
     "2026-12-07": 21428,
     "2026-12-08": 21453,
     "2026-12-09": 21468,
-    "2026-12-10": 21486
+    "2026-12-10": 21486,
+    "2026-12-12": 21520
   },
   "topics": [
     "awesome-list",

@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 9106,
+  "contributors": 9126,
   "created_at": "2010-06-16",
   "description": "Empowering everyone to build reliable and efficient software.",
-  "details_at": "2026-12-05",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 16667,
+  "forks": 16538,
   "full_name": "rust-lang/rust",
   "homepage": "https://www.rust-lang.org",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-07",
   "latest_release": "1.100.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-12",
   "readme_chars": 3304,
   "readme_hash": "ca1b4af10977",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 0,
+    "gain7": 197,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": false,
+    "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 51.0,
+    "total": 69.7,
     "trending_days_30": 0,
-    "velocity": 0.0
+    "velocity": 0.53
   },
   "stars": {
     "2026-11-07": 121532,
@@ -78,7 +78,8 @@
     "2026-12-07": 122529,
     "2026-12-08": 122558,
     "2026-12-09": 122617,
-    "2026-12-10": 122541
+    "2026-12-10": 122541,
+    "2026-12-12": 122546
   },
   "topics": [
     "compiler",

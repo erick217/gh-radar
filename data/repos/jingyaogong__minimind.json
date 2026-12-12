@@ -29,10 +29,10 @@
   "contributors": 33,
   "created_at": "2024-07-27",
   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-18",
   "fork": false,
-  "forks": 9970,
+  "forks": 10016,
   "full_name": "jingyaogong/minimind",
   "homepage": "https://jingyaogong.github.io/minimind",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2973,
+    "gain7": 1065,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 93.3,
+    "total": 89.6,
     "trending_days_30": 12,
-    "velocity": 0.81
+    "velocity": 0.7
   },
   "stars": {
     "2026-11-18": 66309,
@@ -76,7 +76,8 @@
     "2026-12-07": 75852,
     "2026-12-08": 76039,
     "2026-12-09": 76219,
-    "2026-12-10": 76319
+    "2026-12-10": 76319,
+    "2026-12-12": 76685
   },
   "topics": [
     "artificial-intelligence",

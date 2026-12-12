@@ -26,36 +26,36 @@
     }
   },
   "archived": false,
-  "contributors": 62,
+  "contributors": 65,
   "created_at": "2024-12-02",
   "description": "The Open Standard for Generative UI",
-  "details_at": "2026-12-05",
+  "details_at": "2026-12-12",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 1731,
+  "forks": 1698,
   "full_name": "thesysdev/openui",
   "homepage": "https://www.openui.com",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-10",
-  "latest_release": "@openuidev/react-lang@1.2.1",
+  "last_seen": "2026-12-12",
+  "latest_release": "@openuidev/dashboard-library@1.2.0",
   "license": "MIT",
-  "pushed_at": "2026-12-09",
-  "readme_chars": 16631,
-  "readme_hash": "d65ef178bec3",
+  "pushed_at": "2026-12-11",
+  "readme_chars": 19944,
+  "readme_hash": "c67fef8af05a",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 6446,
-    "gain7_source": "snapshot-partial",
+    "gain7": 5468,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.72,
+    "persistence": 0.79,
     "practical": 1.0,
-    "total": 90.4,
-    "trending_days_30": 6,
-    "velocity": 0.89
+    "total": 91.2,
+    "trending_days_30": 7,
+    "velocity": 0.87
   },
   "stars": {
     "2026-12-05": 17535,
@@ -63,7 +63,8 @@
     "2026-12-07": 19888,
     "2026-12-08": 21162,
     "2026-12-09": 21917,
-    "2026-12-10": 22139
+    "2026-12-10": 22139,
+    "2026-12-12": 23003
   },
   "topics": [
     "ag-ui",
@@ -97,6 +98,9 @@
     },
     "2026-12-10": {
       "weekly": 6157
+    },
+    "2026-12-12": {
+      "weekly": 5928
     }
   },
   "url": "https://github.com/thesysdev/openui"

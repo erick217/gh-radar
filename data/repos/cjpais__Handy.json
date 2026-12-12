@@ -23,7 +23,7 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 3986,
+  "forks": 4027,
   "full_name": "cjpais/Handy",
   "homepage": "https://handy.computer",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1197,
+    "gain7": 851,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 76.1,
+    "total": 74.8,
     "trending_days_30": 0,
-    "velocity": 0.72
+    "velocity": 0.68
   },
   "stars": {
     "2026-11-02": 36856,
@@ -83,7 +83,8 @@
     "2026-12-07": 41652,
     "2026-12-08": 41778,
     "2026-12-09": 41902,
-    "2026-12-10": 41995
+    "2026-12-10": 41995,
+    "2026-12-12": 42300
   },
   "topics": [
     "accessibility",

@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-12",
+    "category": "AI/Agent",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 npx 安装方式、WebGL2 引擎、页面模板和 Node 脚本，需 Node 22 与 Chrome 即可运行。",
+    "summary": "用于制作像素画游戏与动画的智能体技能，含WebGL2引擎与Node工具",
+    "tags": [
+      "像素画",
+      "游戏开发",
+      "动画",
+      "Agent Skill",
+      "WebGL2"
+    ],
+    "usage": {
+      "completion_tokens": 587,
+      "cost_cny": 0.01115,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3214,
+      "prompt_tokens": 3854,
+      "reasoning_tokens": 493,
+      "total_tokens": 4441
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-12-04",
+  "description": "An Agent Skill for making pixel art games and animations",
+  "details_at": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "fork": false,
+  "forks": 208,
+  "full_name": "xikhar/pixelcore",
+  "homepage": null,
+  "install_hint": true,
+  "language": "JavaScript",
+  "last_seen": "2026-12-12",
+  "latest_release": "v0.2.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-05",
+  "readme_chars": 11770,
+  "readme_hash": "32a1d6a97903",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2331,
+    "gain7_source": "age",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 67.9,
+    "trending_days_30": 0,
+    "velocity": 0.78
+  },
+  "stars": {
+    "2026-12-12": 2664
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/xikhar/pixelcore"
+}

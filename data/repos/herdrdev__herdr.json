@@ -20,16 +20,16 @@
   "contributors": 91,
   "created_at": "2026-03-27",
   "description": "the runtime your coding agents live on",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 4443,
+  "forks": 4452,
   "full_name": "herdrdev/herdr",
   "homepage": "https://herdr.dev",
   "install_hint": true,
   "language": "Rust",
   "last_seen": "2026-11-12",
-  "latest_release": "v0.9.5",
+  "latest_release": "preview-2026-12-05-47171967debc",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-05",
   "readme_chars": 4943,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1414,
+    "gain7": 979,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 78.0,
+    "total": 76.7,
     "trending_days_30": 1,
-    "velocity": 0.73
+    "velocity": 0.7
   },
   "stars": {
     "2026-11-12": 50444,
@@ -73,7 +73,8 @@
     "2026-12-07": 54569,
     "2026-12-08": 54778,
     "2026-12-09": 54945,
-    "2026-12-10": 55013
+    "2026-12-10": 55013,
+    "2026-12-12": 55258
   },
   "topics": [
     "agent",

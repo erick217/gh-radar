@@ -20,33 +20,35 @@
   "contributors": 24,
   "created_at": "2024-12-28",
   "description": "TradingAgents: Towards Agentic Finance Research",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 24074,
+  "forks": 24114,
   "full_name": "TauricResearch/TradingAgents",
   "homepage": "https://tauric.ai",
   "install_hint": true,
   "language": "TypeScript",
   "last_seen": "2026-12-05",
-  "latest_release": "v1.0.1",
+  "latest_release": "v1.0.2",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-12",
   "readme_chars": 7098,
   "readme_hash": "c7d60b6fc387",
   "score": {
     "excluded": null,
-    "flags": [],
-    "gain7": 1770,
+    "flags": [
+      "单日暴涨"
+    ],
+    "gain7": 797,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.07,
     "practical": 1.0,
-    "total": 78.8,
+    "total": 60.0,
     "trending_days_30": 1,
-    "velocity": 0.76
+    "velocity": 0.67
   },
   "stars": {
     "2026-10-29": 118157,
@@ -87,11 +89,13 @@
     "2026-12-07": 125677,
     "2026-12-08": 125777,
     "2026-12-09": 125878,
-    "2026-12-10": 125941
+    "2026-12-10": 125941,
+    "2026-12-12": 126154
   },
   "topics": [
     "agent",
     "finance",
+    "investment",
     "llm",
     "multiagent",
     "trading"

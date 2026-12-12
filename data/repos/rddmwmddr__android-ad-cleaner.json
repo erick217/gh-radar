@@ -20,10 +20,10 @@
   "contributors": 46,
   "created_at": "2026-10-24",
   "description": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 814,
+  "forks": 815,
   "full_name": "rddmwmddr/android-ad-cleaner",
   "homepage": null,
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-22",
   "latest_release": "v0.4.5",
   "license": "MIT",
-  "pushed_at": "2026-12-01",
+  "pushed_at": "2026-12-12",
   "readme_chars": 19519,
   "readme_hash": "7a14a8cb0cc5",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 388,
+    "gain7": 248,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 68.1,
+    "total": 66.5,
     "trending_days_30": 0,
-    "velocity": 0.6
+    "velocity": 0.56
   },
   "stars": {
     "2026-10-29": 4643,
@@ -87,7 +87,8 @@
     "2026-12-07": 9449,
     "2026-12-08": 9487,
     "2026-12-09": 9513,
-    "2026-12-10": 9532
+    "2026-12-10": 9532,
+    "2026-12-12": 9629
   },
   "topics": [
     "adb",

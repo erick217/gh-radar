@@ -1,0 +1,79 @@
+{
+  "ai": {
+    "at": "2026-12-12",
+    "category": "开发工具/测试与调试",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可安装的 Python CLI 和较完整的安装运行文档，能直接启动模拟器与 KVM 虚拟机，但需自行准备 Xcode 资源并受 Apple 许可限制。",
+    "summary": "在 Linux 上运行 Apple 模拟器和 macOS 虚拟机的命令行工具",
+    "tags": [
+      "Linux",
+      "iOS模拟器",
+      "macOS虚拟机",
+      "KVM",
+      "SwiftUI"
+    ],
+    "usage": {
+      "completion_tokens": 592,
+      "cost_cny": 0.013304,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 4271,
+      "prompt_tokens": 4911,
+      "reasoning_tokens": 488,
+      "total_tokens": 5503
+    }
+  },
+  "archived": false,
+  "contributors": 2,
+  "created_at": "2026-12-08",
+  "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+  "details_at": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "fork": false,
+  "forks": 242,
+  "full_name": "anshpay/simbox",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-12",
+  "latest_release": "v0.1.1",
+  "license": "MIT",
+  "pushed_at": "2026-12-12",
+  "readme_chars": 21576,
+  "readme_hash": "0689161d2174",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2676,
+    "gain7_source": "age",
+    "health": 0.85,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 72.1,
+    "trending_days_30": 0,
+    "velocity": 0.8
+  },
+  "stars": {
+    "2026-12-12": 2676
+  },
+  "topics": [
+    "apple",
+    "devtools",
+    "ios-simulator",
+    "kvm",
+    "linux",
+    "macos",
+    "qemu",
+    "swift",
+    "swiftui",
+    "vulkan",
+    "x86sim",
+    "xcode"
+  ],
+  "trending": {},
+  "url": "https://github.com/anshpay/simbox"
+}

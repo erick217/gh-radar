@@ -16,13 +16,13 @@
     ]
   },
   "archived": false,
-  "contributors": 842,
+  "contributors": 845,
   "created_at": "2016-07-16",
   "description": "All Algorithms implemented in Java",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 21555,
+  "forks": 21556,
   "full_name": "TheAlgorithms/Java",
   "homepage": null,
   "install_hint": false,
@@ -30,22 +30,22 @@
   "last_seen": "2026-11-12",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-10",
   "readme_chars": 1315,
   "readme_hash": "29c5f8c4a028",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 119,
+    "gain7": 46,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.2,
-    "total": 45.8,
+    "total": 42.5,
     "trending_days_30": 1,
-    "velocity": 0.48
+    "velocity": 0.39
   },
   "stars": {
     "2026-11-12": 67164,
@@ -72,7 +72,8 @@
     "2026-12-07": 67467,
     "2026-12-08": 67475,
     "2026-12-09": 67482,
-    "2026-12-10": 67479
+    "2026-12-10": 67479,
+    "2026-12-12": 67482
   },
   "topics": [
     "algorithm",

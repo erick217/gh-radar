@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 3,
+  "contributors": 7,
   "created_at": "2026-11-03",
   "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 556,
+  "forks": 567,
   "full_name": "sarpstar/cinecode",
   "homepage": "https://x.com/sarpstar",
   "install_hint": true,
@@ -41,21 +41,21 @@
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-08",
-  "readme_chars": 41980,
-  "readme_hash": "e5888a116ef0",
+  "readme_chars": 42302,
+  "readme_hash": "d5617ad49a90",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 155,
+    "gain7": 100,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 61.3,
+    "total": 59.8,
     "trending_days_30": 0,
-    "velocity": 0.51
+    "velocity": 0.47
   },
   "stars": {
     "2026-11-20": 2791,
@@ -74,7 +74,8 @@
     "2026-12-07": 3387,
     "2026-12-08": 3407,
     "2026-12-09": 3417,
-    "2026-12-10": 3422
+    "2026-12-10": 3422,
+    "2026-12-12": 3463
   },
   "topics": [],
   "trending": {},

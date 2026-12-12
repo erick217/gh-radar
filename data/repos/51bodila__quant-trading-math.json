@@ -1,0 +1,75 @@
+{
+  "ai": {
+    "at": "2026-12-12",
+    "category": "学习资源/教程与课程",
+    "form": "库",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "可通过 pip 直接安装为 qtmath 库，包含 152 个经单元测试的函数、命令行校验工具与 MCP 服务器，文档完整可上手。",
+    "summary": "量化交易数学公式集，含152个可导入的Python函数与测试",
+    "tags": [
+      "量化交易",
+      "金融数学",
+      "Python",
+      "Black-Scholes",
+      "MCP"
+    ],
+    "usage": {
+      "completion_tokens": 367,
+      "cost_cny": 0.00993,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3484,
+      "prompt_tokens": 4124,
+      "reasoning_tokens": 258,
+      "total_tokens": 4491
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-12-09",
+  "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+  "details_at": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "fork": false,
+  "forks": 812,
+  "full_name": "51bodila/quant-trading-math",
+  "homepage": "https://quant-trading-math.fullist.dev",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-12",
+  "latest_release": null,
+  "license": "MIT",
+  "pushed_at": "2026-12-10",
+  "readme_chars": 11142,
+  "readme_hash": "dac353820e17",
+  "score": {
+    "excluded": null,
+    "flags": [
+      "新建且仅 1 名贡献者"
+    ],
+    "gain7": 3616,
+    "gain7_source": "age",
+    "health": 0.4,
+    "included": false,
+    "is_resource": true,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 47.0,
+    "trending_days_30": 0,
+    "velocity": 0.83
+  },
+  "stars": {
+    "2026-12-12": 3616
+  },
+  "topics": [
+    "algorithmic-trading",
+    "black-scholes",
+    "python",
+    "quant",
+    "quant-interview",
+    "quantitative-finance"
+  ],
+  "trending": {},
+  "url": "https://github.com/51bodila/quant-trading-math"
+}

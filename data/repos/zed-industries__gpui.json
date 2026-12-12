@@ -1,0 +1,81 @@
+{
+  "ai": {
+    "at": "2026-12-12",
+    "category": "前端/框架",
+    "form": "框架",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布到 crates.io，提供入门文档和可运行示例，虽处于 pre-1.0 但可直接集成使用。",
+    "summary": "Rust 编写的 GPU 加速跨平台 UI 框架，支撑 Zed 编辑器。",
+    "tags": [
+      "Rust",
+      "GUI",
+      "GPU加速",
+      "跨平台",
+      "UI框架"
+    ],
+    "usage": {
+      "completion_tokens": 392,
+      "cost_cny": 0.007046,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1942,
+      "prompt_tokens": 2582,
+      "reasoning_tokens": 304,
+      "total_tokens": 2974
+    }
+  },
+  "archived": false,
+  "contributors": 464,
+  "created_at": "2022-06-20",
+  "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+  "details_at": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "fork": false,
+  "forks": 356,
+  "full_name": "zed-industries/gpui",
+  "homepage": "https://gpui.rs/",
+  "install_hint": false,
+  "language": "Rust",
+  "last_seen": "2026-12-12",
+  "latest_release": null,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-12",
+  "readme_chars": 6282,
+  "readme_hash": "279ab97be04c",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1944,
+    "gain7_source": "trending-daily",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 68.7,
+    "trending_days_30": 1,
+    "velocity": 0.76
+  },
+  "stars": {
+    "2026-12-12": 5777
+  },
+  "topics": [
+    "cross-platform",
+    "desktop",
+    "framework",
+    "gpu",
+    "gpu-acceleration",
+    "gpui",
+    "gui",
+    "mobile",
+    "rust",
+    "web"
+  ],
+  "trending": {
+    "2026-12-12": {
+      "daily": 648
+    }
+  },
+  "url": "https://github.com/zed-industries/gpui"
+}

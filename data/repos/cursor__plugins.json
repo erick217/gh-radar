@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 39,
+  "contributors": 40,
   "created_at": "2026-01-23",
   "description": "Cursor plugin specification and official plugins",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-18",
   "fork": false,
-  "forks": 2682,
+  "forks": 2772,
   "full_name": "cursor/plugins",
   "homepage": null,
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-10",
   "latest_release": null,
   "license": null,
-  "pushed_at": "2026-12-10",
-  "readme_chars": 27779,
-  "readme_hash": "a9436bddd1c2",
+  "pushed_at": "2026-12-12",
+  "readme_chars": 65013,
+  "readme_hash": "2e08f5b5dbd6",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2328,
+    "gain7": 1812,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 0.6,
-    "total": 76.9,
+    "total": 76.0,
     "trending_days_30": 19,
-    "velocity": 0.78
+    "velocity": 0.76
   },
   "stars": {
     "2026-11-18": 17010,
@@ -76,7 +76,8 @@
     "2026-12-07": 22200,
     "2026-12-08": 22459,
     "2026-12-09": 22672,
-    "2026-12-10": 22825
+    "2026-12-10": 22825,
+    "2026-12-12": 23561
   },
   "topics": [],
   "trending": {

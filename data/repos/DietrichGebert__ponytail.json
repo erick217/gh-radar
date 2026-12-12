@@ -1,0 +1,81 @@
+{
+  "ai": {
+    "at": "2026-12-12",
+    "category": "AI/Agent",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可安装的 Claude Code/Codex 插件及通用 AGENTS.md，安装文档完整，可直接启用。",
+    "summary": "让 AI 编程代理像资深懒开发者一样，只写必要代码。",
+    "tags": [
+      "agent-skills",
+      "Claude Code",
+      "提示词工程",
+      "YAGNI",
+      "代码简化"
+    ],
+    "usage": {
+      "completion_tokens": 349,
+      "cost_cny": 0.01026,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3721,
+      "prompt_tokens": 4361,
+      "reasoning_tokens": 262,
+      "total_tokens": 4710
+    }
+  },
+  "archived": false,
+  "contributors": 144,
+  "created_at": "2026-06-12",
+  "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+  "details_at": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "fork": false,
+  "forks": 12355,
+  "full_name": "DietrichGebert/ponytail",
+  "homepage": "https://ponytail.dev",
+  "install_hint": false,
+  "language": "JavaScript",
+  "last_seen": "2026-12-12",
+  "latest_release": "v5.4.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-12",
+  "readme_chars": 15730,
+  "readme_hash": "1502fc384e3a",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 3330,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 78.1,
+    "trending_days_30": 1,
+    "velocity": 0.82
+  },
+  "stars": {
+    "2026-12-12": 210147
+  },
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "cursor-rules",
+    "developer-tools",
+    "llm",
+    "prompt-engineering",
+    "yagni"
+  ],
+  "trending": {
+    "2026-12-12": {
+      "daily": 1110
+    }
+  },
+  "url": "https://github.com/DietrichGebert/ponytail"
+}

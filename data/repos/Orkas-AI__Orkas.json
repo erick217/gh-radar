@@ -23,7 +23,7 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 510,
+  "forks": 497,
   "full_name": "Orkas-AI/Orkas",
   "homepage": "https://orkas.ai?source=gh-orkas",
   "install_hint": false,
@@ -31,7 +31,7 @@
   "last_seen": "2026-11-01",
   "latest_release": "v2026.11.26",
   "license": "MIT",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-11",
   "readme_chars": 27768,
   "readme_hash": "dbbb50b246dd",
   "score": {
@@ -84,7 +84,8 @@
     "2026-12-07": 7701,
     "2026-12-08": 7703,
     "2026-12-09": 7712,
-    "2026-12-10": 7715
+    "2026-12-10": 7715,
+    "2026-12-12": 7427
   },
   "topics": [
     "agent-collaboration",

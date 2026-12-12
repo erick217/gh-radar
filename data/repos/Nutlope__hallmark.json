@@ -23,7 +23,7 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 3878,
+  "forks": 3943,
   "full_name": "Nutlope/hallmark",
   "homepage": "https://www.usehallmark.com/",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5741,
+    "gain7": 2657,
     "gain7_source": "snapshot",
-    "health": 0.7,
+    "health": 0.5,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.3,
     "practical": 1.0,
-    "total": 75.5,
-    "trending_days_30": 1,
-    "velocity": 0.87
+    "total": 66.4,
+    "trending_days_30": 0,
+    "velocity": 0.8
   },
   "stars": {
     "2026-11-01": 44121,
@@ -84,7 +84,8 @@
     "2026-12-07": 68003,
     "2026-12-08": 68479,
     "2026-12-09": 68787,
-    "2026-12-10": 68992
+    "2026-12-10": 68992,
+    "2026-12-12": 69680
   },
   "topics": [],
   "trending": {

@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 43,
+  "contributors": 61,
   "created_at": "2026-11-02",
   "description": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 216,
+  "forks": 228,
   "full_name": "expo/exact",
   "homepage": null,
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-30",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-10",
-  "readme_chars": 46231,
-  "readme_hash": "8288fa3aab57",
+  "pushed_at": "2026-12-12",
+  "readme_chars": 46250,
+  "readme_hash": "71a33a535601",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 722,
+    "gain7": 206,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.4,
-    "total": 54.8,
+    "total": 50.3,
     "trending_days_30": 0,
-    "velocity": 0.66
+    "velocity": 0.54
   },
   "stars": {
     "2026-11-13": 3540,
@@ -72,7 +72,8 @@
     "2026-12-07": 5999,
     "2026-12-08": 6042,
     "2026-12-09": 6077,
-    "2026-12-10": 6088
+    "2026-12-10": 6088,
+    "2026-12-12": 6137
   },
   "topics": [
     "ai-agents",

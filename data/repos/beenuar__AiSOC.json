@@ -23,7 +23,7 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 960,
+  "forks": 972,
   "full_name": "beenuar/AiSOC",
   "homepage": "https://beenuar.github.io/AiSOC/",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-02",
   "latest_release": "v24.2.0",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-11",
   "readme_chars": 25075,
   "readme_hash": "df2a72626819",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1348,
+    "gain7": 473,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 76.5,
+    "total": 72.8,
     "trending_days_30": 0,
-    "velocity": 0.73
+    "velocity": 0.62
   },
   "stars": {
     "2026-11-02": 6440,
@@ -83,7 +83,8 @@
     "2026-12-07": 9631,
     "2026-12-08": 9746,
     "2026-12-09": 9862,
-    "2026-12-10": 9933
+    "2026-12-10": 9933,
+    "2026-12-12": 9842
   },
   "topics": [
     "agentic-ai",

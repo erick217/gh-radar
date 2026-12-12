@@ -23,7 +23,7 @@
   "details_at": "2026-12-06",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 6309,
+  "forks": 6183,
   "full_name": "tailwindlabs/tailwindcss",
   "homepage": "https://tailwindcss.com/",
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 267,
+    "gain7": 7,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": true,
+    "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 66.8,
+    "total": 54.3,
     "trending_days_30": 0,
-    "velocity": 0.56
+    "velocity": 0.21
   },
   "stars": {
     "2026-11-08": 98581,
@@ -77,7 +77,8 @@
     "2026-12-07": 99194,
     "2026-12-08": 99221,
     "2026-12-09": 99239,
-    "2026-12-10": 99242
+    "2026-12-10": 99242,
+    "2026-12-12": 99148
   },
   "topics": [
     "css",

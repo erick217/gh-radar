@@ -16,13 +16,13 @@
     ]
   },
   "archived": false,
-  "contributors": 44,
+  "contributors": 48,
   "created_at": "2026-10-08",
   "description": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 232,
+  "forks": 235,
   "full_name": "T-Auto/dsh-ops",
   "homepage": null,
   "install_hint": true,
@@ -30,22 +30,22 @@
   "last_seen": "2026-11-06",
   "latest_release": "v0.5.7",
   "license": "MIT",
-  "pushed_at": "2026-12-05",
+  "pushed_at": "2026-12-12",
   "readme_chars": 10916,
   "readme_hash": "d1f516afefd5",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 104,
+    "gain7": 83,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 67.4,
+    "total": 66.7,
     "trending_days_30": 0,
-    "velocity": 0.47
+    "velocity": 0.45
   },
   "stars": {
     "2026-10-29": 4753,
@@ -86,7 +86,8 @@
     "2026-12-07": 6159,
     "2026-12-08": 6168,
     "2026-12-09": 6182,
-    "2026-12-10": 6190
+    "2026-12-10": 6190,
+    "2026-12-12": 6221
   },
   "topics": [
     "dsh",

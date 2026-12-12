@@ -20,10 +20,10 @@
   "contributors": 1,
   "created_at": "2026-10-03",
   "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2170,
+  "forks": 2212,
   "full_name": "Jakeschincariol/replica-skill",
   "homepage": "https://opusjake.ai",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 911,
+    "gain7": 508,
     "gain7_source": "snapshot",
     "health": 0.2,
-    "included": true,
+    "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 55.1,
+    "total": 53.0,
     "trending_days_30": 0,
-    "velocity": 0.69
+    "velocity": 0.63
   },
   "stars": {
     "2026-10-29": 6382,
@@ -87,7 +87,8 @@
     "2026-12-07": 11732,
     "2026-12-08": 11823,
     "2026-12-09": 11891,
-    "2026-12-10": 11922
+    "2026-12-10": 11922,
+    "2026-12-12": 12084
   },
   "topics": [
     "agent",

@@ -17,36 +17,36 @@
     ]
   },
   "archived": false,
-  "contributors": 66,
+  "contributors": 67,
   "created_at": "2026-08-17",
   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1908,
+  "forks": 2000,
   "full_name": "CopilotKit/OpenBot",
   "homepage": "https://open.bot",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-11-13",
-  "latest_release": "v1.2.10",
+  "last_seen": "2026-12-12",
+  "latest_release": "v1.2.18",
   "license": "MIT",
-  "pushed_at": "2026-12-10",
-  "readme_chars": 57015,
-  "readme_hash": "4c3d0204c007",
+  "pushed_at": "2026-12-12",
+  "readme_chars": 59210,
+  "readme_hash": "04863028b8d8",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 947,
+    "gain7": 664,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 76.6,
-    "trending_days_30": 1,
-    "velocity": 0.69
+    "total": 76.8,
+    "trending_days_30": 2,
+    "velocity": 0.66
   },
   "stars": {
     "2026-10-29": 7829,
@@ -87,7 +87,8 @@
     "2026-12-07": 14820,
     "2026-12-08": 14890,
     "2026-12-09": 14961,
-    "2026-12-10": 14996
+    "2026-12-10": 14996,
+    "2026-12-12": 15375
   },
   "topics": [
     "ag-ui",
@@ -113,6 +114,9 @@
     },
     "2026-11-13": {
       "daily": 298
+    },
+    "2026-12-12": {
+      "daily": 223
     }
   },
   "url": "https://github.com/CopilotKit/OpenBot"

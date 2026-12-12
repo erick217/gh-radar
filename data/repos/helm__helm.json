@@ -32,7 +32,7 @@
   "details_at": "2026-12-08",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 7998,
+  "forks": 7990,
   "full_name": "helm/helm",
   "homepage": "https://helm.sh",
   "install_hint": true,
@@ -40,27 +40,28 @@
   "last_seen": "2026-12-08",
   "latest_release": "v4.3.3",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-12",
   "readme_chars": 4410,
   "readme_hash": "beb58de72758",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 51,
-    "gain7_source": "trending-daily",
+    "gain7": 310,
+    "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 63.4,
+    "total": 72.7,
     "trending_days_30": 1,
-    "velocity": 0.4
+    "velocity": 0.58
   },
   "stars": {
     "2026-12-08": 30648,
     "2026-12-09": 30820,
-    "2026-12-10": 30822
+    "2026-12-10": 30822,
+    "2026-12-12": 30825
   },
   "topics": [
     "chart",

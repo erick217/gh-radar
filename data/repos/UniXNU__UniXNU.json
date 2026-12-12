@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 23,
+  "contributors": 24,
   "created_at": "2026-10-19",
   "description": "Run iOS and macOS on non-Apple ARM64 hardware through UEFI.",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 569,
+  "forks": 576,
   "full_name": "UniXNU/UniXNU",
   "homepage": "https://unixnu.com",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-17",
   "latest_release": null,
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-12",
   "readme_chars": 3282,
   "readme_hash": "5b74eff56a86",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 169,
+    "gain7": 121,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 53.7,
+    "total": 52.5,
     "trending_days_30": 0,
-    "velocity": 0.52
+    "velocity": 0.49
   },
   "stars": {
     "2026-11-17": 2958,
@@ -77,7 +77,8 @@
     "2026-12-07": 3332,
     "2026-12-08": 3342,
     "2026-12-09": 3360,
-    "2026-12-10": 3376
+    "2026-12-10": 3376,
+    "2026-12-12": 3417
   },
   "topics": [
     "unixnu"

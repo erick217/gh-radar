@@ -20,10 +20,10 @@
   "contributors": 146,
   "created_at": "2021-12-26",
   "description": "This repository started out as a learning in public project for myself and has now become a structured learning map for many in the community. We have 3 years under our belt covering all things DevOps, including Principles, Processes, Tooling and Use Cases surrounding this vast topic.",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 6814,
+  "forks": 6815,
   "full_name": "MichaelCade/90DaysOfDevOps",
   "homepage": "https://www.90daysofdevops.com/",
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 39,
+    "gain7": 28,
     "gain7_source": "snapshot",
     "health": 0.6,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 54.0,
+    "total": 52.9,
     "trending_days_30": 0,
-    "velocity": 0.37
+    "velocity": 0.34
   },
   "stars": {
     "2026-11-05": 30641,
@@ -80,7 +80,8 @@
     "2026-12-07": 30992,
     "2026-12-08": 30994,
     "2026-12-09": 31002,
-    "2026-12-10": 31004
+    "2026-12-10": 31004,
+    "2026-12-12": 31013
   },
   "topics": [
     "ansible",

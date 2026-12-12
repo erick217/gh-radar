@@ -29,10 +29,10 @@
   "contributors": 117,
   "created_at": "2026-04-04",
   "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-  "details_at": "2026-12-05",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 7390,
+  "forks": 7385,
   "full_name": "JuliusBrussee/caveman",
   "homepage": "https://docs.caveman.so/caveman",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2073,
+    "gain7": 1347,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 80.8,
+    "total": 79.3,
     "trending_days_30": 2,
-    "velocity": 0.77
+    "velocity": 0.73
   },
   "stars": {
     "2026-11-14": 119915,
@@ -80,7 +80,8 @@
     "2026-12-07": 125323,
     "2026-12-08": 125528,
     "2026-12-09": 125744,
-    "2026-12-10": 125866
+    "2026-12-10": 125866,
+    "2026-12-12": 126323
   },
   "topics": [
     "ai",

@@ -20,10 +20,10 @@
   "contributors": 1,
   "created_at": "2026-10-26",
   "description": "Skills for AI coding agents.",
-  "details_at": "2026-12-04",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 285,
+  "forks": 300,
   "full_name": "benjitaylor/skills",
   "homepage": null,
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 255,
+    "gain7": 226,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 50.1,
+    "total": 49.7,
     "trending_days_30": 0,
-    "velocity": 0.56
+    "velocity": 0.55
   },
   "stars": {
     "2026-11-12": 3135,
@@ -73,7 +73,8 @@
     "2026-12-07": 4492,
     "2026-12-08": 4514,
     "2026-12-09": 4534,
-    "2026-12-10": 4555
+    "2026-12-10": 4555,
+    "2026-12-12": 4679
   },
   "topics": [],
   "trending": {},

@@ -17,19 +17,19 @@
     ]
   },
   "archived": false,
-  "contributors": 2721,
+  "contributors": 2722,
   "created_at": "2014-09-18",
   "description": "Deliver web apps with confidence 🚀",
-  "details_at": "2026-12-05",
+  "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 28043,
+  "forks": 27900,
   "full_name": "angular/angular",
   "homepage": "https://angular.dev",
   "install_hint": true,
   "language": "TypeScript",
   "last_seen": "2026-11-07",
-  "latest_release": "v21.2.27",
+  "latest_release": "v22.4.0-next.1",
   "license": "MIT",
   "pushed_at": "2026-12-10",
   "readme_chars": 4678,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 63,
+    "gain7": 0,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": true,
+    "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 65.7,
+    "total": 51.0,
     "trending_days_30": 0,
-    "velocity": 0.42
+    "velocity": 0.0
   },
   "stars": {
     "2026-11-07": 101425,
@@ -78,7 +78,8 @@
     "2026-12-07": 101796,
     "2026-12-08": 101755,
     "2026-12-09": 101760,
-    "2026-12-10": 101676
+    "2026-12-10": 101676,
+    "2026-12-12": 101562
   },
   "topics": [
     "angular",

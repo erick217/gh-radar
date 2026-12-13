@@ -32,33 +32,34 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 242,
+  "forks": 292,
   "full_name": "anshpay/simbox",
   "homepage": null,
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "latest_release": "v0.1.1",
   "license": "MIT",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-13",
   "readme_chars": 21576,
   "readme_hash": "0689161d2174",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2676,
+    "gain7": 3054,
     "gain7_source": "age",
     "health": 0.85,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 1.0,
-    "total": 72.1,
+    "total": 72.6,
     "trending_days_30": 0,
-    "velocity": 0.8
+    "velocity": 0.81
   },
   "stars": {
-    "2026-12-12": 2676
+    "2026-12-12": 2676,
+    "2026-12-13": 3054
   },
   "topics": [
     "apple",

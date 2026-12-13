@@ -1,0 +1,75 @@
+{
+  "ai": {
+    "at": "2026-12-13",
+    "category": "安全/安全工具",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可克隆运行的CLI工具，依赖清单和用法文档完整，能直接执行用户名/邮箱搜索并导出PDF/CSV。",
+    "summary": "在600多个社交平台按用户名或邮箱检索账号的OSINT工具",
+    "tags": [
+      "OSINT",
+      "用户名搜索",
+      "邮箱搜索",
+      "信息收集",
+      "Python"
+    ],
+    "usage": {
+      "completion_tokens": 93,
+      "cost_cny": 0.002834,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1032,
+      "prompt_tokens": 1672,
+      "reasoning_tokens": 4,
+      "total_tokens": 1765
+    }
+  },
+  "archived": false,
+  "contributors": 20,
+  "created_at": "2022-05-06",
+  "description": "An OSINT tool to search for accounts by username and email in social networks.",
+  "details_at": "2026-12-13",
+  "first_seen": "2026-12-13",
+  "fork": false,
+  "forks": 1584,
+  "full_name": "antoniaci/blackbird",
+  "homepage": "https://p1ngul1n0.gitbook.io/blackbird/",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-13",
+  "latest_release": null,
+  "license": null,
+  "pushed_at": "2026-11-03",
+  "readme_chars": 3315,
+  "readme_hash": "aaac8186e2b7",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 183,
+    "gain7_source": "trending-daily",
+    "health": 0.5,
+    "included": false,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 0.8,
+    "total": 51.3,
+    "trending_days_30": 1,
+    "velocity": 0.53
+  },
+  "stars": {
+    "2026-12-13": 10614
+  },
+  "topics": [
+    "cybersecurity",
+    "osint",
+    "pentesting",
+    "python"
+  ],
+  "trending": {
+    "2026-12-13": {
+      "daily": 61
+    }
+  },
+  "url": "https://github.com/antoniaci/blackbird"
+}

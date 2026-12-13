@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-30",
   "fork": false,
-  "forks": 547,
+  "forks": 555,
   "full_name": "Leonxlnx/earshot",
   "homepage": "https://leonxlnx.github.io/earshot-site/",
   "install_hint": true,
@@ -87,7 +87,8 @@
     "2026-12-08": 6687,
     "2026-12-09": 6762,
     "2026-12-10": 6810,
-    "2026-12-12": 6975
+    "2026-12-12": 6975,
+    "2026-12-13": 7036
   },
   "topics": [
     "ai-agents",

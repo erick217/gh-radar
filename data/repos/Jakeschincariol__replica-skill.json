@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2212,
+  "forks": 2220,
   "full_name": "Jakeschincariol/replica-skill",
   "homepage": "https://opusjake.ai",
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 508,
+    "gain7": 505,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": false,
@@ -88,7 +88,8 @@
     "2026-12-08": 11823,
     "2026-12-09": 11891,
     "2026-12-10": 11922,
-    "2026-12-12": 12084
+    "2026-12-12": 12084,
+    "2026-12-13": 12149
   },
   "topics": [
     "agent",

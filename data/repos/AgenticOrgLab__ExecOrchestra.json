@@ -51,16 +51,17 @@
     "health": 0.4,
     "included": false,
     "is_resource": false,
-    "persistence": 0.15,
+    "persistence": 0.3,
     "practical": 0.8,
-    "total": 29.0,
+    "total": 32.0,
     "trending_days_30": 0,
     "velocity": 0.0
   },
   "stars": {
     "2026-12-09": 3212,
     "2026-12-10": 3223,
-    "2026-12-12": 3207
+    "2026-12-12": 3207,
+    "2026-12-13": 3207
   },
   "topics": [],
   "trending": {},

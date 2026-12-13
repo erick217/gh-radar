@@ -29,10 +29,10 @@
   "contributors": 7,
   "created_at": "2026-10-29",
   "description": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
-  "details_at": "2026-12-06",
+  "details_at": "2026-12-13",
   "first_seen": "2026-11-15",
   "fork": false,
-  "forks": 1127,
+  "forks": 1128,
   "full_name": "RoutineMiku/apkstart",
   "homepage": null,
   "install_hint": true,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 774,
+    "gain7": 776,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -80,7 +80,8 @@
     "2026-12-08": 11720,
     "2026-12-09": 11818,
     "2026-12-10": 11850,
-    "2026-12-12": 12160
+    "2026-12-12": 12160,
+    "2026-12-13": 12266
   },
   "topics": [
     "android",

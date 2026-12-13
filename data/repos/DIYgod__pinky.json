@@ -32,7 +32,7 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-11-30",
   "fork": false,
-  "forks": 365,
+  "forks": 367,
   "full_name": "DIYgod/pinky",
   "homepage": null,
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-05",
   "latest_release": "v2026.1207.6",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-13",
   "readme_chars": 89320,
   "readme_hash": "acab838931e2",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 342,
+    "gain7": 263,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.6,
+    "total": 70.7,
     "trending_days_30": 0,
-    "velocity": 0.59
+    "velocity": 0.56
   },
   "stars": {
     "2026-11-30": 2903,
@@ -66,7 +66,8 @@
     "2026-12-08": 3262,
     "2026-12-09": 3303,
     "2026-12-10": 3324,
-    "2026-12-12": 3385
+    "2026-12-12": 3385,
+    "2026-12-13": 3409
   },
   "topics": [
     "ai-agent",

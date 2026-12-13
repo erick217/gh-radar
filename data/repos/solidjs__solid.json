@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 1234,
+  "forks": 1236,
   "full_name": "solidjs/solid",
   "homepage": "https://solidjs.com",
   "install_hint": true,
@@ -76,7 +76,8 @@
     "2026-12-08": 37119,
     "2026-12-09": 37130,
     "2026-12-10": 37130,
-    "2026-12-12": 37067
+    "2026-12-12": 37067,
+    "2026-12-13": 37085
   },
   "topics": [
     "declarative",

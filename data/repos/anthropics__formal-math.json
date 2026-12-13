@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 298,
+  "forks": 297,
   "full_name": "anthropics/formal-math",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 461,
+    "gain7": 396,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.72,
     "practical": 0.8,
-    "total": 69.6,
+    "total": 69.0,
     "trending_days_30": 6,
-    "velocity": 0.62
+    "velocity": 0.6
   },
   "stars": {
     "2026-12-05": 1967,
@@ -64,7 +64,8 @@
     "2026-12-08": 2273,
     "2026-12-09": 2354,
     "2026-12-10": 2392,
-    "2026-12-12": 2428
+    "2026-12-12": 2428,
+    "2026-12-13": 2461
   },
   "topics": [],
   "trending": {

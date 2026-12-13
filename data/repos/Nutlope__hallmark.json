@@ -20,10 +20,10 @@
   "contributors": 12,
   "created_at": "2026-04-27",
   "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-  "details_at": "2026-12-06",
+  "details_at": "2026-12-13",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 3943,
+  "forks": 3971,
   "full_name": "Nutlope/hallmark",
   "homepage": "https://www.usehallmark.com/",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2657,
+    "gain7": 2429,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 66.4,
+    "total": 66.1,
     "trending_days_30": 0,
-    "velocity": 0.8
+    "velocity": 0.79
   },
   "stars": {
     "2026-11-01": 44121,
@@ -85,7 +85,8 @@
     "2026-12-08": 68479,
     "2026-12-09": 68787,
     "2026-12-10": 68992,
-    "2026-12-12": 69680
+    "2026-12-12": 69680,
+    "2026-12-13": 69912
   },
   "topics": [],
   "trending": {

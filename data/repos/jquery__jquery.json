@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 20626,
+  "forks": 20628,
   "full_name": "jquery/jquery",
   "homepage": "https://jquery.com",
   "install_hint": true,
@@ -76,7 +76,8 @@
     "2026-12-08": 60173,
     "2026-12-09": 60170,
     "2026-12-10": 60066,
-    "2026-12-12": 60057
+    "2026-12-12": 60057,
+    "2026-12-13": 60058
   },
   "topics": [
     "jquery"

@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 6327,
+  "forks": 6332,
   "full_name": "storytold/lightcraft",
   "homepage": "https://getartcraft.com/apps/lightcraft",
   "install_hint": true,
@@ -31,20 +31,20 @@
   "last_seen": "2026-10-29",
   "latest_release": "v0.22.0-nightly.20261211.48712057072.1.g2f6377ff837f",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-13",
   "readme_chars": 57032,
   "readme_hash": "008e252aa6d1",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 209,
+    "gain7": 203,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 69.9,
+    "total": 69.8,
     "trending_days_30": 0,
     "velocity": 0.54
   },
@@ -88,7 +88,8 @@
     "2026-12-08": 16821,
     "2026-12-09": 16852,
     "2026-12-10": 16869,
-    "2026-12-12": 16929
+    "2026-12-12": 16929,
+    "2026-12-13": 16956
   },
   "topics": [
     "art",

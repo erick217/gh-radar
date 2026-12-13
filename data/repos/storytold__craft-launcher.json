@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1638,
+  "forks": 1640,
   "full_name": "storytold/craft-launcher",
   "homepage": null,
   "install_hint": true,
@@ -88,7 +88,8 @@
     "2026-12-08": 5952,
     "2026-12-09": 5970,
     "2026-12-10": 5978,
-    "2026-12-12": 6025
+    "2026-12-12": 6025,
+    "2026-12-13": 6041
   },
   "topics": [],
   "trending": {},

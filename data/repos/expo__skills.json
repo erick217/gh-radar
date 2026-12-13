@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 298,
+  "forks": 297,
   "full_name": "expo/skills",
   "homepage": null,
   "install_hint": true,
@@ -86,7 +86,8 @@
     "2026-12-08": 4349,
     "2026-12-09": 4363,
     "2026-12-10": 4370,
-    "2026-12-12": 4400
+    "2026-12-12": 4400,
+    "2026-12-13": 4404
   },
   "topics": [],
   "trending": {

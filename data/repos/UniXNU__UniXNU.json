@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 576,
+  "forks": 581,
   "full_name": "UniXNU/UniXNU",
   "homepage": "https://unixnu.com",
   "install_hint": false,
@@ -78,7 +78,8 @@
     "2026-12-08": 3342,
     "2026-12-09": 3360,
     "2026-12-10": 3376,
-    "2026-12-12": 3417
+    "2026-12-12": 3417,
+    "2026-12-13": 3432
   },
   "topics": [
     "unixnu"

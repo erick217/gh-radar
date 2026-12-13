@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-25",
   "fork": false,
-  "forks": 534,
+  "forks": 548,
   "full_name": "Eynnzerr/TelemetryCleaner",
   "homepage": null,
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-10",
   "latest_release": "v1.6",
   "license": "MIT",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-13",
   "readme_chars": 6208,
   "readme_hash": "ed39641718a6",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2761,
+    "gain7": 2963,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 67.5,
+    "total": 67.8,
     "trending_days_30": 0,
-    "velocity": 0.8
+    "velocity": 0.81
   },
   "stars": {
     "2026-11-25": 2968,
@@ -71,7 +71,8 @@
     "2026-12-08": 6255,
     "2026-12-09": 6371,
     "2026-12-10": 6526,
-    "2026-12-12": 8503
+    "2026-12-12": 8503,
+    "2026-12-13": 8853
   },
   "topics": [],
   "trending": {},

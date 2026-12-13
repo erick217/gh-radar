@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-04",
   "fork": false,
-  "forks": 3654,
+  "forks": 3657,
   "full_name": "floci-io/floci",
   "homepage": "https://floci.io/floci/",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-06",
   "latest_release": "2.6.0",
   "license": "MIT",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-13",
   "readme_chars": 48634,
   "readme_hash": "da12692dd1e4",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 153,
+    "gain7": 147,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 68.8,
+    "total": 68.7,
     "trending_days_30": 0,
-    "velocity": 0.51
+    "velocity": 0.5
   },
   "stars": {
     "2026-11-04": 29068,
@@ -82,7 +82,8 @@
     "2026-12-08": 32395,
     "2026-12-09": 32423,
     "2026-12-10": 32441,
-    "2026-12-12": 32495
+    "2026-12-12": 32495,
+    "2026-12-13": 32506
   },
   "topics": [
     "aws",

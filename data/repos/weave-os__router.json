@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 315,
+  "forks": 473,
   "full_name": "weave-os/router",
   "homepage": "https://weaveos.com/products/router",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-12",
   "latest_release": "hmm-model-v1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-13",
   "readme_chars": 8124,
   "readme_hash": "6b211d251a22",
   "score": {
@@ -58,7 +58,8 @@
     "velocity": 0.68
   },
   "stars": {
-    "2026-12-12": 6188
+    "2026-12-12": 6188,
+    "2026-12-13": 6432
   },
   "topics": [
     "agentic-coding",

@@ -32,12 +32,12 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 465,
+  "forks": 469,
   "full_name": "mxhm11cr/WSM",
   "homepage": null,
   "install_hint": false,
   "language": "C++",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "latest_release": "v0.2.7",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-11",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3760,
+    "gain7": 3355,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 76.1,
+    "total": 75.7,
     "trending_days_30": 0,
-    "velocity": 0.83
+    "velocity": 0.82
   },
   "stars": {
     "2026-12-05": 3418,
@@ -64,7 +64,8 @@
     "2026-12-08": 5465,
     "2026-12-09": 6240,
     "2026-12-10": 6623,
-    "2026-12-12": 7178
+    "2026-12-12": 7178,
+    "2026-12-13": 7278
   },
   "topics": [],
   "trending": {},

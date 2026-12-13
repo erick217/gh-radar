@@ -1,0 +1,77 @@
+{
+  "ai": {
+    "at": "2026-12-13",
+    "category": "AI/模型推理与部署",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布多个版本，提供 Homebrew、WinGet、Docker 等安装方式，并带有 TUI、CLI、Web 与 API 可用产物。",
+    "summary": "检测硬件并推荐可本地运行的 LLM 模型与量化方案",
+    "tags": [
+      "LLM",
+      "本地部署",
+      "硬件检测",
+      "模型推荐",
+      "Rust"
+    ],
+    "usage": {
+      "completion_tokens": 268,
+      "cost_cny": 0.009276,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3553,
+      "prompt_tokens": 4193,
+      "reasoning_tokens": 171,
+      "total_tokens": 4461
+    }
+  },
+  "archived": false,
+  "contributors": 200,
+  "created_at": "2026-02-15",
+  "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+  "details_at": "2026-12-13",
+  "first_seen": "2026-12-13",
+  "fork": false,
+  "forks": 2668,
+  "full_name": "AlexsJones/llmfit",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Rust",
+  "last_seen": "2026-12-13",
+  "latest_release": "v1.1.24",
+  "license": "MIT",
+  "pushed_at": "2026-12-13",
+  "readme_chars": 15579,
+  "readme_hash": "c14fcb01da4a",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 579,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 71.9,
+    "trending_days_30": 1,
+    "velocity": 0.64
+  },
+  "stars": {
+    "2026-12-13": 40032
+  },
+  "topics": [
+    "gguf",
+    "llm",
+    "localai",
+    "mlx",
+    "skill",
+    "unsloth"
+  ],
+  "trending": {
+    "2026-12-13": {
+      "daily": 193
+    }
+  },
+  "url": "https://github.com/AlexsJones/llmfit"
+}

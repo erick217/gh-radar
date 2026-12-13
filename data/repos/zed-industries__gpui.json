@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 356,
+  "forks": 548,
   "full_name": "zed-industries/gpui",
   "homepage": "https://gpui.rs/",
   "install_hint": false,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-12",
   "latest_release": null,
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-13",
   "readme_chars": 6282,
   "readme_hash": "279ab97be04c",
   "score": {
@@ -58,7 +58,8 @@
     "velocity": 0.76
   },
   "stars": {
-    "2026-12-12": 5777
+    "2026-12-12": 5777,
+    "2026-12-13": 6291
   },
   "topics": [
     "cross-platform",

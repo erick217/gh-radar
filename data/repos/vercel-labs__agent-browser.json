@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 3917,
+  "forks": 3922,
   "full_name": "vercel-labs/agent-browser",
   "homepage": "https://agent-browser.dev",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 586,
+    "gain7": 518,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.86,
+    "persistence": 0.79,
     "practical": 1.0,
-    "total": 84.7,
-    "trending_days_30": 8,
-    "velocity": 0.64
+    "total": 82.9,
+    "trending_days_30": 7,
+    "velocity": 0.63
   },
   "stars": {
     "2026-11-06": 46123,
@@ -80,7 +80,8 @@
     "2026-12-08": 55846,
     "2026-12-09": 55946,
     "2026-12-10": 55992,
-    "2026-12-12": 56160
+    "2026-12-12": 56160,
+    "2026-12-13": 56208
   },
   "topics": [],
   "trending": {

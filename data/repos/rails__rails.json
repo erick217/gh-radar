@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 22786,
+  "forks": 22789,
   "full_name": "rails/rails",
   "homepage": "https://rubyonrails.org",
   "install_hint": false,
@@ -31,7 +31,7 @@
   "last_seen": "2026-11-07",
   "latest_release": "v8.1.4.1",
   "license": "MIT",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-13",
   "readme_chars": 4786,
   "readme_hash": "1ab23e173449",
   "score": {
@@ -79,7 +79,8 @@
     "2026-12-08": 59220,
     "2026-12-09": 59223,
     "2026-12-10": 59146,
-    "2026-12-12": 59063
+    "2026-12-12": 59063,
+    "2026-12-13": 59067
   },
   "topics": [
     "activejob",

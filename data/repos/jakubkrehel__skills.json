@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 568,
+  "forks": 569,
   "full_name": "jakubkrehel/skills",
   "homepage": "https://interfaces.dev/magazine/skills",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-08",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-12",
   "readme_chars": 4318,
   "readme_hash": "fb4c3129ded8",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 474,
+    "gain7": 416,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 65.3,
+    "total": 64.8,
     "trending_days_30": 0,
-    "velocity": 0.62
+    "velocity": 0.61
   },
   "stars": {
     "2026-10-29": 9114,
@@ -88,7 +88,8 @@
     "2026-12-08": 13793,
     "2026-12-09": 13855,
     "2026-12-10": 13898,
-    "2026-12-12": 14046
+    "2026-12-12": 14046,
+    "2026-12-13": 14074
   },
   "topics": [],
   "trending": {

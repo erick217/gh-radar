@@ -32,36 +32,37 @@
   "details_at": "2026-12-08",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 1538,
+  "forks": 1568,
   "full_name": "magnitudedev/magnitude",
   "homepage": "https://magnitude.dev",
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "latest_release": "@magnitudedev/cli@0.3.20",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-13",
   "readme_chars": 6693,
   "readme_hash": "b0af057336c0",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 10052,
+    "gain7": 8925,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 89.2,
-    "trending_days_30": 4,
-    "velocity": 0.93
+    "total": 90.1,
+    "trending_days_30": 5,
+    "velocity": 0.92
   },
   "stars": {
     "2026-12-08": 12385,
     "2026-12-09": 14052,
     "2026-12-10": 15088,
-    "2026-12-12": 18129
+    "2026-12-12": 18129,
+    "2026-12-13": 18760
   },
   "topics": [],
   "trending": {
@@ -79,6 +80,9 @@
     },
     "2026-12-12": {
       "weekly": 7587
+    },
+    "2026-12-13": {
+      "weekly": 8325
     }
   },
   "url": "https://github.com/magnitudedev/magnitude"

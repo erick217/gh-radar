@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 47072,
+  "forks": 47148,
   "full_name": "affaan-m/ECC",
   "homepage": "https://ecc.tools",
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4896,
+    "gain7": 4897,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -86,7 +86,8 @@
     "2026-12-08": 318969,
     "2026-12-09": 319881,
     "2026-12-10": 320349,
-    "2026-12-12": 321643
+    "2026-12-12": 321643,
+    "2026-12-13": 322184
   },
   "topics": [
     "ai-agents",

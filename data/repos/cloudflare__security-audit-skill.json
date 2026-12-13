@@ -22,12 +22,12 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 6004,
+  "forks": 6284,
   "full_name": "cloudflare/security-audit-skill",
   "homepage": null,
   "install_hint": false,
   "language": "JavaScript",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-09",
@@ -36,16 +36,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3560,
+    "gain7": 4102,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.58,
     "practical": 0.8,
-    "total": 74.0,
+    "total": 74.5,
     "trending_days_30": 4,
-    "velocity": 0.83
+    "velocity": 0.84
   },
   "stars": {
     "2026-10-29": 52390,
@@ -87,7 +87,8 @@
     "2026-12-08": 83234,
     "2026-12-09": 83489,
     "2026-12-10": 83754,
-    "2026-12-12": 85970
+    "2026-12-12": 85970,
+    "2026-12-13": 86715
   },
   "topics": [],
   "trending": {
@@ -135,6 +136,9 @@
     },
     "2026-12-12": {
       "daily": 1418
+    },
+    "2026-12-13": {
+      "daily": 835
     }
   },
   "url": "https://github.com/cloudflare/security-audit-skill"

@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 686,
+  "forks": 874,
   "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
   "homepage": null,
   "install_hint": false,
@@ -58,7 +58,8 @@
     "velocity": 0.58
   },
   "stars": {
-    "2026-12-12": 2157
+    "2026-12-12": 2157,
+    "2026-12-13": 2247
   },
   "topics": [],
   "trending": {

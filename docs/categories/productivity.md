@@ -18,31 +18,31 @@ description: "效率与自托管分类下的热门开源项目，共收录 18 �
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 把旧安卓手机变成电脑桌面控制面板，集成系统监控、AI编码、媒体与自动化。 | 自托管服务 | JavaScript | 15.5k | +3.4k | 80 |  |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 开源可视化工作流自动化平台，内置 AI 能力，支持自托管。 | 自托管服务 | TypeScript | 213.9k | +782 | 76 |  |
-| [cjpais/Handy](https://github.com/cjpais/Handy) | 离线运行的跨平台语音转文字桌面应用，按快捷键说话即可输入文字。 | 桌面应用 | Rust | 42.3k | +851 | 75 |  |
-| [anomalyco/hex](https://github.com/anomalyco/hex) | 本地离线语音听写工具，按住快捷键说话即可转写并粘贴。 | 桌面应用 | Rust | 10.4k | +782 | 74 |  |
-| [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) | 基于 Playwright 和 AI 的闲鱼商品多任务监控与通知系统。 | Web应用 | Python | 22.1k | +548 | 73 |  |
-| [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) | 面向自媒体多平台发布与数据监控的自托管工作台 | 自托管服务 | C | 3.0k | +257 | 71 |  |
-| [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) | 通过 adb 关闭国产安卓系统广告和营销推送，无需 root。 | 桌面应用 | Python | 9.6k | +248 | 66 |  |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 用 AI 聚合多源新闻并生成中英文每日简报的新闻雷达。 | CLI工具 | Python | 15.9k | +203 | 62 |  |
+| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 把旧安卓手机变成电脑桌面控制面板，集成系统监控、AI编码、媒体与自动化。 | 自托管服务 | JavaScript | 15.9k | +3.2k | 80 |  |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 开源可视化工作流自动化平台，内置 AI 能力，支持自托管。 | 自托管服务 | TypeScript | 214.0k | +792 | 76 |  |
+| [cjpais/Handy](https://github.com/cjpais/Handy) | 离线运行的跨平台语音转文字桌面应用，按快捷键说话即可输入文字。 | 桌面应用 | Rust | 42.4k | +839 | 75 |  |
+| [anomalyco/hex](https://github.com/anomalyco/hex) | 本地离线语音听写工具，按住快捷键说话即可转写并粘贴。 | 桌面应用 | Rust | 10.5k | +789 | 75 |  |
+| [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) | 基于 Playwright 和 AI 的闲鱼商品多任务监控与通知系统。 | Web应用 | Python | 22.2k | +567 | 73 |  |
+| [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) | 面向自媒体多平台发布与数据监控的自托管工作台 | 自托管服务 | C | 3.0k | +294 | 71 |  |
+| [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) | 通过 adb 关闭国产安卓系统广告和营销推送，无需 root。 | 桌面应用 | Python | 9.7k | +260 | 67 |  |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 用 AI 聚合多源新闻并生成中英文每日简报的新闻雷达。 | CLI工具 | Python | 15.9k | +190 | 62 |  |
 
 <h2 class="radar-sub-heading">自托管服务（7）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [we-promise/sure](https://github.com/we-promise/sure) | 开源个人财务管理应用，可自托管并支持 AI 助手 | 自托管服务 | Ruby | 19.5k | +321 | 85 |  |
-| [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | 轻量级跨平台远程桌面软件，支持浏览器、移动端和命令行访问。 | 桌面应用 | C++ | 13.6k | +1.9k | 83 |  |
-| [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | 自托管福利资讯聚合雷达，多源采集并AI过滤后推送Telegram | 自托管服务 | TypeScript | 5.5k | +1.9k | 78 |  |
-| [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | 可自托管的 WhatsApp CRM 模板，含共享收件箱、销售管道与自动化 | Web应用 | TypeScript | 4.5k | +1.3k | 76 |  |
-| [HolyArrs/HolyArrs](https://github.com/HolyArrs/HolyArrs) | 一体化自托管媒体管理应用，整合剧集、电影和音乐下载与整理。 | 自托管服务 | Go | 3.6k | +294 | 71 |  |
-| [mbillow/localthings](https://github.com/mbillow/localthings) | 通过局域网在 Home Assistant 中本地控制三星家电，无需云端账号。 | 其他 | Python | 1.7k | +151 | 65 |  |
-| [appwrite/appwrite](https://github.com/appwrite/appwrite) | 开源 BaaS 平台，集成认证、数据库、存储、函数与 MCP，支持自托管 | 自托管服务 | TypeScript | 58.9k | +14 | 62 |  |
+| [we-promise/sure](https://github.com/we-promise/sure) | 开源个人财务管理应用，可自托管并支持 AI 助手 | 自托管服务 | Ruby | 19.5k | +294 | 85 |  |
+| [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | 轻量级跨平台远程桌面软件，支持浏览器、移动端和命令行访问。 | 桌面应用 | C++ | 13.7k | +1.7k | 83 |  |
+| [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | 可自托管的 WhatsApp CRM 模板，含共享收件箱、销售管道与自动化 | Web应用 | TypeScript | 4.7k | +1.3k | 76 |  |
+| [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | 开源自托管客服工单系统，集成邮件、在线聊天与 WhatsApp。 | 自托管服务 | Go | 3.9k | +507 | 71 |  |
+| [HolyArrs/HolyArrs](https://github.com/HolyArrs/HolyArrs) | 一体化自托管媒体管理应用，整合剧集、电影和音乐下载与整理。 | 自托管服务 | Go | 3.6k | +225 | 70 |  |
+| [mbillow/localthings](https://github.com/mbillow/localthings) | 通过局域网在 Home Assistant 中本地控制三星家电，无需云端账号。 | 其他 | Python | 1.7k | +157 | 65 |  |
+| [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | 自托管福利资讯聚合雷达，多源采集并AI过滤后推送Telegram<br>提醒：单日暴涨 | 自托管服务 | TypeScript | 5.6k | +1.0k | 60 |  |
 
 <h2 class="radar-sub-heading">笔记与知识管理（3）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 融合文档、白板与数据库的本地优先开源知识库，可替代 Notion/Miro。 | 桌面应用 | TypeScript | 82.8k | +393 | 86 |  |
-| [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) | 基于 Rust 的本地优先笔记应用，支持 Markdown 富文本与白板。 | 桌面应用 | Rust | 3.9k | +415 | 72 |  |
-| [macro-inc/macro](https://github.com/macro-inc/macro) | 集成邮件、聊天、文档、任务、CRM 与 AI 代理的团队统一工作空间。 | Web应用 | Rust | 7.0k | +191 | 70 |  |
+| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 融合文档、白板与数据库的本地优先开源知识库，可替代 Notion/Miro。 | 桌面应用 | TypeScript | 82.9k | +383 | 86 |  |
+| [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) | 基于 Rust 的本地优先笔记应用，支持 Markdown 富文本与白板。 | 桌面应用 | Rust | 4.0k | +498 | 73 |  |
+| [macro-inc/macro](https://github.com/macro-inc/macro) | 集成邮件、聊天、文档、任务、CRM 与 AI 代理的团队统一工作空间。 | Web应用 | Rust | 7.0k | +186 | 70 |  |

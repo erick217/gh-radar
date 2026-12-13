@@ -12,30 +12,30 @@
 
 | 日期 | 总 Tokens | 花费 (¥) |
 |---|---|---|
+| 2026-12-13 | 26,469 | ¥0.0544 |
 | 2026-12-12 | 75,050 | ¥0.1687 |
 | 2026-12-10 | 19,390 | ¥0.0489 |
 | 2026-12-09 | 44,241 | ¥0.0968 |
 | 2026-12-08 | 49,071 | ¥0.1053 |
 | 2026-12-07 | 26,690 | ¥0.0582 |
 | 2026-12-06 | 37,265 | ¥0.0829 |
-| 2026-12-05 | 60,784 | ¥0.1456 |
 
-> 累计已记录 181 次 DeepSeek 分类，共消耗 789,794 tokens，合计费用 ¥1.7909（另有 221 个早期分类未记录接口 usage）。
+> 累计已记录 188 次 DeepSeek 分类，共消耗 816,263 tokens，合计费用 ¥1.8452（另有 221 个早期分类未记录接口 usage）。
 
-**本周增速 Top 10**（2026-12-12 更新，共收录 335 个，[查看全部分类](docs/index.md)）
+**本周增速 Top 10**（2026-12-13 更新，共收录 338 个，[查看全部分类](docs/index.md)）
 
 | 项目 | 简介 | 分类 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 177.2k | +20.1k | 96 |  |
-| [larpcity/larp](https://github.com/larpcity/larp) | 用 D3D12 兼容层让某款 Xbox Series 游戏在 Windows 上原生运行 | 其他/其他 | 其他 | HLSL | 16.4k | +15.2k | 85 |  |
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 面向 AI Agent 的可学习长期记忆系统，提供记忆存储、检索与反思能力。 | AI/Agent | 自托管服务 | Python | 71.6k | +10.9k | 84 |  |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 面向AI代理的纯Rust无头3D建模引擎，提供CLI、WASM与MCP服务 | AI/MCP与工具集成 | CLI工具 | Rust | 19.0k | +10.7k | 84 |  |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 48.8k | +10.4k | 80 |  |
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 一键在消费级电脑本地运行大模型的推理引擎与桌面应用。 | AI/模型推理与部署 | 桌面应用 | C++ | 61.2k | +10.3k | 87 |  |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 在本地 GPU、内存和 SSD 间分层运行大模型的推理引擎。 | AI/模型推理与部署 | 桌面应用 | Rust | 18.1k | +10.1k | 89 |  |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | 在安卓手机上以普通应用方式原生运行未修改的 iOS，无需 root 或刷机 | 其他/其他 | 移动应用 | C++ | 9.6k | +9.6k | 80 |  |
-| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 极简 AI 编码智能体框架，只给模型一个 bash 工具和自管理上下文 | AI/Agent | CLI工具 | Python | 10.8k | +9.4k | 83 |  |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | AI/Agent | 桌面应用 | TypeScript | 97.8k | +8.0k | 83 |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 179.0k | +20.0k | 97 |  |
+| [larpcity/larp](https://github.com/larpcity/larp) | 用 D3D12 兼容层让某款 Xbox Series 游戏在 Windows 上原生运行 | 其他/其他 | 其他 | HLSL | 16.6k | +13.3k | 81 |  |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 面向AI代理的纯Rust无头3D建模引擎，提供CLI、WASM与MCP服务 | AI/MCP与工具集成 | CLI工具 | Rust | 22.3k | +11.9k | 84 |  |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 51.0k | +11.8k | 80 |  |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | 在安卓手机上以普通应用方式原生运行未修改的 iOS，无需 root 或刷机 | 其他/其他 | 移动应用 | C++ | 11.0k | +11.0k | 81 |  |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 一键在消费级电脑本地运行大模型的推理引擎与桌面应用。 | AI/模型推理与部署 | 桌面应用 | C++ | 62.2k | +9.8k | 88 |  |
+| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 面向 AI Agent 的可学习长期记忆系统，提供记忆存储、检索与反思能力。 | AI/Agent | 自托管服务 | Python | 72.4k | +9.5k | 88 |  |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 在本地 GPU、内存和 SSD 间分层运行大模型的推理引擎。 | AI/模型推理与部署 | 桌面应用 | Rust | 18.8k | +8.9k | 90 |  |
+| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 极简 AI 编码智能体框架，只给模型一个 bash 工具和自管理上下文 | AI/Agent | CLI工具 | Python | 11.2k | +8.4k | 83 |  |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | AI/Agent | 桌面应用 | TypeScript | 98.8k | +8.2k | 83 |  |
 
 <!-- radar:end -->
 

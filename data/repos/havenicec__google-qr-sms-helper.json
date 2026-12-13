@@ -32,7 +32,7 @@
   "details_at": "2026-12-07",
   "first_seen": "2026-11-23",
   "fork": false,
-  "forks": 1576,
+  "forks": 1581,
   "full_name": "havenicec/google-qr-sms-helper",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1290,
+    "gain7": 1153,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 59.8,
+    "total": 59.4,
     "trending_days_30": 0,
-    "velocity": 0.72
+    "velocity": 0.71
   },
   "stars": {
     "2026-11-23": 3722,
@@ -72,7 +72,8 @@
     "2026-12-08": 10752,
     "2026-12-09": 10977,
     "2026-12-10": 11088,
-    "2026-12-12": 11398
+    "2026-12-12": 11398,
+    "2026-12-13": 11456
   },
   "topics": [
     "browser-automation",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 270,
+  "forks": 272,
   "full_name": "net-merge/net-merge",
   "homepage": "https://net-merge.org",
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 190,
+    "gain7": 186,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 69.6,
+    "total": 69.5,
     "trending_days_30": 0,
     "velocity": 0.53
   },
@@ -79,7 +79,8 @@
     "2026-12-08": 4736,
     "2026-12-09": 4771,
     "2026-12-10": 4790,
-    "2026-12-12": 4850
+    "2026-12-12": 4850,
+    "2026-12-13": 4863
   },
   "topics": [
     "android",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 544,
+  "forks": 547,
   "full_name": "Likely7/Veyra-NRVideo",
   "homepage": null,
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-15",
   "latest_release": "v2.2.5-sources",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-13",
   "readme_chars": 22425,
   "readme_hash": "af55ee5b9027",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 281,
+    "gain7": 251,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 0.8,
-    "total": 69.7,
+    "total": 69.3,
     "trending_days_30": 2,
-    "velocity": 0.57
+    "velocity": 0.56
   },
   "stars": {
     "2026-11-14": 1964,
@@ -72,7 +72,8 @@
     "2026-12-08": 7021,
     "2026-12-09": 7056,
     "2026-12-10": 7086,
-    "2026-12-12": 7136
+    "2026-12-12": 7136,
+    "2026-12-13": 7166
   },
   "topics": [],
   "trending": {

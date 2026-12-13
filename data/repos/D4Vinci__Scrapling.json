@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 11500,
+  "forks": 11519,
   "full_name": "D4Vinci/Scrapling",
   "homepage": "https://scrapling.readthedocs.io/en/latest/",
   "install_hint": true,
@@ -31,21 +31,21 @@
   "last_seen": "2026-11-13",
   "latest_release": "v0.5.3",
   "license": "BSD-3-Clause",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-13",
   "readme_chars": 37004,
   "readme_hash": "139df874325a",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1051,
+    "gain7": 1044,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.44,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 78.4,
-    "trending_days_30": 2,
+    "total": 77.0,
+    "trending_days_30": 1,
     "velocity": 0.7
   },
   "stars": {
@@ -83,7 +83,8 @@
     "2026-12-08": 108492,
     "2026-12-09": 108651,
     "2026-12-10": 108748,
-    "2026-12-12": 109142
+    "2026-12-12": 109142,
+    "2026-12-13": 109261
   },
   "topics": [
     "ai",

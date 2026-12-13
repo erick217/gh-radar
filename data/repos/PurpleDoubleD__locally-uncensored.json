@@ -32,35 +32,36 @@
   "details_at": "2026-12-09",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 1138,
+  "forks": 1147,
   "full_name": "PurpleDoubleD/locally-uncensored",
   "homepage": "https://locallyuncensored.com",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "latest_release": "v3.1.6",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-13",
   "readme_chars": 28268,
   "readme_hash": "b53628284fb9",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5430,
+    "gain7": 4548,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.36,
+    "persistence": 0.58,
     "practical": 1.0,
-    "total": 82.6,
-    "trending_days_30": 3,
-    "velocity": 0.87
+    "total": 86.4,
+    "trending_days_30": 4,
+    "velocity": 0.85
   },
   "stars": {
     "2026-12-09": 5781,
     "2026-12-10": 6494,
-    "2026-12-12": 8108
+    "2026-12-12": 8108,
+    "2026-12-13": 8380
   },
   "topics": [
     "agent",
@@ -93,6 +94,9 @@
     },
     "2026-12-12": {
       "weekly": 3083
+    },
+    "2026-12-13": {
+      "weekly": 3177
     }
   },
   "url": "https://github.com/PurpleDoubleD/locally-uncensored"

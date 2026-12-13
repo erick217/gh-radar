@@ -1,0 +1,91 @@
+{
+  "ai": {
+    "at": "2026-12-13",
+    "category": "安全/安全工具",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 npx 安装命令、Docker 运行流程、详细文档和正式发布版本，可直接用于授权目标的渗透测试。",
+    "summary": "基于源码分析与真实漏洞利用的自主 AI 渗透测试工具",
+    "tags": [
+      "AI渗透测试",
+      "安全测试",
+      "漏洞利用",
+      "源码分析",
+      "CLI"
+    ],
+    "usage": {
+      "completion_tokens": 270,
+      "cost_cny": 0.00841,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3112,
+      "prompt_tokens": 3752,
+      "reasoning_tokens": 183,
+      "total_tokens": 4022
+    }
+  },
+  "archived": false,
+  "contributors": 8,
+  "created_at": "2025-09-27",
+  "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+  "details_at": "2026-12-13",
+  "first_seen": "2026-12-13",
+  "fork": false,
+  "forks": 6323,
+  "full_name": "KeygraphHQ/shannon",
+  "homepage": "https://keygraph.io/",
+  "install_hint": true,
+  "language": "TypeScript",
+  "last_seen": "2026-12-13",
+  "latest_release": "v3.7.0",
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-12-02",
+  "readme_chars": 27840,
+  "readme_hash": "8e09dba8b4ad",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 234,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 68.7,
+    "trending_days_30": 1,
+    "velocity": 0.55
+  },
+  "stars": {
+    "2026-12-13": 53165
+  },
+  "topics": [
+    "ai-penetration-testing",
+    "ai-security",
+    "api-security",
+    "appsec",
+    "ci-cd",
+    "cybersecurity",
+    "devsecops",
+    "ethical-hacking",
+    "offensive-security",
+    "owasp",
+    "penetration-testing",
+    "pentesting",
+    "pentesting-tools",
+    "red-teaming",
+    "sarif",
+    "security",
+    "security-audit",
+    "security-automation",
+    "security-testing",
+    "security-tools"
+  ],
+  "trending": {
+    "2026-12-13": {
+      "daily": 78
+    }
+  },
+  "url": "https://github.com/KeygraphHQ/shannon"
+}

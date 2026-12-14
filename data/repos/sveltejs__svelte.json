@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 5845,
+  "forks": 5848,
   "full_name": "sveltejs/svelte",
   "homepage": "https://svelte.dev",
   "install_hint": false,
@@ -79,7 +79,8 @@
     "2026-12-09": 90358,
     "2026-12-10": 90279,
     "2026-12-12": 90197,
-    "2026-12-13": 90222
+    "2026-12-13": 90222,
+    "2026-12-14": 90228
   },
   "topics": [
     "compiler",

@@ -26,36 +26,36 @@
     }
   },
   "archived": false,
-  "contributors": 338,
+  "contributors": 493,
   "created_at": "2026-10-06",
   "description": "Local inference engine optimized for NVIDIA Blackwell",
-  "details_at": "2026-12-07",
+  "details_at": "2026-12-14",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 1125,
+  "forks": 1155,
   "full_name": "jesdga95/basalt",
   "homepage": "https://basaltllm.com",
-  "install_hint": true,
+  "install_hint": false,
   "language": "C++",
-  "last_seen": "2026-12-13",
-  "latest_release": "v0.7.1",
+  "last_seen": "2026-12-14",
+  "latest_release": "v0.7.3",
   "license": "MIT",
-  "pushed_at": "2026-12-13",
-  "readme_chars": 9178,
-  "readme_hash": "2003a126f6cc",
+  "pushed_at": "2026-12-14",
+  "readme_chars": 11709,
+  "readme_hash": "919915dd4dbd",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3442,
-    "gain7_source": "snapshot-partial",
+    "gain7": 3171,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.72,
+    "persistence": 0.79,
     "practical": 1.0,
-    "total": 88.2,
-    "trending_days_30": 6,
-    "velocity": 0.82
+    "total": 89.3,
+    "trending_days_30": 7,
+    "velocity": 0.81
   },
   "stars": {
     "2026-12-07": 3694,
@@ -63,7 +63,8 @@
     "2026-12-09": 4886,
     "2026-12-10": 5190,
     "2026-12-12": 6342,
-    "2026-12-13": 6644
+    "2026-12-13": 6644,
+    "2026-12-14": 6865
   },
   "topics": [],
   "trending": {
@@ -85,6 +86,9 @@
     },
     "2026-12-13": {
       "weekly": 3362
+    },
+    "2026-12-14": {
+      "weekly": 3397
     }
   },
   "url": "https://github.com/jesdga95/basalt"

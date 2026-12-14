@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 548,
+  "forks": 558,
   "full_name": "zed-industries/gpui",
   "homepage": "https://gpui.rs/",
   "install_hint": false,
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-12": 5777,
-    "2026-12-13": 6291
+    "2026-12-13": 6291,
+    "2026-12-14": 6472
   },
   "topics": [
     "cross-platform",

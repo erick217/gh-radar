@@ -32,36 +32,37 @@
   "details_at": "2026-12-09",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 2752,
+  "forks": 2795,
   "full_name": "mksglu/context-mode",
   "homepage": "https://contextmode.ai",
   "install_hint": true,
   "language": "JavaScript",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "latest_release": "v2.2.11",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-14",
   "readme_chars": 49621,
   "readme_hash": "d51697115737",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5800,
+    "gain7": 5852,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 87.2,
-    "trending_days_30": 4,
+    "total": 88.7,
+    "trending_days_30": 5,
     "velocity": 0.88
   },
   "stars": {
     "2026-12-09": 35224,
     "2026-12-10": 35472,
     "2026-12-12": 37539,
-    "2026-12-13": 38538
+    "2026-12-13": 38538,
+    "2026-12-14": 39404
   },
   "topics": [
     "antigravity",
@@ -99,6 +100,10 @@
     "2026-12-13": {
       "daily": 1067,
       "weekly": 2655
+    },
+    "2026-12-14": {
+      "daily": 1059,
+      "weekly": 3596
     }
   },
   "url": "https://github.com/mksglu/context-mode"

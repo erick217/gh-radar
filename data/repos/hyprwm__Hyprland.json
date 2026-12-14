@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 795,
+  "contributors": 798,
   "created_at": "2022-03-16",
   "description": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.",
-  "details_at": "2026-12-07",
+  "details_at": "2026-12-14",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 2231,
+  "forks": 2232,
   "full_name": "hyprwm/Hyprland",
   "homepage": "https://hypr.land",
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 50,
+    "gain7": 56,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 64.9,
+    "total": 65.3,
     "trending_days_30": 0,
-    "velocity": 0.4
+    "velocity": 0.41
   },
   "stars": {
     "2026-11-02": 39530,
@@ -85,7 +85,8 @@
     "2026-12-09": 40944,
     "2026-12-10": 40943,
     "2026-12-12": 40959,
-    "2026-12-13": 40966
+    "2026-12-13": 40966,
+    "2026-12-14": 40977
   },
   "topics": [
     "compositor",

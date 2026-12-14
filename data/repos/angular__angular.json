@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 27901,
+  "forks": 27900,
   "full_name": "angular/angular",
   "homepage": "https://angular.dev",
   "install_hint": true,
@@ -80,7 +80,8 @@
     "2026-12-09": 101760,
     "2026-12-10": 101676,
     "2026-12-12": 101562,
-    "2026-12-13": 101560
+    "2026-12-13": 101560,
+    "2026-12-14": 101553
   },
   "topics": [
     "angular",

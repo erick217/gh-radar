@@ -32,12 +32,12 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 296,
+  "forks": 311,
   "full_name": "Lemxy/WinRust",
   "homepage": null,
   "install_hint": false,
   "language": "Rust",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "latest_release": "v0.8.2",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-13",
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1858,
+    "gain7": 1862,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
@@ -64,7 +64,8 @@
     "2026-12-09": 3518,
     "2026-12-10": 3739,
     "2026-12-12": 4408,
-    "2026-12-13": 4600
+    "2026-12-13": 4600,
+    "2026-12-14": 4801
   },
   "topics": [],
   "trending": {},

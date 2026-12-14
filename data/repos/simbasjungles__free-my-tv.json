@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1293,
+  "forks": 1294,
   "full_name": "simbasjungles/free-my-tv",
   "homepage": "https://freemytv.io",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 182,
+    "gain7": 162,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 69.4,
+    "total": 69.0,
     "trending_days_30": 0,
-    "velocity": 0.53
+    "velocity": 0.51
   },
   "stars": {
     "2026-10-29": 5326,
@@ -89,7 +89,8 @@
     "2026-12-09": 7076,
     "2026-12-10": 7095,
     "2026-12-12": 7137,
-    "2026-12-13": 7155
+    "2026-12-13": 7155,
+    "2026-12-14": 7162
   },
   "topics": [
     "android-tv",

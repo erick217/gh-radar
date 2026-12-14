@@ -32,12 +32,12 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-12-13",
   "fork": false,
-  "forks": 178,
+  "forks": 329,
   "full_name": "rokartur/rscode",
   "homepage": "rscode.app",
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "latest_release": "v1.150.0.1",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-13",
@@ -46,19 +46,20 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1232,
+    "gain7": 2036,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 1.0,
-    "total": 73.2,
+    "total": 74.9,
     "trending_days_30": 0,
-    "velocity": 0.72
+    "velocity": 0.77
   },
   "stars": {
-    "2026-12-13": 3168
+    "2026-12-13": 3168,
+    "2026-12-14": 5525
   },
   "topics": [],
   "trending": {},

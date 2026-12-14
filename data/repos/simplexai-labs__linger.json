@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-21",
   "fork": false,
-  "forks": 605,
+  "forks": 612,
   "full_name": "simplexai-labs/linger",
   "homepage": "https://heylinger.com",
   "install_hint": true,
@@ -40,13 +40,13 @@
   "last_seen": "2026-12-09",
   "latest_release": "desktop-v0.2.4",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-14",
   "readme_chars": 30037,
   "readme_hash": "b59432321383",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 563,
+    "gain7": 560,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -75,7 +75,8 @@
     "2026-12-09": 6450,
     "2026-12-10": 6488,
     "2026-12-12": 6706,
-    "2026-12-13": 6794
+    "2026-12-13": 6794,
+    "2026-12-14": 6886
   },
   "topics": [
     "agent-teams",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 3260,
+  "forks": 3264,
   "full_name": "seedds/nxnative",
   "homepage": null,
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-11",
   "latest_release": "gui-v1.0.202612121526",
   "license": "MIT",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-14",
   "readme_chars": 16547,
   "readme_hash": "7e61985c2e97",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 303,
+    "gain7": 294,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.2,
+    "total": 71.1,
     "trending_days_30": 0,
-    "velocity": 0.58
+    "velocity": 0.57
   },
   "stars": {
     "2026-10-29": 9397,
@@ -89,7 +89,8 @@
     "2026-12-09": 17484,
     "2026-12-10": 17513,
     "2026-12-12": 17600,
-    "2026-12-13": 17648
+    "2026-12-13": 17648,
+    "2026-12-14": 17677
   },
   "topics": [],
   "trending": {},

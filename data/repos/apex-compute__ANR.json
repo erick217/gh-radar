@@ -29,10 +29,10 @@
   "contributors": 1,
   "created_at": "2026-11-11",
   "description": "Apex Neural Rendering (ANR) by Apex Compute",
-  "details_at": "2026-12-07",
+  "details_at": "2026-12-14",
   "first_seen": "2026-11-23",
   "fork": false,
-  "forks": 82,
+  "forks": 83,
   "full_name": "apex-compute/ANR",
   "homepage": "https://apexcompute.com/neural-rendering",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 94,
+    "gain7": 76,
     "gain7_source": "snapshot",
     "health": 0.7,
-    "included": true,
+    "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 55.6,
+    "total": 54.9,
     "trending_days_30": 0,
-    "velocity": 0.46
+    "velocity": 0.44
   },
   "stars": {
     "2026-11-23": 2930,
@@ -73,7 +73,8 @@
     "2026-12-09": 3342,
     "2026-12-10": 3345,
     "2026-12-12": 3366,
-    "2026-12-13": 3381
+    "2026-12-13": 3381,
+    "2026-12-14": 3386
   },
   "topics": [],
   "trending": {},

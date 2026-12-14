@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 47148,
+  "forks": 47194,
   "full_name": "affaan-m/ECC",
   "homepage": "https://ecc.tools",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-19",
   "latest_release": "v2.2.3",
   "license": "MIT",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "readme_chars": 118348,
   "readme_hash": "6b76acffcc88",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4897,
+    "gain7": 4621,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 83.8,
+    "total": 83.6,
     "trending_days_30": 2,
-    "velocity": 0.86
+    "velocity": 0.85
   },
   "stars": {
     "2026-10-31": 293540,
@@ -87,7 +87,8 @@
     "2026-12-09": 319881,
     "2026-12-10": 320349,
     "2026-12-12": 321643,
-    "2026-12-13": 322184
+    "2026-12-13": 322184,
+    "2026-12-14": 322532
   },
   "topics": [
     "ai-agents",

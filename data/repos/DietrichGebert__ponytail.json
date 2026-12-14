@@ -32,12 +32,12 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 12646,
+  "forks": 12814,
   "full_name": "DietrichGebert/ponytail",
   "homepage": "https://ponytail.dev",
   "install_hint": false,
   "language": "JavaScript",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "latest_release": "v5.4.0",
   "license": "MIT",
   "pushed_at": "2026-12-13",
@@ -51,15 +51,16 @@
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.29,
+    "persistence": 0.36,
     "practical": 1.0,
-    "total": 80.1,
-    "trending_days_30": 2,
+    "total": 81.5,
+    "trending_days_30": 3,
     "velocity": 0.84
   },
   "stars": {
     "2026-12-12": 210147,
-    "2026-12-13": 211385
+    "2026-12-13": 211385,
+    "2026-12-14": 212340
   },
   "topics": [
     "agent-skills",
@@ -79,6 +80,9 @@
     },
     "2026-12-13": {
       "daily": 1323
+    },
+    "2026-12-14": {
+      "daily": 1316
     }
   },
   "url": "https://github.com/DietrichGebert/ponytail"

@@ -22,7 +22,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 10000,
+  "forks": 9998,
   "full_name": "symfony/symfony",
   "homepage": "https://symfony.com",
   "install_hint": false,
@@ -79,7 +79,8 @@
     "2026-12-09": 31540,
     "2026-12-10": 31534,
     "2026-12-12": 31462,
-    "2026-12-13": 31465
+    "2026-12-13": 31465,
+    "2026-12-14": 31468
   },
   "topics": [
     "bundle",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 371,
+  "forks": 378,
   "full_name": "igawa6/peanuts-native",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 837,
+    "gain7": 769,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 70.8,
+    "total": 70.5,
     "trending_days_30": 0,
-    "velocity": 0.68
+    "velocity": 0.67
   },
   "stars": {
     "2026-12-05": 2289,
@@ -65,7 +65,8 @@
     "2026-12-09": 2819,
     "2026-12-10": 2874,
     "2026-12-12": 3130,
-    "2026-12-13": 3248
+    "2026-12-13": 3248,
+    "2026-12-14": 3307
   },
   "topics": [],
   "trending": {},

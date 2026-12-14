@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 12,
+  "contributors": 15,
   "created_at": "2026-10-26",
   "description": "Native Windows video motion capture, contact correction, humanoid retargeting, and FBX/VMD export.",
-  "details_at": "2026-12-07",
+  "details_at": "2026-12-14",
   "first_seen": "2026-11-23",
   "fork": false,
-  "forks": 696,
+  "forks": 699,
   "full_name": "toyxyz/toyxyz_RGBMocap",
   "homepage": null,
   "install_hint": false,
@@ -41,21 +41,21 @@
   "latest_release": "unreal-live-link-win64-v0.6.1",
   "license": "NOASSERTION",
   "pushed_at": "2026-12-12",
-  "readme_chars": 19361,
-  "readme_hash": "3f390435e7ac",
+  "readme_chars": 20049,
+  "readme_hash": "ca58e38595e0",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 453,
+    "gain7": 413,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 68.6,
+    "total": 68.3,
     "trending_days_30": 0,
-    "velocity": 0.62
+    "velocity": 0.61
   },
   "stars": {
     "2026-11-23": 3052,
@@ -73,7 +73,8 @@
     "2026-12-09": 5012,
     "2026-12-10": 5051,
     "2026-12-12": 5168,
-    "2026-12-13": 5221
+    "2026-12-13": 5221,
+    "2026-12-14": 5247
   },
   "topics": [],
   "trending": {},

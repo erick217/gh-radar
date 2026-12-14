@@ -29,15 +29,15 @@
   "contributors": 1,
   "created_at": "2026-07-18",
   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-  "details_at": "2026-12-07",
+  "details_at": "2026-12-14",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 1014,
+  "forks": 1039,
   "full_name": "RinDig/icm-architect",
   "homepage": null,
   "install_hint": false,
   "language": "Python",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-10-24",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4746,
-    "gain7_source": "snapshot-partial",
+    "gain7": 4287,
+    "gain7_source": "snapshot",
     "health": 0.2,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.58,
     "practical": 0.8,
-    "total": 61.1,
-    "trending_days_30": 3,
-    "velocity": 0.85
+    "total": 62.2,
+    "trending_days_30": 4,
+    "velocity": 0.84
   },
   "stars": {
     "2026-12-07": 7789,
@@ -63,7 +63,8 @@
     "2026-12-09": 10390,
     "2026-12-10": 10639,
     "2026-12-12": 11520,
-    "2026-12-13": 11857
+    "2026-12-13": 11857,
+    "2026-12-14": 12076
   },
   "topics": [],
   "trending": {
@@ -75,6 +76,9 @@
     },
     "2026-12-13": {
       "weekly": 6557
+    },
+    "2026-12-14": {
+      "weekly": 5251
     }
   },
   "url": "https://github.com/RinDig/icm-architect"

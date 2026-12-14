@@ -28,40 +28,41 @@
   "archived": false,
   "contributors": 134,
   "created_at": "2022-12-07",
-  "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+  "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
   "details_at": "2026-12-09",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 2538,
+  "forks": 2547,
   "full_name": "langbot-app/LangBot",
   "homepage": "https://space.langbot.app/cloud",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "latest_release": "v4.12.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-14",
   "readme_chars": 13342,
   "readme_hash": "1e4afa2ca3b7",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 7054,
+    "gain7": 5923,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 87.9,
-    "trending_days_30": 4,
-    "velocity": 0.89
+    "total": 88.7,
+    "trending_days_30": 5,
+    "velocity": 0.88
   },
   "stars": {
     "2026-12-09": 20299,
     "2026-12-10": 20770,
     "2026-12-12": 23666,
-    "2026-12-13": 24330
+    "2026-12-13": 24330,
+    "2026-12-14": 24530
   },
   "topics": [
     "agent",
@@ -98,6 +99,9 @@
     },
     "2026-12-13": {
       "weekly": 4248
+    },
+    "2026-12-14": {
+      "weekly": 4981
     }
   },
   "url": "https://github.com/langbot-app/LangBot"

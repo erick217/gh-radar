@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 7397,
+  "forks": 7407,
   "full_name": "JuliusBrussee/caveman",
   "homepage": "https://docs.caveman.so/caveman",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1370,
+    "gain7": 1294,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 79.3,
+    "total": 79.1,
     "trending_days_30": 2,
-    "velocity": 0.73
+    "velocity": 0.72
   },
   "stars": {
     "2026-11-14": 119915,
@@ -82,7 +82,8 @@
     "2026-12-09": 125744,
     "2026-12-10": 125866,
     "2026-12-12": 126323,
-    "2026-12-13": 126496
+    "2026-12-13": 126496,
+    "2026-12-14": 126617
   },
   "topics": [
     "ai",

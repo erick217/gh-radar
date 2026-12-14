@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2828,
+  "forks": 2853,
   "full_name": "google-research/harness2",
   "homepage": null,
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1195,
+    "gain7": 1257,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 55.5,
+    "total": 55.7,
     "trending_days_30": 0,
     "velocity": 0.72
   },
@@ -89,7 +89,8 @@
     "2026-12-09": 27582,
     "2026-12-10": 27710,
     "2026-12-12": 28180,
-    "2026-12-13": 28421
+    "2026-12-13": 28421,
+    "2026-12-14": 28608
   },
   "topics": [],
   "trending": {},

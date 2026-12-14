@@ -23,7 +23,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 194,
+  "forks": 196,
   "full_name": "dsx-ai-factory/nvke",
   "homepage": "https://docs.nvidia.com/nvke/",
   "install_hint": false,
@@ -31,7 +31,7 @@
   "last_seen": "2026-11-08",
   "latest_release": "v0.24.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-14",
   "readme_chars": 9077,
   "readme_hash": "dc64163dfa93",
   "score": {
@@ -79,7 +79,8 @@
     "2026-12-09": 1265,
     "2026-12-10": 1266,
     "2026-12-12": 1267,
-    "2026-12-13": 1266
+    "2026-12-13": 1266,
+    "2026-12-14": 1266
   },
   "topics": [
     "bare-metal",

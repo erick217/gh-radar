@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 51946,
+  "forks": 51948,
   "full_name": "react/react",
   "homepage": "https://react.dev",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-07",
   "latest_release": "v19.3.1",
   "license": "MIT",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-14",
   "readme_chars": 5296,
   "readme_hash": "e4116b90bf73",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 111,
+    "gain7": 54,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 67.7,
+    "total": 65.2,
     "trending_days_30": 0,
-    "velocity": 0.48
+    "velocity": 0.4
   },
   "stars": {
     "2026-11-07": 252309,
@@ -80,7 +80,8 @@
     "2026-12-09": 252544,
     "2026-12-10": 252496,
     "2026-12-12": 252550,
-    "2026-12-13": 252562
+    "2026-12-13": 252562,
+    "2026-12-14": 252573
   },
   "topics": [
     "declarative",

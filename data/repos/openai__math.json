@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2180,
+  "forks": 2204,
   "full_name": "openai/math",
   "homepage": null,
   "install_hint": false,
@@ -36,19 +36,17 @@
   "readme_hash": "4624a41141ee",
   "score": {
     "excluded": null,
-    "flags": [
-      "单日暴涨"
-    ],
-    "gain7": 896,
+    "flags": [],
+    "gain7": 1061,
     "gain7_source": "snapshot",
     "health": 0.7,
-    "included": false,
+    "included": true,
     "is_resource": false,
-    "persistence": 0.0,
+    "persistence": 0.3,
     "practical": 0.4,
-    "total": 39.5,
+    "total": 56.1,
     "trending_days_30": 0,
-    "velocity": 0.69
+    "velocity": 0.7
   },
   "stars": {
     "2026-10-29": 17026,
@@ -91,7 +89,8 @@
     "2026-12-09": 19113,
     "2026-12-10": 19120,
     "2026-12-12": 19145,
-    "2026-12-13": 19872
+    "2026-12-13": 19872,
+    "2026-12-14": 20087
   },
   "topics": [],
   "trending": {},

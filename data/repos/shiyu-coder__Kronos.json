@@ -20,15 +20,15 @@
   "contributors": 19,
   "created_at": "2025-07-01",
   "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-  "details_at": "2026-12-07",
+  "details_at": "2026-12-14",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 8116,
+  "forks": 8224,
   "full_name": "shiyu-coder/Kronos",
   "homepage": null,
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-04-13",
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 421,
+    "gain7": 630,
     "gain7_source": "snapshot",
     "health": 0.3,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 56.3,
-    "trending_days_30": 1,
-    "velocity": 0.61
+    "total": 59.1,
+    "trending_days_30": 2,
+    "velocity": 0.65
   },
   "stars": {
     "2026-11-02": 45620,
@@ -85,7 +85,8 @@
     "2026-12-09": 48635,
     "2026-12-10": 48670,
     "2026-12-12": 48850,
-    "2026-12-13": 48916
+    "2026-12-13": 48916,
+    "2026-12-14": 49152
   },
   "topics": [],
   "trending": {
@@ -106,6 +107,9 @@
     },
     "2026-12-13": {
       "daily": 65
+    },
+    "2026-12-14": {
+      "daily": 67
     }
   },
   "url": "https://github.com/shiyu-coder/Kronos"

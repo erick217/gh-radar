@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 882,
+  "forks": 892,
   "full_name": "libracoder/kiri",
   "homepage": "https://runkiri.com",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-30",
   "latest_release": "v0.3.2",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-14",
   "readme_chars": 16581,
   "readme_hash": "7ec5efe144a4",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1362,
+    "gain7": 1243,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 76.5,
+    "total": 76.2,
     "trending_days_30": 0,
-    "velocity": 0.73
+    "velocity": 0.72
   },
   "stars": {
     "2026-11-14": 3343,
@@ -82,7 +82,8 @@
     "2026-12-09": 16942,
     "2026-12-10": 17168,
     "2026-12-12": 17566,
-    "2026-12-13": 17665
+    "2026-12-13": 17665,
+    "2026-12-14": 17780
   },
   "topics": [
     "containers",

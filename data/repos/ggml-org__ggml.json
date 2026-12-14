@@ -29,10 +29,10 @@
   "contributors": 969,
   "created_at": "2022-09-18",
   "description": "Tensor library for machine learning",
-  "details_at": "2026-12-07",
+  "details_at": "2026-12-14",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 2057,
+  "forks": 2058,
   "full_name": "ggml-org/ggml",
   "homepage": "https://github.com/ggml-org",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 83,
+    "gain7": 58,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.8,
-    "total": 64.1,
+    "total": 62.8,
     "trending_days_30": 1,
-    "velocity": 0.45
+    "velocity": 0.41
   },
   "stars": {
     "2026-11-16": 16013,
@@ -80,7 +80,8 @@
     "2026-12-09": 16433,
     "2026-12-10": 16436,
     "2026-12-12": 16436,
-    "2026-12-13": 16447
+    "2026-12-13": 16447,
+    "2026-12-14": 16453
   },
   "topics": [
     "machine-learning"

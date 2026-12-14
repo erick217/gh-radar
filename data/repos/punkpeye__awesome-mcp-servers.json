@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 22514,
+  "forks": 22588,
   "full_name": "punkpeye/awesome-mcp-servers",
   "homepage": "https://glama.ai/mcp/servers",
   "install_hint": true,
@@ -77,7 +77,8 @@
     "2026-12-09": 98978,
     "2026-12-10": 99000,
     "2026-12-12": 99091,
-    "2026-12-13": 99127
+    "2026-12-13": 99127,
+    "2026-12-14": 99151
   },
   "topics": [
     "ai",

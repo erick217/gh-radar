@@ -32,7 +32,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 7926,
+  "forks": 7954,
   "full_name": "ArnasDon/wacrm",
   "homepage": "https://wacrm.tech",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1312,
+    "gain7": 966,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.65,
     "practical": 1.0,
-    "total": 75.9,
+    "total": 74.8,
     "trending_days_30": 5,
-    "velocity": 0.73
+    "velocity": 0.69
   },
   "stars": {
     "2026-12-06": 3362,
@@ -64,7 +64,8 @@
     "2026-12-09": 3979,
     "2026-12-10": 4139,
     "2026-12-12": 4470,
-    "2026-12-13": 4674
+    "2026-12-13": 4674,
+    "2026-12-14": 4719
   },
   "topics": [
     "crm",

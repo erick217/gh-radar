@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 49,
+  "contributors": 58,
   "created_at": "2026-06-24",
   "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-  "details_at": "2026-12-07",
+  "details_at": "2026-12-14",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 473,
+  "forks": 474,
   "full_name": "NVIDIA/SkillEvaluator",
   "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-19",
   "latest_release": "v1.4.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-11",
-  "readme_chars": 16168,
-  "readme_hash": "eeddeaf8ca7d",
+  "pushed_at": "2026-12-14",
+  "readme_chars": 16282,
+  "readme_hash": "a4910b9d9cf6",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 122,
+    "gain7": 116,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 72.2,
+    "total": 72.0,
     "trending_days_30": 3,
-    "velocity": 0.49
+    "velocity": 0.48
   },
   "stars": {
     "2026-11-16": 2020,
@@ -80,7 +80,8 @@
     "2026-12-09": 4907,
     "2026-12-10": 4916,
     "2026-12-12": 4946,
-    "2026-12-13": 4958
+    "2026-12-13": 4958,
+    "2026-12-14": 4966
   },
   "topics": [
     "agent-evaluation",

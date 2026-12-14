@@ -32,12 +32,12 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 832,
+  "forks": 847,
   "full_name": "51bodila/quant-trading-math",
   "homepage": "https://quant-trading-math.fullist.dev",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-10",
@@ -48,7 +48,7 @@
     "flags": [
       "新建且仅 1 名贡献者"
     ],
-    "gain7": 3718,
+    "gain7": 3812,
     "gain7_source": "age",
     "health": 0.4,
     "included": false,
@@ -61,7 +61,8 @@
   },
   "stars": {
     "2026-12-12": 3616,
-    "2026-12-13": 3718
+    "2026-12-13": 3718,
+    "2026-12-14": 3812
   },
   "topics": [
     "algorithmic-trading",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 1048,
+  "forks": 1057,
   "full_name": "qybaihe/bla",
   "homepage": "https://bla.tools",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-23",
   "latest_release": "bla-agents-3.10.6",
   "license": "MIT",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-14",
   "readme_chars": 37443,
   "readme_hash": "983d5f7fd983",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 412,
+    "gain7": 382,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 72.3,
+    "total": 72.0,
     "trending_days_30": 0,
-    "velocity": 0.61
+    "velocity": 0.6
   },
   "stars": {
     "2026-11-08": 3040,
@@ -79,7 +79,8 @@
     "2026-12-09": 8552,
     "2026-12-10": 8602,
     "2026-12-12": 8718,
-    "2026-12-13": 8765
+    "2026-12-13": 8765,
+    "2026-12-14": 8801
   },
   "topics": [
     "adversarial-ai",

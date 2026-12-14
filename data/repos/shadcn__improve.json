@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 501,
+  "forks": 500,
   "full_name": "shadcn/improve",
   "homepage": null,
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 33,
+    "gain7": 29,
     "gain7_source": "snapshot",
     "health": 0.3,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 46.0,
+    "total": 45.5,
     "trending_days_30": 0,
-    "velocity": 0.36
+    "velocity": 0.34
   },
   "stars": {
     "2026-11-12": 11220,
@@ -75,7 +75,8 @@
     "2026-12-09": 12289,
     "2026-12-10": 12290,
     "2026-12-12": 12300,
-    "2026-12-13": 12305
+    "2026-12-13": 12305,
+    "2026-12-14": 12309
   },
   "topics": [],
   "trending": {

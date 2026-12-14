@@ -32,7 +32,7 @@
   "details_at": "2026-12-08",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 7989,
+  "forks": 7993,
   "full_name": "helm/helm",
   "homepage": "https://helm.sh",
   "install_hint": true,
@@ -46,23 +46,24 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 262,
+    "gain7": 220,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 72.1,
+    "total": 71.5,
     "trending_days_30": 1,
-    "velocity": 0.56
+    "velocity": 0.55
   },
   "stars": {
     "2026-12-08": 30648,
     "2026-12-09": 30820,
     "2026-12-10": 30822,
     "2026-12-12": 30825,
-    "2026-12-13": 30835
+    "2026-12-13": 30835,
+    "2026-12-14": 30837
   },
   "topics": [
     "chart",

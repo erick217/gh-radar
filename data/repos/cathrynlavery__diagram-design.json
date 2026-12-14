@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 5642,
+  "forks": 5655,
   "full_name": "cathrynlavery/diagram-design",
   "homepage": "https://diagramdesign.dev",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2167,
+    "gain7": 1857,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 84.6,
+    "total": 84.1,
     "trending_days_30": 15,
-    "velocity": 0.78
+    "velocity": 0.76
   },
   "stars": {
     "2026-11-20": 68883,
@@ -76,7 +76,8 @@
     "2026-12-09": 81000,
     "2026-12-10": 81137,
     "2026-12-12": 81671,
-    "2026-12-13": 81852
+    "2026-12-13": 81852,
+    "2026-12-14": 81965
   },
   "topics": [
     "agent-skills",

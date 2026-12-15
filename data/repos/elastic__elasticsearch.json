@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 2593,
+  "contributors": 2601,
   "created_at": "2010-02-08",
   "description": "Free and Open Source, Distributed, RESTful Search Engine",
-  "details_at": "2026-12-08",
+  "details_at": "2026-12-15",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 26204,
+  "forks": 26180,
   "full_name": "elastic/elasticsearch",
   "homepage": "https://www.elastic.co/products/elasticsearch",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-10",
   "latest_release": "v9.6.0",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-15",
   "readme_chars": 10268,
   "readme_hash": "c6a71154d964",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 568,
-    "gain7_source": "snapshot-partial",
+    "gain7": 505,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 77.6,
+    "total": 77.2,
     "trending_days_30": 3,
-    "velocity": 0.64
+    "velocity": 0.63
   },
   "stars": {
     "2026-12-08": 79003,
@@ -63,7 +63,8 @@
     "2026-12-10": 79259,
     "2026-12-12": 79486,
     "2026-12-13": 79491,
-    "2026-12-14": 79490
+    "2026-12-14": 79490,
+    "2026-12-15": 79508
   },
   "topics": [
     "elasticsearch",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 2058,
+  "forks": 2059,
   "full_name": "ggml-org/ggml",
   "homepage": "https://github.com/ggml-org",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-16",
   "latest_release": "v1.2.0",
   "license": "MIT",
-  "pushed_at": "2026-12-04",
+  "pushed_at": "2026-12-14",
   "readme_chars": 1852,
   "readme_hash": "e0b7aec07fdc",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 58,
+    "gain7": 0,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": true,
+    "included": false,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.8,
-    "total": 62.8,
+    "total": 48.4,
     "trending_days_30": 1,
-    "velocity": 0.41
+    "velocity": 0.0
   },
   "stars": {
     "2026-11-16": 16013,
@@ -81,7 +81,8 @@
     "2026-12-10": 16436,
     "2026-12-12": 16436,
     "2026-12-13": 16447,
-    "2026-12-14": 16453
+    "2026-12-14": 16453,
+    "2026-12-15": 16385
   },
   "topics": [
     "machine-learning"

@@ -1,0 +1,70 @@
+{
+  "ai": {
+    "at": "2026-12-15",
+    "category": "AI/Agent",
+    "form": "资源列表",
+    "is_practical": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "仓库明确标注已废弃并迁移至 openai/plugins，且内容为需配合 Codex 安装的零散技能目录，无独立可用产物。",
+    "summary": "OpenAI 维护的 Codex 技能目录，收录系统、精选与实验性技能供安装复用，现已废弃。",
+    "tags": [
+      "Codex",
+      "Agent Skills",
+      "开放标准",
+      "提示词工程",
+      "技能目录"
+    ],
+    "usage": {
+      "completion_tokens": 262,
+      "cost_cny": 0.003332,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 605,
+      "prompt_tokens": 1245,
+      "reasoning_tokens": 147,
+      "total_tokens": 1507
+    }
+  },
+  "archived": false,
+  "contributors": 35,
+  "created_at": "2025-11-25",
+  "description": "Skills Catalog for Codex",
+  "details_at": "2026-12-15",
+  "first_seen": "2026-12-15",
+  "fork": false,
+  "forks": 2231,
+  "full_name": "openai/skills",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Python",
+  "last_seen": "2026-12-15",
+  "latest_release": null,
+  "license": null,
+  "pushed_at": "2026-10-28",
+  "readme_chars": 1840,
+  "readme_hash": "7c5f54d901ed",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 285,
+    "gain7_source": "trending-daily",
+    "health": 0.5,
+    "included": false,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 0,
+    "total": 36.9,
+    "trending_days_30": 1,
+    "velocity": 0.57
+  },
+  "stars": {
+    "2026-12-15": 29884
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-15": {
+      "daily": 95
+    }
+  },
+  "url": "https://github.com/openai/skills"
+}

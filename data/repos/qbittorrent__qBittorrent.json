@@ -1,0 +1,77 @@
+{
+  "ai": {
+    "at": "2026-12-15",
+    "category": "多媒体/下载工具",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已有 5.3.1 正式发布版本，提供多平台安装包与完整文档，可直接下载使用。",
+    "summary": "基于 Qt/libtorrent 的跨平台 BitTorrent 客户端，支持大量功能。",
+    "tags": [
+      "BitTorrent",
+      "下载",
+      "Qt",
+      "跨平台",
+      "P2P"
+    ],
+    "usage": {
+      "completion_tokens": 89,
+      "cost_cny": 0.00258,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 921,
+      "prompt_tokens": 1561,
+      "reasoning_tokens": 0,
+      "total_tokens": 1650
+    }
+  },
+  "archived": false,
+  "contributors": 513,
+  "created_at": "2012-02-04",
+  "description": "qBittorrent BitTorrent client",
+  "details_at": "2026-12-15",
+  "first_seen": "2026-12-15",
+  "fork": false,
+  "forks": 5160,
+  "full_name": "qbittorrent/qBittorrent",
+  "homepage": "https://www.qbittorrent.org",
+  "install_hint": false,
+  "language": "C++",
+  "last_seen": "2026-12-15",
+  "latest_release": "release-5.3.1",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-14",
+  "readme_chars": 2261,
+  "readme_hash": "dd8bdb2fa566",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 135,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 66.8,
+    "trending_days_30": 1,
+    "velocity": 0.5
+  },
+  "stars": {
+    "2026-12-15": 42618
+  },
+  "topics": [
+    "bittorrent",
+    "bittorrent-client",
+    "c-plus-plus",
+    "crossplatform",
+    "torrent",
+    "torrent-client"
+  ],
+  "trending": {
+    "2026-12-15": {
+      "daily": 45
+    }
+  },
+  "url": "https://github.com/qbittorrent/qBittorrent"
+}

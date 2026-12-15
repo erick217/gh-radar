@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 3743,
+  "forks": 3744,
   "full_name": "mpv-player/mpv",
   "homepage": "https://mpv.io",
   "install_hint": false,
@@ -31,7 +31,7 @@
   "last_seen": "2026-11-07",
   "latest_release": "v0.42.0",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "readme_chars": 8717,
   "readme_hash": "3c8858028a4e",
   "score": {
@@ -81,7 +81,8 @@
     "2026-12-10": 38518,
     "2026-12-12": 38560,
     "2026-12-13": 38576,
-    "2026-12-14": 38580
+    "2026-12-14": 38580,
+    "2026-12-15": 38594
   },
   "topics": [
     "audio",

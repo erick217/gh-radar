@@ -31,22 +31,22 @@
   "last_seen": "2026-11-05",
   "latest_release": "v0.6.0-nightly.10",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-15",
   "readme_chars": 34524,
   "readme_hash": "71e44673bd2b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 24,
+    "gain7": 19,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 62.4,
+    "total": 61.6,
     "trending_days_30": 0,
-    "velocity": 0.33
+    "velocity": 0.3
   },
   "stars": {
     "2026-10-29": 5731,
@@ -90,7 +90,8 @@
     "2026-12-10": 8588,
     "2026-12-12": 8586,
     "2026-12-13": 8591,
-    "2026-12-14": 8596
+    "2026-12-14": 8596,
+    "2026-12-15": 8593
   },
   "topics": [
     "agent",

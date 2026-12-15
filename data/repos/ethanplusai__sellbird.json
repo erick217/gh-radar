@@ -32,12 +32,12 @@
   "details_at": "2026-12-09",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 2202,
+  "forks": 2235,
   "full_name": "ethanplusai/sellbird",
   "homepage": "https://sellbird.ai",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-15",
   "latest_release": "v0.5.0",
   "license": "AGPL-3.0",
   "pushed_at": "2026-12-12",
@@ -46,15 +46,15 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2314,
+    "gain7": 2240,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.44,
+    "persistence": 0.51,
     "practical": 1.0,
-    "total": 81.2,
-    "trending_days_30": 2,
+    "total": 82.5,
+    "trending_days_30": 3,
     "velocity": 0.78
   },
   "stars": {
@@ -62,7 +62,8 @@
     "2026-12-10": 9919,
     "2026-12-12": 10756,
     "2026-12-13": 10918,
-    "2026-12-14": 11030
+    "2026-12-14": 11030,
+    "2026-12-15": 11297
   },
   "topics": [
     "ai-agent",
@@ -89,6 +90,9 @@
     },
     "2026-12-10": {
       "daily": 264
+    },
+    "2026-12-15": {
+      "weekly": 2250
     }
   },
   "url": "https://github.com/ethanplusai/sellbird"

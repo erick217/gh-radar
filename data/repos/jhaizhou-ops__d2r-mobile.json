@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1369,
+  "forks": 1367,
   "full_name": "jhaizhou-ops/d2r-mobile",
   "homepage": null,
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-10",
   "latest_release": "v2.3.9",
   "license": "MIT",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-14",
   "readme_chars": 52425,
   "readme_hash": "619599c4d125",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 26,
+    "gain7": 20,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 62.6,
+    "total": 61.8,
     "trending_days_30": 0,
-    "velocity": 0.33
+    "velocity": 0.31
   },
   "stars": {
     "2026-10-29": 4855,
@@ -90,7 +90,8 @@
     "2026-12-10": 5465,
     "2026-12-12": 5469,
     "2026-12-13": 5475,
-    "2026-12-14": 5477
+    "2026-12-14": 5477,
+    "2026-12-15": 5478
   },
   "topics": [
     "android",

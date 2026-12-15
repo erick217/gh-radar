@@ -32,30 +32,30 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 7938,
+  "forks": 7924,
   "full_name": "unslothai/unsloth",
   "homepage": "https://unsloth.ai",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "latest_release": "v0.1.934-beta",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-15",
   "readme_chars": 25046,
   "readme_hash": "f400d8758a0c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2034,
+    "gain7": 1687,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.86,
+    "persistence": 0.93,
     "practical": 1.0,
-    "total": 89.1,
-    "trending_days_30": 8,
-    "velocity": 0.77
+    "total": 89.9,
+    "trending_days_30": 9,
+    "velocity": 0.75
   },
   "stars": {
     "2026-12-06": 81366,
@@ -65,7 +65,8 @@
     "2026-12-10": 82943,
     "2026-12-12": 83583,
     "2026-12-13": 83780,
-    "2026-12-14": 83893
+    "2026-12-14": 83893,
+    "2026-12-15": 84038
   },
   "topics": [
     "agent",
@@ -113,6 +114,9 @@
     },
     "2026-12-14": {
       "weekly": 2418
+    },
+    "2026-12-15": {
+      "weekly": 2133
     }
   },
   "url": "https://github.com/unslothai/unsloth"

@@ -23,12 +23,12 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 12340,
+  "forks": 12461,
   "full_name": "Alishahryar1/free-claude-code",
   "homepage": null,
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-15",
   "latest_release": "v6.19.73",
   "license": "NOASSERTION",
   "pushed_at": "2026-12-14",
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1655,
+    "gain7": 1947,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 78.6,
-    "trending_days_30": 1,
-    "velocity": 0.75
+    "total": 80.6,
+    "trending_days_30": 2,
+    "velocity": 0.76
   },
   "stars": {
     "2026-11-13": 69575,
@@ -75,7 +75,8 @@
     "2026-12-10": 78501,
     "2026-12-12": 78941,
     "2026-12-13": 79240,
-    "2026-12-14": 79539
+    "2026-12-14": 79539,
+    "2026-12-15": 80039
   },
   "topics": [],
   "trending": {
@@ -84,6 +85,9 @@
     },
     "2026-12-06": {
       "daily": 397
+    },
+    "2026-12-15": {
+      "daily": 496
     }
   },
   "url": "https://github.com/Alishahryar1/free-claude-code"

@@ -32,29 +32,29 @@
   "details_at": "2026-12-09",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 7584,
+  "forks": 7610,
   "full_name": "tt-a1i/archify",
   "homepage": "https://archify.si",
   "install_hint": true,
   "language": "JavaScript",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "latest_release": "v3.3.5",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-15",
   "readme_chars": 42465,
   "readme_hash": "7d4e582726f4",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4467,
+    "gain7": 4391,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 86.3,
-    "trending_days_30": 4,
+    "total": 87.6,
+    "trending_days_30": 5,
     "velocity": 0.85
   },
   "stars": {
@@ -62,7 +62,8 @@
     "2026-12-10": 106996,
     "2026-12-12": 108546,
     "2026-12-13": 109362,
-    "2026-12-14": 109788
+    "2026-12-14": 109788,
+    "2026-12-15": 110361
   },
   "topics": [
     "agent-skills",
@@ -98,6 +99,9 @@
     },
     "2026-12-14": {
       "weekly": 5253
+    },
+    "2026-12-15": {
+      "weekly": 5274
     }
   },
   "url": "https://github.com/tt-a1i/archify"

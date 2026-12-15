@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 51948,
+  "forks": 51924,
   "full_name": "react/react",
   "homepage": "https://react.dev",
   "install_hint": false,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 54,
+    "gain7": 55,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -46,7 +46,7 @@
     "practical": 1.0,
     "total": 65.2,
     "trending_days_30": 0,
-    "velocity": 0.4
+    "velocity": 0.41
   },
   "stars": {
     "2026-11-07": 252309,
@@ -81,7 +81,8 @@
     "2026-12-10": 252496,
     "2026-12-12": 252550,
     "2026-12-13": 252562,
-    "2026-12-14": 252573
+    "2026-12-14": 252573,
+    "2026-12-15": 252577
   },
   "topics": [
     "declarative",

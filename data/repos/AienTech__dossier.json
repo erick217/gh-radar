@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 1195,
+  "forks": 1196,
   "full_name": "AienTech/dossier",
   "homepage": "https://dossier.aien.me",
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 311,
+    "gain7": 313,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -88,7 +88,8 @@
     "2026-12-10": 5735,
     "2026-12-12": 5903,
     "2026-12-13": 5927,
-    "2026-12-14": 5945
+    "2026-12-14": 5945,
+    "2026-12-15": 5970
   },
   "topics": [
     "caprover",

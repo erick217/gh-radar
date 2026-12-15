@@ -32,30 +32,30 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-30",
   "fork": false,
-  "forks": 523,
+  "forks": 538,
   "full_name": "pierridotite/mobile-agent-testers",
   "homepage": null,
   "install_hint": false,
   "language": "Python",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "latest_release": "v0.2.0",
   "license": "MIT",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "readme_chars": 13480,
   "readme_hash": "e41df2ef1677",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 557,
+    "gain7": 529,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 69.4,
+    "total": 69.2,
     "trending_days_30": 0,
-    "velocity": 0.64
+    "velocity": 0.63
   },
   "stars": {
     "2026-11-30": 2891,
@@ -68,7 +68,8 @@
     "2026-12-10": 4225,
     "2026-12-12": 4386,
     "2026-12-13": 4436,
-    "2026-12-14": 4464
+    "2026-12-14": 4464,
+    "2026-12-15": 4574
   },
   "topics": [
     "accessibility-testing",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 43855,
+  "forks": 43806,
   "full_name": "microsoft/vscode",
   "homepage": "https://code.visualstudio.com",
   "install_hint": false,
@@ -31,7 +31,7 @@
   "last_seen": "2026-11-07",
   "latest_release": "1.150.0",
   "license": "MIT",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-15",
   "readme_chars": 6726,
   "readme_hash": "b9c8928ef5a6",
   "score": {
@@ -81,7 +81,8 @@
     "2026-12-10": 195572,
     "2026-12-12": 195521,
     "2026-12-13": 195554,
-    "2026-12-14": 195573
+    "2026-12-14": 195573,
+    "2026-12-15": 195562
   },
   "topics": [
     "editor",

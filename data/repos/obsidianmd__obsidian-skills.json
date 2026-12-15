@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-27",
   "fork": false,
-  "forks": 4085,
+  "forks": 4089,
   "full_name": "obsidianmd/obsidian-skills",
   "homepage": null,
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-04",
   "latest_release": "1.2.3",
   "license": "MIT",
-  "pushed_at": "2026-11-26",
+  "pushed_at": "2026-12-14",
   "readme_chars": 5614,
   "readme_hash": "ba2bde41be3b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1716,
+    "gain7": 1547,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.65,
     "practical": 1.0,
-    "total": 84.3,
+    "total": 84.0,
     "trending_days_30": 5,
-    "velocity": 0.75
+    "velocity": 0.74
   },
   "stars": {
     "2026-11-27": 54151,
@@ -71,7 +71,8 @@
     "2026-12-10": 57708,
     "2026-12-12": 58298,
     "2026-12-13": 58499,
-    "2026-12-14": 58664
+    "2026-12-14": 58664,
+    "2026-12-15": 58826
   },
   "topics": [
     "agents",

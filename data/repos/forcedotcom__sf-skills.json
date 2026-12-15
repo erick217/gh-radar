@@ -1,0 +1,70 @@
+{
+  "ai": {
+    "at": "2026-12-15",
+    "category": "AI/Agent",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "可通过 npx skills add 或插件市场直接安装，配套文档、示例应用和演示齐全，开发者现在就能上手使用。",
+    "summary": "Salesforce 官方 Agent 技能与插件库，让 Claude Code、Codex 等 AI 工具生成并部署 Salesforce 应用。",
+    "tags": [
+      "Agent Skills",
+      "Salesforce",
+      "Claude Code",
+      "AI编程助手",
+      "插件"
+    ],
+    "usage": {
+      "completion_tokens": 472,
+      "cost_cny": 0.00778,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1989,
+      "prompt_tokens": 2629,
+      "reasoning_tokens": 372,
+      "total_tokens": 3101
+    }
+  },
+  "archived": false,
+  "contributors": 50,
+  "created_at": "2025-11-07",
+  "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+  "details_at": "2026-12-15",
+  "first_seen": "2026-12-15",
+  "fork": false,
+  "forks": 506,
+  "full_name": "forcedotcom/sf-skills",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-15",
+  "latest_release": "1.75.0",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-11",
+  "readme_chars": 7672,
+  "readme_hash": "b1f73250d0ae",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 412,
+    "gain7_source": "trending-weekly",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 70.7,
+    "trending_days_30": 1,
+    "velocity": 0.61
+  },
+  "stars": {
+    "2026-12-15": 1639
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-15": {
+      "weekly": 412
+    }
+  },
+  "url": "https://github.com/forcedotcom/sf-skills"
+}

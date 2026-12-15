@@ -26,19 +26,19 @@
     }
   },
   "archived": false,
-  "contributors": 876,
+  "contributors": 882,
   "created_at": "2016-11-29",
   "description": "Prettier is an opinionated code formatter.",
-  "details_at": "2026-12-08",
+  "details_at": "2026-12-15",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 5083,
+  "forks": 5080,
   "full_name": "prettier/prettier",
   "homepage": "https://prettier.io",
   "install_hint": false,
   "language": "JavaScript",
   "last_seen": "2026-12-08",
-  "latest_release": "3.10.2",
+  "latest_release": "3.10.3",
   "license": "MIT",
   "pushed_at": "2026-12-14",
   "readme_chars": 3383,
@@ -48,16 +48,16 @@
     "flags": [
       "单日暴涨"
     ],
-    "gain7": 322,
-    "gain7_source": "snapshot-partial",
+    "gain7": 277,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.07,
     "practical": 1.0,
-    "total": 56.8,
+    "total": 56.3,
     "trending_days_30": 1,
-    "velocity": 0.58
+    "velocity": 0.57
   },
   "stars": {
     "2026-12-08": 52533,
@@ -65,7 +65,8 @@
     "2026-12-10": 52801,
     "2026-12-12": 52806,
     "2026-12-13": 52809,
-    "2026-12-14": 52809
+    "2026-12-14": 52809,
+    "2026-12-15": 52810
   },
   "topics": [
     "angular",

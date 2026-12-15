@@ -18,15 +18,15 @@ description: "前端分类下的热门开源项目，共收录 7 个。"
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [meta/astryx](https://github.com/meta/astryx) | Meta 开源的可定制 React 设计系统，含 150+ 组件与主题 | 库 | TypeScript | 36.2k | +916 | 89 |  |
-| [dream-num/univer](https://github.com/dream-num/univer) | 开源 Office SDK，帮助开发者在应用中嵌入表格和文档编辑与计算能力。 | 库 | TypeScript | 32.6k | +82 | 81 |  |
-| [vercel-labs/ui](https://github.com/vercel-labs/ui) | 面向 Agent 构建界面的无头 UI 行为库，支持多框架。 | 库 | TypeScript | 9.0k | +297 | 71 |  |
-| [obsidianmd/pele](https://github.com/obsidianmd/pele) | 同步将 Mermaid 文本渲染为 SVG 的轻量无依赖库 | 库 | TypeScript | 5.0k | +46 | 60 |  |
+| [meta/astryx](https://github.com/meta/astryx) | Meta 开源的可定制 React 设计系统，含 150+ 组件与主题 | 库 | TypeScript | 36.3k | +809 | 89 |  |
+| [dream-num/univer](https://github.com/dream-num/univer) | 开源 Office SDK，帮助开发者在应用中嵌入表格和文档编辑与计算能力。 | 库 | TypeScript | 32.7k | +66 | 80 |  |
+| [vercel-labs/ui](https://github.com/vercel-labs/ui) | 面向 Agent 构建界面的无头 UI 行为库，支持多框架。 | 库 | TypeScript | 9.0k | +264 | 71 |  |
+| [obsidianmd/pele](https://github.com/obsidianmd/pele) | 同步将 Mermaid 文本渲染为 SVG 的轻量无依赖库 | 库 | TypeScript | 5.1k | +46 | 60 |  |
 
 <h2 class="radar-sub-heading">框架（3）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust 编写的 GPU 加速跨平台 UI 框架，支撑 Zed 编辑器。 | 框架 | Rust | 6.5k | +1.9k | 69 |  |
-| [anomalyco/rune](https://github.com/anomalyco/rune) | Rust 编写的原生 GPU UI 框架，支持多平台与无头渲染。 | 框架 | Rust | 10.6k | +812 | 67 |  |
-| [react/react](https://github.com/react/react) | 用于构建 Web 与原生用户界面的声明式 JavaScript 组件库 | 库 | JavaScript | 252.6k | +54 | 65 |  |
+| [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust 编写的 GPU 加速跨平台 UI 框架，支撑 Zed 编辑器。 | 框架 | Rust | 6.7k | +2.3k | 72 |  |
+| [anomalyco/rune](https://github.com/anomalyco/rune) | Rust 编写的原生 GPU UI 框架，支持多平台与无头渲染。 | 框架 | Rust | 10.7k | +733 | 67 |  |
+| [react/react](https://github.com/react/react) | 用于构建 Web 与原生用户界面的声明式 JavaScript 组件库 | 库 | JavaScript | 252.6k | +55 | 65 |  |

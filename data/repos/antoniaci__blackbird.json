@@ -32,7 +32,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-12-13",
   "fork": false,
-  "forks": 1694,
+  "forks": 1733,
   "full_name": "antoniaci/blackbird",
   "homepage": "https://p1ngul1n0.gitbook.io/blackbird/",
   "install_hint": true,
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-13": 10614,
-    "2026-12-14": 11009
+    "2026-12-14": 11009,
+    "2026-12-15": 11206
   },
   "topics": [
     "cybersecurity",

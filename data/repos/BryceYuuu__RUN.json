@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 61,
+    "gain7": 44,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 46.6,
+    "total": 45.5,
     "trending_days_30": 0,
-    "velocity": 0.42
+    "velocity": 0.38
   },
   "stars": {
     "2026-11-05": 3815,
@@ -83,7 +83,8 @@
     "2026-12-10": 5266,
     "2026-12-12": 5289,
     "2026-12-13": 5293,
-    "2026-12-14": 5298
+    "2026-12-14": 5298,
+    "2026-12-15": 5302
   },
   "topics": [
     "china",

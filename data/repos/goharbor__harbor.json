@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 505,
+  "contributors": 506,
   "created_at": "2016-01-28",
   "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-  "details_at": "2026-12-08",
+  "details_at": "2026-12-15",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 5494,
+  "forks": 5495,
   "full_name": "goharbor/harbor",
   "homepage": "https://goharbor.io",
   "install_hint": true,
@@ -45,17 +45,19 @@
   "readme_hash": "ed91fd71da8d",
   "score": {
     "excluded": null,
-    "flags": [],
-    "gain7": 332,
-    "gain7_source": "snapshot-partial",
+    "flags": [
+      "单日暴涨"
+    ],
+    "gain7": 297,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.07,
     "practical": 1.0,
-    "total": 72.9,
+    "total": 56.5,
     "trending_days_30": 1,
-    "velocity": 0.59
+    "velocity": 0.58
   },
   "stars": {
     "2026-12-08": 29892,
@@ -63,7 +65,8 @@
     "2026-12-10": 30150,
     "2026-12-12": 30167,
     "2026-12-13": 30173,
-    "2026-12-14": 30177
+    "2026-12-14": 30177,
+    "2026-12-15": 30189
   },
   "topics": [
     "cloud-native",

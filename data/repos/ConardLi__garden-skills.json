@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 1859,
+  "forks": 1862,
   "full_name": "ConardLi/garden-skills",
   "homepage": "https://github.com/ConardLi/garden-skills",
   "install_hint": true,
@@ -82,7 +82,8 @@
     "2026-12-10": 16505,
     "2026-12-12": 16621,
     "2026-12-13": 16660,
-    "2026-12-14": 16694
+    "2026-12-14": 16694,
+    "2026-12-15": 16749
   },
   "topics": [
     "agent",

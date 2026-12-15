@@ -32,12 +32,12 @@
   "details_at": "2026-12-10",
   "first_seen": "2026-12-10",
   "fork": false,
-  "forks": 323,
+  "forks": 333,
   "full_name": "MiniMax-AI/MFlashKV",
   "homepage": null,
   "install_hint": false,
   "language": "C++",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-14",
@@ -46,22 +46,23 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 845,
+    "gain7": 734,
     "gain7_source": "snapshot-partial",
     "health": 0.7,
-    "included": true,
+    "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.4,
-    "total": 55.3,
+    "total": 54.8,
     "trending_days_30": 0,
-    "velocity": 0.68
+    "velocity": 0.67
   },
   "stars": {
     "2026-12-10": 2682,
     "2026-12-12": 3050,
     "2026-12-13": 3120,
-    "2026-12-14": 3165
+    "2026-12-14": 3165,
+    "2026-12-15": 3206
   },
   "topics": [],
   "trending": {},

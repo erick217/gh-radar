@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 33,
+  "contributors": 35,
   "created_at": "2026-03-18",
   "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-  "details_at": "2026-12-08",
+  "details_at": "2026-12-15",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 14993,
+  "forks": 15004,
   "full_name": "rohitg00/ai-engineering-from-scratch",
   "homepage": "https://aiengineeringfromscratch.com",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1239,
-    "gain7_source": "snapshot-partial",
+    "gain7": 1120,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 77.6,
+    "total": 77.2,
     "trending_days_30": 1,
-    "velocity": 0.72
+    "velocity": 0.71
   },
   "stars": {
     "2026-12-08": 82136,
@@ -63,7 +63,8 @@
     "2026-12-10": 82844,
     "2026-12-12": 83089,
     "2026-12-13": 83151,
-    "2026-12-14": 83198
+    "2026-12-14": 83198,
+    "2026-12-15": 83256
   },
   "topics": [
     "agents",

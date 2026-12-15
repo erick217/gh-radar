@@ -23,7 +23,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 1587,
+  "forks": 1590,
   "full_name": "kornia/kornia",
   "homepage": "https://kornia.readthedocs.io",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-03",
   "latest_release": "v0.9.2",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-14",
   "readme_chars": 19771,
   "readme_hash": "07fb4aae6ef8",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 28,
+    "gain7": 22,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 62.9,
+    "total": 62.1,
     "trending_days_30": 0,
-    "velocity": 0.34
+    "velocity": 0.32
   },
   "stars": {
     "2026-11-02": 11922,
@@ -86,7 +86,8 @@
     "2026-12-10": 12542,
     "2026-12-12": 12546,
     "2026-12-13": 12549,
-    "2026-12-14": 12549
+    "2026-12-14": 12549,
+    "2026-12-15": 12553
   },
   "topics": [
     "artificial-intelligence",

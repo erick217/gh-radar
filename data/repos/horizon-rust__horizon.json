@@ -17,37 +17,36 @@
     ]
   },
   "archived": false,
-  "contributors": 395,
+  "contributors": 515,
   "created_at": "2026-10-03",
   "description": "Minecraft 26.3 rewritten in Rust.",
-  "details_at": "2026-11-19",
+  "details_at": "2026-12-15",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2089,
+  "forks": 2512,
   "full_name": "horizon-rust/horizon",
-  "gone": true,
   "homepage": "https://playhorizon.dev",
   "install_hint": false,
   "language": "Rust",
-  "last_seen": "2026-11-01",
-  "latest_release": "launcher@0.2.81",
-  "license": "LGPL-3.0",
-  "pushed_at": "2026-11-23",
-  "readme_chars": 6156,
-  "readme_hash": "30ead1be1cf1",
+  "last_seen": "2026-12-15",
+  "latest_release": "launcher@0.2.110",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-15",
+  "readme_chars": 6664,
+  "readme_hash": "2fba840711c9",
   "score": {
-    "excluded": "仓库已不可访问",
+    "excluded": null,
     "flags": [],
-    "gain7": 1401,
+    "gain7": 1131,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": false,
+    "included": true,
     "is_resource": false,
-    "persistence": 0.3,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 76.6,
-    "trending_days_30": 0,
-    "velocity": 0.73
+    "total": 77.3,
+    "trending_days_30": 1,
+    "velocity": 0.71
   },
   "stars": {
     "2026-10-29": 4068,
@@ -75,7 +74,8 @@
     "2026-11-20": 11449,
     "2026-11-21": 11560,
     "2026-11-22": 11679,
-    "2026-11-23": 11814
+    "2026-11-23": 11814,
+    "2026-12-15": 12945
   },
   "topics": [
     "game-engine",
@@ -89,6 +89,10 @@
     "vulkan",
     "wgpu"
   ],
-  "trending": {},
+  "trending": {
+    "2026-12-15": {
+      "daily": 85
+    }
+  },
   "url": "https://github.com/horizon-rust/horizon"
 }

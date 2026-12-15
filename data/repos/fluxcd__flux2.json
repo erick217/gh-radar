@@ -26,36 +26,38 @@
     }
   },
   "archived": false,
-  "contributors": 240,
+  "contributors": 241,
   "created_at": "2020-04-24",
   "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-  "details_at": "2026-12-08",
+  "details_at": "2026-12-15",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 852,
+  "forks": 854,
   "full_name": "fluxcd/flux2",
   "homepage": "https://fluxcd.io",
   "install_hint": false,
   "language": "Go",
   "last_seen": "2026-12-08",
-  "latest_release": "v2.10.1",
+  "latest_release": "v2.10.2",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-13",
   "readme_chars": 6251,
   "readme_hash": "65bf0204994b",
   "score": {
     "excluded": null,
-    "flags": [],
-    "gain7": 231,
-    "gain7_source": "snapshot-partial",
+    "flags": [
+      "单日暴涨"
+    ],
+    "gain7": 200,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.07,
     "practical": 1.0,
-    "total": 71.6,
+    "total": 55.1,
     "trending_days_30": 1,
-    "velocity": 0.55
+    "velocity": 0.54
   },
   "stars": {
     "2026-12-08": 8600,
@@ -63,7 +65,8 @@
     "2026-12-10": 8777,
     "2026-12-12": 8793,
     "2026-12-13": 8796,
-    "2026-12-14": 8798
+    "2026-12-14": 8798,
+    "2026-12-15": 8800
   },
   "topics": [
     "continuous-delivery",

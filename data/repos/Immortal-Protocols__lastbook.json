@@ -32,7 +32,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-11-22",
   "fork": false,
-  "forks": 427,
+  "forks": 428,
   "full_name": "Immortal-Protocols/lastbook",
   "homepage": "lastbook.org",
   "install_hint": true,
@@ -75,7 +75,8 @@
     "2026-12-10": 3276,
     "2026-12-12": 3297,
     "2026-12-13": 3311,
-    "2026-12-14": 3316
+    "2026-12-14": 3316,
+    "2026-12-15": 3325
   },
   "topics": [],
   "trending": {},

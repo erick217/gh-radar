@@ -23,7 +23,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 504,
+  "forks": 509,
   "full_name": "anomalyco/rune",
   "homepage": null,
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-20",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-15",
   "readme_chars": 5776,
   "readme_hash": "db419e970b04",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 812,
+    "gain7": 733,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 67.2,
+    "total": 66.8,
     "trending_days_30": 0,
-    "velocity": 0.68
+    "velocity": 0.67
   },
   "stars": {
     "2026-11-08": 4004,
@@ -80,7 +80,8 @@
     "2026-12-10": 10143,
     "2026-12-12": 10411,
     "2026-12-13": 10494,
-    "2026-12-14": 10575
+    "2026-12-14": 10575,
+    "2026-12-15": 10665
   },
   "topics": [],
   "trending": {},

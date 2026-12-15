@@ -23,7 +23,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 3812,
+  "forks": 3819,
   "full_name": "AstrBotDevs/AstrBot",
   "homepage": "https://astrbot.app",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 337,
+    "gain7": 298,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.6,
+    "total": 71.1,
     "trending_days_30": 0,
-    "velocity": 0.59
+    "velocity": 0.58
   },
   "stars": {
     "2026-11-01": 45389,
@@ -87,7 +87,8 @@
     "2026-12-10": 48215,
     "2026-12-12": 48333,
     "2026-12-13": 48359,
-    "2026-12-14": 48386
+    "2026-12-14": 48386,
+    "2026-12-15": 48419
   },
   "topics": [
     "agent",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-25",
   "fork": false,
-  "forks": 268,
+  "forks": 269,
   "full_name": "XinaTian/MROffice",
   "homepage": "https://mr-note.com",
   "install_hint": true,
@@ -73,7 +73,8 @@
     "2026-12-10": 5119,
     "2026-12-12": 5018,
     "2026-12-13": 5022,
-    "2026-12-14": 5025
+    "2026-12-14": 5025,
+    "2026-12-15": 5033
   },
   "topics": [
     "ai",

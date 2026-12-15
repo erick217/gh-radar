@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 6813,
+  "forks": 6812,
   "full_name": "MichaelCade/90DaysOfDevOps",
   "homepage": "https://www.90daysofdevops.com/",
   "install_hint": false,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 23,
+    "gain7": 22,
     "gain7_source": "snapshot",
     "health": 0.6,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 52.2,
+    "total": 52.1,
     "trending_days_30": 0,
     "velocity": 0.32
   },
@@ -83,7 +83,8 @@
     "2026-12-10": 31004,
     "2026-12-12": 31013,
     "2026-12-13": 31012,
-    "2026-12-14": 31015
+    "2026-12-14": 31015,
+    "2026-12-15": 31016
   },
   "topics": [
     "ansible",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-15",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 15004,
+  "forks": 15035,
   "full_name": "rohitg00/ai-engineering-from-scratch",
   "homepage": "https://aiengineeringfromscratch.com",
   "install_hint": true,
@@ -45,17 +45,19 @@
   "readme_hash": "0b465485307e",
   "score": {
     "excluded": null,
-    "flags": [],
-    "gain7": 1120,
+    "flags": [
+      "单日暴涨"
+    ],
+    "gain7": 614,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.07,
     "practical": 1.0,
-    "total": 77.2,
+    "total": 59.1,
     "trending_days_30": 1,
-    "velocity": 0.71
+    "velocity": 0.65
   },
   "stars": {
     "2026-12-08": 82136,
@@ -64,7 +66,8 @@
     "2026-12-12": 83089,
     "2026-12-13": 83151,
     "2026-12-14": 83198,
-    "2026-12-15": 83256
+    "2026-12-15": 83256,
+    "2026-12-16": 83368
   },
   "topics": [
     "agents",

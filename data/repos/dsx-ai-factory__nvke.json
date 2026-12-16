@@ -31,22 +31,22 @@
   "last_seen": "2026-11-08",
   "latest_release": "v0.24.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-16",
   "readme_chars": 9077,
   "readme_hash": "dc64163dfa93",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3,
+    "gain7": 1,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": true,
+    "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 55.9,
+    "total": 53.4,
     "trending_days_30": 0,
-    "velocity": 0.14
+    "velocity": 0.07
   },
   "stars": {
     "2026-11-08": 622,
@@ -81,7 +81,8 @@
     "2026-12-12": 1267,
     "2026-12-13": 1266,
     "2026-12-14": 1266,
-    "2026-12-15": 1266
+    "2026-12-15": 1266,
+    "2026-12-16": 1266
   },
   "topics": [
     "bare-metal",

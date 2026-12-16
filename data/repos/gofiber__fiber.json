@@ -1,0 +1,86 @@
+{
+  "ai": {
+    "at": "2026-12-16",
+    "category": "后端/Web框架",
+    "form": "框架",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 v3.8.0，可通过 go get 直接安装，文档、示例与迁移指南完整，适合直接用于 Web 服务开发。",
+    "summary": "受 Express 启发的 Go 高性能 Web 框架，基于 Fasthttp 实现低内存占用与极快路由。",
+    "tags": [
+      "Go",
+      "Web框架",
+      "高性能",
+      "Express风格",
+      "HTTP路由"
+    ],
+    "usage": {
+      "completion_tokens": 213,
+      "cost_cny": 0.009048,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3659,
+      "prompt_tokens": 4299,
+      "reasoning_tokens": 101,
+      "total_tokens": 4512
+    }
+  },
+  "archived": false,
+  "contributors": 548,
+  "created_at": "2020-01-16",
+  "description": "⚡️ Express inspired web framework written in Go",
+  "details_at": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "fork": false,
+  "forks": 2290,
+  "full_name": "gofiber/fiber",
+  "homepage": "https://gofiber.io",
+  "install_hint": true,
+  "language": "Go",
+  "last_seen": "2026-12-16",
+  "latest_release": "v3.8.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-16",
+  "readme_chars": 38902,
+  "readme_hash": "04aeb79137b4",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 81,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 65.0,
+    "trending_days_30": 1,
+    "velocity": 0.44
+  },
+  "stars": {
+    "2026-12-16": 40474
+  },
+  "topics": [
+    "express",
+    "expressjs",
+    "fast",
+    "fiber",
+    "flexible",
+    "framework",
+    "friendly",
+    "go",
+    "golang",
+    "hacktoberfest",
+    "hacktoberfest2020",
+    "nodejs",
+    "performance",
+    "rest-api",
+    "web"
+  ],
+  "trending": {
+    "2026-12-16": {
+      "daily": 27
+    }
+  },
+  "url": "https://github.com/gofiber/fiber"
+}

@@ -1,0 +1,80 @@
+{
+  "ai": {
+    "at": "2026-12-16",
+    "category": "AI/Agent",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "遵循 Agent Skills 标准，可通过插件市场或直接复制目录安装，文档完整且已发布多个版本",
+    "summary": "卡兹克开源的 7 个 AI Agent Skill 合集，覆盖多模型协作、磁盘分析、AI 资讯与写作等场景",
+    "tags": [
+      "Agent Skills",
+      "Claude Code",
+      "多模型协作",
+      "提示词工程",
+      "开源合集"
+    ],
+    "usage": {
+      "completion_tokens": 324,
+      "cost_cny": 0.015034,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 6208,
+      "prompt_tokens": 6848,
+      "reasoning_tokens": 226,
+      "total_tokens": 7172
+    }
+  },
+  "archived": false,
+  "contributors": 5,
+  "created_at": "2026-04-06",
+  "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+  "details_at": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "fork": false,
+  "forks": 2489,
+  "full_name": "KKKKhazix/khazix-skills",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Python",
+  "last_seen": "2026-12-16",
+  "latest_release": "v1.4.3",
+  "license": "MIT",
+  "pushed_at": "2026-12-09",
+  "readme_chars": 11889,
+  "readme_hash": "bd4af0a636c5",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1038,
+    "gain7_source": "trending-weekly",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 0.8,
+    "total": 69.9,
+    "trending_days_30": 1,
+    "velocity": 0.7
+  },
+  "stars": {
+    "2026-12-16": 23924
+  },
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "llm",
+    "skills",
+    "vibe-coding"
+  ],
+  "trending": {
+    "2026-12-16": {
+      "weekly": 1038
+    }
+  },
+  "url": "https://github.com/KKKKhazix/khazix-skills"
+}

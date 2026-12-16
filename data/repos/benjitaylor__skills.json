@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 306,
+  "forks": 308,
   "full_name": "benjitaylor/skills",
   "homepage": null,
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 197,
+    "gain7": 193,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 49.2,
+    "total": 49.1,
     "trending_days_30": 0,
     "velocity": 0.53
   },
@@ -77,7 +77,8 @@
     "2026-12-12": 4679,
     "2026-12-13": 4694,
     "2026-12-14": 4706,
-    "2026-12-15": 4711
+    "2026-12-15": 4711,
+    "2026-12-16": 4727
   },
   "topics": [],
   "trending": {},

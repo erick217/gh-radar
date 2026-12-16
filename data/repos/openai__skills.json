@@ -32,7 +32,7 @@
   "details_at": "2026-12-15",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 2231,
+  "forks": 2258,
   "full_name": "openai/skills",
   "homepage": null,
   "install_hint": false,
@@ -58,7 +58,8 @@
     "velocity": 0.57
   },
   "stars": {
-    "2026-12-15": 29884
+    "2026-12-15": 29884,
+    "2026-12-16": 30332
   },
   "topics": [],
   "trending": {

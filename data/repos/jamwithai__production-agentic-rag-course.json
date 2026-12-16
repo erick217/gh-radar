@@ -1,0 +1,70 @@
+{
+  "ai": {
+    "at": "2026-12-16",
+    "category": "学习资源/教程与课程",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供完整 Docker Compose、分周代码与文档，可按步骤运行并搭建 RAG 系统。",
+    "summary": "分周教程：从零搭建基于 arXiv 论文的生产级 RAG 检索问答系统",
+    "tags": [
+      "RAG",
+      "教程",
+      "LangGraph",
+      "OpenSearch",
+      "FastAPI"
+    ],
+    "usage": {
+      "completion_tokens": 627,
+      "cost_cny": 0.011494,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3226,
+      "prompt_tokens": 3866,
+      "reasoning_tokens": 541,
+      "total_tokens": 4493
+    }
+  },
+  "archived": false,
+  "contributors": 6,
+  "created_at": "2025-08-06",
+  "description": "",
+  "details_at": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "fork": false,
+  "forks": 2334,
+  "full_name": "jamwithai/production-agentic-rag-course",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-16",
+  "latest_release": "week7.0",
+  "license": "MIT",
+  "pushed_at": "2026-06-05",
+  "readme_chars": 24346,
+  "readme_hash": "5496d2c7bd72",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 510,
+    "gain7_source": "trending-daily",
+    "health": 0.6,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 61.4,
+    "trending_days_30": 1,
+    "velocity": 0.63
+  },
+  "stars": {
+    "2026-12-16": 10693
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-16": {
+      "daily": 170
+    }
+  },
+  "url": "https://github.com/jamwithai/production-agentic-rag-course"
+}

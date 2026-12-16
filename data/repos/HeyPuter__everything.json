@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1232,
+  "forks": 1239,
   "full_name": "HeyPuter/everything",
   "homepage": null,
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 297,
+    "gain7": 310,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 63.6,
+    "total": 63.8,
     "trending_days_30": 0,
     "velocity": 0.58
   },
@@ -91,7 +91,8 @@
     "2026-12-12": 10812,
     "2026-12-13": 10844,
     "2026-12-14": 10883,
-    "2026-12-15": 10919
+    "2026-12-15": 10919,
+    "2026-12-16": 10985
   },
   "topics": [
     "adobe",

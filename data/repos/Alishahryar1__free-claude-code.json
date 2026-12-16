@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 12461,
+  "forks": 12510,
   "full_name": "Alishahryar1/free-claude-code",
   "homepage": null,
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-12-15",
   "latest_release": "v6.19.73",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-16",
   "readme_chars": 30648,
   "readme_hash": "49cc44e8da8c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1947,
+    "gain7": 2192,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 80.6,
+    "total": 81.0,
     "trending_days_30": 2,
-    "velocity": 0.76
+    "velocity": 0.78
   },
   "stars": {
     "2026-11-13": 69575,
@@ -76,7 +76,8 @@
     "2026-12-12": 78941,
     "2026-12-13": 79240,
     "2026-12-14": 79539,
-    "2026-12-15": 80039
+    "2026-12-15": 80039,
+    "2026-12-16": 80562
   },
   "topics": [],
   "trending": {

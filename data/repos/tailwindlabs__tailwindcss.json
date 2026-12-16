@@ -23,7 +23,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 6181,
+  "forks": 6165,
   "full_name": "tailwindlabs/tailwindcss",
   "homepage": "https://tailwindcss.com/",
   "install_hint": false,
@@ -81,7 +81,8 @@
     "2026-12-12": 99148,
     "2026-12-13": 99153,
     "2026-12-14": 99157,
-    "2026-12-15": 99165
+    "2026-12-15": 99165,
+    "2026-12-16": 99192
   },
   "topics": [
     "css",

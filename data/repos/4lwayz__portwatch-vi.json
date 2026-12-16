@@ -37,7 +37,7 @@
   "homepage": "portwatch-vi.xyz",
   "install_hint": false,
   "language": "JavaScript",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "latest_release": null,
   "license": null,
   "pushed_at": "2026-12-11",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": "已归档",
     "flags": [],
-    "gain7": 336,
+    "gain7": 258,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 60.1,
+    "total": 59.1,
     "trending_days_30": 0,
-    "velocity": 0.59
+    "velocity": 0.56
   },
   "stars": {
     "2026-11-25": 3199,
@@ -74,7 +74,8 @@
     "2026-12-12": 9184,
     "2026-12-13": 9200,
     "2026-12-14": 9210,
-    "2026-12-15": 9227
+    "2026-12-15": 9227,
+    "2026-12-16": 9230
   },
   "topics": [],
   "trending": {},

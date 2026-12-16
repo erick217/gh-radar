@@ -1,0 +1,86 @@
+{
+  "ai": {
+    "at": "2026-12-16",
+    "category": "安全/安全工具",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供多种安装方式（brew、Docker、二进制）与完善文档，可直接扫描镜像、文件系统与集群。",
+    "summary": "Trivy 是全面安全扫描器，检测容器镜像、K8s、代码仓库中的漏洞、配置错误与密钥。",
+    "tags": [
+      "漏洞扫描",
+      "容器安全",
+      "SBOM",
+      "IaC",
+      "Kubernetes"
+    ],
+    "usage": {
+      "completion_tokens": 100,
+      "cost_cny": 0.00452,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1847,
+      "prompt_tokens": 2487,
+      "reasoning_tokens": 0,
+      "total_tokens": 2587
+    }
+  },
+  "archived": false,
+  "contributors": 588,
+  "created_at": "2019-04-11",
+  "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+  "details_at": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "fork": false,
+  "forks": 1050,
+  "full_name": "aquasecurity/trivy",
+  "homepage": "https://trivy.dev",
+  "install_hint": true,
+  "language": "Go",
+  "last_seen": "2026-12-16",
+  "latest_release": "v0.77.0",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-16",
+  "readme_chars": 5587,
+  "readme_hash": "b100f8fae730",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 144,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 67.0,
+    "trending_days_30": 1,
+    "velocity": 0.5
+  },
+  "stars": {
+    "2026-12-16": 40305
+  },
+  "topics": [
+    "containers",
+    "devsecops",
+    "docker",
+    "go",
+    "golang",
+    "hacktoberfest",
+    "iac",
+    "infrastructure-as-code",
+    "kubernetes",
+    "misconfiguration",
+    "security",
+    "security-tools",
+    "vulnerability",
+    "vulnerability-detection",
+    "vulnerability-scanners"
+  ],
+  "trending": {
+    "2026-12-16": {
+      "daily": 48
+    }
+  },
+  "url": "https://github.com/aquasecurity/trivy"
+}

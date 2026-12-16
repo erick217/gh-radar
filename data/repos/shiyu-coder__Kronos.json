@@ -23,7 +23,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 8263,
+  "forks": 8303,
   "full_name": "shiyu-coder/Kronos",
   "homepage": null,
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 675,
+    "gain7": 997,
     "gain7_source": "snapshot",
     "health": 0.3,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 59.3,
+    "total": 60.7,
     "trending_days_30": 2,
-    "velocity": 0.66
+    "velocity": 0.7
   },
   "stars": {
     "2026-11-02": 45620,
@@ -87,7 +87,8 @@
     "2026-12-12": 48850,
     "2026-12-13": 48916,
     "2026-12-14": 49152,
-    "2026-12-15": 49269
+    "2026-12-15": 49269,
+    "2026-12-16": 49632
   },
   "topics": [],
   "trending": {

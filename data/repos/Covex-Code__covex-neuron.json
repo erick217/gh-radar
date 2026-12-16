@@ -32,37 +32,40 @@
   "details_at": "2026-12-10",
   "first_seen": "2026-12-10",
   "fork": false,
-  "forks": 1805,
+  "forks": 1804,
   "full_name": "Covex-Code/covex-neuron",
   "homepage": null,
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "latest_release": null,
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-16",
   "readme_chars": 10542,
   "readme_hash": "9579fbffc280",
   "score": {
     "excluded": null,
-    "flags": [],
-    "gain7": 1456,
+    "flags": [
+      "单日暴涨"
+    ],
+    "gain7": 1223,
     "gain7_source": "snapshot-partial",
     "health": 0.7,
-    "included": true,
+    "included": false,
     "is_resource": false,
-    "persistence": 0.3,
+    "persistence": 0.0,
     "practical": 1.0,
-    "total": 69.2,
+    "total": 52.6,
     "trending_days_30": 0,
-    "velocity": 0.74
+    "velocity": 0.72
   },
   "stars": {
     "2026-12-10": 2427,
     "2026-12-12": 3474,
     "2026-12-13": 3473,
     "2026-12-14": 3471,
-    "2026-12-15": 3467
+    "2026-12-15": 3467,
+    "2026-12-16": 3475
   },
   "topics": [
     "aws-trainium",

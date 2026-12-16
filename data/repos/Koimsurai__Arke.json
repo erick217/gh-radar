@@ -31,7 +31,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 583,
+  "forks": 660,
   "full_name": "Koimsurai/Arke",
   "homepage": null,
   "install_hint": true,
@@ -39,20 +39,20 @@
   "last_seen": "2026-12-07",
   "latest_release": "v0.13.0-rc.1",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-16",
   "readme_chars": 14025,
   "readme_hash": "fb0da787f2bb",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 8747,
+    "gain7": 9335,
     "gain7_source": "snapshot",
     "health": 0.85,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 79.3,
+    "total": 79.6,
     "trending_days_30": 0,
     "velocity": 0.92
   },
@@ -67,7 +67,8 @@
     "2026-12-12": 10859,
     "2026-12-13": 12126,
     "2026-12-14": 12926,
-    "2026-12-15": 13911
+    "2026-12-15": 13911,
+    "2026-12-16": 15836
   },
   "topics": [
     "file-explorer",

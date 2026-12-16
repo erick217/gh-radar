@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 13959,
+  "forks": 13983,
   "full_name": "github/spec-kit",
   "homepage": "https://github.github.com/spec-kit/",
   "install_hint": true,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-08",
   "latest_release": "v1.5.0",
   "license": "MIT",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-15",
   "readme_chars": 14717,
   "readme_hash": "f7b0fdea9401",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1093,
+    "gain7": 1098,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -84,7 +84,8 @@
     "2026-12-12": 155303,
     "2026-12-13": 155405,
     "2026-12-14": 155457,
-    "2026-12-15": 155568
+    "2026-12-15": 155568,
+    "2026-12-16": 155802
   },
   "topics": [
     "ai",

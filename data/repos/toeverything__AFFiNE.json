@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 6120,
+  "forks": 6127,
   "full_name": "toeverything/AFFiNE",
   "homepage": "https://affine.pro",
   "install_hint": false,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-05",
   "latest_release": "v2026.12.12-canary.905",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-16",
   "readme_chars": 16187,
   "readme_hash": "54331208157d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 305,
+    "gain7": 324,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 85.2,
+    "total": 85.4,
     "trending_days_30": 12,
     "velocity": 0.58
   },
@@ -78,7 +78,8 @@
     "2026-12-12": 82836,
     "2026-12-13": 82875,
     "2026-12-14": 82887,
-    "2026-12-15": 82910
+    "2026-12-15": 82910,
+    "2026-12-16": 82984
   },
   "topics": [
     "app",

@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-16",
+    "category": "效率与自托管/自托管服务",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已有 v0.12.3 正式版本，提供 macOS/Windows/Linux 桌面端、移动端及 Web 客户端下载，并支持自托管。",
+    "summary": "开源远程桌面工具，可把远端单个应用窗口当作本地窗口使用。",
+    "tags": [
+      "远程桌面",
+      "开源",
+      "跨平台",
+      "单应用窗口",
+      "Swift"
+    ],
+    "usage": {
+      "completion_tokens": 460,
+      "cost_cny": 0.010202,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3248,
+      "prompt_tokens": 3888,
+      "reasoning_tokens": 362,
+      "total_tokens": 4348
+    }
+  },
+  "archived": false,
+  "contributors": 2,
+  "created_at": "2026-11-20",
+  "description": "",
+  "details_at": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "fork": false,
+  "forks": 258,
+  "full_name": "onekb/OpenUU",
+  "homepage": "https://openuu.1kb.ren",
+  "install_hint": true,
+  "language": "Swift",
+  "last_seen": "2026-12-16",
+  "latest_release": "v0.12.3",
+  "license": "MIT",
+  "pushed_at": "2026-12-16",
+  "readme_chars": 39739,
+  "readme_hash": "0671a0b0215b",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 804,
+    "gain7_source": "age",
+    "health": 0.85,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 67.9,
+    "trending_days_30": 0,
+    "velocity": 0.68
+  },
+  "stars": {
+    "2026-12-16": 2986
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/onekb/OpenUU"
+}

@@ -28,11 +28,11 @@
   "archived": false,
   "contributors": 31,
   "created_at": "2026-05-05",
-  "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+  "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
   "details_at": "2026-12-14",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 3586,
+  "forks": 3624,
   "full_name": "elementalsouls/Claude-BugHunter",
   "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-07",
   "latest_release": "v2.1",
   "license": "MIT",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-16",
   "readme_chars": 23438,
   "readme_hash": "d78c0c1a370c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1881,
+    "gain7": 1964,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 91.6,
+    "total": 91.8,
     "trending_days_30": 16,
-    "velocity": 0.76
+    "velocity": 0.77
   },
   "stars": {
     "2026-11-16": 6800,
@@ -82,7 +82,8 @@
     "2026-12-12": 37756,
     "2026-12-13": 38032,
     "2026-12-14": 38196,
-    "2026-12-15": 38443
+    "2026-12-15": 38443,
+    "2026-12-16": 38851
   },
   "topics": [
     "ai-security",

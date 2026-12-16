@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 7750,
+  "forks": 7758,
   "full_name": "pbakaus/impeccable",
   "homepage": "https://impeccable.style",
   "install_hint": true,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-08",
   "latest_release": "loop-v0.2.9",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-16",
   "readme_chars": 19381,
   "readme_hash": "50e1d4df9599",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2732,
+    "gain7": 2782,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -91,7 +91,8 @@
     "2026-12-12": 125683,
     "2026-12-13": 125989,
     "2026-12-14": 126238,
-    "2026-12-15": 126584
+    "2026-12-15": 126584,
+    "2026-12-16": 127141
   },
   "topics": [
     "agent-skills",

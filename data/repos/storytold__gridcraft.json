@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 3769,
+  "forks": 3779,
   "full_name": "storytold/gridcraft",
   "homepage": null,
   "install_hint": false,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-05",
   "latest_release": "v0.20.0-nightly.20261212.48926191686.1.ga13d6261ae65",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-16",
   "readme_chars": 29771,
   "readme_hash": "38ce49423f00",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 109,
+    "gain7": 110,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -46,7 +46,7 @@
     "practical": 0.8,
     "total": 63.6,
     "trending_days_30": 0,
-    "velocity": 0.47
+    "velocity": 0.48
   },
   "stars": {
     "2026-10-29": 6771,
@@ -91,7 +91,8 @@
     "2026-12-12": 8145,
     "2026-12-13": 8157,
     "2026-12-14": 8173,
-    "2026-12-15": 8191
+    "2026-12-15": 8191,
+    "2026-12-16": 8209
   },
   "topics": [],
   "trending": {},

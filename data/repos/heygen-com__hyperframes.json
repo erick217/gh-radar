@@ -23,30 +23,30 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 9931,
+  "forks": 10152,
   "full_name": "heygen-com/hyperframes",
   "homepage": "https://hyperframes.studio",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "latest_release": "v0.10.39",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-16",
   "readme_chars": 38389,
   "readme_hash": "7f6c1f13f31e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 6987,
+    "gain7": 10037,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 83.7,
-    "trending_days_30": 1,
-    "velocity": 0.89
+    "total": 86.4,
+    "trending_days_30": 2,
+    "velocity": 0.93
   },
   "stars": {
     "2026-11-03": 77925,
@@ -86,7 +86,8 @@
     "2026-12-12": 98976,
     "2026-12-13": 101418,
     "2026-12-14": 102224,
-    "2026-12-15": 104319
+    "2026-12-15": 104319,
+    "2026-12-16": 107823
   },
   "topics": [
     "agent-skills",
@@ -116,6 +117,9 @@
     },
     "2026-12-15": {
       "daily": 1514
+    },
+    "2026-12-16": {
+      "daily": 2126
     }
   },
   "url": "https://github.com/heygen-com/hyperframes"

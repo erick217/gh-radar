@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 4977,
+  "forks": 4979,
   "full_name": "block/buzz",
   "homepage": null,
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-14",
   "latest_release": "desktop-v0.5.30",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-16",
   "readme_chars": 14578,
   "readme_hash": "0bee7fb78f19",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 116,
+    "gain7": 105,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 67.8,
+    "total": 67.5,
     "trending_days_30": 0,
-    "velocity": 0.48
+    "velocity": 0.47
   },
   "stars": {
     "2026-11-14": 37437,
@@ -75,7 +75,8 @@
     "2026-12-12": 38064,
     "2026-12-13": 38078,
     "2026-12-14": 38093,
-    "2026-12-15": 38103
+    "2026-12-15": 38103,
+    "2026-12-16": 38126
   },
   "topics": [],
   "trending": {

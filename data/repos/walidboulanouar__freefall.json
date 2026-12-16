@@ -1,0 +1,79 @@
+{
+  "ai": {
+    "at": "2026-12-16",
+    "category": "AI/Agent",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供已发布的 DMG 与一键安装脚本，含权限引导、dry-run 演示和完整 CLI 文档，可直接上手。",
+    "summary": "macOS 语音与屏幕代理，支持任意模型，可听懂指令并操作屏幕。",
+    "tags": [
+      "AI Agent",
+      "voice-assistant",
+      "macOS",
+      "computer-use",
+      "MCP"
+    ],
+    "usage": {
+      "completion_tokens": 216,
+      "cost_cny": 0.008504,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3375,
+      "prompt_tokens": 4015,
+      "reasoning_tokens": 124,
+      "total_tokens": 4231
+    }
+  },
+  "archived": false,
+  "contributors": 12,
+  "created_at": "2026-12-15",
+  "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+  "details_at": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "fork": false,
+  "forks": 2365,
+  "full_name": "walidboulanouar/freefall",
+  "homepage": "freefall.run",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-16",
+  "latest_release": "v0.2.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-16",
+  "readme_chars": 43192,
+  "readme_hash": "2b9492cd03d8",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 13340,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 81.6,
+    "trending_days_30": 0,
+    "velocity": 0.96
+  },
+  "stars": {
+    "2026-12-16": 13340
+  },
+  "topics": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "gemini",
+    "llm",
+    "macos",
+    "mcp",
+    "open-source",
+    "openai",
+    "swift",
+    "swiftui",
+    "voice-assistant"
+  ],
+  "trending": {},
+  "url": "https://github.com/walidboulanouar/freefall"
+}

@@ -1,0 +1,74 @@
+{
+  "ai": {
+    "at": "2026-12-16",
+    "category": "AI/Agent",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已有 v0.8.5 正式发布，提供可安装 CLI、TUI、TypeScript/Python SDK 和 ACP 服务，文档完整。",
+    "summary": "开源智能编码 Agent 运行时，提供终端 TUI、CLI 与多语言 SDK。",
+    "tags": [
+      "编码Agent",
+      "终端TUI",
+      "CLI",
+      "MCP",
+      "多智能体"
+    ],
+    "usage": {
+      "completion_tokens": 265,
+      "cost_cny": 0.008768,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3311,
+      "prompt_tokens": 3951,
+      "reasoning_tokens": 164,
+      "total_tokens": 4216
+    }
+  },
+  "archived": false,
+  "contributors": 15,
+  "created_at": "2026-06-01",
+  "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+  "details_at": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "fork": false,
+  "forks": 440,
+  "full_name": "MiniMax-AI/minimax-code",
+  "homepage": "https://code.minimax.cn/about",
+  "install_hint": true,
+  "language": "TypeScript",
+  "last_seen": "2026-12-16",
+  "latest_release": "v0.8.5",
+  "license": "MIT",
+  "pushed_at": "2026-12-12",
+  "readme_chars": 31760,
+  "readme_hash": "97d9da56f8e4",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1218,
+    "gain7_source": "trending-weekly",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 74.5,
+    "trending_days_30": 1,
+    "velocity": 0.72
+  },
+  "stars": {
+    "2026-12-16": 3650
+  },
+  "topics": [
+    "coding-agents",
+    "harness",
+    "minimax"
+  ],
+  "trending": {
+    "2026-12-16": {
+      "weekly": 1218
+    }
+  },
+  "url": "https://github.com/MiniMax-AI/minimax-code"
+}

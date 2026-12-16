@@ -1,0 +1,71 @@
+{
+  "ai": {
+    "at": "2026-12-16",
+    "category": "AI/MCP与工具集成",
+    "form": "资源列表",
+    "is_practical": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "仅为插件示例与清单集合，依赖 Codex 运行环境，无独立可安装产物或发布版本。",
+    "summary": "OpenAI Codex 插件示例合集，展示 skills、MCP 等插件扩展写法。",
+    "tags": [
+      "Codex",
+      "插件",
+      "MCP",
+      "skills",
+      "示例合集"
+    ],
+    "usage": {
+      "completion_tokens": 260,
+      "cost_cny": 0.003088,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 491,
+      "prompt_tokens": 1131,
+      "reasoning_tokens": 172,
+      "total_tokens": 1391
+    }
+  },
+  "archived": false,
+  "contributors": 67,
+  "created_at": "2026-03-04",
+  "description": "OpenAI Plugins",
+  "details_at": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "fork": false,
+  "forks": 1222,
+  "full_name": "openai/plugins",
+  "homepage": null,
+  "install_hint": false,
+  "language": "JavaScript",
+  "last_seen": "2026-12-16",
+  "latest_release": null,
+  "license": null,
+  "pushed_at": "2026-12-14",
+  "readme_chars": 1283,
+  "readme_hash": "8e044b2adb57",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 876,
+    "gain7_source": "trending-weekly",
+    "health": 0.7,
+    "included": false,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 0,
+    "total": 45.8,
+    "trending_days_30": 1,
+    "velocity": 0.68
+  },
+  "stars": {
+    "2026-12-16": 9511
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-16": {
+      "daily": 621,
+      "weekly": 876
+    }
+  },
+  "url": "https://github.com/openai/plugins"
+}

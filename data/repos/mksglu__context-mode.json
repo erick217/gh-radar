@@ -29,32 +29,32 @@
   "contributors": 109,
   "created_at": "2026-02-23",
   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-  "details_at": "2026-12-09",
+  "details_at": "2026-12-16",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 2673,
+  "forks": 2762,
   "full_name": "mksglu/context-mode",
   "homepage": "https://contextmode.ai",
   "install_hint": true,
   "language": "JavaScript",
-  "last_seen": "2026-12-15",
-  "latest_release": "v2.2.11",
+  "last_seen": "2026-12-16",
+  "latest_release": "v2.2.20",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-14",
-  "readme_chars": 49621,
-  "readme_hash": "d51697115737",
+  "pushed_at": "2026-12-16",
+  "readme_chars": 50306,
+  "readme_hash": "3c0c04ac2cdc",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5976,
-    "gain7_source": "snapshot-partial",
+    "gain7": 6350,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.72,
+    "persistence": 0.79,
     "practical": 1.0,
-    "total": 90.1,
-    "trending_days_30": 6,
+    "total": 91.7,
+    "trending_days_30": 7,
     "velocity": 0.88
   },
   "stars": {
@@ -63,7 +63,8 @@
     "2026-12-12": 37539,
     "2026-12-13": 38538,
     "2026-12-14": 39404,
-    "2026-12-15": 40346
+    "2026-12-15": 40346,
+    "2026-12-16": 41574
   },
   "topics": [
     "antigravity",
@@ -109,6 +110,9 @@
     "2026-12-15": {
       "daily": 1527,
       "weekly": 4998
+    },
+    "2026-12-16": {
+      "weekly": 5826
     }
   },
   "url": "https://github.com/mksglu/context-mode"

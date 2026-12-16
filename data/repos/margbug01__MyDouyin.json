@@ -32,7 +32,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 442,
+  "forks": 472,
   "full_name": "margbug01/MyDouyin",
   "homepage": "https://mydouyin.pages.dev/",
   "install_hint": true,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-14",
   "latest_release": "v0.3.13",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-16",
   "readme_chars": 10113,
   "readme_hash": "79e3801793bc",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1630,
+    "gain7": 1635,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 77.1,
+    "total": 77.2,
     "trending_days_30": 0,
     "velocity": 0.75
   },
@@ -65,7 +65,8 @@
     "2026-12-12": 4010,
     "2026-12-13": 4279,
     "2026-12-14": 4433,
-    "2026-12-15": 4573
+    "2026-12-15": 4573,
+    "2026-12-16": 4862
   },
   "topics": [
     "apple-silicon",

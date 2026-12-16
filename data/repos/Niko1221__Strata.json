@@ -31,7 +31,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 7110,
+  "forks": 7214,
   "full_name": "Niko1221/Strata",
   "homepage": null,
   "install_hint": false,
@@ -39,20 +39,20 @@
   "last_seen": "2026-12-15",
   "latest_release": "v0.2.30",
   "license": "MIT",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-16",
   "readme_chars": 14824,
   "readme_hash": "3ab68f4a6c49",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 6337,
+    "gain7": 6179,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.86,
     "practical": 0.8,
-    "total": 89.1,
+    "total": 89.0,
     "trending_days_30": 8,
     "velocity": 0.88
   },
@@ -65,7 +65,8 @@
     "2026-12-12": 61219,
     "2026-12-13": 62164,
     "2026-12-14": 62826,
-    "2026-12-15": 63548
+    "2026-12-15": 63548,
+    "2026-12-16": 64605
   },
   "topics": [],
   "trending": {

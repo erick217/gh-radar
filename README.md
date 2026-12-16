@@ -12,30 +12,30 @@
 
 | 日期 | 总 Tokens | 花费 (¥) |
 |---|---|---|
+| 2026-12-16 | 65,794 | ¥0.1380 |
 | 2026-12-15 | 22,942 | ¥0.0536 |
 | 2026-12-14 | 4,779 | ¥0.0106 |
 | 2026-12-13 | 26,469 | ¥0.0544 |
 | 2026-12-12 | 75,050 | ¥0.1687 |
 | 2026-12-10 | 19,390 | ¥0.0489 |
 | 2026-12-09 | 44,241 | ¥0.0968 |
-| 2026-12-08 | 49,071 | ¥0.1053 |
 
-> 累计已记录 197 次 DeepSeek 分类，共消耗 843,984 tokens，合计费用 ¥1.9094（另有 221 个早期分类未记录接口 usage）。
+> 累计已记录 213 次 DeepSeek 分类，共消耗 909,778 tokens，合计费用 ¥2.0474（另有 221 个早期分类未记录接口 usage）。
 
-**本周增速 Top 10**（2026-12-15 更新，共收录 343 个，[查看全部分类](docs/index.md)）
+**本周增速 Top 10**（2026-12-16 更新，共收录 350 个，[查看全部分类](docs/index.md)）
 
 | 项目 | 简介 | 分类 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 183.0k | +17.8k | 100 |  |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 54.3k | +13.6k | 81 |  |
-| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端，支持搜索、阅读播放、订阅追更与离线下载。 | 其他/其他 | 移动应用 | TypeScript | 15.1k | +13.2k | 86 |  |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 面向AI代理的纯Rust无头3D建模引擎，提供CLI、WASM与MCP服务 | AI/MCP与工具集成 | CLI工具 | Rust | 26.2k | +12.9k | 84 |  |
-| [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | Windows 上的 Xbox Series 游戏兼容层与启动器，用于提升帧率并简化 PC 配置。 | 其他/其他 | 桌面应用 | HLSL | 10.0k | +12.0k | 80 |  |
-| [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | 用 Rust 和 GPUI 构建的 Windows 文件资源管理器，界面流畅不卡顿。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 13.9k | +8.7k | 79 |  |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | 在安卓手机上以普通应用方式原生运行未修改的 iOS，无需 root 或刷机 | 其他/其他 | 移动应用 | C++ | 13.0k | +8.1k | 83 |  |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | AI/Agent | 桌面应用 | TypeScript | 100.7k | +7.7k | 83 |  |
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 面向 AI Agent 的可学习长期记忆系统，提供记忆存储、检索与反思能力。 | AI/Agent | 自托管服务 | Python | 73.3k | +7.4k | 90 |  |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 在本地 GPU、内存和 SSD 间分层运行大模型的推理引擎。 | AI/模型推理与部署 | 桌面应用 | Rust | 19.7k | +7.3k | 92 |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 187.8k | +19.4k | 100 |  |
+| [rokartur/rscode](https://github.com/rokartur/rscode) | 用 Rust 重写的 VS Code 原生桌面编辑器，兼容原有扩展 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 11.4k | +19.1k | 86 |  |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 58.2k | +16.8k | 81 |  |
+| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端，支持搜索、阅读播放、订阅追更与离线下载。 | 其他/其他 | 移动应用 | TypeScript | 18.3k | +15.6k | 88 |  |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 面向AI代理的纯Rust无头3D建模引擎，提供CLI、WASM与MCP服务 | AI/MCP与工具集成 | CLI工具 | Rust | 29.3k | +14.5k | 85 |  |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | macOS 语音与屏幕代理，支持任意模型，可听懂指令并操作屏幕。 | AI/Agent | 桌面应用 | Python | 13.3k | +13.3k | 82 |  |
+| [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | Windows 上的 Xbox Series 游戏兼容层与启动器，用于提升帧率并简化 PC 配置。 | 其他/其他 | 桌面应用 | HLSL | 11.9k | +12.3k | 80 |  |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 用 HTML/CSS 和可定位动画确定性渲染 MP4 视频的框架。 | 多媒体/音视频 | 框架 | TypeScript | 107.8k | +10.0k | 86 |  |
+| [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | 用 Rust 和 GPUI 构建的 Windows 文件资源管理器，界面流畅不卡顿。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 15.8k | +9.3k | 80 |  |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | 在安卓手机上以普通应用方式原生运行未修改的 iOS，无需 root 或刷机 | 其他/其他 | 移动应用 | C++ | 14.4k | +8.5k | 83 |  |
 
 <!-- radar:end -->
 

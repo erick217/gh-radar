@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 30178,
+  "forks": 30239,
   "full_name": "obra/superpowers",
   "homepage": null,
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-12-07",
   "latest_release": "v7.1.0",
   "license": "MIT",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-15",
   "readme_chars": 14874,
   "readme_hash": "3531f31b0e65",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3155,
+    "gain7": 3675,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 0.8,
-    "total": 89.5,
+    "total": 90.0,
     "trending_days_30": 16,
-    "velocity": 0.81
+    "velocity": 0.83
   },
   "stars": {
     "2026-10-29": 308042,
@@ -91,7 +91,8 @@
     "2026-12-12": 336737,
     "2026-12-13": 337121,
     "2026-12-14": 337444,
-    "2026-12-15": 337892
+    "2026-12-15": 337892,
+    "2026-12-16": 338943
   },
   "topics": [
     "ai",

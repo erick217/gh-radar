@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 377,
+  "forks": 382,
   "full_name": "opensetlabs/openset-llm",
   "homepage": null,
   "install_hint": true,
@@ -68,7 +68,8 @@
     "2026-12-12": 2946,
     "2026-12-13": 2980,
     "2026-12-14": 2990,
-    "2026-12-15": 3001
+    "2026-12-15": 3001,
+    "2026-12-16": 3059
   },
   "topics": [
     "ai",

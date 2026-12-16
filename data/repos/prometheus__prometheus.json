@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 11130,
+  "forks": 11142,
   "full_name": "prometheus/prometheus",
   "homepage": "https://prometheus.io/",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-12-08",
   "latest_release": "v3.17.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-16",
   "readme_chars": 9689,
   "readme_hash": "6c8ba888ee8e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 67,
+    "gain7": 0,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": true,
+    "included": false,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 67.3,
+    "total": 52.4,
     "trending_days_30": 1,
-    "velocity": 0.43
+    "velocity": 0.0
   },
   "stars": {
     "2026-11-07": 67243,
@@ -82,7 +82,8 @@
     "2026-12-12": 68408,
     "2026-12-13": 68426,
     "2026-12-14": 68441,
-    "2026-12-15": 68379
+    "2026-12-15": 68379,
+    "2026-12-16": 68391
   },
   "topics": [
     "alerting",

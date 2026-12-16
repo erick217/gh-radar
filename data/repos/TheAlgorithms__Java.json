@@ -22,7 +22,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 21557,
+  "forks": 21556,
   "full_name": "TheAlgorithms/Java",
   "homepage": null,
   "install_hint": false,
@@ -36,16 +36,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 9,
+    "gain7": 29,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.2,
-    "total": 35.6,
+    "total": 39.5,
     "trending_days_30": 0,
-    "velocity": 0.23
+    "velocity": 0.34
   },
   "stars": {
     "2026-11-12": 67164,
@@ -76,7 +76,8 @@
     "2026-12-12": 67482,
     "2026-12-13": 67482,
     "2026-12-14": 67483,
-    "2026-12-15": 67484
+    "2026-12-15": 67484,
+    "2026-12-16": 67511
   },
   "topics": [
     "algorithm",

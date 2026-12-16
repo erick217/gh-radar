@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 652,
+  "forks": 663,
   "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
   "homepage": null,
   "install_hint": false,
@@ -40,28 +40,29 @@
   "last_seen": "2026-12-12",
   "latest_release": "v0.25.0",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-16",
   "readme_chars": 3701,
   "readme_hash": "115bd644c4dc",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 278,
+    "gain7": 247,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.8,
-    "total": 68.3,
+    "total": 67.9,
     "trending_days_30": 1,
-    "velocity": 0.57
+    "velocity": 0.56
   },
   "stars": {
     "2026-12-12": 2157,
     "2026-12-13": 2247,
     "2026-12-14": 2260,
-    "2026-12-15": 2276
+    "2026-12-15": 2276,
+    "2026-12-16": 2298
   },
   "topics": [],
   "trending": {

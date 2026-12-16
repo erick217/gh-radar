@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 563,
+  "forks": 566,
   "full_name": "unclebob/ub-mode",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 168,
+    "gain7": 184,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 45.1,
+    "total": 45.4,
     "trending_days_30": 0,
-    "velocity": 0.52
+    "velocity": 0.53
   },
   "stars": {
     "2026-10-29": 4324,
@@ -91,7 +91,8 @@
     "2026-12-12": 9431,
     "2026-12-13": 9452,
     "2026-12-14": 9466,
-    "2026-12-15": 9494
+    "2026-12-15": 9494,
+    "2026-12-16": 9533
   },
   "topics": [],
   "trending": {},

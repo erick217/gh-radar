@@ -32,36 +32,37 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 62453,
+  "forks": 62655,
   "full_name": "NousResearch/hermes-agent",
   "homepage": "https://hermesagent.com",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "latest_release": "canary.20261212T065149Z-v1.0.2",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-16",
   "readme_chars": 17658,
   "readme_hash": "5963f1a0b820",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3255,
+    "gain7": 4289,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 85.2,
-    "trending_days_30": 4,
-    "velocity": 0.82
+    "total": 87.6,
+    "trending_days_30": 5,
+    "velocity": 0.84
   },
   "stars": {
     "2026-12-12": 270925,
     "2026-12-13": 271430,
     "2026-12-14": 271789,
-    "2026-12-15": 272320
+    "2026-12-15": 272320,
+    "2026-12-16": 273376
   },
   "topics": [
     "ai",
@@ -90,6 +91,9 @@
     },
     "2026-12-15": {
       "daily": 671
+    },
+    "2026-12-16": {
+      "weekly": 3788
     }
   },
   "url": "https://github.com/NousResearch/hermes-agent"

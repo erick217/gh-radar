@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 3506,
+  "forks": 3514,
   "full_name": "deepseek-ai/DeepInfer",
   "homepage": null,
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-14",
   "latest_release": null,
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-16",
   "readme_chars": 6035,
   "readme_hash": "a5b5b22a6047",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 146,
+    "gain7": 157,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.4,
-    "total": 49.1,
+    "total": 49.4,
     "trending_days_30": 0,
-    "velocity": 0.5
+    "velocity": 0.51
   },
   "stars": {
     "2026-10-29": 24167,
@@ -91,7 +91,8 @@
     "2026-12-12": 28005,
     "2026-12-13": 28020,
     "2026-12-14": 28030,
-    "2026-12-15": 28055
+    "2026-12-15": 28055,
+    "2026-12-16": 28100
   },
   "topics": [],
   "trending": {},

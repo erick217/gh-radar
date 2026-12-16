@@ -31,22 +31,22 @@
   "last_seen": "2026-11-04",
   "latest_release": null,
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-15",
   "readme_chars": 3184,
   "readme_hash": "8369170d765b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 29,
+    "gain7": 54,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 55.5,
+    "total": 57.7,
     "trending_days_30": 0,
-    "velocity": 0.34
+    "velocity": 0.4
   },
   "stars": {
     "2026-11-04": 3102,
@@ -85,7 +85,8 @@
     "2026-12-12": 3555,
     "2026-12-13": 3561,
     "2026-12-14": 3562,
-    "2026-12-15": 3561
+    "2026-12-15": 3561,
+    "2026-12-16": 3591
   },
   "topics": [],
   "trending": {

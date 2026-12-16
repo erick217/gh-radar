@@ -1,0 +1,71 @@
+{
+  "ai": {
+    "at": "2026-12-16",
+    "category": "学习资源/资源合集",
+    "form": "资源列表",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "清单经人工核验，给出Base URL、模型ID、速率限额和可复制的调用代码，可直接照着手动接入免费API。",
+    "summary": "收录89家免费AI API提供商的精选清单，含模型、限额、密钥获取与调用示例",
+    "tags": [
+      "免费API",
+      "LLM",
+      "awesome列表",
+      "API聚合",
+      "模型清单"
+    ],
+    "usage": {
+      "completion_tokens": 175,
+      "cost_cny": 0.009816,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 4195,
+      "prompt_tokens": 4835,
+      "reasoning_tokens": 78,
+      "total_tokens": 5010
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-12-10",
+  "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+  "details_at": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "fork": false,
+  "forks": 360,
+  "full_name": "RitOnchain/awesome-free-ai-apis",
+  "homepage": "https://x.com/RitOnchain",
+  "install_hint": false,
+  "language": "Python",
+  "last_seen": "2026-12-16",
+  "latest_release": null,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-10",
+  "readme_chars": 33063,
+  "readme_hash": "b4b045b9c663",
+  "score": {
+    "excluded": null,
+    "flags": [
+      "新建且仅 1 名贡献者"
+    ],
+    "gain7": 3020,
+    "gain7_source": "age",
+    "health": 0.4,
+    "included": false,
+    "is_resource": true,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 46.3,
+    "trending_days_30": 0,
+    "velocity": 0.81
+  },
+  "stars": {
+    "2026-12-16": 3020
+  },
+  "topics": [
+    "awesome-list",
+    "free-llm-api"
+  ],
+  "trending": {},
+  "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+}

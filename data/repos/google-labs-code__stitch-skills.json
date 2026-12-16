@@ -32,7 +32,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 1832,
+  "forks": 1822,
   "full_name": "google-labs-code/stitch-skills",
   "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-07",
   "latest_release": "v1.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-15",
   "readme_chars": 17412,
   "readme_hash": "3046fc3ce73c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 820,
+    "gain7": 740,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 88.7,
+    "total": 88.4,
     "trending_days_30": 18,
-    "velocity": 0.68
+    "velocity": 0.67
   },
   "stars": {
     "2026-11-16": 9484,
@@ -82,7 +82,8 @@
     "2026-12-12": 17888,
     "2026-12-13": 17964,
     "2026-12-14": 18014,
-    "2026-12-15": 18107
+    "2026-12-15": 18107,
+    "2026-12-16": 18244
   },
   "topics": [],
   "trending": {

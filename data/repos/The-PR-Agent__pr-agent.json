@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 2303,
+  "forks": 2305,
   "full_name": "The-PR-Agent/pr-agent",
   "homepage": "https://www.pr-agent.ai",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-11",
   "latest_release": "v0.51.0",
   "license": "MIT",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-16",
   "readme_chars": 11111,
   "readme_hash": "8e70234ee14c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 106,
+    "gain7": 113,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 67.5,
+    "total": 67.7,
     "trending_days_30": 0,
-    "velocity": 0.47
+    "velocity": 0.48
   },
   "stars": {
     "2026-11-05": 14926,
@@ -84,7 +84,8 @@
     "2026-12-12": 17032,
     "2026-12-13": 17043,
     "2026-12-14": 17049,
-    "2026-12-15": 17059
+    "2026-12-15": 17059,
+    "2026-12-16": 17089
   },
   "topics": [
     "ai",

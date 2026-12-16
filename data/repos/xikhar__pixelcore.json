@@ -32,12 +32,12 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 234,
+  "forks": 239,
   "full_name": "xikhar/pixelcore",
   "homepage": null,
   "install_hint": true,
   "language": "JavaScript",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "latest_release": "v0.2.0",
   "license": "MIT",
   "pushed_at": "2026-12-05",
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 707,
+    "gain7": 714,
     "gain7_source": "snapshot-partial",
     "health": 0.7,
     "included": true,
@@ -61,7 +61,8 @@
     "2026-12-12": 2664,
     "2026-12-13": 2774,
     "2026-12-14": 2860,
-    "2026-12-15": 2967
+    "2026-12-15": 2967,
+    "2026-12-16": 3072
   },
   "topics": [],
   "trending": {},

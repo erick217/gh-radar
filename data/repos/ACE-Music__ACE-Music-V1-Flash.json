@@ -1,0 +1,76 @@
+{
+  "ai": {
+    "at": "2026-12-16",
+    "category": "多媒体/音视频",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供多平台安装包、CLI、Web界面和模型下载，文档完整，可直接上手使用。",
+    "summary": "本地运行的开源文本生成整首歌模型，支持流式输出与乐谱编辑。",
+    "tags": [
+      "音乐生成",
+      "文本生成音乐",
+      "本地推理",
+      "流式音频",
+      "开源模型"
+    ],
+    "usage": {
+      "completion_tokens": 309,
+      "cost_cny": 0.00987,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3686,
+      "prompt_tokens": 4326,
+      "reasoning_tokens": 221,
+      "total_tokens": 4635
+    }
+  },
+  "archived": false,
+  "contributors": 16,
+  "created_at": "2026-12-11",
+  "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+  "details_at": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "fork": false,
+  "forks": 233,
+  "full_name": "ACE-Music/ACE-Music-V1-Flash",
+  "homepage": "https://acemusic.ai",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-16",
+  "latest_release": "v0.3.0",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-16",
+  "readme_chars": 15754,
+  "readme_hash": "974da44766a5",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2836,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 76.1,
+    "trending_days_30": 0,
+    "velocity": 0.8
+  },
+  "stars": {
+    "2026-12-16": 2836
+  },
+  "topics": [
+    "llama-cpp",
+    "local-ai",
+    "looped-transformer",
+    "mlx",
+    "music-generation",
+    "song-generation",
+    "text-to-audio",
+    "text-to-music",
+    "vllm"
+  ],
+  "trending": {},
+  "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+}

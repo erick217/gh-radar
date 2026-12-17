@@ -32,33 +32,34 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 6990,
+  "forks": 7050,
   "full_name": "shanraisshan/claude-code-best-practice",
   "homepage": "https://linkedin.com/in/shanraisshan",
   "install_hint": false,
   "language": "HTML",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 74923,
   "readme_hash": "2673dc0d4604",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 480,
+    "gain7": 2259,
     "gain7_source": "trending-daily",
     "health": 0.7,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 1.0,
-    "total": 63.7,
-    "trending_days_30": 1,
-    "velocity": 0.62
+    "total": 70.6,
+    "trending_days_30": 2,
+    "velocity": 0.78
   },
   "stars": {
-    "2026-12-16": 70702
+    "2026-12-16": 70702,
+    "2026-12-17": 71661
   },
   "topics": [
     "agentic-ai",
@@ -85,6 +86,9 @@
   "trending": {
     "2026-12-16": {
       "daily": 160
+    },
+    "2026-12-17": {
+      "daily": 753
     }
   },
   "url": "https://github.com/shanraisshan/claude-code-best-practice"

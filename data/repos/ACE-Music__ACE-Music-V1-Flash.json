@@ -32,33 +32,34 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 233,
+  "forks": 253,
   "full_name": "ACE-Music/ACE-Music-V1-Flash",
   "homepage": "https://acemusic.ai",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "latest_release": "v0.3.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 15754,
   "readme_hash": "974da44766a5",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2836,
+    "gain7": 3465,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 1.0,
-    "total": 76.1,
+    "total": 76.8,
     "trending_days_30": 0,
-    "velocity": 0.8
+    "velocity": 0.82
   },
   "stars": {
-    "2026-12-16": 2836
+    "2026-12-16": 2836,
+    "2026-12-17": 3465
   },
   "topics": [
     "llama-cpp",

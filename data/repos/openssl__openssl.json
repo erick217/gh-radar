@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 11724,
+  "forks": 11727,
   "full_name": "openssl/openssl",
   "homepage": "https://openssl-library.org/",
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 56,
+    "gain7": 60,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 65.3,
+    "total": 65.5,
     "trending_days_30": 0,
-    "velocity": 0.41
+    "velocity": 0.42
   },
   "stars": {
     "2026-11-07": 31335,
@@ -83,7 +83,8 @@
     "2026-12-13": 31707,
     "2026-12-14": 31713,
     "2026-12-15": 31721,
-    "2026-12-16": 31733
+    "2026-12-16": 31733,
+    "2026-12-17": 31737
   },
   "topics": [
     "cryptography",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 22850,
+  "forks": 22935,
   "full_name": "punkpeye/awesome-mcp-servers",
   "homepage": "https://glama.ai/mcp/servers",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-19",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-16",
   "readme_chars": 495512,
   "readme_hash": "fb508aaabded",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 266,
+    "gain7": 287,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": true,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 64.6,
+    "total": 64.9,
     "trending_days_30": 1,
-    "velocity": 0.56
+    "velocity": 0.57
   },
   "stars": {
     "2026-11-19": 98166,
@@ -80,7 +80,8 @@
     "2026-12-13": 99127,
     "2026-12-14": 99151,
     "2026-12-15": 99181,
-    "2026-12-16": 99244
+    "2026-12-16": 99244,
+    "2026-12-17": 99287
   },
   "topics": [
     "ai",

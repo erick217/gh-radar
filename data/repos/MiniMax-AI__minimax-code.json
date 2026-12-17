@@ -32,12 +32,12 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 440,
+  "forks": 439,
   "full_name": "MiniMax-AI/minimax-code",
   "homepage": "https://code.minimax.cn/about",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "latest_release": "v0.8.5",
   "license": "MIT",
   "pushed_at": "2026-12-12",
@@ -51,14 +51,15 @@
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 1.0,
-    "total": 74.5,
-    "trending_days_30": 1,
+    "total": 75.9,
+    "trending_days_30": 2,
     "velocity": 0.72
   },
   "stars": {
-    "2026-12-16": 3650
+    "2026-12-16": 3650,
+    "2026-12-17": 3712
   },
   "topics": [
     "coding-agents",
@@ -68,6 +69,9 @@
   "trending": {
     "2026-12-16": {
       "weekly": 1218
+    },
+    "2026-12-17": {
+      "weekly": 1071
     }
   },
   "url": "https://github.com/MiniMax-AI/minimax-code"

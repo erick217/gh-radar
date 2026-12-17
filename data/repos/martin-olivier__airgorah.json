@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 1176,
+  "forks": 1181,
   "full_name": "martin-olivier/airgorah",
   "homepage": "https://crates.io/crates/airgorah",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 331,
+    "gain7": 283,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.5,
+    "total": 71.0,
     "trending_days_30": 0,
-    "velocity": 0.59
+    "velocity": 0.57
   },
   "stars": {
     "2026-11-14": 5653,
@@ -85,7 +85,8 @@
     "2026-12-13": 7684,
     "2026-12-14": 7714,
     "2026-12-15": 7759,
-    "2026-12-16": 7828
+    "2026-12-16": 7828,
+    "2026-12-17": 7854
   },
   "topics": [
     "gui",

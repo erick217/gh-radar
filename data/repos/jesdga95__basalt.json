@@ -32,30 +32,30 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 1244,
+  "forks": 1252,
   "full_name": "jesdga95/basalt",
   "homepage": "https://basaltllm.com",
   "install_hint": false,
   "language": "C++",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "latest_release": "v0.7.3",
   "license": "MIT",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 11709,
   "readme_hash": "919915dd4dbd",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2671,
+    "gain7": 2606,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.93,
+    "persistence": 1.0,
     "practical": 1.0,
-    "total": 91.5,
-    "trending_days_30": 9,
-    "velocity": 0.8
+    "total": 92.8,
+    "trending_days_30": 10,
+    "velocity": 0.79
   },
   "stars": {
     "2026-12-07": 3694,
@@ -66,7 +66,8 @@
     "2026-12-13": 6644,
     "2026-12-14": 6865,
     "2026-12-15": 7123,
-    "2026-12-16": 7557
+    "2026-12-16": 7557,
+    "2026-12-17": 7796
   },
   "topics": [],
   "trending": {
@@ -97,6 +98,9 @@
     },
     "2026-12-16": {
       "weekly": 2937
+    },
+    "2026-12-17": {
+      "weekly": 2714
     }
   },
   "url": "https://github.com/jesdga95/basalt"

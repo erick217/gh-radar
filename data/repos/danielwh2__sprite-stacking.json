@@ -32,12 +32,12 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 202,
+  "forks": 204,
   "full_name": "danielwh2/sprite-stacking",
   "homepage": null,
   "install_hint": true,
   "language": "HTML",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-11",
@@ -46,19 +46,20 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 676,
+    "gain7": 665,
     "gain7_source": "age",
     "health": 0.55,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 1.0,
-    "total": 59.8,
+    "total": 59.7,
     "trending_days_30": 0,
     "velocity": 0.66
   },
   "stars": {
-    "2026-12-16": 2512
+    "2026-12-16": 2512,
+    "2026-12-17": 2565
   },
   "topics": [
     "agent-skills",

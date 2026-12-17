@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 5535,
+  "forks": 5542,
   "full_name": "mmparko/dsh-purge",
   "homepage": "https://github.com/YuJunZhiXue/dsh-purge",
   "install_hint": false,
@@ -84,7 +84,8 @@
     "2026-12-13": 7015,
     "2026-12-14": 7040,
     "2026-12-15": 7066,
-    "2026-12-16": 7148
+    "2026-12-16": 7148,
+    "2026-12-17": 7181
   },
   "topics": [
     "archive",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 1788,
+  "forks": 1787,
   "full_name": "FlashML-org/FreeToken",
   "homepage": "flashml.ai",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-03",
   "latest_release": "v0.2.5",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 5029,
   "readme_hash": "a5547af435e8",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 36,
+    "gain7": 38,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 63.8,
+    "total": 63.9,
     "trending_days_30": 0,
-    "velocity": 0.36
+    "velocity": 0.37
   },
   "stars": {
     "2026-11-02": 15615,
@@ -88,7 +88,8 @@
     "2026-12-13": 17981,
     "2026-12-14": 17982,
     "2026-12-15": 17984,
-    "2026-12-16": 17992
+    "2026-12-16": 17992,
+    "2026-12-17": 17995
   },
   "topics": [
     "deepseek-v4",

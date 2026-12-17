@@ -32,7 +32,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 1011,
+  "forks": 1028,
   "full_name": "microsoft/FreeHand",
   "homepage": "https://microsoft.github.io/FreeHand/",
   "install_hint": true,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-16",
   "latest_release": "v0.1.5",
   "license": "MIT",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 17805,
   "readme_hash": "938245aa4f84",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3491,
+    "gain7": 3308,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 79.8,
+    "total": 79.6,
     "trending_days_30": 0,
     "velocity": 0.82
   },
@@ -67,7 +67,8 @@
     "2026-12-13": 11207,
     "2026-12-14": 11452,
     "2026-12-15": 11821,
-    "2026-12-16": 12461
+    "2026-12-16": 12461,
+    "2026-12-17": 12682
   },
   "topics": [
     "agent-harness",

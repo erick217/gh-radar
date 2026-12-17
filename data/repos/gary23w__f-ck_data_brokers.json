@@ -32,12 +32,12 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 733,
+  "forks": 753,
   "full_name": "gary23w/f-ck_data_brokers",
   "homepage": "https://agent.garrettstimpson.ca/remove",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-16",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4692,
+    "gain7": 5094,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 73.4,
+    "total": 73.7,
     "trending_days_30": 0,
-    "velocity": 0.85
+    "velocity": 0.86
   },
   "stars": {
     "2026-12-04": 4389,
@@ -69,7 +69,8 @@
     "2026-12-13": 5505,
     "2026-12-14": 6353,
     "2026-12-15": 7949,
-    "2026-12-16": 9792
+    "2026-12-16": 9792,
+    "2026-12-17": 10233
   },
   "topics": [
     "ccpa",

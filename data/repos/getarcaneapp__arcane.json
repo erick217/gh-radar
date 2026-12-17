@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 534,
+  "forks": 538,
   "full_name": "getarcaneapp/arcane",
   "homepage": "https://getarcane.app",
   "install_hint": false,
@@ -40,20 +40,20 @@
   "last_seen": "2026-11-19",
   "latest_release": "v3.3.1",
   "license": "BSD-3-Clause",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 2633,
   "readme_hash": "961e92acae57",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 141,
+    "gain7": 138,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 72.7,
+    "total": 72.6,
     "trending_days_30": 3,
     "velocity": 0.5
   },
@@ -82,7 +82,8 @@
     "2026-12-13": 11015,
     "2026-12-14": 11027,
     "2026-12-15": 11047,
-    "2026-12-16": 11072
+    "2026-12-16": 11072,
+    "2026-12-17": 11088
   },
   "topics": [
     "always-free",

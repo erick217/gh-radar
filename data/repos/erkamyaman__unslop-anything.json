@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 377,
+  "forks": 394,
   "full_name": "erkamyaman/unslop-anything",
   "homepage": "https://www.npmjs.com/package/unslop-anything",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-08",
   "latest_release": "v4.0.0",
   "license": "MIT",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-16",
   "readme_chars": 18282,
   "readme_hash": "4cfc18779be9",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 518,
+    "gain7": 805,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 73.1,
+    "total": 74.7,
     "trending_days_30": 0,
-    "velocity": 0.63
+    "velocity": 0.68
   },
   "stars": {
     "2026-12-04": 2660,
@@ -69,7 +69,8 @@
     "2026-12-13": 3782,
     "2026-12-14": 3841,
     "2026-12-15": 3901,
-    "2026-12-16": 3972
+    "2026-12-16": 3972,
+    "2026-12-17": 4287
   },
   "topics": [
     "accessibility",

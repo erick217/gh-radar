@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-17",
+    "category": "AI/MCP与工具集成",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可下载的独立 exe 和安装命令，支持 23 种 AI 客户端并附带文档与基准测试。",
+    "summary": "Windows 常驻命令执行器与 MCP 服务，加速 AI 编程代理",
+    "tags": [
+      "MCP",
+      "Windows",
+      "命令行",
+      "AI Agent",
+      "Rust"
+    ],
+    "usage": {
+      "completion_tokens": 248,
+      "cost_cny": 0.009504,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3747,
+      "prompt_tokens": 4387,
+      "reasoning_tokens": 157,
+      "total_tokens": 4635
+    }
+  },
+  "archived": false,
+  "contributors": 5,
+  "created_at": "2026-12-06",
+  "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+  "details_at": "2026-12-17",
+  "first_seen": "2026-12-17",
+  "fork": false,
+  "forks": 169,
+  "full_name": "QwinkleTee/fastsh",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Rust",
+  "last_seen": "2026-12-17",
+  "latest_release": "v1.5.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-14",
+  "readme_chars": 13834,
+  "readme_hash": "520bdcee3210",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1616,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.8,
+    "total": 70.1,
+    "trending_days_30": 0,
+    "velocity": 0.75
+  },
+  "stars": {
+    "2026-12-17": 2540
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/QwinkleTee/fastsh"
+}

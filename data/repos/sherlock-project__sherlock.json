@@ -23,7 +23,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 13957,
+  "forks": 13968,
   "full_name": "sherlock-project/sherlock",
   "homepage": "https://sherlockproject.xyz",
   "install_hint": true,
@@ -31,21 +31,21 @@
   "last_seen": "2026-11-17",
   "latest_release": "v0.16.2",
   "license": "MIT",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 5598,
   "readme_hash": "9b41db64bb2a",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1007,
+    "gain7": 1018,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.44,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 78.2,
-    "trending_days_30": 2,
+    "total": 76.9,
+    "trending_days_30": 1,
     "velocity": 0.7
   },
   "stars": {
@@ -82,7 +82,8 @@
     "2026-12-13": 122695,
     "2026-12-14": 122802,
     "2026-12-15": 122923,
-    "2026-12-16": 123104
+    "2026-12-16": 123104,
+    "2026-12-17": 123206
   },
   "topics": [
     "cli",

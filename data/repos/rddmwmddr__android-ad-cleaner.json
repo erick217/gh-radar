@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 248,
+    "gain7": 244,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 66.5,
+    "total": 66.4,
     "trending_days_30": 0,
     "velocity": 0.56
   },
@@ -92,7 +92,8 @@
     "2026-12-13": 9678,
     "2026-12-14": 9689,
     "2026-12-15": 9713,
-    "2026-12-16": 9761
+    "2026-12-16": 9761,
+    "2026-12-17": 9776
   },
   "topics": [
     "adb",

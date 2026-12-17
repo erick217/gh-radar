@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 10696,
+  "forks": 10695,
   "full_name": "nvm-sh/nvm",
   "homepage": null,
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 0,
+    "gain7": 69,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": false,
+    "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 52.4,
+    "total": 67.4,
     "trending_days_30": 1,
-    "velocity": 0.0
+    "velocity": 0.43
   },
   "stars": {
     "2026-11-13": 96067,
@@ -77,7 +77,8 @@
     "2026-12-13": 96323,
     "2026-12-14": 96329,
     "2026-12-15": 96338,
-    "2026-12-16": 96368
+    "2026-12-16": 96368,
+    "2026-12-17": 96384
   },
   "topics": [
     "bash",

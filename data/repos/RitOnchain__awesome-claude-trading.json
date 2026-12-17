@@ -29,15 +29,15 @@
   "contributors": 2,
   "created_at": "2026-12-08",
   "description": "Curated list of awesome Claude trading resources.",
-  "details_at": "2026-12-10",
+  "details_at": "2026-12-17",
   "first_seen": "2026-12-10",
   "fork": false,
-  "forks": 695,
+  "forks": 697,
   "full_name": "RitOnchain/awesome-claude-trading",
   "homepage": "https://x.com/RitOnchain",
   "install_hint": false,
   "language": "Python",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "latest_release": null,
   "license": "NOASSERTION",
   "pushed_at": "2026-12-09",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 962,
-    "gain7_source": "snapshot-partial",
+    "gain7": 853,
+    "gain7_source": "snapshot",
     "health": 0.55,
     "included": true,
     "is_resource": true,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 64.0,
+    "total": 63.6,
     "trending_days_30": 0,
-    "velocity": 0.69
+    "velocity": 0.68
   },
   "stars": {
     "2026-12-10": 3829,
@@ -63,7 +63,8 @@
     "2026-12-13": 4495,
     "2026-12-14": 4531,
     "2026-12-15": 4587,
-    "2026-12-16": 4654
+    "2026-12-16": 4654,
+    "2026-12-17": 4682
   },
   "topics": [
     "algorithmic-trading",

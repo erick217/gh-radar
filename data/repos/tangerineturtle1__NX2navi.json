@@ -39,12 +39,12 @@
     "flags": [],
     "gain7": 0,
     "gain7_source": "snapshot",
-    "health": 1.0,
+    "health": 0.8,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 47.0,
+    "total": 42.0,
     "trending_days_30": 0,
     "velocity": 0.0
   },
@@ -78,7 +78,8 @@
     "2026-12-13": 4339,
     "2026-12-14": 4341,
     "2026-12-15": 4340,
-    "2026-12-16": 4337
+    "2026-12-16": 4337,
+    "2026-12-17": 4336
   },
   "topics": [],
   "trending": {},

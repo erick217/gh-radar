@@ -29,33 +29,35 @@
   "contributors": 4,
   "created_at": "2026-11-24",
   "description": "Formal verification for Rust programs in Lean 4",
-  "details_at": "2026-12-10",
+  "details_at": "2026-12-17",
   "first_seen": "2026-12-10",
   "fork": false,
-  "forks": 150,
+  "forks": 154,
   "full_name": "google/anneal",
   "homepage": "https://anneal.rs",
   "install_hint": false,
   "language": "Lean",
-  "last_seen": "2026-12-16",
-  "latest_release": "anneal-v0.2.0-alpha.17",
+  "last_seen": "2026-12-17",
+  "latest_release": "ci-engine-36e62be82a5c",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-16",
   "readme_chars": 12645,
   "readme_hash": "88fcf4c555c0",
   "score": {
     "excluded": null,
-    "flags": [],
-    "gain7": 2090,
-    "gain7_source": "snapshot-partial",
+    "flags": [
+      "单日暴涨"
+    ],
+    "gain7": 1809,
+    "gain7_source": "snapshot",
     "health": 1.0,
-    "included": true,
+    "included": false,
     "is_resource": false,
-    "persistence": 0.3,
+    "persistence": 0.0,
     "practical": 0.6,
-    "total": 70.0,
+    "total": 53.5,
     "trending_days_30": 0,
-    "velocity": 0.77
+    "velocity": 0.76
   },
   "stars": {
     "2026-12-10": 2870,
@@ -63,7 +65,8 @@
     "2026-12-13": 4531,
     "2026-12-14": 4565,
     "2026-12-15": 4610,
-    "2026-12-16": 4661
+    "2026-12-16": 4661,
+    "2026-12-17": 4679
   },
   "topics": [
     "formal-verification",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 5837,
+  "forks": 5492,
   "full_name": "sveltejs/svelte",
   "homepage": "https://svelte.dev",
   "install_hint": false,
@@ -40,7 +40,7 @@
   "last_seen": "2026-11-19",
   "latest_release": "svelte@5.60.2",
   "license": "MIT",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 1730,
   "readme_hash": "389453e15f3c",
   "score": {
@@ -82,7 +82,8 @@
     "2026-12-13": 90222,
     "2026-12-14": 90228,
     "2026-12-15": 90170,
-    "2026-12-16": 90178
+    "2026-12-16": 90178,
+    "2026-12-17": 90191
   },
   "topics": [
     "compiler",

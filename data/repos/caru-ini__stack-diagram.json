@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-28",
   "fork": false,
-  "forks": 188,
+  "forks": 189,
   "full_name": "caru-ini/stack-diagram",
   "homepage": "stacks.caru.moe",
   "install_hint": true,
@@ -72,7 +72,8 @@
     "2026-12-13": 3235,
     "2026-12-14": 3258,
     "2026-12-15": 3273,
-    "2026-12-16": 3300
+    "2026-12-16": 3300,
+    "2026-12-17": 3309
   },
   "topics": [
     "agent-skills",

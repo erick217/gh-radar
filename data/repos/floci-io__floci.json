@@ -31,13 +31,13 @@
   "last_seen": "2026-11-06",
   "latest_release": "2.6.0",
   "license": "MIT",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 48634,
   "readme_hash": "da12692dd1e4",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 141,
+    "gain7": 140,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -86,7 +86,8 @@
     "2026-12-13": 32506,
     "2026-12-14": 32512,
     "2026-12-15": 32533,
-    "2026-12-16": 32564
+    "2026-12-16": 32564,
+    "2026-12-17": 32581
   },
   "topics": [
     "aws",

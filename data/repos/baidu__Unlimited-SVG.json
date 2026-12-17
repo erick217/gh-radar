@@ -32,12 +32,12 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 432,
+  "forks": 438,
   "full_name": "baidu/Unlimited-SVG",
   "homepage": null,
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-16",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1141,
+    "gain7": 1049,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 68.4,
+    "total": 68.1,
     "trending_days_30": 0,
-    "velocity": 0.71
+    "velocity": 0.7
   },
   "stars": {
     "2026-12-04": 2573,
@@ -69,7 +69,8 @@
     "2026-12-13": 5055,
     "2026-12-14": 5126,
     "2026-12-15": 5258,
-    "2026-12-16": 5440
+    "2026-12-16": 5440,
+    "2026-12-17": 5514
   },
   "topics": [],
   "trending": {},

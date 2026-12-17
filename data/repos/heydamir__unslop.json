@@ -23,7 +23,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 2066,
+  "forks": 2086,
   "full_name": "heydamir/unslop",
   "homepage": null,
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2674,
+    "gain7": 2662,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
@@ -89,7 +89,8 @@
     "2026-12-13": 29711,
     "2026-12-14": 29940,
     "2026-12-15": 30239,
-    "2026-12-16": 30681
+    "2026-12-16": 30681,
+    "2026-12-17": 31017
   },
   "topics": [],
   "trending": {},

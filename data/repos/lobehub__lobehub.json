@@ -31,13 +31,13 @@
   "last_seen": "2026-11-14",
   "latest_release": "v0.0.0-nightly.pr24832.44043",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 31526,
   "readme_hash": "bf2719b5a375",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 153,
+    "gain7": 155,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -76,7 +76,8 @@
     "2026-12-13": 86640,
     "2026-12-14": 86658,
     "2026-12-15": 86677,
-    "2026-12-16": 86712
+    "2026-12-16": 86712,
+    "2026-12-17": 86721
   },
   "topics": [
     "agent",

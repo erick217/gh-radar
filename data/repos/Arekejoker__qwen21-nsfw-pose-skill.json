@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1010,
+  "forks": 1012,
   "full_name": "Arekejoker/qwen21-nsfw-pose-skill",
   "homepage": "https://ai-pose-gallery.anhao.app/",
   "install_hint": false,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-11",
   "latest_release": "v1.3.2",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-17",
   "readme_chars": 9747,
   "readme_hash": "5350dab5c5e4",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 418,
+    "gain7": 419,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -92,7 +92,8 @@
     "2026-12-13": 5653,
     "2026-12-14": 5740,
     "2026-12-15": 5799,
-    "2026-12-16": 5833
+    "2026-12-16": 5833,
+    "2026-12-17": 5844
   },
   "topics": [
     "agent-skill",

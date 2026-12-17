@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 592,
+  "forks": 593,
   "full_name": "UniXNU/UniXNU",
   "homepage": "https://unixnu.com",
   "install_hint": false,
@@ -40,20 +40,20 @@
   "last_seen": "2026-11-17",
   "latest_release": null,
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-16",
   "readme_chars": 3282,
   "readme_hash": "5b74eff56a86",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 139,
+    "gain7": 134,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 53.0,
+    "total": 52.8,
     "trending_days_30": 0,
     "velocity": 0.5
   },
@@ -82,7 +82,8 @@
     "2026-12-13": 3432,
     "2026-12-14": 3444,
     "2026-12-15": 3462,
-    "2026-12-16": 3499
+    "2026-12-16": 3499,
+    "2026-12-17": 3510
   },
   "topics": [
     "unixnu"

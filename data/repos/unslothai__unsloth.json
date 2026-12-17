@@ -28,11 +28,11 @@
   "archived": false,
   "contributors": 566,
   "created_at": "2023-11-29",
-  "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
   "details_at": "2026-12-13",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 7953,
+  "forks": 7904,
   "full_name": "unslothai/unsloth",
   "homepage": "https://unsloth.ai",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-15",
   "latest_release": "v0.1.934-beta",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 25046,
   "readme_hash": "f400d8758a0c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1623,
+    "gain7": 1465,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.93,
     "practical": 1.0,
-    "total": 89.7,
+    "total": 89.4,
     "trending_days_30": 9,
-    "velocity": 0.75
+    "velocity": 0.74
   },
   "stars": {
     "2026-12-06": 81366,
@@ -67,7 +67,8 @@
     "2026-12-13": 83780,
     "2026-12-14": 83893,
     "2026-12-15": 84038,
-    "2026-12-16": 84316
+    "2026-12-16": 84316,
+    "2026-12-17": 84408
   },
   "topics": [
     "agent",

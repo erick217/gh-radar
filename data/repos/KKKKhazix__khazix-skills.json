@@ -32,12 +32,12 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 2489,
+  "forks": 2498,
   "full_name": "KKKKhazix/khazix-skills",
   "homepage": null,
   "install_hint": false,
   "language": "Python",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "latest_release": "v1.4.3",
   "license": "MIT",
   "pushed_at": "2026-12-09",
@@ -46,19 +46,20 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1038,
+    "gain7": 1082,
     "gain7_source": "trending-weekly",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 0.8,
-    "total": 69.9,
-    "trending_days_30": 1,
-    "velocity": 0.7
+    "total": 71.5,
+    "trending_days_30": 2,
+    "velocity": 0.71
   },
   "stars": {
-    "2026-12-16": 23924
+    "2026-12-16": 23924,
+    "2026-12-17": 24024
   },
   "topics": [
     "agent-skills",
@@ -74,6 +75,9 @@
   "trending": {
     "2026-12-16": {
       "weekly": 1038
+    },
+    "2026-12-17": {
+      "weekly": 1082
     }
   },
   "url": "https://github.com/KKKKhazix/khazix-skills"

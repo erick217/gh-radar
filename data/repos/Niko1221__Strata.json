@@ -31,7 +31,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 7214,
+  "forks": 7218,
   "full_name": "Niko1221/Strata",
   "homepage": null,
   "install_hint": false,
@@ -45,7 +45,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 6179,
+    "gain7": 6052,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -66,7 +66,8 @@
     "2026-12-13": 62164,
     "2026-12-14": 62826,
     "2026-12-15": 63548,
-    "2026-12-16": 64605
+    "2026-12-16": 64605,
+    "2026-12-17": 65084
   },
   "topics": [],
   "trending": {

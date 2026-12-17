@@ -32,7 +32,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 2060,
+  "forks": 2062,
   "full_name": "ggml-org/ggml",
   "homepage": "https://github.com/ggml-org",
   "install_hint": false,
@@ -51,10 +51,10 @@
     "health": 1.0,
     "included": false,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.3,
     "practical": 0.8,
-    "total": 48.4,
-    "trending_days_30": 1,
+    "total": 47.0,
+    "trending_days_30": 0,
     "velocity": 0.0
   },
   "stars": {
@@ -83,7 +83,8 @@
     "2026-12-13": 16447,
     "2026-12-14": 16453,
     "2026-12-15": 16385,
-    "2026-12-16": 16396
+    "2026-12-16": 16396,
+    "2026-12-17": 16399
   },
   "topics": [
     "machine-learning"

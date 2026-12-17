@@ -37,7 +37,7 @@
   "homepage": "https://www.npmjs.com/package/tdl-next",
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "latest_release": "v0.2.1",
   "license": "AGPL-3.0",
   "pushed_at": "2026-12-16",
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 67,
+    "gain7": 68,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 65.9,
+    "total": 66.0,
     "trending_days_30": 0,
     "velocity": 0.43
   },
@@ -66,7 +66,8 @@
     "2026-12-13": 2972,
     "2026-12-14": 2976,
     "2026-12-15": 2993,
-    "2026-12-16": 3013
+    "2026-12-16": 3013,
+    "2026-12-17": 3017
   },
   "topics": [
     "cli",

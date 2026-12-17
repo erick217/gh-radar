@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 39703,
+  "forks": 39648,
   "full_name": "bitcoin/bitcoin",
   "homepage": "https://bitcoincore.org/en/download",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 209,
+    "gain7": 192,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.79,
     "practical": 1.0,
-    "total": 79.7,
+    "total": 79.4,
     "trending_days_30": 7,
-    "velocity": 0.54
+    "velocity": 0.53
   },
   "stars": {
     "2026-12-05": 91139,
@@ -68,7 +68,8 @@
     "2026-12-13": 92407,
     "2026-12-14": 92420,
     "2026-12-15": 92433,
-    "2026-12-16": 92460
+    "2026-12-16": 92460,
+    "2026-12-17": 92472
   },
   "topics": [
     "bitcoin",

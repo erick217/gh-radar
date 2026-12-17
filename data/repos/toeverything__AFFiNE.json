@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 6127,
+  "forks": 6111,
   "full_name": "toeverything/AFFiNE",
   "homepage": "https://affine.pro",
   "install_hint": false,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 324,
+    "gain7": 320,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -79,7 +79,8 @@
     "2026-12-13": 82875,
     "2026-12-14": 82887,
     "2026-12-15": 82910,
-    "2026-12-16": 82984
+    "2026-12-16": 82984,
+    "2026-12-17": 83014
   },
   "topics": [
     "app",

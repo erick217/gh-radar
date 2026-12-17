@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 27876,
+  "forks": 27485,
   "full_name": "angular/angular",
   "homepage": "https://angular.dev",
   "install_hint": true,
@@ -31,7 +31,7 @@
   "last_seen": "2026-11-07",
   "latest_release": "v22.4.0-next.1",
   "license": "MIT",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 4678,
   "readme_hash": "704e9d0111cb",
   "score": {
@@ -83,7 +83,8 @@
     "2026-12-13": 101560,
     "2026-12-14": 101553,
     "2026-12-15": 101556,
-    "2026-12-16": 101554
+    "2026-12-16": 101554,
+    "2026-12-17": 101567
   },
   "topics": [
     "angular",

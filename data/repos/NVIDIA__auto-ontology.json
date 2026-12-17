@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 1893,
+  "forks": 1903,
   "full_name": "NVIDIA/auto-ontology",
   "homepage": null,
   "install_hint": true,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-14",
   "latest_release": "v1.4.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 28019,
   "readme_hash": "796d2bb1eba5",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 592,
+    "gain7": 597,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -46,7 +46,7 @@
     "practical": 1.0,
     "total": 73.6,
     "trending_days_30": 0,
-    "velocity": 0.64
+    "velocity": 0.65
   },
   "stars": {
     "2026-11-05": 5883,
@@ -85,7 +85,8 @@
     "2026-12-13": 20040,
     "2026-12-14": 20078,
     "2026-12-15": 20161,
-    "2026-12-16": 20309
+    "2026-12-16": 20309,
+    "2026-12-17": 20379
   },
   "topics": [],
   "trending": {

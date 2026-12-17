@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 16196,
+  "forks": 16198,
   "full_name": "rust-lang/rust",
   "homepage": "https://www.rust-lang.org",
   "install_hint": false,
@@ -84,7 +84,7 @@
     "2026-12-14": 122642,
     "2026-12-15": 122665,
     "2026-12-16": 121562,
-    "2026-12-17": 121604
+    "2026-12-17": 121626
   },
   "topics": [
     "compiler",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-17",
   "first_seen": "2026-12-10",
   "fork": false,
-  "forks": 357,
+  "forks": 359,
   "full_name": "MiniMax-AI/MFlashKV",
   "homepage": null,
   "install_hint": false,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 622,
+    "gain7": 635,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.4,
-    "total": 54.2,
+    "total": 54.3,
     "trending_days_30": 0,
     "velocity": 0.65
   },
@@ -64,7 +64,7 @@
     "2026-12-14": 3165,
     "2026-12-15": 3206,
     "2026-12-16": 3273,
-    "2026-12-17": 3304
+    "2026-12-17": 3317
   },
   "topics": [],
   "trending": {},

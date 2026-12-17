@@ -28,11 +28,11 @@
   "archived": false,
   "contributors": 29,
   "created_at": "2026-10-11",
-  "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+  "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
   "details_at": "2026-12-16",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 143,
+  "forks": 148,
   "full_name": "Zaneris/passenger",
   "homepage": "https://passenger-ide.net",
   "install_hint": true,
@@ -40,13 +40,13 @@
   "last_seen": "2026-12-17",
   "latest_release": "v0.5.7",
   "license": "MIT",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 35884,
   "readme_hash": "eebf021c76a2",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1569,
+    "gain7": 1563,
     "gain7_source": "trending-daily",
     "health": 1.0,
     "included": true,
@@ -59,7 +59,7 @@
   },
   "stars": {
     "2026-12-16": 1672,
-    "2026-12-17": 1983
+    "2026-12-17": 2102
   },
   "topics": [
     "avalonia",
@@ -76,7 +76,7 @@
       "daily": 521
     },
     "2026-12-17": {
-      "daily": 523
+      "daily": 388
     }
   },
   "url": "https://github.com/Zaneris/passenger"

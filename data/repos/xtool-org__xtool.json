@@ -32,7 +32,7 @@
   "details_at": "2026-12-15",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 1278,
+  "forks": 1286,
   "full_name": "xtool-org/xtool",
   "homepage": "https://xtool.sh",
   "install_hint": false,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-15",
   "latest_release": "2.0.0-beta.2",
   "license": "MIT",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-17",
   "readme_chars": 2541,
   "readme_hash": "ce9e6052c92c",
   "score": {
@@ -60,7 +60,7 @@
   "stars": {
     "2026-12-15": 18269,
     "2026-12-16": 18518,
-    "2026-12-17": 18653
+    "2026-12-17": 18730
   },
   "topics": [
     "ios",

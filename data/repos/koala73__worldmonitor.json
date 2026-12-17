@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 14605,
+  "forks": 14614,
   "full_name": "koala73/worldmonitor",
   "homepage": "https://www.worldmonitor.app",
   "install_hint": true,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2776,
+    "gain7": 2888,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.72,
     "practical": 1.0,
-    "total": 87.4,
+    "total": 87.6,
     "trending_days_30": 6,
     "velocity": 0.8
   },
@@ -63,7 +63,7 @@
     "2026-12-14": 94365,
     "2026-12-15": 94777,
     "2026-12-16": 95131,
-    "2026-12-17": 95285
+    "2026-12-17": 95365
   },
   "topics": [
     "agent",

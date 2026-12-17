@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 20467,
+  "forks": 20484,
   "full_name": "paperclipai/paperclip",
   "homepage": "https://paperclip.ing",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1742,
+    "gain7": 1872,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 77.4,
+    "total": 77.6,
     "trending_days_30": 0,
-    "velocity": 0.75
+    "velocity": 0.76
   },
   "stars": {
     "2026-11-03": 110594,
@@ -88,7 +88,7 @@
     "2026-12-14": 121661,
     "2026-12-15": 121937,
     "2026-12-16": 122307,
-    "2026-12-17": 122504
+    "2026-12-17": 122634
   },
   "topics": [
     "acpx",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 1284,
+  "forks": 1323,
   "full_name": "openai/plugins",
   "homepage": null,
   "install_hint": false,
@@ -59,7 +59,7 @@
   },
   "stars": {
     "2026-12-16": 9511,
-    "2026-12-17": 10460
+    "2026-12-17": 11005
   },
   "topics": [],
   "trending": {
@@ -68,7 +68,7 @@
       "weekly": 876
     },
     "2026-12-17": {
-      "daily": 620,
+      "daily": 1238,
       "weekly": 907
     }
   },

@@ -32,7 +32,7 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 2498,
+  "forks": 2502,
   "full_name": "KKKKhazix/khazix-skills",
   "homepage": null,
   "install_hint": false,
@@ -59,7 +59,7 @@
   },
   "stars": {
     "2026-12-16": 23924,
-    "2026-12-17": 24024
+    "2026-12-17": 24091
   },
   "topics": [
     "agent-skills",

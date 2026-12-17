@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-28",
   "fork": false,
-  "forks": 695,
+  "forks": 696,
   "full_name": "ZiChuanLan/freebie-radar",
   "homepage": "https://radar.zichuanlan.top",
   "install_hint": true,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 405,
+    "gain7": 423,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 72.2,
+    "total": 72.4,
     "trending_days_30": 0,
     "velocity": 0.61
   },
@@ -73,7 +73,7 @@
     "2026-12-14": 5613,
     "2026-12-15": 5645,
     "2026-12-16": 5719,
-    "2026-12-17": 5748
+    "2026-12-17": 5766
   },
   "topics": [],
   "trending": {},

@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 1361,
+  "forks": 1362,
   "full_name": "KKKKhazix/agent-autoloop",
   "homepage": null,
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 179,
+    "gain7": 193,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 69.4,
+    "total": 69.6,
     "trending_days_30": 0,
-    "velocity": 0.52
+    "velocity": 0.53
   },
   "stars": {
     "2026-11-06": 3415,
@@ -85,7 +85,7 @@
     "2026-12-14": 7398,
     "2026-12-15": 7411,
     "2026-12-16": 7457,
-    "2026-12-17": 7485
+    "2026-12-17": 7499
   },
   "topics": [
     "ai-agents",

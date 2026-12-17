@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 1300,
+  "forks": 1306,
   "full_name": "DeanChensj/jiangshan-map",
   "homepage": "https://deanchen.me/jiangshan-map/",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 570,
+    "gain7": 611,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 76.2,
+    "total": 76.5,
     "trending_days_30": 2,
-    "velocity": 0.64
+    "velocity": 0.65
   },
   "stars": {
     "2026-11-17": 7449,
@@ -83,7 +83,7 @@
     "2026-12-14": 10569,
     "2026-12-15": 10640,
     "2026-12-16": 10779,
-    "2026-12-17": 10851
+    "2026-12-17": 10892
   },
   "topics": [
     "ancient-china",

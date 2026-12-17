@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-10",
   "fork": false,
-  "forks": 14015,
+  "forks": 14021,
   "full_name": "ruvnet/RuView",
   "homepage": "https://cognitum.one",
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 912,
+    "gain7": 956,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 75.1,
+    "total": 75.3,
     "trending_days_30": 0,
     "velocity": 0.69
   },
@@ -81,7 +81,7 @@
     "2026-12-14": 107330,
     "2026-12-15": 107411,
     "2026-12-16": 107527,
-    "2026-12-17": 107596
+    "2026-12-17": 107640
   },
   "topics": [
     "claude",

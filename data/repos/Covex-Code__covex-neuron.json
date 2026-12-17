@@ -40,7 +40,7 @@
   "last_seen": "2026-12-17",
   "latest_release": null,
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "readme_chars": 5904,
   "readme_hash": "78518ec043bc",
   "score": {
@@ -48,7 +48,7 @@
     "flags": [
       "单日暴涨"
     ],
-    "gain7": 1044,
+    "gain7": 1040,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
@@ -66,7 +66,7 @@
     "2026-12-14": 3471,
     "2026-12-15": 3467,
     "2026-12-16": 3475,
-    "2026-12-17": 3471
+    "2026-12-17": 3467
   },
   "topics": [
     "aws-trainium",

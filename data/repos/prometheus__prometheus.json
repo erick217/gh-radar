@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 11142,
+  "forks": 11145,
   "full_name": "prometheus/prometheus",
   "homepage": "https://prometheus.io/",
   "install_hint": true,
@@ -84,7 +84,7 @@
     "2026-12-14": 68441,
     "2026-12-15": 68379,
     "2026-12-16": 68391,
-    "2026-12-17": 68402
+    "2026-12-17": 68413
   },
   "topics": [
     "alerting",

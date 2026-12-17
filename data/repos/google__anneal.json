@@ -32,7 +32,7 @@
   "details_at": "2026-12-17",
   "first_seen": "2026-12-10",
   "fork": false,
-  "forks": 154,
+  "forks": 155,
   "full_name": "google/anneal",
   "homepage": "https://anneal.rs",
   "install_hint": false,
@@ -48,7 +48,7 @@
     "flags": [
       "单日暴涨"
     ],
-    "gain7": 1809,
+    "gain7": 1825,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": false,
@@ -66,7 +66,7 @@
     "2026-12-14": 4565,
     "2026-12-15": 4610,
     "2026-12-16": 4661,
-    "2026-12-17": 4679
+    "2026-12-17": 4695
   },
   "topics": [
     "formal-verification",

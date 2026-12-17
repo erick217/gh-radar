@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 51911,
+  "forks": 51915,
   "full_name": "react/react",
   "homepage": "https://react.dev",
   "install_hint": false,
@@ -84,7 +84,7 @@
     "2026-12-14": 252573,
     "2026-12-15": 252577,
     "2026-12-16": 251425,
-    "2026-12-17": 251446
+    "2026-12-17": 251463
   },
   "topics": [
     "declarative",

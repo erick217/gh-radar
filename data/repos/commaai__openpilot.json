@@ -1,0 +1,74 @@
+{
+  "ai": {
+    "at": "2026-12-17",
+    "category": "其他/其他",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 release 安装地址、车型支持列表和完整文档，但实际车载使用需 comma 硬件与线束。",
+    "summary": "面向机器人与汽车辅助驾驶的开源操作系统，支持 325+ 车型。",
+    "tags": [
+      "自动驾驶",
+      "ADAS",
+      "机器人",
+      "车载系统",
+      "Python"
+    ],
+    "usage": {
+      "completion_tokens": 795,
+      "cost_cny": 0.010856,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2235,
+      "prompt_tokens": 2875,
+      "reasoning_tokens": 713,
+      "total_tokens": 3670
+    }
+  },
+  "archived": false,
+  "contributors": 757,
+  "created_at": "2016-11-24",
+  "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+  "details_at": "2026-12-17",
+  "first_seen": "2026-12-17",
+  "fork": false,
+  "forks": 11564,
+  "full_name": "commaai/openpilot",
+  "homepage": "https://comma.ai/openpilot",
+  "install_hint": false,
+  "language": "Python",
+  "last_seen": "2026-12-17",
+  "latest_release": "v1.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-17",
+  "readme_chars": 8018,
+  "readme_hash": "00b020011fb1",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 792,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 73.0,
+    "trending_days_30": 1,
+    "velocity": 0.67
+  },
+  "stars": {
+    "2026-12-17": 65146
+  },
+  "topics": [
+    "advanced-driver-assistance-systems",
+    "driver-assistance-systems",
+    "robotics"
+  ],
+  "trending": {
+    "2026-12-17": {
+      "daily": 264
+    }
+  },
+  "url": "https://github.com/commaai/openpilot"
+}

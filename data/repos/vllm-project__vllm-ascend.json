@@ -32,7 +32,7 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 3057,
+  "forks": 3066,
   "full_name": "vllm-project/vllm-ascend",
   "homepage": "https://docs.vllm.ai/projects/ascend",
   "install_hint": false,
@@ -59,7 +59,7 @@
   },
   "stars": {
     "2026-12-16": 3298,
-    "2026-12-17": 3415
+    "2026-12-17": 3449
   },
   "topics": [
     "inference",

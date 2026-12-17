@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-21",
   "fork": false,
-  "forks": 623,
+  "forks": 624,
   "full_name": "simplexai-labs/linger",
   "homepage": "https://heylinger.com",
   "install_hint": true,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 462,
+    "gain7": 465,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -79,7 +79,7 @@
     "2026-12-14": 6886,
     "2026-12-15": 6914,
     "2026-12-16": 7070,
-    "2026-12-17": 6950
+    "2026-12-17": 6953
   },
   "topics": [
     "agent-teams",

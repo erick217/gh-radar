@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2104,
+    "gain7": 2158,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 92.0,
+    "total": 92.1,
     "trending_days_30": 10,
-    "velocity": 0.77
+    "velocity": 0.78
   },
   "stars": {
     "2026-12-05": 17535,
@@ -69,7 +69,7 @@
     "2026-12-14": 23465,
     "2026-12-15": 23717,
     "2026-12-16": 24086,
-    "2026-12-17": 24243
+    "2026-12-17": 24297
   },
   "topics": [
     "ag-ui",

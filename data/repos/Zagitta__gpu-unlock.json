@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2505,
+  "forks": 2507,
   "full_name": "Zagitta/gpu-unlock",
   "homepage": null,
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1747,
+    "gain7": 1773,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -46,7 +46,7 @@
     "practical": 0.8,
     "total": 73.4,
     "trending_days_30": 0,
-    "velocity": 0.75
+    "velocity": 0.76
   },
   "stars": {
     "2026-10-29": 12820,
@@ -93,7 +93,7 @@
     "2026-12-14": 23934,
     "2026-12-15": 23999,
     "2026-12-16": 24093,
-    "2026-12-17": 24161
+    "2026-12-17": 24187
   },
   "topics": [],
   "trending": {},

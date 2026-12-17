@@ -32,7 +32,7 @@
   "details_at": "2026-12-17",
   "first_seen": "2026-12-17",
   "fork": false,
-  "forks": 169,
+  "forks": 173,
   "full_name": "QwinkleTee/fastsh",
   "homepage": null,
   "install_hint": false,
@@ -46,19 +46,19 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1616,
+    "gain7": 1634,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 0.8,
-    "total": 70.1,
+    "total": 70.2,
     "trending_days_30": 0,
     "velocity": 0.75
   },
   "stars": {
-    "2026-12-17": 2540
+    "2026-12-17": 2568
   },
   "topics": [],
   "trending": {},

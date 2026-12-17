@@ -32,7 +32,7 @@
   "details_at": "2026-12-15",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 13180,
+  "forks": 13178,
   "full_name": "openai/openai-cookbook",
   "homepage": "https://cookbook.openai.com",
   "install_hint": false,
@@ -60,7 +60,7 @@
   "stars": {
     "2026-12-15": 78142,
     "2026-12-16": 78367,
-    "2026-12-17": 78401
+    "2026-12-17": 78412
   },
   "topics": [
     "chatgpt",

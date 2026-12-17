@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 2410,
+  "forks": 2409,
   "full_name": "nushell/nushell",
   "homepage": "https://www.nushell.sh/",
   "install_hint": true,
@@ -84,7 +84,7 @@
     "2026-12-14": 41319,
     "2026-12-15": 41261,
     "2026-12-16": 41274,
-    "2026-12-17": 41283
+    "2026-12-17": 41291
   },
   "topics": [
     "nushell",

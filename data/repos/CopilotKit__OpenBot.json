@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2020,
+  "forks": 2024,
   "full_name": "CopilotKit/OpenBot",
   "homepage": "https://open.bot",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 879,
+    "gain7": 917,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 76.4,
+    "total": 76.5,
     "trending_days_30": 1,
-    "velocity": 0.68
+    "velocity": 0.69
   },
   "stars": {
     "2026-10-29": 7829,
@@ -93,7 +93,7 @@
     "2026-12-14": 15728,
     "2026-12-15": 15772,
     "2026-12-16": 15843,
-    "2026-12-17": 15875
+    "2026-12-17": 15913
   },
   "topics": [
     "ag-ui",

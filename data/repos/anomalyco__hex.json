@@ -23,7 +23,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 838,
+  "forks": 842,
   "full_name": "anomalyco/hex",
   "homepage": "https://anoma.ly/hex",
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 741,
+    "gain7": 798,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 74.4,
+    "total": 74.6,
     "trending_days_30": 0,
     "velocity": 0.67
   },
@@ -89,7 +89,7 @@
     "2026-12-14": 10569,
     "2026-12-15": 10666,
     "2026-12-16": 10826,
-    "2026-12-17": 10900
+    "2026-12-17": 10957
   },
   "topics": [
     "dictation",

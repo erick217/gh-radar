@@ -32,7 +32,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 508,
+  "forks": 509,
   "full_name": "wesbos/3d-model-anything",
   "homepage": "https://wesbos.github.io/3d-model-anything/",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 265,
+    "gain7": 274,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 55.7,
+    "total": 55.9,
     "trending_days_30": 0,
-    "velocity": 0.56
+    "velocity": 0.57
   },
   "stars": {
     "2026-11-16": 3028,
@@ -84,7 +84,7 @@
     "2026-12-14": 3448,
     "2026-12-15": 3497,
     "2026-12-16": 3541,
-    "2026-12-17": 3557
+    "2026-12-17": 3566
   },
   "topics": [],
   "trending": {},

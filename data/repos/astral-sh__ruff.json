@@ -23,7 +23,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 2865,
+  "forks": 2867,
   "full_name": "astral-sh/ruff",
   "homepage": "https://docs.astral.sh/ruff",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 48,
+    "gain7": 60,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 64.8,
+    "total": 65.5,
     "trending_days_30": 0,
-    "velocity": 0.39
+    "velocity": 0.42
   },
   "stars": {
     "2026-11-07": 50758,
@@ -84,7 +84,7 @@
     "2026-12-14": 51949,
     "2026-12-15": 51904,
     "2026-12-16": 51941,
-    "2026-12-17": 51958
+    "2026-12-17": 51970
   },
   "topics": [
     "linter",

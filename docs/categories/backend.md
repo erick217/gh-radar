@@ -18,12 +18,12 @@ description: "后端分类下的热门开源项目，共收录 4 个。"
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [gofiber/fiber](https://github.com/gofiber/fiber) | 受 Express 启发的 Go 高性能 Web 框架，基于 Fasthttp 实现低内存占用与极快路由。 | 框架 | Go | 40.8k | +99 | 67 |  |
-| [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat) | Rust 全栈 Web 框架，内置路由、模板、组件与资源打包 | 框架 | Rust | 7.6k | +85 | 63 |  |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | 受 Express 启发的 Go 高性能 Web 框架，基于 Fasthttp 实现低内存占用与极快路由。 | 框架 | Go | 40.9k | +1.2k | 76 |  |
+| [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat) | Rust 全栈 Web 框架，内置路由、模板、组件与资源打包 | 框架 | Rust | 7.6k | +88 | 63 |  |
 | [php/php-src](https://github.com/php/php-src) | PHP 语言官方解释器源码，提供运行 PHP 代码的运行时与扩展 | 其他 | C | 41.9k | +7 | 58 |  |
 
 <h2 class="radar-sub-heading">API与网关（1）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [nginx/nginx](https://github.com/nginx/nginx) | 官方 NGINX 源码仓库，高性能 Web 服务器、反向代理与负载均衡器。 | 自托管服务 | C | 34.5k | +61 | 80 |  |
+| [nginx/nginx](https://github.com/nginx/nginx) | 官方 NGINX 源码仓库，高性能 Web 服务器、反向代理与负载均衡器。 | 自托管服务 | C | 34.5k | +65 | 80 |  |

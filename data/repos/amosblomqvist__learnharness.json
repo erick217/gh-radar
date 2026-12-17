@@ -22,7 +22,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2125,
+  "forks": 2128,
   "full_name": "amosblomqvist/learnharness",
   "homepage": "learnharness.ai",
   "install_hint": false,
@@ -36,16 +36,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1068,
+    "gain7": 1121,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 75.6,
+    "total": 75.8,
     "trending_days_30": 0,
-    "velocity": 0.7
+    "velocity": 0.71
   },
   "stars": {
     "2026-10-29": 3831,
@@ -92,7 +92,7 @@
     "2026-12-14": 17856,
     "2026-12-15": 17977,
     "2026-12-16": 18158,
-    "2026-12-17": 18237
+    "2026-12-17": 18290
   },
   "topics": [],
   "trending": {},

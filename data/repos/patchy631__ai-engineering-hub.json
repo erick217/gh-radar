@@ -23,7 +23,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 6778,
+  "forks": 6779,
   "full_name": "patchy631/ai-engineering-hub",
   "homepage": "https://join.dailydoseofds.com",
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 87,
+    "gain7": 97,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": false,
     "is_resource": true,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 54.3,
+    "total": 54.7,
     "trending_days_30": 0,
-    "velocity": 0.45
+    "velocity": 0.46
   },
   "stars": {
     "2026-11-02": 40623,
@@ -89,7 +89,7 @@
     "2026-12-14": 42385,
     "2026-12-15": 42391,
     "2026-12-16": 42425,
-    "2026-12-17": 42436
+    "2026-12-17": 42446
   },
   "topics": [
     "agents",

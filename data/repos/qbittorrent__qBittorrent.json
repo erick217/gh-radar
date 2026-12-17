@@ -32,7 +32,7 @@
   "details_at": "2026-12-15",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 5091,
+  "forks": 5094,
   "full_name": "qbittorrent/qBittorrent",
   "homepage": "https://www.qbittorrent.org",
   "install_hint": false,
@@ -60,7 +60,7 @@
   "stars": {
     "2026-12-15": 42618,
     "2026-12-16": 42770,
-    "2026-12-17": 42789
+    "2026-12-17": 42805
   },
   "topics": [
     "bittorrent",

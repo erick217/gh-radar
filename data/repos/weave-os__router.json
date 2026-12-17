@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 438,
+    "gain7": 448,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 73.9,
+    "total": 74.0,
     "trending_days_30": 1,
-    "velocity": 0.61
+    "velocity": 0.62
   },
   "stars": {
     "2026-12-12": 6188,
@@ -63,7 +63,7 @@
     "2026-12-14": 6459,
     "2026-12-15": 6473,
     "2026-12-16": 6489,
-    "2026-12-17": 6501
+    "2026-12-17": 6508
   },
   "topics": [
     "agentic-coding",

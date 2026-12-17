@@ -23,7 +23,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 2337,
+  "forks": 2378,
   "full_name": "ccch1mneyyy/dsh-Go",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 17878,
+    "gain7": 19082,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 81.6,
+    "total": 81.8,
     "trending_days_30": 0,
-    "velocity": 0.99
+    "velocity": 1.0
   },
   "stars": {
     "2026-11-01": 3852,
@@ -90,7 +90,7 @@
     "2026-12-14": 52310,
     "2026-12-15": 54272,
     "2026-12-16": 58189,
-    "2026-12-17": 60106
+    "2026-12-17": 61310
   },
   "topics": [
     "ai-agent",

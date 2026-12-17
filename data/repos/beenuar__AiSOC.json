@@ -23,7 +23,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 1005,
+  "forks": 1006,
   "full_name": "beenuar/AiSOC",
   "homepage": "https://beenuar.github.io/AiSOC/",
   "install_hint": true,
@@ -89,7 +89,7 @@
     "2026-12-14": 9973,
     "2026-12-15": 8903,
     "2026-12-16": 9026,
-    "2026-12-17": 9047
+    "2026-12-17": 9063
   },
   "topics": [
     "agentic-ai",

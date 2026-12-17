@@ -32,7 +32,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-12-13",
   "fork": false,
-  "forks": 6433,
+  "forks": 6437,
   "full_name": "KeygraphHQ/shannon",
   "homepage": "https://keygraph.io/",
   "install_hint": true,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2639,
+    "gain7": 2716,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 83.0,
+    "total": 83.1,
     "trending_days_30": 3,
     "velocity": 0.8
   },
@@ -62,7 +62,7 @@
     "2026-12-14": 53573,
     "2026-12-15": 54088,
     "2026-12-16": 54547,
-    "2026-12-17": 54673
+    "2026-12-17": 54717
   },
   "topics": [
     "ai-penetration-testing",

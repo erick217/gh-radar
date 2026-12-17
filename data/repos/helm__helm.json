@@ -32,7 +32,7 @@
   "details_at": "2026-12-15",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 7995,
+  "forks": 7997,
   "full_name": "helm/helm",
   "homepage": "https://helm.sh",
   "install_hint": true,
@@ -66,7 +66,7 @@
     "2026-12-14": 30837,
     "2026-12-15": 30778,
     "2026-12-16": 30782,
-    "2026-12-17": 30786
+    "2026-12-17": 30791
   },
   "topics": [
     "chart",

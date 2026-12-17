@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1120,
+    "gain7": 1124,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
@@ -60,7 +60,7 @@
   "stars": {
     "2026-12-15": 3823,
     "2026-12-16": 3991,
-    "2026-12-17": 3999
+    "2026-12-17": 4013
   },
   "topics": [
     "agent-readable",

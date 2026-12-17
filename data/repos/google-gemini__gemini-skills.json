@@ -1,0 +1,73 @@
+{
+  "ai": {
+    "at": "2026-12-17",
+    "category": "AI/Agent",
+    "form": "库",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可安装的技能包与多种编码助手/插件安装方式，文档覆盖具体使用场景。",
+    "summary": "为 Gemini API 提供可安装的 Agent Skills，补充 SDK 与最佳实践知识。",
+    "tags": [
+      "Gemini API",
+      "Agent Skills",
+      "AI 编码助手",
+      "知识上下文"
+    ],
+    "usage": {
+      "completion_tokens": 518,
+      "cost_cny": 0.00751,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1670,
+      "prompt_tokens": 2310,
+      "reasoning_tokens": 436,
+      "total_tokens": 2828
+    }
+  },
+  "archived": false,
+  "contributors": 21,
+  "created_at": "2026-02-06",
+  "description": "Skills for the Gemini API, SDK and model/agent interactions",
+  "details_at": "2026-12-17",
+  "first_seen": "2026-12-17",
+  "fork": false,
+  "forks": 635,
+  "full_name": "google-gemini/gemini-skills",
+  "homepage": "https://ai.google.dev/gemini-api/docs",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-17",
+  "latest_release": null,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-17",
+  "readme_chars": 5822,
+  "readme_hash": "3ce2c7797852",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 726,
+    "gain7_source": "trending-daily",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 65.2,
+    "trending_days_30": 1,
+    "velocity": 0.67
+  },
+  "stars": {
+    "2026-12-17": 5821
+  },
+  "topics": [
+    "gemini",
+    "gemini-api",
+    "skills"
+  ],
+  "trending": {
+    "2026-12-17": {
+      "daily": 242
+    }
+  },
+  "url": "https://github.com/google-gemini/gemini-skills"
+}

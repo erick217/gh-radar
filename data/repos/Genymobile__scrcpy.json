@@ -32,7 +32,7 @@
   "details_at": "2026-12-15",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 14477,
+  "forks": 14478,
   "full_name": "Genymobile/scrcpy",
   "homepage": null,
   "install_hint": false,
@@ -60,7 +60,7 @@
   "stars": {
     "2026-12-15": 157831,
     "2026-12-16": 158264,
-    "2026-12-17": 158340
+    "2026-12-17": 158391
   },
   "topics": [
     "android",

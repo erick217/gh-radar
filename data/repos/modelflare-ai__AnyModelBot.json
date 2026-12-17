@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 8,
+    "gain7": 10,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 58.8,
+    "total": 59.5,
     "trending_days_30": 0,
-    "velocity": 0.22
+    "velocity": 0.24
   },
   "stars": {
     "2026-11-12": 3311,
@@ -79,7 +79,7 @@
     "2026-12-14": 5395,
     "2026-12-15": 5393,
     "2026-12-16": 5394,
-    "2026-12-17": 5396
+    "2026-12-17": 5398
   },
   "topics": [
     "ai-agent",

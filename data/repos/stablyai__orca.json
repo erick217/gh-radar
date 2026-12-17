@@ -32,7 +32,7 @@
   "details_at": "2026-12-12",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 12252,
+  "forks": 12357,
   "full_name": "stablyai/orca",
   "homepage": "https://orca.dev",
   "install_hint": true,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 19899,
+    "gain7": 21431,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -69,7 +69,7 @@
     "2026-12-14": 180604,
     "2026-12-15": 183049,
     "2026-12-16": 187804,
-    "2026-12-17": 189964
+    "2026-12-17": 191496
   },
   "topics": [
     "agent-ide",

@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 15,
+    "gain7": 16,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 40.8,
+    "total": 41.0,
     "trending_days_30": 0,
-    "velocity": 0.28
+    "velocity": 0.29
   },
   "stars": {
     "2026-12-04": 2468,
@@ -70,7 +70,7 @@
     "2026-12-14": 2489,
     "2026-12-15": 2489,
     "2026-12-16": 2494,
-    "2026-12-17": 2495
+    "2026-12-17": 2496
   },
   "topics": [
     "bash",

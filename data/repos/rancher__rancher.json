@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 61,
+    "gain7": 60,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 69.8,
+    "total": 69.7,
     "trending_days_30": 3,
     "velocity": 0.42
   },
@@ -66,7 +66,7 @@
     "2026-12-14": 26441,
     "2026-12-15": 26444,
     "2026-12-16": 26454,
-    "2026-12-17": 26455
+    "2026-12-17": 26454
   },
   "topics": [
     "cattle",

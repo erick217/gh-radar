@@ -102,14 +102,27 @@ html[data-tone="light"] {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .3 0 0 0 0 .3 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
+.hero__art > .ly-piece--main {
+  left: var(--s-5);
+  right: var(--s-5);
+  top: var(--s-5);
+  width: auto;
+}
+
 .hero__art > .ly-piece--note {
-  left: var(--s-6);
-  bottom: var(--s-6);
-  width: 300px;
+  left: var(--s-5);
+  bottom: var(--s-5);
+  width: 292px;
   z-index: 2;
 }
 
 @media (max-width: 1023px) {
+  .hero__art > .ly-piece--main {
+    left: var(--s-4);
+    right: var(--s-4);
+    top: var(--s-4);
+    width: auto;
+  }
   .hero__art > .ly-piece--note {
     left: var(--s-4);
     bottom: var(--s-4);
@@ -152,7 +165,7 @@ html[data-tone="light"] {
 
 .d-win__body {
   display: grid;
-  grid-template-columns: 144px 1fr;
+  grid-template-columns: 122px minmax(0, 1fr);
   min-height: 416px;
 }
 
@@ -203,7 +216,7 @@ html[data-tone="light"] {
 }
 
 .d-main {
-  padding: 16px 18px;
+  padding: 14px 16px;
   display: grid;
   align-content: start;
   gap: 12px;
@@ -262,17 +275,21 @@ html[data-tone="light"] {
 
 .d-row {
   display: grid;
-  grid-template-columns: 32px minmax(0, 1fr) 62px 62px;
+  grid-template-columns: 30px minmax(0, 1fr) auto auto;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   padding: 9px 2px;
   border-bottom: 1px solid rgb(0 0 0 / 0.07);
   font-size: 13px;
 }
 
+.d-row > div {
+  min-width: 0;
+}
+
 .d-thumb {
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   border-radius: 8px;
   background: #eef2f8;
   color: #1a4be0;
@@ -295,6 +312,8 @@ html[data-tone="light"] {
   color: #555c68;
   font-size: 12px;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .d-row .num {
@@ -404,7 +423,10 @@ html[data-tone="light"] {
     min-height: 248px;
   }
   .hero__art > .ly-piece--main {
+    left: var(--s-3);
+    right: var(--s-3);
     top: var(--s-3);
+    width: auto;
   }
   .d-win__bar {
     height: 32px;
@@ -414,15 +436,20 @@ html[data-tone="light"] {
     min-height: 0;
   }
   .d-main {
-    padding: 10px 14px;
+    padding: 10px 12px;
     gap: 6px;
   }
   .d-tabs {
     display: none;
   }
   .d-row {
-    grid-template-columns: 30px minmax(0, 1fr) 60px;
+    grid-template-columns: 28px minmax(0, 1fr) auto;
+    gap: 8px;
     padding: 6px 2px;
+  }
+  .d-thumb {
+    width: 28px;
+    height: 28px;
   }
   .d-row .num,
   .d-row:nth-child(n+4) {
@@ -1214,6 +1241,71 @@ main.radar-subpage > .radar-usage-summary {
 .radar-table-wrap td a:hover {
   color: var(--accent);
   text-decoration-color: currentColor;
+}
+
+.radar-table-wrap > table.radar-repo-table {
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.radar-repo-table th,
+.radar-repo-table td {
+  padding: 11px 10px;
+}
+
+.radar-repo-table th:first-child,
+.radar-repo-table td:first-child {
+  padding-left: 14px;
+}
+
+.radar-repo-table th:last-child,
+.radar-repo-table td:last-child {
+  padding-right: 14px;
+}
+
+.radar-repo-table [data-col="repo"] {
+  width: 22%;
+  min-width: 195px;
+  max-width: 255px;
+  overflow-wrap: break-word;
+}
+
+.radar-repo-table [data-col="desc"] {
+  width: 29%;
+  min-width: 185px;
+}
+
+.radar-repo-table [data-col="cat"] {
+  width: 14%;
+  min-width: 124px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.radar-repo-table [data-col="kind"],
+.radar-repo-table [data-col="lang"] {
+  width: 1%;
+  white-space: nowrap;
+}
+
+.radar-repo-table [data-col="stars"],
+.radar-repo-table [data-col="gain"],
+.radar-repo-table [data-col="score"] {
+  width: 1%;
+  white-space: nowrap;
+  text-align: right;
+}
+
+.radar-repo-table [data-col="status"] {
+  width: 1%;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.radar-repo-table .radar-pill {
+  padding: 2px 8px;
+  font-size: 12px;
 }
 
 .radar-num {

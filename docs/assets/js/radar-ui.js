@@ -109,11 +109,26 @@
     return span;
   }
 
+  function insertSlashBreak(el) {
+    var text = el.textContent;
+    var idx = text.indexOf("/");
+    if (idx === -1) return;
+    el.textContent = "";
+    el.appendChild(document.createTextNode(text.slice(0, idx + 1)));
+    el.appendChild(document.createElement("wbr"));
+    el.appendChild(document.createTextNode(text.slice(idx + 1)));
+  }
+
   function decorateCell(td, header) {
     var text = td.textContent.trim();
     if (!text) return;
 
-    if (header === "⭐" || header === "总 Tokens") {
+    if (header === "项目") {
+      var link = td.querySelector("a");
+      if (link) insertSlashBreak(link);
+    } else if (header === "分类") {
+      insertSlashBreak(td);
+    } else if (header === "⭐" || header === "总 Tokens") {
       td.classList.add("radar-num");
     } else if (header === "7日") {
       td.classList.add("radar-num");
@@ -154,11 +169,33 @@
     var headers = Array.prototype.map.call(thead.querySelectorAll("th"), function (th) {
       return th.textContent.trim();
     });
+    var colMap = {
+      "项目": "repo",
+      "简介": "desc",
+      "分类": "cat",
+      "形态": "kind",
+      "语言": "lang",
+      "⭐": "stars",
+      "7日": "gain",
+      "分数": "score",
+      "状态": "status"
+    };
+    var isRepoTableHeader = headers.indexOf("项目") !== -1 && headers.indexOf("简介") !== -1;
+    if (isRepoTableHeader) {
+      table.classList.add("radar-repo-table");
+    }
+    Array.prototype.forEach.call(thead.querySelectorAll("th"), function (th, idx) {
+      var colKey = colMap[headers[idx] || ""];
+      if (colKey) th.setAttribute("data-col", colKey);
+    });
     var rows = Array.prototype.slice.call(tbody.querySelectorAll("tr"));
 
     rows.forEach(function (tr) {
       var cells = tr.querySelectorAll("td");
       cells.forEach(function (td, idx) {
+        var headerName = headers[idx] || "";
+        var colKey = colMap[headerName];
+        if (colKey) td.setAttribute("data-col", colKey);
         var raw = td.textContent.trim();
         var numVal = parseNumericValue(raw);
         if (numVal !== null) {
@@ -166,7 +203,7 @@
         } else {
           td.setAttribute("data-sort", raw.toLowerCase());
         }
-        decorateCell(td, headers[idx] || "");
+        decorateCell(td, headerName);
       });
     });
 

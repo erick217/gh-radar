@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 547,
+  "contributors": 603,
   "created_at": "2026-01-18",
   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 47411,
+  "forks": 47485,
   "full_name": "affaan-m/ECC",
   "homepage": "https://ecc.tools",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-19",
   "latest_release": "v2.2.3",
   "license": "MIT",
-  "pushed_at": "2026-12-17",
-  "readme_chars": 118348,
-  "readme_hash": "6b76acffcc88",
+  "pushed_at": "2026-12-18",
+  "readme_chars": 120620,
+  "readme_hash": "94bb7b454db5",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3904,
+    "gain7": 3137,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.44,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 83.0,
-    "trending_days_30": 2,
-    "velocity": 0.84
+    "total": 80.9,
+    "trending_days_30": 1,
+    "velocity": 0.81
   },
   "stars": {
     "2026-10-31": 293540,
@@ -91,7 +91,8 @@
     "2026-12-14": 322532,
     "2026-12-15": 322956,
     "2026-12-16": 323737,
-    "2026-12-17": 324253
+    "2026-12-17": 324253,
+    "2026-12-19": 324780
   },
   "topics": [
     "ai-agents",

@@ -32,33 +32,34 @@
   "details_at": "2026-12-17",
   "first_seen": "2026-12-17",
   "fork": false,
-  "forks": 637,
+  "forks": 814,
   "full_name": "saadkamal/opensky",
   "homepage": "https://saadkamal.github.io/opensky/",
   "install_hint": false,
   "language": "JavaScript",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-19",
   "latest_release": "v0.8.0",
   "license": "MIT",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-18",
   "readme_chars": 44703,
   "readme_hash": "6284659a517d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4513,
+    "gain7": 5813,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 1.0,
-    "total": 77.7,
+    "total": 78.6,
     "trending_days_30": 0,
-    "velocity": 0.85
+    "velocity": 0.88
   },
   "stars": {
-    "2026-12-17": 4513
+    "2026-12-17": 4513,
+    "2026-12-19": 5813
   },
   "topics": [
     "ai-agent",

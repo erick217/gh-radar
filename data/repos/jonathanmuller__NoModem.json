@@ -1,0 +1,68 @@
+{
+  "ai": {
+    "at": "2026-12-19",
+    "category": "其他/其他",
+    "form": "其他",
+    "is_practical": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "需 ESP-IDF、特定 SoftSIM 和授权实验 LTE 小区，发射仅限实验室，尚非普通开发者可直接使用的成品。",
+    "summary": "用 ESP32-S3 的 Wi-Fi 射频软件实现 LTE 协议栈与 SoftSIM，无需基带芯片和 SIM 卡。",
+    "tags": [
+      "ESP32-S3",
+      "LTE",
+      "SDR",
+      "SoftSIM",
+      "嵌入式"
+    ],
+    "usage": {
+      "completion_tokens": 537,
+      "cost_cny": 0.012038,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3858,
+      "prompt_tokens": 4498,
+      "reasoning_tokens": 434,
+      "total_tokens": 5035
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-12-17",
+  "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+  "details_at": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "fork": false,
+  "forks": 276,
+  "full_name": "jonathanmuller/NoModem",
+  "homepage": null,
+  "install_hint": false,
+  "language": "C",
+  "last_seen": "2026-12-19",
+  "latest_release": null,
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-12-17",
+  "readme_chars": 18057,
+  "readme_hash": "2c80fc45300d",
+  "score": {
+    "excluded": null,
+    "flags": [
+      "新建且仅 1 名贡献者"
+    ],
+    "gain7": 2931,
+    "gain7_source": "age",
+    "health": 0.4,
+    "included": false,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.4,
+    "total": 34.2,
+    "trending_days_30": 0,
+    "velocity": 0.81
+  },
+  "stars": {
+    "2026-12-19": 2931
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/jonathanmuller/NoModem"
+}

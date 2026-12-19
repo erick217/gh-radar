@@ -32,7 +32,7 @@
   "details_at": "2026-12-13",
   "first_seen": "2026-11-15",
   "fork": false,
-  "forks": 2497,
+  "forks": 2528,
   "full_name": "JenkinWoo/sheeridVerify",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 531,
+    "gain7": 436,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 49.2,
+    "total": 48.5,
     "trending_days_30": 0,
-    "velocity": 0.63
+    "velocity": 0.61
   },
   "stars": {
     "2026-11-15": 3187,
@@ -85,7 +85,8 @@
     "2026-12-14": 6259,
     "2026-12-15": 6302,
     "2026-12-16": 6349,
-    "2026-12-17": 6474
+    "2026-12-17": 6474,
+    "2026-12-19": 6651
   },
   "topics": [],
   "trending": {},

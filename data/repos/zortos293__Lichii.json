@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 716,
+  "contributors": 739,
   "created_at": "2026-10-31",
   "description": "VERY experimental Nintendo Switch 2 emulator",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 1693,
+  "forks": 1694,
   "full_name": "zortos293/Lichii",
   "homepage": null,
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-29",
   "latest_release": "nightly",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-19",
   "readme_chars": 7525,
   "readme_hash": "2928bd27aaf9",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 140,
+    "gain7": 117,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 64.5,
+    "total": 63.9,
     "trending_days_30": 0,
-    "velocity": 0.5
+    "velocity": 0.48
   },
   "stars": {
     "2026-11-07": 4262,
@@ -84,7 +84,8 @@
     "2026-12-14": 10877,
     "2026-12-15": 10884,
     "2026-12-16": 10914,
-    "2026-12-17": 10936
+    "2026-12-17": 10936,
+    "2026-12-19": 10964
   },
   "topics": [],
   "trending": {},

@@ -32,12 +32,12 @@
   "details_at": "2026-12-17",
   "first_seen": "2026-12-10",
   "fork": false,
-  "forks": 701,
+  "forks": 704,
   "full_name": "RitOnchain/awesome-claude-trading",
   "homepage": "https://x.com/RitOnchain",
   "install_hint": false,
   "language": "Python",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-19",
   "latest_release": null,
   "license": "NOASSERTION",
   "pushed_at": "2026-12-09",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 864,
+    "gain7": 322,
     "gain7_source": "snapshot",
     "health": 0.55,
     "included": true,
     "is_resource": true,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 63.7,
+    "total": 60.2,
     "trending_days_30": 0,
-    "velocity": 0.68
+    "velocity": 0.58
   },
   "stars": {
     "2026-12-10": 3829,
@@ -64,7 +64,8 @@
     "2026-12-14": 4531,
     "2026-12-15": 4587,
     "2026-12-16": 4654,
-    "2026-12-17": 4693
+    "2026-12-17": 4693,
+    "2026-12-19": 4723
   },
   "topics": [
     "algorithmic-trading",

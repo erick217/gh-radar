@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 1640,
+  "contributors": 1645,
   "created_at": "2013-01-15",
   "description": "General purpose TLS and crypto library",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 11730,
+  "forks": 11741,
   "full_name": "openssl/openssl",
   "homepage": "https://openssl-library.org/",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-07",
   "latest_release": "openssl-4.1.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-18",
   "readme_chars": 8577,
   "readme_hash": "f87a6922d168",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 64,
+    "gain7": 46,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 65.8,
+    "total": 64.6,
     "trending_days_30": 0,
-    "velocity": 0.42
+    "velocity": 0.39
   },
   "stars": {
     "2026-11-07": 31335,
@@ -84,7 +84,8 @@
     "2026-12-14": 31713,
     "2026-12-15": 31721,
     "2026-12-16": 31733,
-    "2026-12-17": 31741
+    "2026-12-17": 31741,
+    "2026-12-19": 31746
   },
   "topics": [
     "cryptography",

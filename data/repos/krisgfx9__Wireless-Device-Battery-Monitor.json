@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 257,
+  "contributors": 270,
   "created_at": "2026-11-16",
   "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-18",
   "fork": false,
-  "forks": 629,
+  "forks": 637,
   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
   "homepage": null,
   "install_hint": true,
@@ -41,21 +41,21 @@
   "latest_release": "v1.1.4",
   "license": "GPL-3.0",
   "pushed_at": "2026-12-14",
-  "readme_chars": 119480,
-  "readme_hash": "533bf64eefa5",
+  "readme_chars": 121811,
+  "readme_hash": "2f6aad52b09d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 865,
+    "gain7": 633,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 74.9,
+    "total": 73.8,
     "trending_days_30": 0,
-    "velocity": 0.68
+    "velocity": 0.65
   },
   "stars": {
     "2026-11-18": 3250,
@@ -75,7 +75,8 @@
     "2026-12-14": 7372,
     "2026-12-15": 7482,
     "2026-12-16": 7599,
-    "2026-12-17": 7726
+    "2026-12-17": 7726,
+    "2026-12-19": 7837
   },
   "topics": [
     "krispy-tools"

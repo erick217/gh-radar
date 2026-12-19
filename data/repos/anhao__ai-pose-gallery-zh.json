@@ -20,10 +20,10 @@
   "contributors": 8,
   "created_at": "2026-10-27",
   "description": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-10-30",
   "fork": false,
-  "forks": 2769,
+  "forks": 2781,
   "full_name": "anhao/ai-pose-gallery-zh",
   "homepage": "https://ai-pose-gallery.anhao.app",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 313,
+    "gain7": 270,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 63.8,
+    "total": 63.3,
     "trending_days_30": 0,
-    "velocity": 0.58
+    "velocity": 0.57
   },
   "stars": {
     "2026-10-30": 3483,
@@ -92,7 +92,8 @@
     "2026-12-14": 10537,
     "2026-12-15": 10562,
     "2026-12-16": 10652,
-    "2026-12-17": 10696
+    "2026-12-17": 10696,
+    "2026-12-19": 10749
   },
   "topics": [
     "ai-art",

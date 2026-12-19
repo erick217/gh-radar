@@ -1,0 +1,84 @@
+{
+  "ai": {
+    "at": "2026-12-19",
+    "category": "AI/模型训练与微调",
+    "form": "框架",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 pip 安装包、完整文档、模型库和可运行示例 recipe，可直接用于训练与部署。",
+    "summary": "基于 PyTorch 的物理 AI 框架，用于构建、训练和部署科学计算代理模型",
+    "tags": [
+      "物理AI",
+      "科学机器学习",
+      "PyTorch",
+      "PDE",
+      "CFD"
+    ],
+    "usage": {
+      "completion_tokens": 350,
+      "cost_cny": 0.009778,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3476,
+      "prompt_tokens": 4116,
+      "reasoning_tokens": 258,
+      "total_tokens": 4466
+    }
+  },
+  "archived": false,
+  "contributors": 109,
+  "created_at": "2023-01-26",
+  "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+  "details_at": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "fork": false,
+  "forks": 894,
+  "full_name": "NVIDIA/physicsnemo",
+  "homepage": "https://developer.nvidia.com/physicsnemo",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-19",
+  "latest_release": "v2.3.0",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-19",
+  "readme_chars": 28389,
+  "readme_hash": "74816f7a6b38",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 114,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 66.2,
+    "trending_days_30": 1,
+    "velocity": 0.48
+  },
+  "stars": {
+    "2026-12-19": 3875
+  },
+  "topics": [
+    "cfd",
+    "deep-learning",
+    "machine-learning",
+    "nvidia-gpu",
+    "nvidia-warp",
+    "pde",
+    "physics",
+    "physics-ai",
+    "pytorch",
+    "scientific-machine-learning",
+    "sciml",
+    "structural-engineering",
+    "weather"
+  ],
+  "trending": {
+    "2026-12-19": {
+      "daily": 38
+    }
+  },
+  "url": "https://github.com/NVIDIA/physicsnemo"
+}

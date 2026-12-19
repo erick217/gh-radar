@@ -29,10 +29,10 @@
   "contributors": 349,
   "created_at": "2009-04-03",
   "description": "jQuery JavaScript Library",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 20628,
+  "forks": 20625,
   "full_name": "jquery/jquery",
   "homepage": "https://jquery.com",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 17,
+    "gain7": 62,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 62.6,
+    "total": 67.0,
     "trending_days_30": 1,
-    "velocity": 0.29
+    "velocity": 0.42
   },
   "stars": {
     "2026-11-19": 60078,
@@ -81,7 +81,8 @@
     "2026-12-14": 60058,
     "2026-12-15": 60062,
     "2026-12-16": 60071,
-    "2026-12-17": 60083
+    "2026-12-17": 60083,
+    "2026-12-19": 60119
   },
   "topics": [
     "jquery"

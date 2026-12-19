@@ -29,10 +29,10 @@
   "contributors": 144,
   "created_at": "2026-06-12",
   "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 12617,
+  "forks": 12708,
   "full_name": "DietrichGebert/ponytail",
   "homepage": "https://ponytail.dev",
   "install_hint": false,
@@ -41,21 +41,21 @@
   "latest_release": "v5.4.0",
   "license": "MIT",
   "pushed_at": "2026-12-14",
-  "readme_chars": 15730,
-  "readme_hash": "1502fc384e3a",
+  "readme_chars": 17630,
+  "readme_hash": "6fdc3aed133a",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 7144,
-    "gain7_source": "snapshot-partial",
+    "gain7": 6017,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.65,
     "practical": 1.0,
-    "total": 89.4,
+    "total": 88.8,
     "trending_days_30": 5,
-    "velocity": 0.9
+    "velocity": 0.88
   },
   "stars": {
     "2026-12-12": 210147,
@@ -63,7 +63,8 @@
     "2026-12-14": 212340,
     "2026-12-15": 213198,
     "2026-12-16": 214349,
-    "2026-12-17": 215250
+    "2026-12-17": 215250,
+    "2026-12-19": 216164
   },
   "topics": [
     "agent-skills",

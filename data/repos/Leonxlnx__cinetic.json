@@ -1,0 +1,78 @@
+{
+  "ai": {
+    "at": "2026-12-19",
+    "category": "AI/Agent",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可安装的 Agent 技能与插件、本地渲染脚本、示例和文档，可直接用于生成并修改视频。",
+    "summary": "面向编码代理的动效设计技能，用代码生成可编辑的发布短片。",
+    "tags": [
+      "Agent Skill",
+      "动效设计",
+      "视频生成",
+      "Claude Code",
+      "Remotion"
+    ],
+    "usage": {
+      "completion_tokens": 378,
+      "cost_cny": 0.006986,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1968,
+      "prompt_tokens": 2608,
+      "reasoning_tokens": 290,
+      "total_tokens": 2986
+    }
+  },
+  "archived": false,
+  "contributors": 3,
+  "created_at": "2026-09-28",
+  "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+  "details_at": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "fork": false,
+  "forks": 287,
+  "full_name": "Leonxlnx/cinetic",
+  "homepage": null,
+  "install_hint": true,
+  "language": "TypeScript",
+  "last_seen": "2026-12-19",
+  "latest_release": "v3.0.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-16",
+  "readme_chars": 6740,
+  "readme_hash": "17a75a9ba74c",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1599,
+    "gain7_source": "trending-weekly",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 75.5,
+    "trending_days_30": 1,
+    "velocity": 0.74
+  },
+  "stars": {
+    "2026-12-19": 4275
+  },
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+  ],
+  "trending": {
+    "2026-12-19": {
+      "daily": 677,
+      "weekly": 1599
+    }
+  },
+  "url": "https://github.com/Leonxlnx/cinetic"
+}

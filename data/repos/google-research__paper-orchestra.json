@@ -29,10 +29,10 @@
   "contributors": 5,
   "created_at": "2026-05-01",
   "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 939,
+  "forks": 950,
   "full_name": "google-research/paper-orchestra",
   "homepage": "https://yiwen-song.github.io/paper_orchestra/",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 282,
+    "gain7": 266,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 67.7,
-    "trending_days_30": 3,
-    "velocity": 0.57
+    "total": 64.6,
+    "trending_days_30": 1,
+    "velocity": 0.56
   },
   "stars": {
     "2026-11-17": 1963,
@@ -83,7 +83,8 @@
     "2026-12-14": 7680,
     "2026-12-15": 7698,
     "2026-12-16": 7738,
-    "2026-12-17": 7774
+    "2026-12-17": 7774,
+    "2026-12-19": 7892
   },
   "topics": [
     "ai-research-assistant",

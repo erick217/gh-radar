@@ -26,36 +26,36 @@
     }
   },
   "archived": false,
-  "contributors": 50,
+  "contributors": 142,
   "created_at": "2026-12-09",
   "description": "Open an app. You're in iOS.",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 1725,
+  "forks": 1873,
   "full_name": "tiann/iDroid",
   "homepage": "https://idroid.run/",
   "install_hint": true,
   "language": "C++",
-  "last_seen": "2026-12-17",
-  "latest_release": "v0.6",
+  "last_seen": "2026-12-19",
+  "latest_release": "beta",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-17",
-  "readme_chars": 9772,
-  "readme_hash": "5690050aed54",
+  "pushed_at": "2026-12-19",
+  "readme_chars": 14238,
+  "readme_hash": "562e0ec0f126",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 8072,
-    "gain7_source": "snapshot-partial",
+    "gain7": 6860,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 82.8,
+    "total": 82.2,
     "trending_days_30": 0,
-    "velocity": 0.91
+    "velocity": 0.89
   },
   "stars": {
     "2026-12-12": 9581,
@@ -63,12 +63,13 @@
     "2026-12-14": 11883,
     "2026-12-15": 13041,
     "2026-12-16": 14425,
-    "2026-12-17": 15347
+    "2026-12-17": 15347,
+    "2026-12-19": 16441
   },
   "topics": [
     "android",
     "ios",
-    "virtual-machine"
+    "ios-on-android"
   ],
   "trending": {},
   "url": "https://github.com/tiann/iDroid"

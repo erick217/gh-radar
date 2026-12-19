@@ -32,34 +32,35 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 1323,
+  "forks": 1417,
   "full_name": "openai/plugins",
   "homepage": null,
   "install_hint": false,
   "language": "JavaScript",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-19",
   "latest_release": null,
   "license": null,
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-18",
   "readme_chars": 1283,
   "readme_hash": "8e044b2adb57",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 907,
-    "gain7_source": "trending-weekly",
+    "gain7": 6013,
+    "gain7_source": "snapshot-partial",
     "health": 0.7,
-    "included": false,
+    "included": true,
     "is_resource": false,
-    "persistence": 0.29,
+    "persistence": 0.36,
     "practical": 0,
-    "total": 47.4,
-    "trending_days_30": 2,
-    "velocity": 0.69
+    "total": 55.5,
+    "trending_days_30": 3,
+    "velocity": 0.88
   },
   "stars": {
     "2026-12-16": 9511,
-    "2026-12-17": 11005
+    "2026-12-17": 11005,
+    "2026-12-19": 12088
   },
   "topics": [],
   "trending": {
@@ -70,6 +71,10 @@
     "2026-12-17": {
       "daily": 1238,
       "weekly": 907
+    },
+    "2026-12-19": {
+      "daily": 1136,
+      "weekly": 3250
     }
   },
   "url": "https://github.com/openai/plugins"

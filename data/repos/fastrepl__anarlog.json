@@ -1,0 +1,84 @@
+{
+  "ai": {
+    "at": "2026-12-19",
+    "category": "AI/AI应用",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已提供 macOS/Windows/Linux 安装包与文档，支持本地 SQLite、自带密钥和本地模型，可直接安装使用。",
+    "summary": "本地优先的开源 AI 会议笔记桌面应用，无需机器人入会，数据存本地。",
+    "tags": [
+      "AI会议笔记",
+      "本地优先",
+      "语音转写",
+      "隐私",
+      "Rust"
+    ],
+    "usage": {
+      "completion_tokens": 385,
+      "cost_cny": 0.008482,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2688,
+      "prompt_tokens": 3328,
+      "reasoning_tokens": 291,
+      "total_tokens": 3713
+    }
+  },
+  "archived": false,
+  "contributors": 51,
+  "created_at": "2024-12-09",
+  "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+  "details_at": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "fork": false,
+  "forks": 889,
+  "full_name": "fastrepl/anarlog",
+  "homepage": "https://anarlog.so",
+  "install_hint": true,
+  "language": "Rust",
+  "last_seen": "2026-12-19",
+  "latest_release": "desktop_v2.0.20",
+  "license": "MIT",
+  "pushed_at": "2026-12-19",
+  "readme_chars": 21001,
+  "readme_hash": "a966fc493477",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 72,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 64.6,
+    "trending_days_30": 1,
+    "velocity": 0.43
+  },
+  "stars": {
+    "2026-12-19": 10682
+  },
+  "topics": [
+    "ai-notetaker",
+    "byok",
+    "gpui",
+    "local-first",
+    "mcp",
+    "meeting-notes",
+    "notetaking",
+    "open-source",
+    "privacy",
+    "rust",
+    "sqlite",
+    "typescript",
+    "whisper"
+  ],
+  "trending": {
+    "2026-12-19": {
+      "daily": 24
+    }
+  },
+  "url": "https://github.com/fastrepl/anarlog"
+}

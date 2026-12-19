@@ -20,7 +20,7 @@
   "contributors": 46,
   "created_at": "2026-10-24",
   "description": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
   "forks": 823,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 259,
+    "gain7": 191,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 66.7,
+    "total": 65.6,
     "trending_days_30": 0,
-    "velocity": 0.56
+    "velocity": 0.53
   },
   "stars": {
     "2026-10-29": 4643,
@@ -93,7 +93,8 @@
     "2026-12-14": 9689,
     "2026-12-15": 9713,
     "2026-12-16": 9761,
-    "2026-12-17": 9791
+    "2026-12-17": 9791,
+    "2026-12-19": 9820
   },
   "topics": [
     "adb",

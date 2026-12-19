@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 87,
+  "contributors": 91,
   "created_at": "2026-04-16",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 5682,
+  "forks": 5705,
   "full_name": "cathrynlavery/diagram-design",
   "homepage": "https://diagramdesign.dev",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-08",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-16",
-  "readme_chars": 66644,
-  "readme_hash": "9f31eefe0911",
+  "pushed_at": "2026-12-18",
+  "readme_chars": 66771,
+  "readme_hash": "369cbe534372",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1523,
+    "gain7": 1226,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 83.4,
+    "total": 82.6,
     "trending_days_30": 15,
-    "velocity": 0.74
+    "velocity": 0.72
   },
   "stars": {
     "2026-11-20": 68883,
@@ -80,7 +80,8 @@
     "2026-12-14": 81965,
     "2026-12-15": 82132,
     "2026-12-16": 82433,
-    "2026-12-17": 82660
+    "2026-12-17": 82660,
+    "2026-12-19": 82897
   },
   "topics": [
     "agent-skills",

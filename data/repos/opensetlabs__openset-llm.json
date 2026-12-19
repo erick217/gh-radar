@@ -29,10 +29,10 @@
   "contributors": 14,
   "created_at": "2026-11-13",
   "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 294,
+  "forks": 296,
   "full_name": "opensetlabs/openset-llm",
   "homepage": null,
   "install_hint": true,
@@ -70,7 +70,8 @@
     "2026-12-14": 2990,
     "2026-12-15": 3001,
     "2026-12-16": 3059,
-    "2026-12-17": 1895
+    "2026-12-17": 1895,
+    "2026-12-19": 1915
   },
   "topics": [
     "ai",

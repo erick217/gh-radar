@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 122,
+  "contributors": 142,
   "created_at": "2026-11-09",
   "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 399,
+  "forks": 409,
   "full_name": "erkamyaman/unslop-anything",
   "homepage": "https://www.npmjs.com/package/unslop-anything",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-08",
   "latest_release": "v4.0.0",
   "license": "MIT",
-  "pushed_at": "2026-12-17",
-  "readme_chars": 18282,
-  "readme_hash": "4cfc18779be9",
+  "pushed_at": "2026-12-18",
+  "readme_chars": 18924,
+  "readme_hash": "3077c610becf",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 992,
+    "gain7": 925,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 75.4,
+    "total": 75.1,
     "trending_days_30": 0,
-    "velocity": 0.7
+    "velocity": 0.69
   },
   "stars": {
     "2026-12-04": 2660,
@@ -70,7 +70,8 @@
     "2026-12-14": 3841,
     "2026-12-15": 3901,
     "2026-12-16": 3972,
-    "2026-12-17": 4474
+    "2026-12-17": 4474,
+    "2026-12-19": 4588
   },
   "topics": [
     "accessibility",

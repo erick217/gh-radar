@@ -20,10 +20,10 @@
   "contributors": 839,
   "created_at": "2012-10-13",
   "description": "🎥 Command line media player",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 3757,
+  "forks": 3763,
   "full_name": "mpv-player/mpv",
   "homepage": "https://mpv.io",
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 127,
+    "gain7": 108,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 68.1,
+    "total": 67.6,
     "trending_days_30": 0,
-    "velocity": 0.49
+    "velocity": 0.47
   },
   "stars": {
     "2026-11-07": 37936,
@@ -84,7 +84,8 @@
     "2026-12-14": 38580,
     "2026-12-15": 38594,
     "2026-12-16": 38622,
-    "2026-12-17": 38645
+    "2026-12-17": 38645,
+    "2026-12-19": 38668
   },
   "topics": [
     "audio",

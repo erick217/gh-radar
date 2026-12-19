@@ -32,7 +32,7 @@
   "details_at": "2026-12-15",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 2176,
+  "forks": 2186,
   "full_name": "openai/skills",
   "homepage": null,
   "install_hint": false,
@@ -46,21 +46,22 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 285,
-    "gain7_source": "trending-daily",
+    "gain7": 1040,
+    "gain7_source": "snapshot-partial",
     "health": 0.5,
     "included": false,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.37,
     "practical": 0,
-    "total": 36.9,
+    "total": 44.5,
     "trending_days_30": 1,
-    "velocity": 0.57
+    "velocity": 0.7
   },
   "stars": {
     "2026-12-15": 29884,
     "2026-12-16": 30332,
-    "2026-12-17": 30422
+    "2026-12-17": 30422,
+    "2026-12-19": 30478
   },
   "topics": [],
   "trending": {

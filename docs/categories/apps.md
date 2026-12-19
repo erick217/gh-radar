@@ -14,45 +14,40 @@ description: "移动与桌面分类下的热门开源项目，共收录 33 个�
 </div>
 </section>
 
-<h2 class="radar-sub-heading">桌面应用（32）</h2>
+<h2 class="radar-sub-heading">桌面应用（33）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [rokartur/rscode](https://github.com/rokartur/rscode) | 用 Rust 重写的 VS Code 原生桌面编辑器，兼容原有扩展 | 桌面应用 | Rust | 12.5k | +16.4k | 85 |  |
-| [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | Rust 编写的跨平台文件管理器，支持标签页、双窗格和压缩包浏览。 | 桌面应用 | Rust | 13.9k | +8.4k | 83 |  |
-| [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | 用 Rust 和 GPUI 构建的 Windows 文件资源管理器，界面流畅不卡顿。 | 桌面应用 | Rust | 17.0k | +9.9k | 80 |  |
-| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 用 Rust 编写的原生微软 Teams 桌面客户端，启动快、占用低。 | 桌面应用 | Rust | 3.0k | +2.5k | 78 |  |
-| [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin) | Go 编写的原生七合一视频桌面客户端，免 Electron 和安卓模拟器 | 桌面应用 | Go | 5.1k | +1.7k | 77 |  |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | 纯 Rust 开源参数化 3D CAD，支持桌面、浏览器和 MCP 自动化。 | 桌面应用 | Rust | 22.0k | +1.2k | 76 |  |
-| [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | 在 Windows 上运行带 GPU 加速的 macOS 虚拟机桌面工具 | 桌面应用 | Go | 4.6k | +1.1k | 76 |  |
-| [RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart) | 在 Windows 上双击安装并运行安卓 APK 的桌面工具 | 桌面应用 | JavaScript | 12.9k | +1.0k | 76 |  |
-| [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) | 在 Windows 上用笔记本自带无线网卡原生收发 AirDrop 及安卓等多生态互传文件 | 桌面应用 | Rust | 4.2k | +992 | 75 |  |
-| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | 在 Windows 任务栏显示无线鼠标、耳机、键盘和手柄电量的轻量托盘工具 | 桌面应用 | C++ | 7.7k | +865 | 75 |  |
-| [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) | 为 Claude 打造的隔离虚拟机桌面应用，防止网络泄露并管理多账号。 | 桌面应用 | Go | 11.9k | +805 | 75 |  |
+| [rokartur/rscode](https://github.com/rokartur/rscode) | 用 Rust 重写的 VS Code 原生桌面编辑器，兼容原有扩展 | 桌面应用 | Rust | 13.5k | +12.1k | 84 |  |
+| [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | Rust 编写的跨平台文件管理器，支持标签页、双窗格和压缩包浏览。 | 桌面应用 | Rust | 15.0k | +8.0k | 83 |  |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 桌面应用 | Rust | 26.5k | +11.5k | 82 |  |
+| [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | 用 Rust 和 GPUI 构建的 Windows 文件资源管理器，界面流畅不卡顿。 | 桌面应用 | Rust | 18.5k | +7.7k | 79 |  |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 用 Rust 编写的原生微软 Teams 桌面客户端，启动快、占用低。 | 桌面应用 | Rust | 3.3k | +2.4k | 78 |  |
+| [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin) | Go 编写的原生七合一视频桌面客户端，免 Electron 和安卓模拟器 | 桌面应用 | Go | 5.3k | +1.3k | 76 |  |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | 纯 Rust 开源参数化 3D CAD，支持桌面、浏览器和 MCP 自动化。 | 桌面应用 | Rust | 22.2k | +1.0k | 76 |  |
+| [RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart) | 在 Windows 上双击安装并运行安卓 APK 的桌面工具 | 桌面应用 | JavaScript | 13.1k | +915 | 75 |  |
+| [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | 在 Windows 上运行带 GPU 加速的 macOS 虚拟机桌面工具 | 桌面应用 | Go | 4.8k | +818 | 75 |  |
+| [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) | 在 Windows 上用笔记本自带无线网卡原生收发 AirDrop 及安卓等多生态互传文件 | 桌面应用 | Rust | 4.3k | +827 | 75 |  |
 | [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 免费开源的 macOS 菜单栏工具箱，集成窗口管理、系统监控、剪贴板等实用功能。 | 桌面应用 | Swift | 39.0k | +730 | 74 |  |
-| [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | 跨平台键鼠与屏幕共享工具，让多台电脑和手机像同一台桌面协作。 | 桌面应用 | JavaScript | 6.7k | +585 | 74 |  |
-| [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv) | 参照 tvOS 设计的无广告 Android TV 桌面，可接管国产电视主页。 | 桌面应用 | Kotlin | 15.0k | +544 | 73 |  |
+| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | 在 Windows 任务栏显示无线鼠标、耳机、键盘和手柄电量的轻量托盘工具 | 桌面应用 | C++ | 7.8k | +633 | 74 |  |
+| [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) | 为 Claude 打造的隔离虚拟机桌面应用，防止网络泄露并管理多账号。 | 桌面应用 | Go | 12.0k | +506 | 73 |  |
 | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | 纯 Rust 编写的开源跨平台 PDF 阅读与编辑器 | 桌面应用 | Rust | 23.1k | +464 | 73 |  |
-| [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine) | 实验性开源 Nintendo Switch 2 模拟器，支持多平台运行 | 桌面应用 | C++ | 6.9k | +425 | 72 |  |
-| [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 让 Windows 用户以独立窗口运行 macOS 应用的虚拟化桌面集成工具 | 桌面应用 | C++ | 7.6k | +1.0k | 72 |  |
-| [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | 跨平台开源桌面打字猫与 AI 编程伴侣，可显示 Agent 任务进度 | 桌面应用 | TypeScript | 3.5k | +276 | 71 |  |
-| [storytold/wordcraft](https://github.com/storytold/wordcraft) | 用 Rust 编写的开源文字处理器，支持读写 .docx，可跨平台使用 | 桌面应用 | Rust | 19.4k | +270 | 71 |  |
-| [xevrion/hatchzip](https://github.com/xevrion/hatchzip) | 跨平台原地解压 ZIP/7z/RAR 等压缩包的桌面与命令行工具 | 桌面应用 | Rust | 3.8k | +230 | 70 |  |
-| [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher) | 用于在 Windows 上配置、更新并启动 Xbox Series X\|S 兼容层的游戏启动器 | 桌面应用 | C# | 3.4k | +625 | 70 |  |
-| [storytold/figcraft](https://github.com/storytold/figcraft) | 纯 Rust 开源界面设计与原型工具，支持离线与协作 | 桌面应用 | Rust | 6.1k | +200 | 70 |  |
-| [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) | 跨平台、GPU 加速的原生终端模拟器，兼顾速度、功能与原生界面 | 桌面应用 | Zig | 65.3k | +143 | 69 |  |
-| [storytold/craft-launcher](https://github.com/storytold/craft-launcher) | Craft 应用套件的跨平台安装与更新启动器 | 桌面应用 | Rust | 6.1k | +144 | 69 |  |
-| [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv) | 为 Google TV、LG 和三星电视提供无广告的快速主屏幕启动器。 | 桌面应用 | Java | 7.2k | +117 | 68 |  |
-| [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | 《流放之路2》离线角色构筑规划器，可计算DPS与防御。 | 桌面应用 | Lua | 2.3k | +224 | 68 |  |
-| [Lemxy/WinRust](https://github.com/Lemxy/WinRust) | 用 Rust 重写 Windows 任务栏、文件管理器与搜索的轻量桌面壳。 | 桌面应用 | Rust | 5.9k | +2.2k | 67 |  |
-| [storytold/cadcraft](https://github.com/storytold/cadcraft) | 纯 Rust 编写的开源 2D/3D CAD 桌面应用，兼容 DXF/DWG。 | 桌面应用 | Rust | 9.1k | +189 | 66 |  |
-| [storytold/deckcraft](https://github.com/storytold/deckcraft) | 用 Rust 重写的开源演示文稿软件，可编辑并保存 pptx 文件。 | 桌面应用 | Rust | 5.2k | +59 | 66 |  |
-| [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 高度可定制、带动态平铺与炫丽特效的独立 Wayland 合成器。 | 其他 | C++ | 41.0k | +57 | 65 |  |
-| [storytold/gridcraft](https://github.com/storytold/gridcraft) | 纯 Rust 实现的开源电子表格应用，支持 XLSX 与桌面/网页运行。 | 桌面应用 | Rust | 8.2k | +132 | 64 |  |
-| [liseami/CCBaga](https://github.com/liseami/CCBaga) | 跨平台桌面工具，管理 Claude 身份、浏览器指纹与系统区域环境。 | 桌面应用 | Rust | 3.9k | +8 | 59 |  |
-
-<h2 class="radar-sub-heading">移动开发（1）</h2>
-
-| 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
-|---|---|---|---|---|---|---|---|
-| [Reukix/Reloc](https://github.com/Reukix/Reloc) | 用于开发调试的 iOS 本机虚拟外设定位模拟工具 | 移动应用 | Swift | 5.6k | +346 | 56 |  |
+| [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | 跨平台键鼠与屏幕共享工具，让多台电脑和手机像同一台桌面协作。 | 桌面应用 | JavaScript | 6.7k | +451 | 73 |  |
+| [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv) | 参照 tvOS 设计的无广告 Android TV 桌面，可接管国产电视主页。 | 桌面应用 | Kotlin | 15.1k | +454 | 73 |  |
+| [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine) | 实验性开源 Nintendo Switch 2 模拟器，支持多平台运行 | 桌面应用 | C++ | 6.9k | +409 | 72 |  |
+| [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 让 Windows 用户以独立窗口运行 macOS 应用的虚拟化桌面集成工具 | 桌面应用 | C++ | 7.9k | +732 | 70 |  |
+| [storytold/wordcraft](https://github.com/storytold/wordcraft) | 用 Rust 编写的开源文字处理器，支持读写 .docx，可跨平台使用 | 桌面应用 | Rust | 19.5k | +230 | 70 |  |
+| [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | 跨平台开源桌面打字猫与 AI 编程伴侣，可显示 Agent 任务进度 | 桌面应用 | TypeScript | 3.5k | +203 | 70 |  |
+| [xevrion/hatchzip](https://github.com/xevrion/hatchzip) | 跨平台原地解压 ZIP/7z/RAR 等压缩包的桌面与命令行工具 | 桌面应用 | Rust | 3.8k | +190 | 70 |  |
+| [storytold/cadcraft](https://github.com/storytold/cadcraft) | 纯 Rust 编写的开源 2D/3D CAD 桌面应用，兼容 DXF/DWG。 | 桌面应用 | Rust | 9.1k | +162 | 69 |  |
+| [storytold/figcraft](https://github.com/storytold/figcraft) | 纯 Rust 开源界面设计与原型工具，支持离线与协作 | 桌面应用 | Rust | 6.1k | +159 | 69 |  |
+| [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher) | 用于在 Windows 上配置、更新并启动 Xbox Series X\|S 兼容层的游戏启动器 | 桌面应用 | C# | 3.5k | +434 | 68 |  |
+| [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | 《流放之路2》离线角色构筑规划器，可计算DPS与防御。 | 桌面应用 | Lua | 2.3k | +191 | 68 |  |
+| [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) | 跨平台、GPU 加速的原生终端模拟器，兼顾速度、功能与原生界面 | 桌面应用 | Zig | 65.3k | +136 | 68 |  |
+| [storytold/craft-launcher](https://github.com/storytold/craft-launcher) | Craft 应用套件的跨平台安装与更新启动器 | 桌面应用 | Rust | 6.2k | +130 | 68 |  |
+| [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv) | 为 Google TV、LG 和三星电视提供无广告的快速主屏幕启动器。 | 桌面应用 | Java | 7.2k | +101 | 67 |  |
+| [Lemxy/WinRust](https://github.com/Lemxy/WinRust) | 用 Rust 重写 Windows 任务栏、文件管理器与搜索的轻量桌面壳。 | 桌面应用 | Rust | 6.5k | +2.0k | 66 |  |
+| [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 高度可定制、带动态平铺与炫丽特效的独立 Wayland 合成器。 | 其他 | C++ | 41.0k | +56 | 65 |  |
+| [storytold/deckcraft](https://github.com/storytold/deckcraft) | 用 Rust 重写的开源演示文稿软件，可编辑并保存 pptx 文件。 | 桌面应用 | Rust | 5.2k | +54 | 65 |  |
+| [storytold/gridcraft](https://github.com/storytold/gridcraft) | 纯 Rust 实现的开源电子表格应用，支持 XLSX 与桌面/网页运行。 | 桌面应用 | Rust | 8.3k | +119 | 64 |  |
+| [liseami/CCBaga](https://github.com/liseami/CCBaga) | 跨平台桌面工具，管理 Claude 身份、浏览器指纹与系统区域环境。 | 桌面应用 | Rust | 3.9k | +10 | 60 |  |

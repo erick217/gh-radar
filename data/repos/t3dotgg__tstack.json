@@ -20,10 +20,10 @@
   "contributors": 1,
   "created_at": "2026-10-24",
   "description": "The agent skills I use every day. Works with Claude Code and Codex.",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 408,
+  "forks": 423,
   "full_name": "t3dotgg/tstack",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 272,
+    "gain7": 523,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 51.8,
+    "total": 54.1,
     "trending_days_30": 0,
-    "velocity": 0.57
+    "velocity": 0.63
   },
   "stars": {
     "2026-11-06": 3119,
@@ -85,7 +85,8 @@
     "2026-12-14": 4672,
     "2026-12-15": 4684,
     "2026-12-16": 4725,
-    "2026-12-17": 4884
+    "2026-12-17": 4884,
+    "2026-12-19": 5168
   },
   "topics": [],
   "trending": {},

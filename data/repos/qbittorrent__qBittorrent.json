@@ -32,7 +32,7 @@
   "details_at": "2026-12-15",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 5094,
+  "forks": 5095,
   "full_name": "qbittorrent/qBittorrent",
   "homepage": "https://www.qbittorrent.org",
   "install_hint": false,
@@ -46,21 +46,22 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 135,
-    "gain7_source": "trending-daily",
+    "gain7": 396,
+    "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 66.8,
+    "total": 73.5,
     "trending_days_30": 1,
-    "velocity": 0.5
+    "velocity": 0.6
   },
   "stars": {
     "2026-12-15": 42618,
     "2026-12-16": 42770,
-    "2026-12-17": 42805
+    "2026-12-17": 42805,
+    "2026-12-19": 42844
   },
   "topics": [
     "bittorrent",

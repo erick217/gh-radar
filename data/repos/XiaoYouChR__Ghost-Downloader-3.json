@@ -29,10 +29,10 @@
   "contributors": 19,
   "created_at": "2023-08-16",
   "description": "The only downloader you need. 下载器的集大成者。",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 1684,
+  "forks": 1687,
   "full_name": "XiaoYouChR/Ghost-Downloader-3",
   "homepage": "https://gd.xychr.com/",
   "install_hint": false,
@@ -42,20 +42,20 @@
   "license": "GPL-3.0",
   "pushed_at": "2026-12-14",
   "readme_chars": 21237,
-  "readme_hash": "27ac289b68fa",
+  "readme_hash": "1902b800a860",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 608,
+    "gain7": 416,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 87.7,
+    "total": 86.3,
     "trending_days_30": 11,
-    "velocity": 0.65
+    "velocity": 0.61
   },
   "stars": {
     "2026-11-20": 13171,
@@ -80,7 +80,8 @@
     "2026-12-14": 25654,
     "2026-12-15": 25709,
     "2026-12-16": 25824,
-    "2026-12-17": 25891
+    "2026-12-17": 25891,
+    "2026-12-19": 25953
   },
   "topics": [
     "async",

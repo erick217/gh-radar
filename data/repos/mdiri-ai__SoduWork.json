@@ -26,10 +26,10 @@
     }
   },
   "archived": false,
-  "contributors": 79,
+  "contributors": 80,
   "created_at": "2026-10-29",
   "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-19",
   "fork": false,
   "forks": 1053,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-27",
   "latest_release": "v1.14.2",
   "license": "MIT",
-  "pushed_at": "2026-12-17",
-  "readme_chars": 25535,
-  "readme_hash": "5686d6d9f6d3",
+  "pushed_at": "2026-12-19",
+  "readme_chars": 25822,
+  "readme_hash": "6145609164d5",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 86,
+    "gain7": 0,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": true,
+    "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 66.8,
+    "total": 51.0,
     "trending_days_30": 0,
-    "velocity": 0.45
+    "velocity": 0.0
   },
   "stars": {
     "2026-11-19": 3547,
@@ -81,7 +81,8 @@
     "2026-12-14": 10549,
     "2026-12-15": 10573,
     "2026-12-16": 10465,
-    "2026-12-17": 10480
+    "2026-12-17": 10480,
+    "2026-12-19": 10443
   },
   "topics": [
     "agent-harness",

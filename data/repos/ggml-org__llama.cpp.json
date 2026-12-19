@@ -17,36 +17,36 @@
     ]
   },
   "archived": false,
-  "contributors": 2429,
+  "contributors": 2481,
   "created_at": "2023-03-10",
   "description": "LLM inference in C/C++",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 27332,
+  "forks": 27415,
   "full_name": "ggml-org/llama.cpp",
   "homepage": "https://llama.app",
   "install_hint": true,
   "language": "C++",
   "last_seen": "2026-12-06",
-  "latest_release": "b13171",
+  "latest_release": "b13494",
   "license": "MIT",
-  "pushed_at": "2026-12-17",
-  "readme_chars": 6272,
-  "readme_hash": "7e4c73904d99",
+  "pushed_at": "2026-12-19",
+  "readme_chars": 6406,
+  "readme_hash": "e1454951c11f",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1104,
+    "gain7": 868,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 77.2,
+    "total": 76.3,
     "trending_days_30": 1,
-    "velocity": 0.71
+    "velocity": 0.68
   },
   "stars": {
     "2026-11-13": 134739,
@@ -78,7 +78,8 @@
     "2026-12-14": 139172,
     "2026-12-15": 139203,
     "2026-12-16": 139380,
-    "2026-12-17": 139566
+    "2026-12-17": 139566,
+    "2026-12-19": 139796
   },
   "topics": [
     "ggml"

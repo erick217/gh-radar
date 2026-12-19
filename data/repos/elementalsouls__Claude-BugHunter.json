@@ -32,7 +32,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 3623,
+  "forks": 3644,
   "full_name": "elementalsouls/Claude-BugHunter",
   "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-07",
   "latest_release": "v2.1",
   "license": "MIT",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-19",
   "readme_chars": 23438,
   "readme_hash": "d78c0c1a370c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2079,
+    "gain7": 1781,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 92.0,
-    "trending_days_30": 15,
-    "velocity": 0.77
+    "total": 91.5,
+    "trending_days_30": 13,
+    "velocity": 0.76
   },
   "stars": {
     "2026-11-16": 6800,
@@ -84,7 +84,8 @@
     "2026-12-14": 38196,
     "2026-12-15": 38443,
     "2026-12-16": 38851,
-    "2026-12-17": 39169
+    "2026-12-17": 39169,
+    "2026-12-19": 39537
   },
   "topics": [
     "ai-security",

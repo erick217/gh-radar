@@ -20,10 +20,10 @@
   "contributors": 258,
   "created_at": "2026-07-01",
   "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 6874,
+  "forks": 6896,
   "full_name": "JustVugg/colibri",
   "homepage": "https://justvugg.github.io/colibri",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-04",
   "latest_release": "v2.4.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-19",
   "readme_chars": 63799,
   "readme_hash": "003eeeb4aebc",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1282,
+    "gain7": 1106,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 76.3,
+    "total": 75.8,
     "trending_days_30": 0,
-    "velocity": 0.72
+    "velocity": 0.71
   },
   "stars": {
     "2026-11-03": 46796,
@@ -88,7 +88,8 @@
     "2026-12-14": 56276,
     "2026-12-15": 56393,
     "2026-12-16": 56729,
-    "2026-12-17": 56956
+    "2026-12-17": 56956,
+    "2026-12-19": 57143
   },
   "topics": [],
   "trending": {

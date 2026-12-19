@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-19",
+    "category": "其他/其他",
+    "form": "Web应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供在线编辑器和本地运行文档，可导出GLB/OBJ及可编辑项目文件，但需配合Companion安装组件使用。",
+    "summary": "浏览器端3D角色编辑器，支持面部雕刻、毛发梳理、服装设计与动画。",
+    "tags": [
+      "3D建模",
+      "角色编辑",
+      "Three.js",
+      "布料模拟",
+      "动画"
+    ],
+    "usage": {
+      "completion_tokens": 451,
+      "cost_cny": 0.008778,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2572,
+      "prompt_tokens": 3212,
+      "reasoning_tokens": 358,
+      "total_tokens": 3663
+    }
+  },
+  "archived": false,
+  "contributors": 9,
+  "created_at": "2026-12-15",
+  "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+  "details_at": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "fork": false,
+  "forks": 390,
+  "full_name": "azakhary/humanoit",
+  "homepage": "https://humanoit.dev",
+  "install_hint": false,
+  "language": "JavaScript",
+  "last_seen": "2026-12-19",
+  "latest_release": null,
+  "license": "MIT",
+  "pushed_at": "2026-12-18",
+  "readme_chars": 8689,
+  "readme_hash": "94bfc07977e8",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2620,
+    "gain7_source": "age",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 68.3,
+    "trending_days_30": 0,
+    "velocity": 0.79
+  },
+  "stars": {
+    "2026-12-19": 2620
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/azakhary/humanoit"
+}

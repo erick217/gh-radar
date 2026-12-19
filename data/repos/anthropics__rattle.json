@@ -1,0 +1,68 @@
+{
+  "ai": {
+    "at": "2026-12-19",
+    "category": "其他/其他",
+    "form": "其他",
+    "is_practical": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "仅为研究预览且已停止维护，无发布版本与包管理，依赖 Bazel 和未验证的 AnTT 工具链，作者明确不应用于生产。",
+    "summary": "类 Rust 的依赖类型语言及编译器，支持程序端到端形式化验证。",
+    "tags": [
+      "形式化验证",
+      "编译器",
+      "依赖类型",
+      "Rust",
+      "编程语言"
+    ],
+    "usage": {
+      "completion_tokens": 404,
+      "cost_cny": 0.009156,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2949,
+      "prompt_tokens": 3589,
+      "reasoning_tokens": 307,
+      "total_tokens": 3993
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-12-17",
+  "description": "",
+  "details_at": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "fork": false,
+  "forks": 674,
+  "full_name": "anthropics/rattle",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Rust",
+  "last_seen": "2026-12-19",
+  "latest_release": null,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-17",
+  "readme_chars": 11653,
+  "readme_hash": "559997c2af86",
+  "score": {
+    "excluded": null,
+    "flags": [
+      "新建且仅 1 名贡献者"
+    ],
+    "gain7": 11979,
+    "gain7_source": "age",
+    "health": 0.4,
+    "included": false,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.4,
+    "total": 39.2,
+    "trending_days_30": 0,
+    "velocity": 0.95
+  },
+  "stars": {
+    "2026-12-19": 11979
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/anthropics/rattle"
+}

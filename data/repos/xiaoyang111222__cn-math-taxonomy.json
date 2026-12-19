@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 7,
+  "contributors": 8,
   "created_at": "2026-10-18",
   "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 3032,
+  "forks": 3043,
   "full_name": "xiaoyang111222/cn-math-taxonomy",
   "homepage": "https://math.pansgo.com/",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-16",
   "latest_release": "v2026.12.11",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-17",
-  "readme_chars": 75246,
-  "readme_hash": "4bd9e80c693d",
+  "pushed_at": "2026-12-18",
+  "readme_chars": 75523,
+  "readme_hash": "84840a42b956",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 556,
+    "gain7": 351,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 73.3,
+    "total": 71.7,
     "trending_days_30": 0,
-    "velocity": 0.64
+    "velocity": 0.59
   },
   "stars": {
     "2026-10-29": 5133,
@@ -93,7 +93,8 @@
     "2026-12-14": 10984,
     "2026-12-15": 11061,
     "2026-12-16": 11150,
-    "2026-12-17": 11200
+    "2026-12-17": 11200,
+    "2026-12-19": 11233
   },
   "topics": [
     "china",

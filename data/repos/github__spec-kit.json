@@ -17,19 +17,19 @@
     ]
   },
   "archived": false,
-  "contributors": 386,
+  "contributors": 391,
   "created_at": "2025-08-21",
   "description": "💫 Toolkit to help you get started with SDD or any other process!",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 13997,
+  "forks": 14008,
   "full_name": "github/spec-kit",
   "homepage": "https://github.github.com/spec-kit/",
   "install_hint": true,
   "language": "Python",
   "last_seen": "2026-11-08",
-  "latest_release": "v1.5.0",
+  "latest_release": "v1.5.1",
   "license": "MIT",
   "pushed_at": "2026-12-17",
   "readme_chars": 14717,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1171,
+    "gain7": 916,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 76.0,
+    "total": 75.1,
     "trending_days_30": 0,
-    "velocity": 0.71
+    "velocity": 0.69
   },
   "stars": {
     "2026-11-05": 147523,
@@ -86,7 +86,8 @@
     "2026-12-14": 155457,
     "2026-12-15": 155568,
     "2026-12-16": 155802,
-    "2026-12-17": 156032
+    "2026-12-17": 156032,
+    "2026-12-19": 156219
   },
   "topics": [
     "ai",

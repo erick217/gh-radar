@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 1579,
+  "contributors": 1585,
   "created_at": "2012-11-24",
   "description": "The Prometheus monitoring system and time series database.",
-  "details_at": "2026-12-12",
+  "details_at": "2026-12-19",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 11145,
+  "forks": 11148,
   "full_name": "prometheus/prometheus",
   "homepage": "https://prometheus.io/",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-12-08",
   "latest_release": "v3.17.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-18",
   "readme_chars": 9689,
   "readme_hash": "6c8ba888ee8e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 0,
+    "gain7": 18,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": false,
+    "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 52.4,
+    "total": 62.8,
     "trending_days_30": 1,
-    "velocity": 0.0
+    "velocity": 0.3
   },
   "stars": {
     "2026-11-07": 67243,
@@ -84,7 +84,8 @@
     "2026-12-14": 68441,
     "2026-12-15": 68379,
     "2026-12-16": 68391,
-    "2026-12-17": 68413
+    "2026-12-17": 68413,
+    "2026-12-19": 68426
   },
   "topics": [
     "alerting",

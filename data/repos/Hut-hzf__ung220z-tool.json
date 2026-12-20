@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-25",
   "fork": false,
-  "forks": 1822,
+  "forks": 1830,
   "full_name": "Hut-hzf/ung220z-tool",
   "homepage": null,
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-14",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-11-29",
+  "pushed_at": "2026-12-20",
   "readme_chars": 11703,
   "readme_hash": "fc5752087b95",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 579,
+    "gain7": 517,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 62.0,
+    "total": 61.6,
     "trending_days_30": 0,
-    "velocity": 0.64
+    "velocity": 0.63
   },
   "stars": {
     "2026-11-25": 4670,
@@ -77,7 +77,8 @@
     "2026-12-15": 8373,
     "2026-12-16": 8533,
     "2026-12-17": 8636,
-    "2026-12-19": 8730
+    "2026-12-19": 8730,
+    "2026-12-20": 8788
   },
   "topics": [],
   "trending": {},

@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 2174,
+  "forks": 2180,
   "full_name": "google/skills",
   "homepage": null,
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 263,
+    "gain7": 262,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
@@ -86,7 +86,8 @@
     "2026-12-15": 26083,
     "2026-12-16": 26162,
     "2026-12-17": 26204,
-    "2026-12-19": 26256
+    "2026-12-19": 26256,
+    "2026-12-20": 26296
   },
   "topics": [
     "google",

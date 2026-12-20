@@ -32,30 +32,30 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 2033,
+  "forks": 2078,
   "full_name": "twobirdsfly/Hentai-Park",
   "homepage": null,
   "install_hint": false,
   "language": "TypeScript",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "latest_release": "v0.17.4",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-20",
   "readme_chars": 4656,
   "readme_hash": "cc998c648acd",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 10626,
+    "gain7": 9533,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.79,
+    "persistence": 0.86,
     "practical": 0.8,
-    "total": 89.6,
-    "trending_days_30": 7,
-    "velocity": 0.94
+    "total": 90.6,
+    "trending_days_30": 8,
+    "velocity": 0.93
   },
   "stars": {
     "2026-12-12": 9376,
@@ -64,7 +64,8 @@
     "2026-12-15": 15052,
     "2026-12-16": 18311,
     "2026-12-17": 19187,
-    "2026-12-19": 20002
+    "2026-12-19": 20002,
+    "2026-12-20": 20527
   },
   "topics": [],
   "trending": {
@@ -88,6 +89,9 @@
     },
     "2026-12-19": {
       "weekly": 12361
+    },
+    "2026-12-20": {
+      "weekly": 11441
     }
   },
   "url": "https://github.com/twobirdsfly/Hentai-Park"

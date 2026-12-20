@@ -1,0 +1,68 @@
+{
+  "ai": {
+    "at": "2026-12-20",
+    "category": "其他/其他",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可直接复制的 LICENSE 全文和 npm/Cargo/Python 元数据配置说明，能立刻套用到自有仓库。",
+    "summary": "MIT 变体许可：授予除 Anthropic 外所有人 MIT 式权限，明禁其抓取与训练。",
+    "tags": [
+      "开源许可",
+      "License",
+      "MIT",
+      "Anthropic",
+      "AI 训练数据"
+    ],
+    "usage": {
+      "completion_tokens": 284,
+      "cost_cny": 0.005152,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1427,
+      "prompt_tokens": 2067,
+      "reasoning_tokens": 188,
+      "total_tokens": 2351
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-12-19",
+  "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+  "details_at": "2026-12-20",
+  "first_seen": "2026-12-20",
+  "fork": false,
+  "forks": 105,
+  "full_name": "the-shop/mitnc",
+  "homepage": null,
+  "install_hint": false,
+  "language": null,
+  "last_seen": "2026-12-20",
+  "latest_release": null,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-19",
+  "readme_chars": 4651,
+  "readme_hash": "83acfb97c5e3",
+  "score": {
+    "excluded": null,
+    "flags": [
+      "新建且仅 1 名贡献者"
+    ],
+    "gain7": 3851,
+    "gain7_source": "age",
+    "health": 0.4,
+    "included": false,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.8,
+    "total": 43.2,
+    "trending_days_30": 0,
+    "velocity": 0.83
+  },
+  "stars": {
+    "2026-12-20": 3851
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/the-shop/mitnc"
+}

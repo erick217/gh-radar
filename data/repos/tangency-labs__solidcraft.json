@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 3226,
+  "forks": 3247,
   "full_name": "tangency-labs/solidcraft",
   "homepage": "https://solidcraft.io",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-05",
   "latest_release": "v0.68.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "readme_chars": 4913,
   "readme_hash": "1d489960c954",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1037,
+    "gain7": 951,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 75.5,
+    "total": 75.2,
     "trending_days_30": 0,
-    "velocity": 0.7
+    "velocity": 0.69
   },
   "stars": {
     "2026-10-29": 11863,
@@ -94,7 +94,8 @@
     "2026-12-15": 21575,
     "2026-12-16": 21823,
     "2026-12-17": 22013,
-    "2026-12-19": 22185
+    "2026-12-19": 22185,
+    "2026-12-20": 22269
   },
   "topics": [
     "3d-modeling",

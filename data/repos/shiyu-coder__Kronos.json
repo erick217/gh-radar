@@ -23,12 +23,12 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 8244,
+  "forks": 8261,
   "full_name": "shiyu-coder/Kronos",
   "homepage": null,
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-04-13",
@@ -37,15 +37,15 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1330,
+    "gain7": 1406,
     "gain7_source": "snapshot",
     "health": 0.3,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.58,
     "practical": 1.0,
-    "total": 63.1,
-    "trending_days_30": 3,
+    "total": 64.7,
+    "trending_days_30": 4,
     "velocity": 0.73
   },
   "stars": {
@@ -90,7 +90,8 @@
     "2026-12-15": 49269,
     "2026-12-16": 49632,
     "2026-12-17": 49993,
-    "2026-12-19": 50180
+    "2026-12-19": 50180,
+    "2026-12-20": 50322
   },
   "topics": [],
   "trending": {
@@ -117,6 +118,9 @@
     },
     "2026-12-19": {
       "weekly": 1406
+    },
+    "2026-12-20": {
+      "weekly": 1443
     }
   },
   "url": "https://github.com/shiyu-coder/Kronos"

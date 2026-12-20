@@ -29,10 +29,10 @@
   "contributors": 8,
   "created_at": "2025-09-27",
   "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-  "details_at": "2026-12-13",
+  "details_at": "2026-12-20",
   "first_seen": "2026-12-13",
   "fork": false,
-  "forks": 6457,
+  "forks": 6465,
   "full_name": "KeygraphHQ/shannon",
   "homepage": "https://keygraph.io/",
   "install_hint": true,
@@ -41,21 +41,21 @@
   "latest_release": "v3.7.0",
   "license": "AGPL-3.0",
   "pushed_at": "2026-12-18",
-  "readme_chars": 27840,
-  "readme_hash": "8e09dba8b4ad",
+  "readme_chars": 27986,
+  "readme_hash": "99910bf5d33d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1978,
-    "gain7_source": "snapshot-partial",
+    "gain7": 1761,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 82.0,
+    "total": 81.6,
     "trending_days_30": 3,
-    "velocity": 0.77
+    "velocity": 0.75
   },
   "stars": {
     "2026-12-13": 53165,
@@ -63,7 +63,8 @@
     "2026-12-15": 54088,
     "2026-12-16": 54547,
     "2026-12-17": 54717,
-    "2026-12-19": 54860
+    "2026-12-19": 54860,
+    "2026-12-20": 54926
   },
   "topics": [
     "ai-penetration-testing",

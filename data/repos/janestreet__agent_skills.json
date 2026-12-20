@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-11",
   "fork": false,
-  "forks": 1432,
+  "forks": 1441,
   "full_name": "janestreet/agent_skills",
   "homepage": null,
   "install_hint": false,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2128,
+    "gain7": 2125,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
@@ -81,7 +81,8 @@
     "2026-12-15": 18928,
     "2026-12-16": 19251,
     "2026-12-17": 20161,
-    "2026-12-19": 20572
+    "2026-12-19": 20572,
+    "2026-12-20": 20693
   },
   "topics": [],
   "trending": {},

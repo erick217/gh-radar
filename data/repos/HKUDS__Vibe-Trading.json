@@ -1,0 +1,81 @@
+{
+  "ai": {
+    "at": "2026-12-20",
+    "category": "AI/Agent",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 PyPI 包与正式版本，提供 CLI、Web UI、API/MCP 和文档，可安装后直接运行。",
+    "summary": "面向个人投资者的 LLM 交易智能体，支持回测、模拟盘与量化研究。",
+    "tags": [
+      "交易智能体",
+      "量化交易",
+      "回测",
+      "MCP",
+      "LLM"
+    ],
+    "usage": {
+      "completion_tokens": 1031,
+      "cost_cny": 0.015452,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3589,
+      "prompt_tokens": 4229,
+      "reasoning_tokens": 936,
+      "total_tokens": 5260
+    }
+  },
+  "archived": false,
+  "contributors": 223,
+  "created_at": "2026-04-01",
+  "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+  "details_at": "2026-12-20",
+  "first_seen": "2026-12-20",
+  "fork": false,
+  "forks": 6587,
+  "full_name": "HKUDS/Vibe-Trading",
+  "homepage": "https://vibetrading.wiki/",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-20",
+  "latest_release": "v0.1.21",
+  "license": "MIT",
+  "pushed_at": "2026-12-19",
+  "readme_chars": 129894,
+  "readme_hash": "4292bdf208a5",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 234,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 68.7,
+    "trending_days_30": 1,
+    "velocity": 0.55
+  },
+  "stars": {
+    "2026-12-20": 40828
+  },
+  "topics": [
+    "ai-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "python",
+    "quantitative-finance",
+    "trading"
+  ],
+  "trending": {
+    "2026-12-20": {
+      "daily": 78
+    }
+  },
+  "url": "https://github.com/HKUDS/Vibe-Trading"
+}

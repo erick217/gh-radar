@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 11673,
+  "forks": 11687,
   "full_name": "firecrawl/firecrawl",
   "homepage": "https://firecrawl.dev",
   "install_hint": true,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-04",
   "latest_release": "v2.11.0",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-20",
   "readme_chars": 21346,
   "readme_hash": "fa6c5b7097b6",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2099,
+    "gain7": 2112,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 92.0,
+    "total": 92.1,
     "trending_days_30": 11,
     "velocity": 0.77
   },
@@ -81,7 +81,8 @@
     "2026-12-15": 220434,
     "2026-12-16": 220927,
     "2026-12-17": 221332,
-    "2026-12-19": 221771
+    "2026-12-19": 221771,
+    "2026-12-20": 222066
   },
   "topics": [
     "ai",

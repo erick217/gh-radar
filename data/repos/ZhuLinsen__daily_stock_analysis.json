@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-10",
   "fork": false,
-  "forks": 60115,
+  "forks": 60170,
   "full_name": "ZhuLinsen/daily_stock_analysis",
   "homepage": "https://dsa.zhulinsen.tech",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 347,
+    "gain7": 390,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.3,
     "practical": 1.0,
-    "total": 73.1,
-    "trending_days_30": 1,
-    "velocity": 0.59
+    "total": 72.1,
+    "trending_days_30": 0,
+    "velocity": 0.6
   },
   "stars": {
     "2026-11-10": 69318,
@@ -82,7 +82,8 @@
     "2026-12-15": 77348,
     "2026-12-16": 77406,
     "2026-12-17": 77488,
-    "2026-12-19": 77570
+    "2026-12-19": 77570,
+    "2026-12-20": 77668
   },
   "topics": [
     "a-stock",

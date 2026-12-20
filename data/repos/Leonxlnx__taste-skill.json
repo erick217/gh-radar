@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 8899,
+  "forks": 8932,
   "full_name": "Leonxlnx/taste-skill",
   "homepage": "https://tasteskill.dev",
   "install_hint": true,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-06",
   "latest_release": "v2.6.0",
   "license": "MIT",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "readme_chars": 73775,
   "readme_hash": "5180a0f97876",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2507,
+    "gain7": 2539,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -94,7 +94,8 @@
     "2026-12-15": 129328,
     "2026-12-16": 129838,
     "2026-12-17": 130277,
-    "2026-12-19": 131089
+    "2026-12-19": 131089,
+    "2026-12-20": 131420
   },
   "topics": [
     "agent-skills",

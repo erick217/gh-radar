@@ -32,7 +32,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 761,
+  "forks": 767,
   "full_name": "jhaizhou-ops/S2Arm",
   "homepage": "https://s2arm.com",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-07",
   "latest_release": "v0.8.3",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "readme_chars": 51023,
   "readme_hash": "24d05a01f013",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 210,
+    "gain7": 182,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 69.9,
+    "total": 69.4,
     "trending_days_30": 0,
-    "velocity": 0.54
+    "velocity": 0.53
   },
   "stars": {
     "2026-11-16": 3290,
@@ -85,7 +85,8 @@
     "2026-12-15": 5036,
     "2026-12-16": 5074,
     "2026-12-17": 5103,
-    "2026-12-19": 5132
+    "2026-12-19": 5132,
+    "2026-12-20": 5156
   },
   "topics": [
     "android",

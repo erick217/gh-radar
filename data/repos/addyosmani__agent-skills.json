@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-11",
   "fork": false,
-  "forks": 13103,
+  "forks": 13122,
   "full_name": "addyosmani/agent-skills",
   "homepage": "https://skills.addy.ie",
   "install_hint": true,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-18",
   "latest_release": "0.6.19",
   "license": "MIT",
-  "pushed_at": "2026-12-03",
+  "pushed_at": "2026-12-19",
   "readme_chars": 25316,
   "readme_hash": "7139d86a0724",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1345,
+    "gain7": 1355,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -81,7 +81,8 @@
     "2026-12-15": 124781,
     "2026-12-16": 125179,
     "2026-12-17": 125455,
-    "2026-12-19": 125666
+    "2026-12-19": 125666,
+    "2026-12-20": 125829
   },
   "topics": [
     "agent-skills",

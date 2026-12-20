@@ -1,0 +1,75 @@
+{
+  "ai": {
+    "at": "2026-12-20",
+    "category": "AI/AI应用",
+    "form": "库",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可 pip 安装的 Python 包、推理与拟合示例及完整文档，并在多平台通过 CI，普通开发者可直接上手。",
+    "summary": "开源3D参数化人头模型与单目图像/视频拟合工具链，支持多框架后端。",
+    "tags": [
+      "3DMM",
+      "参数化人体模型",
+      "数字人",
+      "3D重建",
+      "Python"
+    ],
+    "usage": {
+      "completion_tokens": 713,
+      "cost_cny": 0.010898,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2584,
+      "prompt_tokens": 3224,
+      "reasoning_tokens": 615,
+      "total_tokens": 3937
+    }
+  },
+  "archived": false,
+  "contributors": 18,
+  "created_at": "2026-03-23",
+  "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+  "details_at": "2026-12-20",
+  "first_seen": "2026-12-20",
+  "fork": false,
+  "forks": 300,
+  "full_name": "google/GNM",
+  "homepage": "https://google.github.io/GNM/",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-20",
+  "latest_release": "website-assets",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-20",
+  "readme_chars": 8298,
+  "readme_hash": "d40a5e0b375e",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1053,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 74.0,
+    "trending_days_30": 1,
+    "velocity": 0.7
+  },
+  "stars": {
+    "2026-12-20": 3209
+  },
+  "topics": [
+    "3dmm",
+    "digital-human",
+    "gnm",
+    "parametric-model"
+  ],
+  "trending": {
+    "2026-12-20": {
+      "daily": 351
+    }
+  },
+  "url": "https://github.com/google/GNM"
+}

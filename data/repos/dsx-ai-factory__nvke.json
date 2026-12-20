@@ -17,10 +17,10 @@
     ]
   },
   "archived": false,
-  "contributors": 83,
+  "contributors": 84,
   "created_at": "2026-08-04",
   "description": "NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.",
-  "details_at": "2026-12-13",
+  "details_at": "2026-12-20",
   "first_seen": "2026-11-08",
   "fork": false,
   "forks": 198,
@@ -29,7 +29,7 @@
   "install_hint": false,
   "language": "Go",
   "last_seen": "2026-11-08",
-  "latest_release": "v0.24.1",
+  "latest_release": "v0.24.3",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-19",
   "readme_chars": 9077,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1,
+    "gain7": 2,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 53.4,
+    "total": 54.9,
     "trending_days_30": 0,
-    "velocity": 0.07
+    "velocity": 0.11
   },
   "stars": {
     "2026-11-08": 622,
@@ -84,7 +84,8 @@
     "2026-12-15": 1266,
     "2026-12-16": 1266,
     "2026-12-17": 1268,
-    "2026-12-19": 1268
+    "2026-12-19": 1268,
+    "2026-12-20": 1268
   },
   "topics": [
     "bare-metal",

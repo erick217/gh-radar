@@ -1,0 +1,91 @@
+{
+  "ai": {
+    "at": "2026-12-20",
+    "category": "学习资源/资源合集",
+    "form": "资源列表",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "每个技能都是可直接安装的 SKILL.md，提供目录站点、CLI 安装命令和分工具文档，发布版本明确。",
+    "summary": "为 Claude Code、Cursor 等 AI 编程代理提供 3800+ 可安装技能合集，并附带目录检索与本地 MCP 支持。",
+    "tags": [
+      "AI 编程代理",
+      "Agent Skills",
+      "Claude Code",
+      "MCP",
+      "技能库"
+    ],
+    "usage": {
+      "completion_tokens": 330,
+      "cost_cny": 0.01084,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 4087,
+      "prompt_tokens": 4727,
+      "reasoning_tokens": 220,
+      "total_tokens": 5057
+    }
+  },
+  "archived": false,
+  "contributors": 587,
+  "created_at": "2026-01-14",
+  "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "details_at": "2026-12-20",
+  "first_seen": "2026-12-20",
+  "fork": false,
+  "forks": 7602,
+  "full_name": "sickn33/agentic-awesome-skills",
+  "homepage": "https://aaskills.tech/",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-20",
+  "latest_release": "v22.8.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-20",
+  "readme_chars": 182387,
+  "readme_hash": "03b74506b19c",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 273,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": true,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 69.2,
+    "trending_days_30": 1,
+    "velocity": 0.57
+  },
+  "stars": {
+    "2026-12-20": 52283
+  },
+  "topics": [
+    "agent-skills",
+    "agentic-skills",
+    "ai-agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "ai-workflows",
+    "antigravity",
+    "antigravity-skills",
+    "claude-code",
+    "claude-code-skills",
+    "codex-cli",
+    "codex-skills",
+    "cursor",
+    "cursor-skills",
+    "developer-tools",
+    "gemini-cli",
+    "gemini-skills",
+    "kiro",
+    "mcp",
+    "skill-library"
+  ],
+  "trending": {
+    "2026-12-20": {
+      "daily": 91
+    }
+  },
+  "url": "https://github.com/sickn33/agentic-awesome-skills"
+}

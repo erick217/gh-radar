@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 24,
+  "contributors": 25,
   "created_at": "2025-08-05",
   "description": "A guide on how to use the Figma MCP server",
-  "details_at": "2026-12-13",
+  "details_at": "2026-12-20",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 260,
+  "forks": 261,
   "full_name": "figma/mcp-server-guide",
   "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 20,
+    "gain7": 17,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 0.8,
-    "total": 54.5,
+    "total": 53.9,
     "trending_days_30": 3,
-    "velocity": 0.31
+    "velocity": 0.29
   },
   "stars": {
     "2026-12-06": 2460,
@@ -69,7 +69,8 @@
     "2026-12-15": 2631,
     "2026-12-16": 2637,
     "2026-12-17": 2641,
-    "2026-12-19": 2644
+    "2026-12-19": 2644,
+    "2026-12-20": 2646
   },
   "topics": [],
   "trending": {

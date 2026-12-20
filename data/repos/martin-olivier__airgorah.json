@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 231,
+    "gain7": 211,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 70.2,
+    "total": 69.9,
     "trending_days_30": 0,
-    "velocity": 0.55
+    "velocity": 0.54
   },
   "stars": {
     "2026-11-14": 5653,
@@ -87,7 +87,8 @@
     "2026-12-15": 7759,
     "2026-12-16": 7828,
     "2026-12-17": 7867,
-    "2026-12-19": 7885
+    "2026-12-19": 7885,
+    "2026-12-20": 7895
   },
   "topics": [
     "gui",

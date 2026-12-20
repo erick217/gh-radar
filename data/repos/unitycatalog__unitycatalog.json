@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-19",
   "fork": false,
-  "forks": 761,
+  "forks": 779,
   "full_name": "unitycatalog/unitycatalog",
   "homepage": "https://unitycatalog.io/",
   "install_hint": true,
@@ -58,7 +58,8 @@
     "velocity": 0.54
   },
   "stars": {
-    "2026-12-19": 4105
+    "2026-12-19": 4105,
+    "2026-12-20": 4251
   },
   "topics": [
     "apache-iceberg",

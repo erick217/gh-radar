@@ -1,0 +1,80 @@
+{
+  "ai": {
+    "at": "2026-12-20",
+    "category": "安全/安全工具",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供预编译 macOS 应用与 micro:bit/ESP32 固件，按文档可部署使用，但需禁用 Gatekeeper 并依赖 Apple Mail 插件。",
+    "summary": "通过 Apple Find My 网络追踪自建蓝牙定位标签",
+    "tags": [
+      "Find My",
+      "蓝牙追踪",
+      "AirTag",
+      "逆向工程",
+      "macOS"
+    ],
+    "usage": {
+      "completion_tokens": 627,
+      "cost_cny": 0.011034,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2996,
+      "prompt_tokens": 3636,
+      "reasoning_tokens": 534,
+      "total_tokens": 4263
+    }
+  },
+  "archived": false,
+  "contributors": 16,
+  "created_at": "2021-02-22",
+  "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+  "details_at": "2026-12-20",
+  "first_seen": "2026-12-20",
+  "fork": false,
+  "forks": 758,
+  "full_name": "seemoo-lab/openhaystack",
+  "homepage": "https://owlink.org",
+  "install_hint": false,
+  "language": "Swift",
+  "last_seen": "2026-12-20",
+  "latest_release": "v0.5.3",
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-08-17",
+  "readme_chars": 11815,
+  "readme_hash": "df2c0e4efb20",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 384,
+    "gain7_source": "trending-daily",
+    "health": 0.6,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 60.4,
+    "trending_days_30": 1,
+    "velocity": 0.6
+  },
+  "stars": {
+    "2026-12-20": 15050
+  },
+  "topics": [
+    "airtag",
+    "apple",
+    "bluetooth",
+    "find-my",
+    "location-tracker",
+    "macos",
+    "microbit",
+    "offline-finding",
+    "reverse-engineering"
+  ],
+  "trending": {
+    "2026-12-20": {
+      "daily": 128
+    }
+  },
+  "url": "https://github.com/seemoo-lab/openhaystack"
+}

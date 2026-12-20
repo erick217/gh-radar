@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1280,
+  "forks": 1281,
   "full_name": "ly05010419/MacNativeGames",
   "homepage": null,
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-15",
   "latest_release": "launcher-v1.2.8",
   "license": "MIT",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-19",
   "readme_chars": 51506,
   "readme_hash": "ddbe4b4e21ca",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 118,
+    "gain7": 103,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 63.9,
+    "total": 63.4,
     "trending_days_30": 0,
-    "velocity": 0.48
+    "velocity": 0.47
   },
   "stars": {
     "2026-10-29": 6399,
@@ -94,7 +94,8 @@
     "2026-12-15": 8699,
     "2026-12-16": 8730,
     "2026-12-17": 8753,
-    "2026-12-19": 8769
+    "2026-12-19": 8769,
+    "2026-12-20": 8775
   },
   "topics": [
     "apple-silicon",

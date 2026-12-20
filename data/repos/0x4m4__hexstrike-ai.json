@@ -1,0 +1,91 @@
+{
+  "ai": {
+    "at": "2026-12-20",
+    "category": "AI/MCP与工具集成",
+    "form": "自托管服务",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可运行的 MCP 服务器和 Claude、Cursor、Copilot 等客户端配置，文档含安装与启动步骤，需自行准备安全工具环境。",
+    "summary": "让 AI Agent 通过 MCP 调用 150+ 安全工具，自动化渗透测试与漏洞发现。",
+    "tags": [
+      "MCP",
+      "渗透测试",
+      "AI Agent",
+      "安全工具",
+      "自动化"
+    ],
+    "usage": {
+      "completion_tokens": 488,
+      "cost_cny": 0.011114,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3592,
+      "prompt_tokens": 4232,
+      "reasoning_tokens": 385,
+      "total_tokens": 4720
+    }
+  },
+  "archived": false,
+  "contributors": 2,
+  "created_at": "2025-07-10",
+  "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+  "details_at": "2026-12-20",
+  "first_seen": "2026-12-20",
+  "fork": false,
+  "forks": 3282,
+  "full_name": "0x4m4/hexstrike-ai",
+  "homepage": "https://www.hexstrike.com/",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-20",
+  "latest_release": null,
+  "license": "MIT",
+  "pushed_at": "2026-08-03",
+  "readme_chars": 30966,
+  "readme_hash": "453c5c57db61",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 897,
+    "gain7_source": "trending-daily",
+    "health": 0.15,
+    "included": false,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 52.2,
+    "trending_days_30": 1,
+    "velocity": 0.69
+  },
+  "stars": {
+    "2026-12-20": 15860
+  },
+  "topics": [
+    "0x4m4",
+    "ai",
+    "ai-agents",
+    "ai-cybersecurity",
+    "ai-hacking",
+    "ai-penetration-testing",
+    "ai-security-tool",
+    "artificial-intelligence",
+    "ctf-tools",
+    "generative-ai",
+    "hexstrike",
+    "kali-linux",
+    "kali-tools",
+    "llm",
+    "llm-integration",
+    "mcp",
+    "mcp-server",
+    "mcp-tools",
+    "pentesting",
+    "pentesting-tools"
+  ],
+  "trending": {
+    "2026-12-20": {
+      "daily": 299
+    }
+  },
+  "url": "https://github.com/0x4m4/hexstrike-ai"
+}

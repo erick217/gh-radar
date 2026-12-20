@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1310,
+  "forks": 1314,
   "full_name": "simbasjungles/free-my-tv",
   "homepage": "https://freemytv.io",
   "install_hint": true,
@@ -94,7 +94,8 @@
     "2026-12-15": 7178,
     "2026-12-16": 7195,
     "2026-12-17": 7212,
-    "2026-12-19": 7238
+    "2026-12-19": 7238,
+    "2026-12-20": 7256
   },
   "topics": [
     "android-tv",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 6815,
+  "forks": 6816,
   "full_name": "MichaelCade/90DaysOfDevOps",
   "homepage": "https://www.90daysofdevops.com/",
   "install_hint": false,
@@ -87,7 +87,8 @@
     "2026-12-15": 31016,
     "2026-12-16": 31013,
     "2026-12-17": 31012,
-    "2026-12-19": 31017
+    "2026-12-19": 31017,
+    "2026-12-20": 31016
   },
   "topics": [
     "ansible",

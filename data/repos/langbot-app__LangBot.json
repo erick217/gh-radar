@@ -32,30 +32,30 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 2413,
+  "forks": 2439,
   "full_name": "langbot-app/LangBot",
   "homepage": "https://space.langbot.app/cloud",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "latest_release": "v4.12.3",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "readme_chars": 11370,
   "readme_hash": "d0b297d6e03d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2224,
+    "gain7": 1801,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.93,
+    "persistence": 1.0,
     "practical": 1.0,
-    "total": 90.8,
-    "trending_days_30": 9,
-    "velocity": 0.78
+    "total": 91.5,
+    "trending_days_30": 10,
+    "velocity": 0.76
   },
   "stars": {
     "2026-12-09": 20299,
@@ -66,7 +66,8 @@
     "2026-12-15": 24772,
     "2026-12-16": 25204,
     "2026-12-17": 25546,
-    "2026-12-19": 25890
+    "2026-12-19": 25890,
+    "2026-12-20": 26131
   },
   "topics": [
     "agent",
@@ -118,6 +119,9 @@
     },
     "2026-12-19": {
       "weekly": 3197
+    },
+    "2026-12-20": {
+      "weekly": 2531
     }
   },
   "url": "https://github.com/langbot-app/LangBot"

@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 37533,
+  "forks": 37545,
   "full_name": "nodejs/node",
   "homepage": "https://nodejs.org",
   "install_hint": false,
@@ -31,7 +31,7 @@
   "last_seen": "2026-12-08",
   "latest_release": "v27.0.0-alpha.0.4.0",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "readme_chars": 43918,
   "readme_hash": "16c65b9b220b",
   "score": {
@@ -79,7 +79,8 @@
     "2026-12-15": 123686,
     "2026-12-16": 122510,
     "2026-12-17": 122552,
-    "2026-12-19": 122602
+    "2026-12-19": 122602,
+    "2026-12-20": 122626
   },
   "topics": [
     "javascript",

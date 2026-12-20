@@ -32,30 +32,30 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 1193,
+  "forks": 1214,
   "full_name": "nvdriver/nvdriver",
   "homepage": null,
   "install_hint": false,
   "language": "Rust",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "latest_release": "v0.4.0",
   "license": "MIT",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "readme_chars": 94596,
   "readme_hash": "c8a0ec5cf181",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1292,
+    "gain7": 1136,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.4,
-    "total": 64.3,
+    "total": 63.9,
     "trending_days_30": 0,
-    "velocity": 0.72
+    "velocity": 0.71
   },
   "stars": {
     "2026-12-04": 6344,
@@ -71,7 +71,8 @@
     "2026-12-15": 8741,
     "2026-12-16": 8948,
     "2026-12-17": 9285,
-    "2026-12-19": 9493
+    "2026-12-19": 9493,
+    "2026-12-20": 9625
   },
   "topics": [
     "cuda",

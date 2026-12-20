@@ -1,0 +1,88 @@
+{
+  "ai": {
+    "at": "2026-12-20",
+    "category": "AI/RAG与知识库",
+    "form": "框架",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 npm 包、CLI 与 MCP 服务，并提供文档、示例和一致性测试，可直接安装使用。",
+    "summary": "面向 AI Agent 的可移植、可验证知识镜像框架，本地优先且无需向量库。",
+    "tags": [
+      "RAG",
+      "MCP",
+      "知识库",
+      "本地优先",
+      "可验证"
+    ],
+    "usage": {
+      "completion_tokens": 285,
+      "cost_cny": 0.008848,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3271,
+      "prompt_tokens": 3911,
+      "reasoning_tokens": 192,
+      "total_tokens": 4196
+    }
+  },
+  "archived": false,
+  "contributors": 75,
+  "created_at": "2025-08-24",
+  "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+  "details_at": "2026-12-20",
+  "first_seen": "2026-12-20",
+  "fork": false,
+  "forks": 283,
+  "full_name": "HiveForensics-AI/knolo-core",
+  "homepage": "https://knolo.org",
+  "install_hint": true,
+  "language": "JavaScript",
+  "last_seen": "2026-12-20",
+  "latest_release": "knolo-python-5.6.0",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-19",
+  "readme_chars": 28825,
+  "readme_hash": "ce140ab7acc7",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 63,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 64.1,
+    "trending_days_30": 1,
+    "velocity": 0.42
+  },
+  "stars": {
+    "2026-12-20": 529
+  },
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "deterministic-search",
+    "gemini-cli-extension",
+    "knolo",
+    "knowledge-bases",
+    "knowledge-sharing",
+    "llm",
+    "local-first-ai",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "multi-agent-systems",
+    "provenance",
+    "rag",
+    "retrieval-engineering",
+    "verifiable-ai"
+  ],
+  "trending": {
+    "2026-12-20": {
+      "daily": 21
+    }
+  },
+  "url": "https://github.com/HiveForensics-AI/knolo-core"
+}

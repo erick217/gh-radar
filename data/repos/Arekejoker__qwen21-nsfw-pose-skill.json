@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 266,
+    "gain7": 235,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 70.7,
+    "total": 70.3,
     "trending_days_30": 0,
-    "velocity": 0.56
+    "velocity": 0.55
   },
   "stars": {
     "2026-10-29": 3819,
@@ -94,7 +94,8 @@
     "2026-12-15": 5799,
     "2026-12-16": 5833,
     "2026-12-17": 5853,
-    "2026-12-19": 5869
+    "2026-12-19": 5869,
+    "2026-12-20": 5888
   },
   "topics": [
     "agent-skill",

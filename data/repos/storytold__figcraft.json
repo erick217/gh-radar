@@ -31,13 +31,13 @@
   "last_seen": "2026-11-07",
   "latest_release": "v0.21.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "readme_chars": 39157,
   "readme_hash": "fb44bffaec40",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 159,
+    "gain7": 157,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -94,7 +94,8 @@
     "2026-12-15": 6024,
     "2026-12-16": 6060,
     "2026-12-17": 6092,
-    "2026-12-19": 6120
+    "2026-12-19": 6120,
+    "2026-12-20": 6138
   },
   "topics": [
     "design",

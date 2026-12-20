@@ -32,12 +32,12 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 1685,
+  "forks": 1817,
   "full_name": "skuza-oss/vodka",
   "homepage": null,
   "install_hint": false,
   "language": "HLSL",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "latest_release": "v0.8.1",
   "license": "GPL-3.0",
   "pushed_at": "2026-12-19",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 9324,
+    "gain7": 7961,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 79.3,
+    "total": 78.7,
     "trending_days_30": 0,
-    "velocity": 0.92
+    "velocity": 0.91
   },
   "stars": {
     "2026-12-12": 4887,
@@ -64,7 +64,8 @@
     "2026-12-15": 10033,
     "2026-12-16": 11933,
     "2026-12-17": 13082,
-    "2026-12-19": 14211
+    "2026-12-19": 14211,
+    "2026-12-20": 15152
   },
   "topics": [],
   "trending": {},

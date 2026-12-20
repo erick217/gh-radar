@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 24190,
+  "forks": 24222,
   "full_name": "harry0703/MoneyPrinterTurbo",
   "homepage": null,
   "install_hint": true,
@@ -31,20 +31,20 @@
   "last_seen": "2026-11-05",
   "latest_release": "v1.3.13",
   "license": "MIT",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "readme_chars": 46703,
   "readme_hash": "c1512a89bb79",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 818,
+    "gain7": 880,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 74.7,
+    "total": 75.0,
     "trending_days_30": 0,
     "velocity": 0.68
   },
@@ -87,7 +87,8 @@
     "2026-12-15": 149200,
     "2026-12-16": 149360,
     "2026-12-17": 149557,
-    "2026-12-19": 149731
+    "2026-12-19": 149731,
+    "2026-12-20": 149900
   },
   "topics": [
     "ai-video-generator",

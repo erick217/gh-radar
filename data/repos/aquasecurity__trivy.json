@@ -32,7 +32,7 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 1093,
+  "forks": 1102,
   "full_name": "aquasecurity/trivy",
   "homepage": "https://trivy.dev",
   "install_hint": true,
@@ -46,21 +46,22 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1969,
+    "gain7": 1603,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.36,
+    "persistence": 0.51,
     "practical": 1.0,
-    "total": 79.0,
+    "total": 81.3,
     "trending_days_30": 3,
-    "velocity": 0.77
+    "velocity": 0.75
   },
   "stars": {
     "2026-12-16": 40305,
     "2026-12-17": 40739,
-    "2026-12-19": 41149
+    "2026-12-19": 41149,
+    "2026-12-20": 41221
   },
   "topics": [
     "containers",

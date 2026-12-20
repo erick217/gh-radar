@@ -32,12 +32,12 @@
   "details_at": "2026-12-17",
   "first_seen": "2026-12-10",
   "fork": false,
-  "forks": 157,
+  "forks": 158,
   "full_name": "google/anneal",
   "homepage": "https://anneal.rs",
   "install_hint": false,
   "language": "Lean",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "latest_release": "ci-engine-36e62be82a5c",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-19",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 268,
+    "gain7": 227,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 62.8,
+    "total": 62.2,
     "trending_days_30": 0,
-    "velocity": 0.56
+    "velocity": 0.55
   },
   "stars": {
     "2026-12-10": 2870,
@@ -65,7 +65,8 @@
     "2026-12-15": 4610,
     "2026-12-16": 4661,
     "2026-12-17": 4695,
-    "2026-12-19": 4725
+    "2026-12-19": 4725,
+    "2026-12-20": 4758
   },
   "topics": [
     "formal-verification",

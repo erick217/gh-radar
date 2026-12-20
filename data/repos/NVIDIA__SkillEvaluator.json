@@ -32,7 +32,7 @@
   "details_at": "2026-12-14",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 481,
+  "forks": 483,
   "full_name": "NVIDIA/SkillEvaluator",
   "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-19",
   "latest_release": "v1.4.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-19",
   "readme_chars": 16282,
   "readme_hash": "a4910b9d9cf6",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 100,
+    "gain7": 98,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.3,
     "practical": 1.0,
-    "total": 68.7,
-    "trending_days_30": 1,
-    "velocity": 0.47
+    "total": 67.2,
+    "trending_days_30": 0,
+    "velocity": 0.46
   },
   "stars": {
     "2026-11-16": 2020,
@@ -85,7 +85,8 @@
     "2026-12-15": 4989,
     "2026-12-16": 5016,
     "2026-12-17": 5036,
-    "2026-12-19": 5046
+    "2026-12-19": 5046,
+    "2026-12-20": 5056
   },
   "topics": [
     "agent-evaluation",

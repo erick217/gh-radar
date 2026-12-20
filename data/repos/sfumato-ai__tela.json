@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-20",
+    "category": "AI/模型推理与部署",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 Linux/Windows 一键安装脚本、预编译 fatbin、CLI/serve 命令、OpenAI 兼容接口与完整文档，虽处 beta 但可直接安装运行。",
+    "summary": "C++/CUDA 单二进制推理引擎，低显存加速 MiniMax-H3 视频与图像生成",
+    "tags": [
+      "推理引擎",
+      "CUDA",
+      "量化",
+      "视频生成",
+      "C++"
+    ],
+    "usage": {
+      "completion_tokens": 325,
+      "cost_cny": 0.011638,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 4506,
+      "prompt_tokens": 5146,
+      "reasoning_tokens": 215,
+      "total_tokens": 5471
+    }
+  },
+  "archived": false,
+  "contributors": 21,
+  "created_at": "2026-11-29",
+  "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
+  "details_at": "2026-12-20",
+  "first_seen": "2026-12-20",
+  "fork": false,
+  "forks": 285,
+  "full_name": "sfumato-ai/tela",
+  "homepage": "https://huggingface.co/sfumato-ai/MiniMax-H3-INT4",
+  "install_hint": true,
+  "language": "C++",
+  "last_seen": "2026-12-20",
+  "latest_release": "v0.5.25",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-20",
+  "readme_chars": 164964,
+  "readme_hash": "e2d94e329642",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 867,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 71.9,
+    "trending_days_30": 0,
+    "velocity": 0.68
+  },
+  "stars": {
+    "2026-12-20": 2601
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/sfumato-ai/tela"
+}

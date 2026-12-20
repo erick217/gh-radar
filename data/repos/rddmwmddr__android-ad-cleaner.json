@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 823,
+  "forks": 824,
   "full_name": "rddmwmddr/android-ad-cleaner",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 191,
+    "gain7": 167,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 65.6,
+    "total": 65.1,
     "trending_days_30": 0,
-    "velocity": 0.53
+    "velocity": 0.52
   },
   "stars": {
     "2026-10-29": 4643,
@@ -94,7 +94,8 @@
     "2026-12-15": 9713,
     "2026-12-16": 9761,
     "2026-12-17": 9791,
-    "2026-12-19": 9820
+    "2026-12-19": 9820,
+    "2026-12-20": 9845
   },
   "topics": [
     "adb",

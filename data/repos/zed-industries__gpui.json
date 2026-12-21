@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 391,
+  "forks": 421,
   "full_name": "zed-industries/gpui",
   "homepage": "https://gpui.rs/",
   "install_hint": false,
@@ -40,13 +40,13 @@
   "last_seen": "2026-12-20",
   "latest_release": "shaders-metal-d745e2f8fb7d",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "readme_chars": 6951,
   "readme_hash": "7bb9e8c3de25",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1749,
+    "gain7": 1746,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -65,7 +65,8 @@
     "2026-12-16": 7167,
     "2026-12-17": 7489,
     "2026-12-19": 7818,
-    "2026-12-20": 8040
+    "2026-12-20": 8040,
+    "2026-12-21": 8218
   },
   "topics": [
     "cross-platform",

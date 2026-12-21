@@ -12,30 +12,30 @@
 
 | 日期 | 总 Tokens | 花费 (¥) |
 |---|---|---|
+| 2026-12-21 | 33,497 | ¥0.0713 |
 | 2026-12-20 | 44,358 | ¥0.1058 |
 | 2026-12-19 | 38,580 | ¥0.0871 |
 | 2026-12-17 | 29,849 | ¥0.0678 |
 | 2026-12-16 | 65,794 | ¥0.1380 |
 | 2026-12-15 | 22,942 | ¥0.0536 |
 | 2026-12-14 | 4,779 | ¥0.0106 |
-| 2026-12-13 | 26,469 | ¥0.0544 |
 
-> 累计已记录 240 次 DeepSeek 分类，共消耗 1,022,565 tokens，合计费用 ¥2.3081（另有 221 个早期分类未记录接口 usage）。
+> 累计已记录 247 次 DeepSeek 分类，共消耗 1,056,062 tokens，合计费用 ¥2.3795（另有 221 个早期分类未记录接口 usage）。
 
-**本周增速 Top 10**（2026-12-20 更新，共收录 384 个，[查看全部分类](docs/index.md)）
+**本周增速 Top 10**（2026-12-21 更新，共收录 392 个，[查看全部分类](docs/index.md)）
 
 | 项目 | 简介 | 分类 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | macOS 语音与屏幕代理，支持任意模型，可听懂指令并操作屏幕。 | AI/Agent | 桌面应用 | Python | 34.4k | +36.8k | 86 |  |
-| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 197.2k | +18.2k | 100 |  |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 66.0k | +15.0k | 81 |  |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 28.0k | +11.6k | 84 |  |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 面向AI代理的纯Rust无头3D建模引擎，提供CLI、WASM与MCP服务 | AI/MCP与工具集成 | CLI工具 | Rust | 33.3k | +11.0k | 84 |  |
-| [rokartur/rscode](https://github.com/rokartur/rscode) | 用 Rust 重写的 VS Code 原生桌面编辑器，兼容原有扩展 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 13.9k | +10.7k | 84 |  |
-| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端，支持搜索、阅读播放、订阅追更与离线下载。 | 其他/其他 | 移动应用 | TypeScript | 20.5k | +9.5k | 91 |  |
-| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | 基于 Tailscale/LAN 的超低延迟远程桌面主机，浏览器即可连接。 | 效率与自托管/自托管服务 | 桌面应用 | C | 11.9k | +9.4k | 76 |  |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 用 HTML/CSS 和可定位动画确定性渲染 MP4 视频的框架。 | 多媒体/音视频 | 框架 | TypeScript | 110.7k | +9.3k | 88 |  |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 自主红队攻击代理，用 LLM 驱动渗透测试与攻击链执行。 | 安全/安全工具 | 自托管服务 | Python | 20.7k | +9.2k | 97 |  |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | macOS 语音与屏幕代理，支持任意模型，可听懂指令并操作屏幕。 | AI/Agent | 桌面应用 | Python | 36.9k | +33.0k | 86 |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 200.1k | +19.5k | 100 |  |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 67.8k | +15.5k | 81 |  |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 29.9k | +11.6k | 85 |  |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 面向AI代理的纯Rust无头3D建模引擎，提供CLI、WASM与MCP服务 | AI/MCP与工具集成 | CLI工具 | Rust | 34.5k | +10.2k | 84 |  |
+| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端，支持搜索、阅读播放、订阅追更与离线下载。 | 其他/其他 | 移动应用 | TypeScript | 22.2k | +9.6k | 92 |  |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 用 HTML/CSS 和可定位动画确定性渲染 MP4 视频的框架。 | 多媒体/音视频 | 框架 | TypeScript | 111.2k | +9.0k | 87 |  |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 自主红队攻击代理，用 LLM 驱动渗透测试与攻击链执行。 | 安全/安全工具 | 自托管服务 | Python | 21.3k | +9.0k | 97 |  |
+| [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | 用 Rust 和 GPUI 构建的 Windows 文件资源管理器，界面流畅不卡顿。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 21.9k | +8.9k | 79 |  |
+| [rokartur/rscode](https://github.com/rokartur/rscode) | 用 Rust 重写的 VS Code 原生桌面编辑器，兼容原有扩展 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 14.3k | +8.7k | 83 |  |
 
 <!-- radar:end -->
 

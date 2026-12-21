@@ -1,0 +1,79 @@
+{
+  "ai": {
+    "at": "2026-12-21",
+    "category": "安全/安全工具",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 macOS/Linux 独立可执行文件与安装脚本，内置仪表盘、CLI 和 Docker 渗透测试引擎，文档完整，可直接安装使用。",
+    "summary": "本地 AI 安全扫描器，审查源码并对授权 Web 应用做渗透测试。",
+    "tags": [
+      "AI Agent",
+      "安全扫描",
+      "渗透测试",
+      "SAST",
+      "LLM"
+    ],
+    "usage": {
+      "completion_tokens": 448,
+      "cost_cny": 0.009676,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3033,
+      "prompt_tokens": 3673,
+      "reasoning_tokens": 350,
+      "total_tokens": 4121
+    }
+  },
+  "archived": false,
+  "contributors": 4,
+  "created_at": "2026-05-23",
+  "description": "The #1 Open Source Pentest Harness",
+  "details_at": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "fork": false,
+  "forks": 570,
+  "full_name": "openhackai/OpenHack",
+  "homepage": "https://openhack.com",
+  "install_hint": true,
+  "language": "TypeScript",
+  "last_seen": "2026-12-21",
+  "latest_release": "v2.1.1",
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-12-20",
+  "readme_chars": 24206,
+  "readme_hash": "1029918e1bb7",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1533,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 75.3,
+    "trending_days_30": 1,
+    "velocity": 0.74
+  },
+  "stars": {
+    "2026-12-21": 3270
+  },
+  "topics": [
+    "agents",
+    "ai",
+    "cybersecurity",
+    "hacking",
+    "llm",
+    "pentest",
+    "sast",
+    "security"
+  ],
+  "trending": {
+    "2026-12-21": {
+      "daily": 511
+    }
+  },
+  "url": "https://github.com/openhackai/OpenHack"
+}

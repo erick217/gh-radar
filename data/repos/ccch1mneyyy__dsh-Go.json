@@ -23,7 +23,7 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 2513,
+  "forks": 2573,
   "full_name": "ccch1mneyyy/dsh-Go",
   "homepage": null,
   "install_hint": false,
@@ -31,20 +31,20 @@
   "last_seen": "2026-11-23",
   "latest_release": "v2.1.2",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-21",
   "readme_chars": 13083,
   "readme_hash": "fd4709342166",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 14982,
+    "gain7": 15472,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 81.0,
+    "total": 81.1,
     "trending_days_30": 0,
     "velocity": 0.97
   },
@@ -92,7 +92,8 @@
     "2026-12-16": 58189,
     "2026-12-17": 61310,
     "2026-12-19": 64085,
-    "2026-12-20": 66021
+    "2026-12-20": 66021,
+    "2026-12-21": 67782
   },
   "topics": [
     "ai-agent",

@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 79,
+    "gain7": 78,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 67.9,
+    "total": 67.8,
     "trending_days_30": 1,
     "velocity": 0.44
   },
@@ -71,7 +71,8 @@
     "2026-12-16": 3718,
     "2026-12-17": 3735,
     "2026-12-19": 3753,
-    "2026-12-20": 3760
+    "2026-12-20": 3760,
+    "2026-12-21": 3768
   },
   "topics": [
     "android",

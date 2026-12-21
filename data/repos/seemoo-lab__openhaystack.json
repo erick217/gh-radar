@@ -32,7 +32,7 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 758,
+  "forks": 792,
   "full_name": "seemoo-lab/openhaystack",
   "homepage": "https://owlink.org",
   "install_hint": false,
@@ -58,7 +58,8 @@
     "velocity": 0.6
   },
   "stars": {
-    "2026-12-20": 15050
+    "2026-12-20": 15050,
+    "2026-12-21": 15250
   },
   "topics": [
     "airtag",

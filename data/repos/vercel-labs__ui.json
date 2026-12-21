@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 350,
+  "forks": 351,
   "full_name": "vercel-labs/ui",
   "homepage": "https://ui-sdk.dev",
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 166,
+    "gain7": 176,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 69.1,
+    "total": 69.3,
     "trending_days_30": 0,
     "velocity": 0.52
   },
@@ -79,7 +79,8 @@
     "2026-12-16": 9063,
     "2026-12-17": 9105,
     "2026-12-19": 9141,
-    "2026-12-20": 9160
+    "2026-12-20": 9160,
+    "2026-12-21": 9183
   },
   "topics": [
     "accessibility",

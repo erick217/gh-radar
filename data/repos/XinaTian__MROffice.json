@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-25",
   "fork": false,
-  "forks": 206,
+  "forks": 208,
   "full_name": "XinaTian/MROffice",
   "homepage": "https://mr-note.com",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-09",
   "latest_release": "v0.1.12",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-20",
   "readme_chars": 16714,
   "readme_hash": "a072dd32728e",
   "score": {
@@ -78,7 +78,8 @@
     "2026-12-16": 4468,
     "2026-12-17": 4476,
     "2026-12-19": 4402,
-    "2026-12-20": 4403
+    "2026-12-20": 4403,
+    "2026-12-21": 4406
   },
   "topics": [
     "ai",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-15",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 14501,
+  "forks": 14508,
   "full_name": "Genymobile/scrcpy",
   "homepage": null,
   "install_hint": false,
@@ -40,29 +40,30 @@
   "last_seen": "2026-12-15",
   "latest_release": "v5.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-20",
   "readme_chars": 8136,
   "readme_hash": "f6e6c6088567",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1100,
+    "gain7": 1034,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.8,
-    "total": 73.2,
+    "total": 72.9,
     "trending_days_30": 1,
-    "velocity": 0.71
+    "velocity": 0.7
   },
   "stars": {
     "2026-12-15": 157831,
     "2026-12-16": 158264,
     "2026-12-17": 158391,
     "2026-12-19": 158530,
-    "2026-12-20": 158617
+    "2026-12-20": 158617,
+    "2026-12-21": 158717
   },
   "topics": [
     "android",

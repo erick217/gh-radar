@@ -31,22 +31,22 @@
   "last_seen": "2026-11-15",
   "latest_release": "launcher-v1.2.8",
   "license": "MIT",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-21",
   "readme_chars": 51506,
   "readme_hash": "ddbe4b4e21ca",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 103,
+    "gain7": 94,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 63.4,
+    "total": 63.1,
     "trending_days_30": 0,
-    "velocity": 0.47
+    "velocity": 0.46
   },
   "stars": {
     "2026-10-29": 6399,
@@ -95,7 +95,8 @@
     "2026-12-16": 8730,
     "2026-12-17": 8753,
     "2026-12-19": 8769,
-    "2026-12-20": 8775
+    "2026-12-20": 8775,
+    "2026-12-21": 8782
   },
   "topics": [
     "apple-silicon",

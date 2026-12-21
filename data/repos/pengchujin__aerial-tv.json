@@ -31,13 +31,13 @@
   "last_seen": "2026-11-18",
   "latest_release": "v2.33",
   "license": "MIT",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-21",
   "readme_chars": 31876,
   "readme_hash": "930bc2726690",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 412,
+    "gain7": 415,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -95,7 +95,8 @@
     "2026-12-16": 14866,
     "2026-12-17": 14964,
     "2026-12-19": 15052,
-    "2026-12-20": 15096
+    "2026-12-20": 15096,
+    "2026-12-21": 15134
   },
   "topics": [],
   "trending": {},

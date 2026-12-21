@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 650,
+  "forks": 649,
   "full_name": "JustAResearcher/gpu-unlock-ada",
   "homepage": null,
   "install_hint": true,
@@ -95,7 +95,8 @@
     "2026-12-16": 5071,
     "2026-12-17": 5072,
     "2026-12-19": 5079,
-    "2026-12-20": 5082
+    "2026-12-20": 5082,
+    "2026-12-21": 5087
   },
   "topics": [],
   "trending": {},

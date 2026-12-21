@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-28",
   "fork": false,
-  "forks": 554,
+  "forks": 556,
   "full_name": "Kianuni/Erosion-CN",
   "homepage": null,
   "install_hint": false,
@@ -75,7 +75,8 @@
     "2026-12-16": 3488,
     "2026-12-17": 3563,
     "2026-12-19": 3696,
-    "2026-12-20": 3715
+    "2026-12-20": 3715,
+    "2026-12-21": 3733
   },
   "topics": [
     "apple-intelligence",

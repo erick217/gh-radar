@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 898,
+  "forks": 900,
   "full_name": "aicodeking/leanrea",
   "homepage": null,
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 77,
+    "gain7": 73,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 46.4,
+    "total": 46.2,
     "trending_days_30": 0,
-    "velocity": 0.44
+    "velocity": 0.43
   },
   "stars": {
     "2026-10-29": 3535,
@@ -95,7 +95,8 @@
     "2026-12-16": 5532,
     "2026-12-17": 5545,
     "2026-12-19": 5563,
-    "2026-12-20": 5577
+    "2026-12-20": 5577,
+    "2026-12-21": 5581
   },
   "topics": [],
   "trending": {},

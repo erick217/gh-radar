@@ -32,7 +32,7 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-13",
   "fork": false,
-  "forks": 6465,
+  "forks": 6467,
   "full_name": "KeygraphHQ/shannon",
   "homepage": "https://keygraph.io/",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-15",
   "latest_release": "v3.7.0",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-21",
   "readme_chars": 27986,
   "readme_hash": "99910bf5d33d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1761,
+    "gain7": 1414,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 81.6,
+    "total": 80.8,
     "trending_days_30": 3,
-    "velocity": 0.75
+    "velocity": 0.73
   },
   "stars": {
     "2026-12-13": 53165,
@@ -64,7 +64,8 @@
     "2026-12-16": 54547,
     "2026-12-17": 54717,
     "2026-12-19": 54860,
-    "2026-12-20": 54926
+    "2026-12-20": 54926,
+    "2026-12-21": 54987
   },
   "topics": [
     "ai-penetration-testing",

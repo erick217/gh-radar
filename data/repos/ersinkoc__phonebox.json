@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-18",
   "fork": false,
-  "forks": 1823,
+  "forks": 1844,
   "full_name": "ersinkoc/phonebox",
   "homepage": "https://ersinkoc.github.io/phonebox/",
   "install_hint": true,
@@ -40,13 +40,13 @@
   "last_seen": "2026-12-06",
   "latest_release": "v0.11.7",
   "license": "MIT",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-21",
   "readme_chars": 19595,
   "readme_hash": "512bada927b3",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2601,
+    "gain7": 2607,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -84,7 +84,8 @@
     "2026-12-16": 17090,
     "2026-12-17": 17668,
     "2026-12-19": 18244,
-    "2026-12-20": 18464
+    "2026-12-20": 18464,
+    "2026-12-21": 18755
   },
   "topics": [
     "ai-coding",

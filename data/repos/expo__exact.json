@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 249,
+  "forks": 253,
   "full_name": "expo/exact",
   "homepage": "https://exact.expo.dev/docs",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-30",
   "latest_release": "exact2-final",
   "license": "MIT",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-21",
   "readme_chars": 14733,
   "readme_hash": "93d2931391ec",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 195,
+    "gain7": 201,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 61.7,
+    "total": 61.8,
     "trending_days_30": 0,
-    "velocity": 0.53
+    "velocity": 0.54
   },
   "stars": {
     "2026-11-13": 3540,
@@ -80,7 +80,8 @@
     "2026-12-16": 6266,
     "2026-12-17": 6307,
     "2026-12-19": 6332,
-    "2026-12-20": 6347
+    "2026-12-20": 6347,
+    "2026-12-21": 6361
   },
   "topics": [
     "ai-agents",

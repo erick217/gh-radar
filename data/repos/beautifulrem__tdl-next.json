@@ -29,24 +29,24 @@
   "contributors": 27,
   "created_at": "2026-11-26",
   "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-  "details_at": "2026-12-14",
+  "details_at": "2026-12-21",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 65,
+  "forks": 66,
   "full_name": "beautifulrem/tdl-next",
   "homepage": "https://www.npmjs.com/package/tdl-next",
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-20",
-  "latest_release": "v0.2.1",
+  "last_seen": "2026-12-21",
+  "latest_release": "v0.2.4",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-21",
   "readme_chars": 8760,
   "readme_hash": "2449108ab306",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 59,
+    "gain7": 60,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -55,7 +55,7 @@
     "practical": 1.0,
     "total": 65.5,
     "trending_days_30": 0,
-    "velocity": 0.41
+    "velocity": 0.42
   },
   "stars": {
     "2026-12-07": 2493,
@@ -69,7 +69,8 @@
     "2026-12-16": 3013,
     "2026-12-17": 3022,
     "2026-12-19": 3028,
-    "2026-12-20": 3031
+    "2026-12-20": 3031,
+    "2026-12-21": 3036
   },
   "topics": [
     "cli",

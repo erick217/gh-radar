@@ -46,16 +46,16 @@
   "score": {
     "excluded": "已归档",
     "flags": [],
-    "gain7": 41,
+    "gain7": 37,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 52.7,
+    "total": 52.4,
     "trending_days_30": 0,
-    "velocity": 0.38
+    "velocity": 0.37
   },
   "stars": {
     "2026-11-25": 3199,
@@ -78,7 +78,8 @@
     "2026-12-16": 9230,
     "2026-12-17": 9236,
     "2026-12-19": 9237,
-    "2026-12-20": 9241
+    "2026-12-20": 9241,
+    "2026-12-21": 9247
   },
   "topics": [],
   "trending": {},

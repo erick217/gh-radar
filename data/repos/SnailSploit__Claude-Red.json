@@ -1,0 +1,77 @@
+{
+  "ai": {
+    "at": "2026-12-21",
+    "category": "学习资源/资源合集",
+    "form": "资源列表",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可直接安装或粘贴到 Claude 环境的 SKILL.md 文件及安装脚本，文档足以快速上手使用。",
+    "summary": "面向 Claude Skills 的红队安全技能库，提供 78 个攻击面 SKILL.md 文件。",
+    "tags": [
+      "Claude Skills",
+      "红队",
+      "渗透测试",
+      "安全研究",
+      "Prompt工程"
+    ],
+    "usage": {
+      "completion_tokens": 447,
+      "cost_cny": 0.01077,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3584,
+      "prompt_tokens": 4224,
+      "reasoning_tokens": 353,
+      "total_tokens": 4671
+    }
+  },
+  "archived": false,
+  "contributors": 12,
+  "created_at": "2026-03-04",
+  "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+  "details_at": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "fork": false,
+  "forks": 1855,
+  "full_name": "SnailSploit/Claude-Red",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Python",
+  "last_seen": "2026-12-21",
+  "latest_release": "v0.3.0",
+  "license": "MIT",
+  "pushed_at": "2026-11-17",
+  "readme_chars": 20782,
+  "readme_hash": "c95bb8fd4ac9",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 564,
+    "gain7_source": "trending-daily",
+    "health": 0.8,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 0.8,
+    "total": 62.8,
+    "trending_days_30": 1,
+    "velocity": 0.64
+  },
+  "stars": {
+    "2026-12-21": 13122
+  },
+  "topics": [
+    "claude-ai",
+    "claude-pt",
+    "claude-skills",
+    "redteam",
+    "redteam-tools",
+    "skills"
+  ],
+  "trending": {
+    "2026-12-21": {
+      "daily": 188
+    }
+  },
+  "url": "https://github.com/SnailSploit/Claude-Red"
+}

@@ -32,29 +32,29 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 3461,
+  "forks": 3583,
   "full_name": "BitterSecurity/Decepticon",
   "homepage": "https://decepticon.red",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "latest_release": "v2.2.2",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-21",
   "readme_chars": 21464,
   "readme_hash": "5ea1ed2baf70",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 9204,
+    "gain7": 8978,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 97.3,
-    "trending_days_30": 13,
+    "total": 97.2,
+    "trending_days_30": 14,
     "velocity": 0.92
   },
   "stars": {
@@ -71,12 +71,14 @@
     "2026-12-16": 17196,
     "2026-12-17": 18884,
     "2026-12-19": 20109,
-    "2026-12-20": 20673
+    "2026-12-20": 20673,
+    "2026-12-21": 21288
   },
   "topics": [
     "agent",
     "ai",
     "ai-penetration-testing",
+    "aof",
     "autonomous-exploit-testing",
     "cybersecurity",
     "generative-ai",
@@ -128,6 +130,9 @@
     },
     "2026-12-20": {
       "weekly": 9188
+    },
+    "2026-12-21": {
+      "weekly": 9491
     }
   },
   "url": "https://github.com/BitterSecurity/Decepticon"

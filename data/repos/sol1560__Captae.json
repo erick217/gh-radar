@@ -1,0 +1,75 @@
+{
+  "ai": {
+    "at": "2026-12-21",
+    "category": "多媒体/下载工具",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 v0.5.0 的 macOS、Windows、Linux 安装包，内置 yt-dlp、ffmpeg 等依赖，文档覆盖安装、插件与 MCP 配置。",
+    "summary": "本地媒体下载与素材库工具，支持字幕搜索、语音转写和 MCP 接入 AI 助手。",
+    "tags": [
+      "视频下载",
+      "媒体库",
+      "桌面应用",
+      "MCP",
+      "浏览器插件"
+    ],
+    "usage": {
+      "completion_tokens": 224,
+      "cost_cny": 0.014228,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 6205,
+      "prompt_tokens": 6845,
+      "reasoning_tokens": 112,
+      "total_tokens": 7069
+    }
+  },
+  "archived": false,
+  "contributors": 4,
+  "created_at": "2026-11-26",
+  "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+  "details_at": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "fork": false,
+  "forks": 304,
+  "full_name": "sol1560/Captae",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Rust",
+  "last_seen": "2026-12-21",
+  "latest_release": "v0.5.0",
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-12-18",
+  "readme_chars": 12468,
+  "readme_hash": "8f2f69b76b9b",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 719,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 71.3,
+    "trending_days_30": 0,
+    "velocity": 0.66
+  },
+  "stars": {
+    "2026-12-21": 2568
+  },
+  "topics": [
+    "browser-extension",
+    "downloader",
+    "mcp",
+    "media-library",
+    "rust",
+    "tauri",
+    "video-downloader",
+    "yt-dlp"
+  ],
+  "trending": {},
+  "url": "https://github.com/sol1560/Captae"
+}

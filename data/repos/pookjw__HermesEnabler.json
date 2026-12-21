@@ -31,22 +31,22 @@
   "last_seen": "2026-12-04",
   "latest_release": "1.6.6",
   "license": "MIT",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "readme_chars": 5008,
   "readme_hash": "0c559ef8a2cd",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 93,
+    "gain7": 117,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 0.8,
-    "total": 77.1,
-    "trending_days_30": 11,
-    "velocity": 0.46
+    "total": 77.9,
+    "trending_days_30": 10,
+    "velocity": 0.48
   },
   "stars": {
     "2026-11-13": 1658,
@@ -80,7 +80,8 @@
     "2026-12-16": 2862,
     "2026-12-17": 2881,
     "2026-12-19": 2928,
-    "2026-12-20": 2938
+    "2026-12-20": 2938,
+    "2026-12-21": 2964
   },
   "topics": [],
   "trending": {

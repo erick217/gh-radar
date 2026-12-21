@@ -26,10 +26,10 @@
     }
   },
   "archived": false,
-  "contributors": 969,
+  "contributors": 1035,
   "created_at": "2022-09-18",
   "description": "Tensor library for machine learning",
-  "details_at": "2026-12-14",
+  "details_at": "2026-12-21",
   "first_seen": "2026-11-16",
   "fork": false,
   "forks": 2072,
@@ -38,7 +38,7 @@
   "install_hint": false,
   "language": "C++",
   "last_seen": "2026-11-16",
-  "latest_release": "v1.2.0",
+  "latest_release": "v1.3.0",
   "license": "MIT",
   "pushed_at": "2026-12-16",
   "readme_chars": 1852,
@@ -86,7 +86,8 @@
     "2026-12-16": 16396,
     "2026-12-17": 16400,
     "2026-12-19": 16413,
-    "2026-12-20": 16417
+    "2026-12-20": 16417,
+    "2026-12-21": 16420
   },
   "topics": [
     "machine-learning"

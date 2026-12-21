@@ -32,7 +32,7 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 261,
+  "forks": 260,
   "full_name": "figma/mcp-server-guide",
   "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 17,
+    "gain7": 18,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 0.8,
-    "total": 53.9,
+    "total": 54.1,
     "trending_days_30": 3,
-    "velocity": 0.29
+    "velocity": 0.3
   },
   "stars": {
     "2026-12-06": 2460,
@@ -70,7 +70,8 @@
     "2026-12-16": 2637,
     "2026-12-17": 2641,
     "2026-12-19": 2644,
-    "2026-12-20": 2646
+    "2026-12-20": 2646,
+    "2026-12-21": 2649
   },
   "topics": [],
   "trending": {

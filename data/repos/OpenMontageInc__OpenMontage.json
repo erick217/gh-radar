@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 12309,
+  "forks": 12339,
   "full_name": "OpenMontageInc/OpenMontage",
   "homepage": "https://openmontage.video/",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2477,
+    "gain7": 2629,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.1,
+    "total": 71.3,
     "trending_days_30": 0,
-    "velocity": 0.79
+    "velocity": 0.8
   },
   "stars": {
     "2026-11-05": 76750,
@@ -88,7 +88,8 @@
     "2026-12-16": 88886,
     "2026-12-17": 89259,
     "2026-12-19": 89559,
-    "2026-12-20": 89812
+    "2026-12-20": 89812,
+    "2026-12-21": 90081
   },
   "topics": [
     "agent",

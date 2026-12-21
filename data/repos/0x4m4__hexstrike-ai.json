@@ -32,7 +32,7 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 3282,
+  "forks": 3318,
   "full_name": "0x4m4/hexstrike-ai",
   "homepage": "https://www.hexstrike.com/",
   "install_hint": true,
@@ -58,7 +58,8 @@
     "velocity": 0.69
   },
   "stars": {
-    "2026-12-20": 15860
+    "2026-12-20": 15860,
+    "2026-12-21": 16191
   },
   "topics": [
     "0x4m4",

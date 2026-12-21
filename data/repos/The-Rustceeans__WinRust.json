@@ -32,8 +32,8 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 497,
-  "full_name": "Lemxy/WinRust",
+  "forks": 525,
+  "full_name": "The-Rustceeans/WinRust",
   "homepage": null,
   "install_hint": false,
   "language": "Rust",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2302,
+    "gain7": 2553,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 74.4,
+    "total": 74.7,
     "trending_days_30": 0,
-    "velocity": 0.78
+    "velocity": 0.79
   },
   "stars": {
     "2026-12-06": 2742,
@@ -70,9 +70,10 @@
     "2026-12-16": 5629,
     "2026-12-17": 5945,
     "2026-12-19": 6454,
-    "2026-12-20": 6902
+    "2026-12-20": 6902,
+    "2026-12-21": 7354
   },
   "topics": [],
   "trending": {},
-  "url": "https://github.com/Lemxy/WinRust"
+  "url": "https://github.com/The-Rustceeans/WinRust"
 }

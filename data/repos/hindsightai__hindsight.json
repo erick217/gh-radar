@@ -31,7 +31,7 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 9280,
+  "forks": 9278,
   "full_name": "hindsightai/hindsight",
   "homepage": "https://hindsight.ai/oss",
   "install_hint": true,
@@ -45,7 +45,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2783,
+    "gain7": 2794,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -66,7 +66,8 @@
     "2026-12-16": 73885,
     "2026-12-17": 74467,
     "2026-12-19": 74877,
-    "2026-12-20": 75147
+    "2026-12-20": 75147,
+    "2026-12-21": 75486
   },
   "topics": [
     "agentic-ai",

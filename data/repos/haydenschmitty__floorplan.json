@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 804,
+  "forks": 811,
   "full_name": "haydenschmitty/floorplan",
   "homepage": "https://haydenschmitty.github.io/floorplan-demo/",
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 422,
+    "gain7": 383,
     "gain7_source": "snapshot",
     "health": 0.8,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 67.4,
+    "total": 67.0,
     "trending_days_30": 0,
-    "velocity": 0.61
+    "velocity": 0.6
   },
   "stars": {
     "2026-11-06": 3018,
@@ -87,7 +87,8 @@
     "2026-12-16": 8373,
     "2026-12-17": 8432,
     "2026-12-19": 8491,
-    "2026-12-20": 8520
+    "2026-12-20": 8520,
+    "2026-12-21": 8572
   },
   "topics": [
     "ai-coding",

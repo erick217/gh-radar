@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 4004,
+  "forks": 3906,
   "full_name": "openvinotoolkit/openvino",
   "homepage": "https://docs.openvino.ai",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-04",
   "latest_release": "2026.5.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-22",
   "readme_chars": 12252,
   "readme_hash": "384b0fd7ed84",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 43,
+    "gain7": 48,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 1.0,
+    "persistence": 0.93,
     "practical": 1.0,
-    "total": 78.4,
-    "trending_days_30": 10,
-    "velocity": 0.38
+    "total": 77.4,
+    "trending_days_30": 9,
+    "velocity": 0.39
   },
   "stars": {
     "2026-11-19": 11421,
@@ -84,7 +84,8 @@
     "2026-12-17": 13884,
     "2026-12-19": 13899,
     "2026-12-20": 13902,
-    "2026-12-21": 13903
+    "2026-12-21": 13903,
+    "2026-12-22": 13914
   },
   "topics": [
     "ai",

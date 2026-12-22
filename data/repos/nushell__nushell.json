@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 2413,
+  "forks": 2417,
   "full_name": "nushell/nushell",
   "homepage": "https://www.nushell.sh/",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-07",
   "latest_release": "0.117.0",
   "license": "MIT",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-22",
   "readme_chars": 11374,
   "readme_hash": "2a5785afb6bb",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 28,
+    "gain7": 103,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 62.9,
+    "total": 67.4,
     "trending_days_30": 0,
-    "velocity": 0.34
+    "velocity": 0.47
   },
   "stars": {
     "2026-11-07": 41023,
@@ -87,7 +87,8 @@
     "2026-12-17": 41291,
     "2026-12-19": 41311,
     "2026-12-20": 41330,
-    "2026-12-21": 41347
+    "2026-12-21": 41347,
+    "2026-12-22": 41364
   },
   "topics": [
     "nushell",

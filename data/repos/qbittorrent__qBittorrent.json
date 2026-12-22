@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 513,
+  "contributors": 519,
   "created_at": "2012-02-04",
   "description": "qBittorrent BitTorrent client",
-  "details_at": "2026-12-15",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 5099,
+  "forks": 5100,
   "full_name": "qbittorrent/qBittorrent",
   "homepage": "https://www.qbittorrent.org",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-15",
   "latest_release": "release-5.3.1",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-21",
   "readme_chars": 2261,
   "readme_hash": "dd8bdb2fa566",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 351,
-    "gain7_source": "snapshot-partial",
+    "gain7": 323,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 73.1,
+    "total": 72.8,
     "trending_days_30": 1,
-    "velocity": 0.59
+    "velocity": 0.58
   },
   "stars": {
     "2026-12-15": 42618,
@@ -63,7 +63,8 @@
     "2026-12-17": 42805,
     "2026-12-19": 42844,
     "2026-12-20": 42874,
-    "2026-12-21": 42919
+    "2026-12-21": 42919,
+    "2026-12-22": 42941
   },
   "topics": [
     "bittorrent",

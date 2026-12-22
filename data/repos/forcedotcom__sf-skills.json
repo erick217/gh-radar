@@ -29,10 +29,10 @@
   "contributors": 50,
   "created_at": "2025-11-07",
   "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-  "details_at": "2026-12-15",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 482,
+  "forks": 481,
   "full_name": "forcedotcom/sf-skills",
   "homepage": null,
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 170,
-    "gain7_source": "snapshot-partial",
+    "gain7": 151,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 73.4,
+    "total": 73.0,
     "trending_days_30": 3,
-    "velocity": 0.52
+    "velocity": 0.51
   },
   "stars": {
     "2026-12-15": 1639,
@@ -63,7 +63,8 @@
     "2026-12-17": 1745,
     "2026-12-19": 1778,
     "2026-12-20": 1781,
-    "2026-12-21": 1785
+    "2026-12-21": 1785,
+    "2026-12-22": 1790
   },
   "topics": [],
   "trending": {

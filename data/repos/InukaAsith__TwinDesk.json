@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 629,
+  "forks": 641,
   "full_name": "InukaAsith/TwinDesk",
   "homepage": "https://twin-desk.vercel.app",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-12",
   "latest_release": "v3.3.5",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-21",
   "readme_chars": 90375,
   "readme_hash": "d9aa59b2c4be",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 910,
+    "gain7": 1019,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 75.1,
+    "total": 75.5,
     "trending_days_30": 0,
-    "velocity": 0.69
+    "velocity": 0.7
   },
   "stars": {
     "2026-11-06": 3569,
@@ -88,7 +88,8 @@
     "2026-12-17": 6669,
     "2026-12-19": 6749,
     "2026-12-20": 6925,
-    "2026-12-21": 7289
+    "2026-12-21": 7289,
+    "2026-12-22": 7465
   },
   "topics": [
     "android",

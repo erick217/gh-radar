@@ -1,0 +1,88 @@
+{
+  "ai": {
+    "at": "2026-12-22",
+    "category": "其他/其他",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已有多个正式版本和按机型划分的安装指南，且项目在多种 Echo 设备上日常使用。",
+    "summary": "把 Echo 智能屏刷成 Alpine Linux，作为本地 Home Assistant 语音终端。",
+    "tags": [
+      "开源固件",
+      "Home Assistant",
+      "语音助手",
+      "Alpine Linux",
+      "智能音箱"
+    ],
+    "usage": {
+      "completion_tokens": 302,
+      "cost_cny": 0.010336,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3947,
+      "prompt_tokens": 4587,
+      "reasoning_tokens": 216,
+      "total_tokens": 4889
+    }
+  },
+  "archived": false,
+  "contributors": 101,
+  "created_at": "2026-09-14",
+  "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+  "details_at": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "fork": false,
+  "forks": 229,
+  "full_name": "HuskerMinion/techo5",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Go",
+  "last_seen": "2026-12-22",
+  "latest_release": "v1.6.86",
+  "license": "MIT",
+  "pushed_at": "2026-12-22",
+  "readme_chars": 22172,
+  "readme_hash": "96ea23d16daa",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 477,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 0.8,
+    "total": 67.2,
+    "trending_days_30": 1,
+    "velocity": 0.62
+  },
+  "stars": {
+    "2026-12-22": 1834
+  },
+  "topics": [
+    "alexa-alternative",
+    "alpine-linux",
+    "checkers",
+    "cronos",
+    "echo-show",
+    "echo-show-5",
+    "esphome",
+    "firmware",
+    "home-assistant",
+    "linux",
+    "local-first",
+    "microwakeword",
+    "mt8163",
+    "ota-updates",
+    "privacy",
+    "voice-assistant",
+    "wake-word"
+  ],
+  "trending": {
+    "2026-12-22": {
+      "daily": 159
+    }
+  },
+  "url": "https://github.com/HuskerMinion/techo5"
+}

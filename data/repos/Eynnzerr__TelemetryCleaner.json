@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-25",
   "fork": false,
-  "forks": 650,
+  "forks": 659,
   "full_name": "Eynnzerr/TelemetryCleaner",
   "homepage": null,
   "install_hint": false,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1892,
+    "gain7": 1770,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 73.7,
+    "total": 73.4,
     "trending_days_30": 0,
     "velocity": 0.76
   },
@@ -79,7 +79,8 @@
     "2026-12-17": 10269,
     "2026-12-19": 10499,
     "2026-12-20": 10743,
-    "2026-12-21": 10897
+    "2026-12-21": 10897,
+    "2026-12-22": 11026
   },
   "topics": [],
   "trending": {},

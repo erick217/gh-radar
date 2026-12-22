@@ -29,10 +29,10 @@
   "contributors": 35,
   "created_at": "2025-11-25",
   "description": "Skills Catalog for Codex",
-  "details_at": "2026-12-15",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 2195,
+  "forks": 2206,
   "full_name": "openai/skills",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 827,
-    "gain7_source": "snapshot-partial",
+    "gain7": 793,
+    "gain7_source": "snapshot",
     "health": 0.5,
     "included": false,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0,
-    "total": 43.6,
+    "total": 43.5,
     "trending_days_30": 1,
-    "velocity": 0.68
+    "velocity": 0.67
   },
   "stars": {
     "2026-12-15": 29884,
@@ -63,7 +63,8 @@
     "2026-12-17": 30422,
     "2026-12-19": 30478,
     "2026-12-20": 30516,
-    "2026-12-21": 30593
+    "2026-12-21": 30593,
+    "2026-12-22": 30677
   },
   "topics": [],
   "trending": {

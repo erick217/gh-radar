@@ -32,12 +32,12 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 6249,
+  "forks": 6561,
   "full_name": "walidboulanouar/freefall",
   "homepage": "freefall.run",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "latest_release": "v0.2.0",
   "license": "MIT",
   "pushed_at": "2026-12-21",
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 33019,
+    "gain7": 29996,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
@@ -62,7 +62,8 @@
     "2026-12-17": 24516,
     "2026-12-19": 31347,
     "2026-12-20": 34373,
-    "2026-12-21": 36925
+    "2026-12-21": 36925,
+    "2026-12-22": 39051
   },
   "topics": [
     "ai-agent",

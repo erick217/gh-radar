@@ -32,12 +32,12 @@
   "details_at": "2026-12-17",
   "first_seen": "2026-12-17",
   "fork": false,
-  "forks": 719,
+  "forks": 827,
   "full_name": "doorlessai/explainer-video",
   "homepage": "https://doorlessai.github.io/explainer-video/",
   "install_hint": true,
   "language": "HTML",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-20",
@@ -46,22 +46,23 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2636,
+    "gain7": 2909,
     "gain7_source": "snapshot-partial",
     "health": 0.55,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 67.6,
+    "total": 67.9,
     "trending_days_30": 0,
-    "velocity": 0.8
+    "velocity": 0.81
   },
   "stars": {
     "2026-12-17": 3093,
     "2026-12-19": 3692,
     "2026-12-20": 4028,
-    "2026-12-21": 4599
+    "2026-12-21": 4599,
+    "2026-12-22": 5171
   },
   "topics": [
     "agent-skills",

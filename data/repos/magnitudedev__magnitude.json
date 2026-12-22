@@ -26,27 +26,27 @@
     }
   },
   "archived": false,
-  "contributors": 32,
+  "contributors": 41,
   "created_at": "2026-06-12",
   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-  "details_at": "2026-12-15",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 1980,
+  "forks": 2011,
   "full_name": "magnitudedev/magnitude",
   "homepage": "https://magnitude.dev",
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-21",
-  "latest_release": "@magnitudedev/cli@0.3.32",
+  "last_seen": "2026-12-22",
+  "latest_release": "@magnitudedev/cli@0.3.48",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-21",
-  "readme_chars": 7058,
-  "readme_hash": "b36879119977",
+  "pushed_at": "2026-12-22",
+  "readme_chars": 6780,
+  "readme_hash": "f1dbf9128d09",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4367,
+    "gain7": 4344,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -54,7 +54,7 @@
     "persistence": 1.0,
     "practical": 1.0,
     "total": 94.6,
-    "trending_days_30": 12,
+    "trending_days_30": 13,
     "velocity": 0.85
   },
   "stars": {
@@ -69,7 +69,8 @@
     "2026-12-17": 21632,
     "2026-12-19": 22455,
     "2026-12-20": 23043,
-    "2026-12-21": 23522
+    "2026-12-21": 23522,
+    "2026-12-22": 24011
   },
   "topics": [],
   "trending": {
@@ -111,6 +112,9 @@
     },
     "2026-12-21": {
       "weekly": 4510
+    },
+    "2026-12-22": {
+      "weekly": 4335
     }
   },
   "url": "https://github.com/magnitudedev/magnitude"

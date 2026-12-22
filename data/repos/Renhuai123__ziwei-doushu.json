@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 4190,
+  "forks": 4194,
   "full_name": "Renhuai123/ziwei-doushu",
   "homepage": "https://ouranic.cn/?from=gh-about",
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 304,
+    "gain7": 289,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.2,
+    "total": 71.0,
     "trending_days_30": 0,
-    "velocity": 0.58
+    "velocity": 0.57
   },
   "stars": {
     "2026-10-31": 11577,
@@ -94,7 +94,8 @@
     "2026-12-17": 21455,
     "2026-12-19": 21508,
     "2026-12-20": 21542,
-    "2026-12-21": 21584
+    "2026-12-21": 21584,
+    "2026-12-22": 21611
   },
   "topics": [
     "bazi",

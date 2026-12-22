@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 5823,
+  "forks": 5843,
   "full_name": "Donchitos/Claude-Code-Game-Studios",
   "homepage": null,
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 744,
+    "gain7": 745,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": true,
@@ -96,7 +96,8 @@
     "2026-12-17": 43503,
     "2026-12-19": 43674,
     "2026-12-20": 43788,
-    "2026-12-21": 43890
+    "2026-12-21": 43890,
+    "2026-12-22": 43977
   },
   "topics": [
     "ai-agents",

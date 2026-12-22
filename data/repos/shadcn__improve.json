@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 502,
+  "forks": 503,
   "full_name": "shadcn/improve",
   "homepage": null,
   "install_hint": true,
@@ -82,7 +82,8 @@
     "2026-12-17": 12329,
     "2026-12-19": 12333,
     "2026-12-20": 12335,
-    "2026-12-21": 12339
+    "2026-12-21": 12339,
+    "2026-12-22": 12344
   },
   "topics": [],
   "trending": {

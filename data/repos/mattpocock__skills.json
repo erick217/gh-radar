@@ -23,29 +23,29 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 30010,
+  "forks": 30046,
   "full_name": "mattpocock/skills",
   "homepage": "https://aihero.dev/skills",
   "install_hint": true,
   "language": "Shell",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "latest_release": "v1.3.2",
   "license": "MIT",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-21",
   "readme_chars": 16725,
   "readme_hash": "5538a1912fef",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 7523,
+    "gain7": 7679,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.79,
+    "persistence": 0.86,
     "practical": 1.0,
-    "total": 92.3,
-    "trending_days_30": 7,
+    "total": 93.8,
+    "trending_days_30": 8,
     "velocity": 0.9
   },
   "stars": {
@@ -94,7 +94,8 @@
     "2026-12-17": 350590,
     "2026-12-19": 352265,
     "2026-12-20": 353230,
-    "2026-12-21": 354065
+    "2026-12-21": 354065,
+    "2026-12-22": 354905
   },
   "topics": [],
   "trending": {
@@ -159,6 +160,9 @@
     },
     "2026-12-21": {
       "weekly": 7773
+    },
+    "2026-12-22": {
+      "weekly": 7815
     }
   },
   "url": "https://github.com/mattpocock/skills"

@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 2073,
+  "forks": 2005,
   "full_name": "ag-ui-protocol/ag-ui",
   "homepage": "https://ag-ui.com",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-21",
   "latest_release": "release/2026-12-18",
   "license": "MIT",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-22",
   "readme_chars": 19510,
   "readme_hash": "aed1bd7b1506",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 633,
+    "gain7": 807,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 87.8,
-    "trending_days_30": 11,
-    "velocity": 0.65
+    "total": 88.7,
+    "trending_days_30": 10,
+    "velocity": 0.68
   },
   "stars": {
     "2026-11-14": 17257,
@@ -89,7 +89,8 @@
     "2026-12-17": 22957,
     "2026-12-19": 23081,
     "2026-12-20": 23139,
-    "2026-12-21": 23518
+    "2026-12-21": 23518,
+    "2026-12-22": 23711
   },
   "topics": [
     "ag-ui-protocol",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 1262,
+  "forks": 1263,
   "full_name": "LNPANDY/NX2Apple",
   "homepage": "https://lnpandy.github.io/NX2Apple/",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-18",
   "latest_release": "v1.5.5-rc5",
   "license": "MIT",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-22",
   "readme_chars": 24554,
   "readme_hash": "7fe72cdc38e2",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 618,
+    "gain7": 572,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 73.7,
+    "total": 73.4,
     "trending_days_30": 0,
-    "velocity": 0.65
+    "velocity": 0.64
   },
   "stars": {
     "2026-11-05": 3564,
@@ -89,7 +89,8 @@
     "2026-12-17": 10500,
     "2026-12-19": 10593,
     "2026-12-20": 10644,
-    "2026-12-21": 10707
+    "2026-12-21": 10707,
+    "2026-12-22": 10768
   },
   "topics": [
     "apple-silicon",

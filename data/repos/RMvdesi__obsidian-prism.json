@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-28",
   "fork": false,
-  "forks": 287,
+  "forks": 290,
   "full_name": "RMvdesi/obsidian-prism",
   "homepage": "https://github.com/RMvdesi/obsidian-prism#readme",
   "install_hint": true,
@@ -76,7 +76,8 @@
     "2026-12-17": 5841,
     "2026-12-19": 5930,
     "2026-12-20": 5986,
-    "2026-12-21": 6050
+    "2026-12-21": 6050,
+    "2026-12-22": 6101
   },
   "topics": [
     "antigravity",

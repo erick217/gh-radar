@@ -23,7 +23,7 @@
   "details_at": "2026-12-21",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 697,
+  "forks": 700,
   "full_name": "microsoft/TokenEconomizer",
   "homepage": null,
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 468,
+    "gain7": 427,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 72.7,
+    "total": 72.4,
     "trending_days_30": 0,
-    "velocity": 0.62
+    "velocity": 0.61
   },
   "stars": {
     "2026-11-02": 4190,
@@ -92,7 +92,8 @@
     "2026-12-17": 9380,
     "2026-12-19": 9470,
     "2026-12-20": 9506,
-    "2026-12-21": 9551
+    "2026-12-21": 9551,
+    "2026-12-22": 9593
   },
   "topics": [
     "agentic-ai",

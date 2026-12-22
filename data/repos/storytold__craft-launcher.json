@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1672,
+  "forks": 1675,
   "full_name": "storytold/craft-launcher",
   "homepage": null,
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-07",
   "latest_release": "v0.21.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-22",
   "readme_chars": 32591,
   "readme_hash": "f282bbc71461",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 142,
+    "gain7": 148,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 68.5,
+    "total": 68.7,
     "trending_days_30": 0,
-    "velocity": 0.5
+    "velocity": 0.51
   },
   "stars": {
     "2026-10-29": 4284,
@@ -96,7 +96,8 @@
     "2026-12-17": 6122,
     "2026-12-19": 6155,
     "2026-12-20": 6178,
-    "2026-12-21": 6197
+    "2026-12-21": 6197,
+    "2026-12-22": 6220
   },
   "topics": [],
   "trending": {},

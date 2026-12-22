@@ -32,7 +32,7 @@
   "details_at": "2026-12-16",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 427,
+  "forks": 428,
   "full_name": "Asymptote-Labs/agent-beacon",
   "homepage": "https://beacon.sh",
   "install_hint": true,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-10",
   "latest_release": "v1.4.6",
   "license": "MIT",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-22",
   "readme_chars": 24572,
   "readme_hash": "029d95aea0de",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 65,
+    "gain7": 61,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 68.6,
+    "total": 68.4,
     "trending_days_30": 2,
     "velocity": 0.42
   },
@@ -68,7 +68,8 @@
     "2026-12-17": 4510,
     "2026-12-19": 4526,
     "2026-12-20": 4532,
-    "2026-12-21": 4540
+    "2026-12-21": 4540,
+    "2026-12-22": 4545
   },
   "topics": [
     "agent-ai-cli",

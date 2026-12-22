@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 6221,
+  "forks": 6248,
   "full_name": "kingcharleslzy-ai/dsh-purge",
   "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge/releases",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-14",
   "latest_release": "v1.8.16",
   "license": "MIT",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-22",
   "readme_chars": 24036,
   "readme_hash": "f5cd1af209fc",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2917,
+    "gain7": 2855,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 79.2,
+    "total": 79.1,
     "trending_days_30": 0,
-    "velocity": 0.81
+    "velocity": 0.8
   },
   "stars": {
     "2026-10-29": 3346,
@@ -96,7 +96,8 @@
     "2026-12-17": 19754,
     "2026-12-19": 20147,
     "2026-12-20": 20399,
-    "2026-12-21": 20667
+    "2026-12-21": 20667,
+    "2026-12-22": 20939
   },
   "topics": [
     "agent-tools",

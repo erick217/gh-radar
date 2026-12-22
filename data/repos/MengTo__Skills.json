@@ -1,0 +1,70 @@
+{
+  "ai": {
+    "at": "2026-12-22",
+    "category": "AI/Agent",
+    "form": "资源列表",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可直接投喂给 Codex、Claude Code、Cursor 的 SKILL.md，并附带可运行示例和清晰文档。",
+    "summary": "面向 AI 编程代理的设计与游戏开发技能集合，可加载 SKILL.md 复用。",
+    "tags": [
+      "Agent技能",
+      "SKILL.md",
+      "提示工程",
+      "3D网页",
+      "游戏开发"
+    ],
+    "usage": {
+      "completion_tokens": 390,
+      "cost_cny": 0.009928,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3391,
+      "prompt_tokens": 4031,
+      "reasoning_tokens": 296,
+      "total_tokens": 4421
+    }
+  },
+  "archived": false,
+  "contributors": 3,
+  "created_at": "2026-02-03",
+  "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+  "details_at": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "fork": false,
+  "forks": 1370,
+  "full_name": "MengTo/Skills",
+  "homepage": "https://designcode.io",
+  "install_hint": false,
+  "language": "HTML",
+  "last_seen": "2026-12-22",
+  "latest_release": "bw",
+  "license": "MIT",
+  "pushed_at": "2026-12-21",
+  "readme_chars": 60683,
+  "readme_hash": "40b218297997",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1515,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 75.3,
+    "trending_days_30": 1,
+    "velocity": 0.74
+  },
+  "stars": {
+    "2026-12-22": 12710
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-22": {
+      "daily": 505
+    }
+  },
+  "url": "https://github.com/MengTo/Skills"
+}

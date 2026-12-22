@@ -31,7 +31,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 886,
+  "forks": 930,
   "full_name": "Koimsurai/Arke",
   "homepage": null,
   "install_hint": true,
@@ -45,14 +45,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 8928,
+    "gain7": 9414,
     "gain7_source": "snapshot",
     "health": 0.85,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 79.4,
+    "total": 79.6,
     "trending_days_30": 0,
     "velocity": 0.92
   },
@@ -72,7 +72,8 @@
     "2026-12-17": 16990,
     "2026-12-19": 18543,
     "2026-12-20": 20192,
-    "2026-12-21": 21854
+    "2026-12-21": 21854,
+    "2026-12-22": 23325
   },
   "topics": [
     "file-explorer",

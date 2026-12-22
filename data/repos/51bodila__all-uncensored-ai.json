@@ -32,30 +32,30 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 901,
+  "forks": 919,
   "full_name": "51bodila/all-uncensored-ai",
   "homepage": "https://0xcodila.com/uncensored-ai/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-21",
   "readme_chars": 21893,
   "readme_hash": "40e3ce2996a1",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1925,
+    "gain7": 1709,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 70.2,
+    "total": 69.8,
     "trending_days_30": 0,
-    "velocity": 0.76
+    "velocity": 0.75
   },
   "stars": {
     "2026-12-12": 5538,
@@ -66,7 +66,8 @@
     "2026-12-17": 7339,
     "2026-12-19": 7992,
     "2026-12-20": 8163,
-    "2026-12-21": 8289
+    "2026-12-21": 8289,
+    "2026-12-22": 8365
   },
   "topics": [
     "abliterated",

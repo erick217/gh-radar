@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-25",
   "fork": false,
-  "forks": 649,
+  "forks": 653,
   "full_name": "EL4CTEO/fast-anything",
   "homepage": "https://fastanything.com",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 596,
+    "gain7": 573,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 73.6,
+    "total": 73.5,
     "trending_days_30": 0,
-    "velocity": 0.65
+    "velocity": 0.64
   },
   "stars": {
     "2026-11-25": 3767,
@@ -79,7 +79,8 @@
     "2026-12-17": 7719,
     "2026-12-19": 7901,
     "2026-12-20": 7972,
-    "2026-12-21": 8096
+    "2026-12-21": 8096,
+    "2026-12-22": 8156
   },
   "topics": [
     "agent-skills",

@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 306,
+  "contributors": 347,
   "created_at": "2026-03-14",
   "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-  "details_at": "2026-12-15",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 3277,
+  "forks": 3279,
   "full_name": "jackwener/OpenCLI",
   "homepage": "https://opencli.info/",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-14",
   "latest_release": "v2.1.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-20",
-  "readme_chars": 25174,
-  "readme_hash": "04e92a175047",
+  "pushed_at": "2026-12-21",
+  "readme_chars": 28639,
+  "readme_hash": "af884dc76fa6",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 306,
+    "gain7": 243,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 75.4,
+    "total": 74.6,
     "trending_days_30": 3,
-    "velocity": 0.58
+    "velocity": 0.56
   },
   "stars": {
     "2026-12-08": 32534,
@@ -69,7 +69,8 @@
     "2026-12-17": 33577,
     "2026-12-19": 33616,
     "2026-12-20": 33639,
-    "2026-12-21": 33672
+    "2026-12-21": 33672,
+    "2026-12-22": 33704
   },
   "topics": [
     "agent-browser",

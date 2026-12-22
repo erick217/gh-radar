@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-22",
+    "category": "学习资源/资源合集",
+    "form": "资源列表",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可下载的 Agent Skill、离线风格库和可运行的 C++ 源码，文档覆盖选风格、改代码与渲染出片流程。",
+    "summary": "630 个 C++ 3D 动画风格与短片合集，可改代码做新场景。",
+    "tags": [
+      "3D动画",
+      "C++",
+      "编码代理",
+      "渲染",
+      "资源合集"
+    ],
+    "usage": {
+      "completion_tokens": 886,
+      "cost_cny": 0.01077,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1828,
+      "prompt_tokens": 2468,
+      "reasoning_tokens": 787,
+      "total_tokens": 3354
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-12-11",
+  "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+  "details_at": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "fork": false,
+  "forks": 368,
+  "full_name": "petergpt/cpp-3d-styles",
+  "homepage": "https://cpp-3d-styles.petergostev.chatgpt.site/",
+  "install_hint": false,
+  "language": "C++",
+  "last_seen": "2026-12-22",
+  "latest_release": "sora-in-cpp-v1.0.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-20",
+  "readme_chars": 5837,
+  "readme_hash": "42051f3a2bf5",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1739,
+    "gain7_source": "age",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 66.9,
+    "trending_days_30": 0,
+    "velocity": 0.75
+  },
+  "stars": {
+    "2026-12-22": 2732
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/petergpt/cpp-3d-styles"
+}

@@ -1,0 +1,77 @@
+{
+  "ai": {
+    "at": "2026-12-22",
+    "category": "其他/其他",
+    "form": "自托管服务",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供完整源码构建、Docker 构建环境与部署文档，可自行编译部署；但依赖集群硬件和 FoundationDB，上手门槛较高。",
+    "summary": "面向 AI 训练与推理的高性能分布式文件系统，提供共享存储层。",
+    "tags": [
+      "分布式文件系统",
+      "AI基础设施",
+      "存储",
+      "RDMA",
+      "KVCache"
+    ],
+    "usage": {
+      "completion_tokens": 1310,
+      "cost_cny": 0.017704,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3599,
+      "prompt_tokens": 4239,
+      "reasoning_tokens": 1216,
+      "total_tokens": 5549
+    }
+  },
+  "archived": false,
+  "contributors": 4,
+  "created_at": "2025-02-27",
+  "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+  "details_at": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "fork": false,
+  "forks": 1273,
+  "full_name": "deepseek-ai/3FS",
+  "homepage": null,
+  "install_hint": true,
+  "language": "C++",
+  "last_seen": "2026-12-22",
+  "latest_release": null,
+  "license": "MIT",
+  "pushed_at": "2026-12-21",
+  "readme_chars": 16598,
+  "readme_hash": "93f3400b1f98",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 830,
+    "gain7_source": "trending-weekly",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 65.7,
+    "trending_days_30": 1,
+    "velocity": 0.68
+  },
+  "stars": {
+    "2026-12-22": 11811
+  },
+  "topics": [
+    "ai-infra",
+    "distributed-file-system",
+    "erasure-coding",
+    "kvcache",
+    "rdma"
+  ],
+  "trending": {
+    "2026-12-22": {
+      "daily": 396,
+      "weekly": 830
+    }
+  },
+  "url": "https://github.com/deepseek-ai/3FS"
+}

@@ -32,30 +32,30 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 525,
-  "full_name": "The-Rustceeans/WinRust",
+  "forks": 565,
+  "full_name": "HuhDept/WinRust",
   "homepage": null,
   "install_hint": false,
   "language": "Rust",
   "last_seen": "2026-12-16",
   "latest_release": "v0.8.7",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-22",
   "readme_chars": 37254,
   "readme_hash": "074a3202c6b2",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2553,
+    "gain7": 2864,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 74.7,
+    "total": 75.1,
     "trending_days_30": 0,
-    "velocity": 0.79
+    "velocity": 0.8
   },
   "stars": {
     "2026-12-06": 2742,
@@ -71,9 +71,10 @@
     "2026-12-17": 5945,
     "2026-12-19": 6454,
     "2026-12-20": 6902,
-    "2026-12-21": 7354
+    "2026-12-21": 7354,
+    "2026-12-22": 8004
   },
   "topics": [],
   "trending": {},
-  "url": "https://github.com/The-Rustceeans/WinRust"
+  "url": "https://github.com/HuhDept/WinRust"
 }

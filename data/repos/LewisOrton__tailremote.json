@@ -32,12 +32,12 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 1128,
+  "forks": 1197,
   "full_name": "LewisOrton/tailremote",
   "homepage": "https://tailremote.com",
   "install_hint": false,
   "language": "C",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "latest_release": "v2.4.0",
   "license": "AGPL-3.0",
   "pushed_at": "2026-12-21",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 8000,
+    "gain7": 5391,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 75.3,
+    "total": 73.9,
     "trending_days_30": 0,
-    "velocity": 0.91
+    "velocity": 0.87
   },
   "stars": {
     "2026-12-15": 5152,
@@ -64,7 +64,8 @@
     "2026-12-19": 11264,
     "2026-12-20": 11879,
     "2026-12-21": 12576,
-    "2026-12-22": 13152
+    "2026-12-22": 13152,
+    "2026-12-23": 13721
   },
   "topics": [
     "hevc",

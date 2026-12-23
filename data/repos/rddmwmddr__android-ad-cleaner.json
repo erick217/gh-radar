@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 193,
+    "gain7": 157,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 65.6,
+    "total": 64.9,
     "trending_days_30": 0,
-    "velocity": 0.53
+    "velocity": 0.51
   },
   "stars": {
     "2026-10-29": 4643,
@@ -97,7 +97,8 @@
     "2026-12-19": 9820,
     "2026-12-20": 9845,
     "2026-12-21": 9892,
-    "2026-12-22": 9906
+    "2026-12-22": 9906,
+    "2026-12-23": 9918
   },
   "topics": [
     "adb",

@@ -23,12 +23,12 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 3161,
+  "forks": 3219,
   "full_name": "google-research/harness2",
   "homepage": null,
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "latest_release": null,
   "license": "Apache-2.0",
   "pushed_at": "2026-11-02",
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3074,
+    "gain7": 3584,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.44,
     "practical": 0.6,
-    "total": 60.3,
-    "trending_days_30": 1,
-    "velocity": 0.81
+    "total": 62.2,
+    "trending_days_30": 2,
+    "velocity": 0.83
   },
   "stars": {
     "2026-10-29": 21225,
@@ -96,12 +96,16 @@
     "2026-12-17": 29235,
     "2026-12-19": 30051,
     "2026-12-21": 31237,
-    "2026-12-22": 31883
+    "2026-12-22": 31883,
+    "2026-12-23": 32658
   },
   "topics": [],
   "trending": {
     "2026-12-21": {
       "daily": 352
+    },
+    "2026-12-23": {
+      "daily": 510
     }
   },
   "url": "https://github.com/google-research/harness2"

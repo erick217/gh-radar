@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 736,
+  "forks": 738,
   "full_name": "Eglantine-Community/Eglantine",
   "homepage": "https://eglantine-emu.org/",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-27",
   "latest_release": "daily-20261218",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "readme_chars": 3789,
   "readme_hash": "e9b5dbc61e3d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 307,
+    "gain7": 80,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.3,
+    "total": 66.5,
     "trending_days_30": 0,
-    "velocity": 0.58
+    "velocity": 0.44
   },
   "stars": {
     "2026-11-05": 3929,
@@ -90,7 +90,8 @@
     "2026-12-19": 6875,
     "2026-12-20": 6878,
     "2026-12-21": 6890,
-    "2026-12-22": 6909
+    "2026-12-22": 6909,
+    "2026-12-23": 6921
   },
   "topics": [
     "eden",

@@ -29,10 +29,10 @@
   "contributors": 15,
   "created_at": "2026-06-01",
   "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-  "details_at": "2026-12-16",
+  "details_at": "2026-12-23",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 455,
+  "forks": 457,
   "full_name": "MiniMax-AI/minimax-code",
   "homepage": "https://code.minimax.cn/about",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 383,
-    "gain7_source": "snapshot-partial",
+    "gain7": 348,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 74.8,
+    "total": 74.5,
     "trending_days_30": 2,
-    "velocity": 0.6
+    "velocity": 0.59
   },
   "stars": {
     "2026-12-16": 3650,
@@ -63,7 +63,8 @@
     "2026-12-19": 3906,
     "2026-12-20": 3932,
     "2026-12-21": 3954,
-    "2026-12-22": 3978
+    "2026-12-22": 3978,
+    "2026-12-23": 3998
   },
   "topics": [
     "coding-agents",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 1513,
+  "forks": 1520,
   "full_name": "erkamyaman/rust-anything",
   "homepage": "https://rustanything.ai",
   "install_hint": true,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-15",
   "latest_release": "v6.3.0",
   "license": "MIT",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "readme_chars": 25837,
   "readme_hash": "41d74d368687",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1178,
+    "gain7": 1097,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 76.0,
+    "total": 75.7,
     "trending_days_30": 0,
     "velocity": 0.71
   },
@@ -85,7 +85,8 @@
     "2026-12-19": 17475,
     "2026-12-20": 17647,
     "2026-12-21": 17783,
-    "2026-12-22": 17946
+    "2026-12-22": 17946,
+    "2026-12-23": 18096
   },
   "topics": [
     "agent-skills",

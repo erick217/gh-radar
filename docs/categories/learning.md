@@ -14,30 +14,30 @@ description: "学习资源分类下的热门开源项目，共收录 18 个。"
 </div>
 </section>
 
-<h2 class="radar-sub-heading">资源合集（13）</h2>
+<h2 class="radar-sub-heading">资源合集（14）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 收集各品牌设计系统的 DESIGN.md，供 AI 编码代理生成一致 UI。 | 资源列表 |  | 144.0k | +3.4k | 85 |  |
-| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | Claude Code 最佳实践合集，涵盖子代理、命令、技能、Hooks 与 MCP 配置 | 资源列表 | HTML | 74.9k | +4.9k | 82 |  |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 为 Claude Code、Cursor 等 AI 编程代理提供 3800+ 可安装技能合集，并附带目录检索与本地 MCP 支持。 | 资源列表 | Python | 53.8k | +2.3k | 80 |  |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 中小学数学英语物理知识图谱与自适应前置诊断题库 | 模型或数据集 | Python | 11.4k | +364 | 72 |  |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 为 Claude Code、Cursor 等 AI 编程代理提供 3800+ 可安装技能合集，并附带目录检索与本地 MCP 支持。 | 资源列表 | Python | 54.4k | +4.9k | 87 |  |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 收集各品牌设计系统的 DESIGN.md，供 AI 编码代理生成一致 UI。 | 资源列表 |  | 144.6k | +3.3k | 85 |  |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | Claude Code 最佳实践合集，涵盖子代理、命令、技能、Hooks 与 MCP 配置 | 资源列表 | HTML | 75.3k | +4.6k | 83 |  |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 中小学数学英语物理知识图谱与自适应前置诊断题库 | 模型或数据集 | Python | 11.5k | +306 | 71 |  |
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 社区维护的免费公开 API 汇总清单，方便开发者按领域查找可用接口。 | 资源列表 | Python | 505.3k | +1.3k | 69 |  |
-| [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 个 C++ 3D 动画风格与短片合集，可改代码做新场景。 | 资源列表 | C++ | 2.7k | +1.7k | 67 |  |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 收录各类 MCP 服务器实现的精选清单，便于为 AI 客户端寻找可用服务。 | 资源列表 |  | 99.5k | +286 | 64 |  |
+| [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 个 C++ 3D 动画风格与短片合集，可改代码做新场景。 | 资源列表 | C++ | 2.8k | +1.7k | 67 |  |
+| [21ar/open-ui](https://github.com/21ar/open-ui) | 收录500+应用2400+真实UI交互与动效的设计参考库 | 资源列表 | Python | 2.9k | +2.9k | 65 |  |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 收录各类 MCP 服务器实现的精选清单，便于为 AI 客户端寻找可用服务。 | 资源列表 |  | 99.5k | +263 | 63 |  |
 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | 面向 Claude Skills 的红队安全技能库，提供 78 个攻击面 SKILL.md 文件。 | 资源列表 | Python | 13.3k | +564 | 63 |  |
 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 收集面向多种大模型的越狱与系统提示词，可直接粘贴使用。 | 资源列表 |  | 28.6k | +1.6k | 62 |  |
-| [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | Claude API 官方示例项目集，涵盖客服、数据分析、浏览器与电脑操作等可运行应用 | 资源列表 | Python | 22.8k | +257 | 59 |  |
-| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | 汇总AI副业赚钱思路、工具与案例的资源合集 | 资源列表 | CSS | 13.8k | +857 | 58 |  |
-| [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | 面向Claude的量化交易学习资源合集，含策略、教程与回测代码 | 资源列表 | Python | 4.8k | +192 | 58 |  |
-| [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | 收录89家免费AI API提供商的精选清单，含模型、限额、密钥获取与调用示例 | 资源列表 | Python | 3.3k | +371 | 57 |  |
+| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | 汇总AI副业赚钱思路、工具与案例的资源合集 | 资源列表 | CSS | 13.8k | +748 | 58 |  |
+| [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | 面向Claude的量化交易学习资源合集，含策略、教程与回测代码 | 资源列表 | Python | 4.8k | +141 | 57 |  |
+| [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | Claude API 官方示例项目集，涵盖客服、数据分析、浏览器与电脑操作等可运行应用 | 资源列表 | Python | 22.8k | +129 | 57 |  |
+| [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | 收录89家免费AI API提供商的精选清单，含模型、限额、密钥获取与调用示例 | 资源列表 | Python | 3.4k | +343 | 57 |  |
 
-<h2 class="radar-sub-heading">教程与课程（5）</h2>
+<h2 class="radar-sub-heading">教程与课程（4）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 从零实现AI工程的开源课程，含542节课与实战项目。 | 资源列表 | Python | 83.9k | +606 | 75 |  |
-| [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | 带插画、英美发音和 FSRS 复习的开源雅思背词 Web 应用与词库。 | Web应用 | TypeScript | 6.2k | +237 | 70 |  |
-| [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | 分周教程：从零搭建基于 arXiv 论文的生产级 RAG 检索问答系统 | 其他 | Python | 11.3k | +757 | 67 |  |
-| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | OpenAI API 官方示例与指南合集，覆盖常见任务用法。 | 资源列表 | Jupyter Notebook | 78.6k | +488 | 63 |  |
-| [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | 量化交易数学公式集，含152个可导入的Python函数与测试 | 库 | Python | 4.1k | +246 | 56 |  |
+| [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 从零实现AI工程的开源课程，含542节课与实战项目。 | 资源列表 | Python | 83.9k | +564 | 75 |  |
+| [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | 带插画、英美发音和 FSRS 复习的开源雅思背词 Web 应用与词库。 | Web应用 | TypeScript | 6.2k | +197 | 70 |  |
+| [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | 分周教程：从零搭建基于 arXiv 论文的生产级 RAG 检索问答系统 | 其他 | Python | 11.4k | +677 | 67 |  |
+| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | OpenAI API 官方示例与指南合集，覆盖常见任务用法。 | 资源列表 | Jupyter Notebook | 78.7k | +285 | 61 |  |

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "AI"
-description: "AI分类下的热门开源项目，共收录 176 个。"
+description: "AI分类下的热门开源项目，共收录 178 个。"
 ---
 
 <section class="section">
@@ -9,7 +9,7 @@ description: "AI分类下的热门开源项目，共收录 176 个。"
 <div class="section-head" style="margin-bottom:0">
 <a class="radar-back-link" href="../index.html"><svg class="radar-icon" width="16" height="16" viewBox="0 0 256 256" fill="none" aria-hidden="true"><path d="M216 128H40M112 56L40 128L112 200" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg><span>返回首页概览</span></a>
 <h1>AI</h1>
-<p>共收录 176 个项目，各子分类按综合评分由高到低排列。</p>
+<p>共收录 178 个项目，各子分类按综合评分由高到低排列。</p>
 </div>
 </div>
 </section>
@@ -18,204 +18,206 @@ description: "AI分类下的热门开源项目，共收录 176 个。"
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | 桌面应用 | TypeScript | 203.2k | +20.2k | 100 |  |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 为编码智能体提供可组合的工程技能，涵盖需求对齐、TDD与架构改进。 | 其他 | Shell | 354.9k | +7.7k | 94 |  |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 可自我改进的开源 AI Agent，支持多模型、多平台与技能学习。 | CLI工具 | Python | 275.3k | +3.0k | 93 |  |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI agent 技能，并行搜索社媒与网页，合成近30天主题简报 | 其他 | Python | 86.6k | +2.1k | 92 |  |
-| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 多平台智能机器人开发平台，连接大模型与聊天平台 | 自托管服务 | Python | 26.6k | +1.8k | 92 |  |
-| [obra/superpowers](https://github.com/obra/superpowers) | 为编码智能体提供可组合技能与开发流程的框架 | 框架 | Shell | 342.0k | +4.1k | 90 |  |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 面向编码代理的动效设计技能，用代码生成可编辑的发布短片。 | 其他 | TypeScript | 9.5k | +12.1k | 90 |  |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 让 AI 编程代理像资深懒开发者一样，只写必要代码。 | 其他 | JavaScript | 217.9k | +4.7k | 89 |  |
-| [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 标准化 AI Agent 与前端应用交互的开源事件协议及 SDK | 框架 | TypeScript | 23.7k | +807 | 89 |  |
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 面向 AI Agent 的可学习长期记忆系统，提供记忆存储、检索与反思能力。 | 自托管服务 | Python | 75.8k | +2.5k | 88 |  |
-| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 把各类软件封装成 CLI，供 AI Agent 直接调用与编排 | CLI工具 | Python | 75.2k | +1.7k | 86 |  |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 把想法、计划或代码库转成可交互架构图与单页解答的 Agent 技能。 | 其他 | JavaScript | 113.1k | +2.8k | 86 |  |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | macOS 语音与屏幕代理，支持任意模型，可听懂指令并操作屏幕。 | 桌面应用 | Python | 39.1k | +30.0k | 86 |  |
-| [andrewyng/openworker](https://github.com/andrewyng/openworker) | 本地运行的 AI 桌面工作助手，可连接模型与工具执行任务 | 桌面应用 | Rust | 24.1k | +528 | 86 |  |
-| [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 本地浏览器界面，用于标注 AI 代理的计划、文档和代码变更并回传反馈。 | Web应用 | TypeScript | 17.7k | +292 | 84 |  |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 面向编码 Agent 的自然语言图表生成技能，输出自包含 HTML+SVG | 其他 | HTML | 83.5k | +1.3k | 83 |  |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | 桌面应用 | TypeScript | 108.1k | +7.4k | 82 |  |
-| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 让 AI 代理通过 Agent Skills 读写 Obsidian 笔记与开放格式。 | 其他 | Shell | 59.6k | +741 | 81 |  |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 为 Claude Code 等编码智能体提供技能、记忆与安全优化的工具系统 | CLI工具 | JavaScript | 326.5k | +3.5k | 81 |  |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | 移动应用 | Dart | 69.4k | +15.1k | 81 |  |
-| [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 为编码代理注入现代 Web 平台知识与最佳实践的技能源仓库 | CLI工具 | TypeScript | 13.1k | +105 | 80 |  |
-| [saadkamal/opensky](https://github.com/saadkamal/opensky) | 跨平台 AI 桌面代理，用语音或文字控制电脑操作 | 桌面应用 | JavaScript | 7.2k | +3.7k | 80 |  |
-| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 跨平台 Rust 桌面控制工具，让任意 AI 模型通过 MCP 观察屏幕并操作鼠标键盘。 | CLI工具 | Rust | 5.1k | +3.6k | 80 |  |
-| [n8n-io/nod](https://github.com/n8n-io/nod) | n8n 开源的本地个人 AI 代理，可操控浏览器和应用代你处理事务 | 桌面应用 | TypeScript | 7.9k | +343 | 80 |  |
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 将 Claude Code 等编码代理接入多家模型提供商，聚合免费额度。 | CLI工具 | Python | 81.5k | +1.5k | 80 |  |
-| [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | DeepSeek Harness 社区插件，提供提示词管理、状态诊断与备份回滚。 | 其他 | JavaScript | 20.9k | +2.9k | 79 |  |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 为编码代理提供设计审查、打磨与 AI 感检测的 Agent 技能和 CLI | CLI工具 | Rust | 129.4k | +2.8k | 79 |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | 桌面应用 | TypeScript | 206.0k | +18.2k | 100 |  |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 为编码智能体提供可组合的工程技能，涵盖需求对齐、TDD与架构改进。 | 其他 | Shell | 355.7k | +6.7k | 95 |  |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 可自我改进的开源 AI Agent，支持多模型、多平台与技能学习。 | CLI工具 | Python | 275.6k | +2.2k | 92 |  |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI agent 技能，并行搜索社媒与网页，合成近30天主题简报 | 其他 | Python | 86.9k | +2.0k | 92 |  |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 面向编码代理的动效设计技能，用代码生成可编辑的发布短片。 | 其他 | TypeScript | 10.8k | +11.4k | 91 |  |
+| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 多平台智能机器人开发平台，连接大模型与聊天平台 | 自托管服务 | Python | 26.7k | +1.5k | 91 |  |
+| [obra/superpowers](https://github.com/obra/superpowers) | 为编码智能体提供可组合技能与开发流程的框架 | 框架 | Shell | 342.5k | +3.6k | 90 |  |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 让 AI 编程代理像资深懒开发者一样，只写必要代码。 | 其他 | JavaScript | 218.5k | +4.1k | 89 |  |
+| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 面向 AI Agent 的可学习长期记忆系统，提供记忆存储、检索与反思能力。 | 自托管服务 | Python | 75.9k | +2.1k | 88 |  |
+| [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 标准化 AI Agent 与前端应用交互的开源事件协议及 SDK | 框架 | TypeScript | 23.8k | +875 | 88 |  |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | macOS 语音与屏幕代理，支持任意模型，可听懂指令并操作屏幕。 | 桌面应用 | Python | 40.7k | +27.3k | 86 |  |
+| [andrewyng/openworker](https://github.com/andrewyng/openworker) | 本地运行的 AI 桌面工作助手，可连接模型与工具执行任务 | 桌面应用 | Rust | 24.2k | +483 | 85 |  |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 把想法、计划或代码库转成可交互架构图与单页解答的 Agent 技能。 | 其他 | JavaScript | 113.5k | +2.2k | 85 |  |
+| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 面向个人投资者的 LLM 交易智能体，支持回测、模拟盘与量化研究。 | CLI工具 | Python | 42.7k | +4.3k | 85 |  |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | 移动应用 | Dart | 70.9k | +12.7k | 84 |  |
+| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 把各类软件封装成 CLI，供 AI Agent 直接调用与编排 | CLI工具 | Python | 75.4k | +1.4k | 84 |  |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 面向编码 Agent 的自然语言图表生成技能，输出自包含 HTML+SVG | 其他 | HTML | 83.7k | +1.2k | 83 |  |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | 桌面应用 | TypeScript | 109.1k | +6.7k | 82 |  |
+| [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 本地浏览器界面，用于标注 AI 代理的计划、文档和代码变更并回传反馈。 | Web应用 | TypeScript | 17.7k | +271 | 82 |  |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 为 Claude Code 等编码智能体提供技能、记忆与安全优化的工具系统 | CLI工具 | JavaScript | 327.0k | +3.3k | 81 |  |
+| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 让 AI 代理通过 Agent Skills 读写 Obsidian 笔记与开放格式。 | 其他 | Shell | 59.7k | +672 | 81 |  |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 在隔离机器上运行可操作桌面、浏览器与终端的 AI 智能体，附 Go CLI 与评测工具 | CLI工具 | Python | 9.6k | +7.6k | 81 |  |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 跨平台 Rust 桌面控制工具，让任意 AI 模型通过 MCP 观察屏幕并操作鼠标键盘。 | CLI工具 | Rust | 5.6k | +3.6k | 80 |  |
+| [n8n-io/nod](https://github.com/n8n-io/nod) | n8n 开源的本地个人 AI 代理，可操控浏览器和应用代你处理事务 | 桌面应用 | TypeScript | 7.9k | +330 | 80 |  |
+| [saadkamal/opensky](https://github.com/saadkamal/opensky) | 跨平台 AI 桌面代理，用语音或文字控制电脑操作 | 桌面应用 | JavaScript | 7.6k | +3.6k | 80 |  |
+| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 为 Gemini API 提供可安装的 Agent Skills，补充 SDK 与最佳实践知识。 | 库 | Python | 7.8k | +2.3k | 79 |  |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 为编码 Agent 提供网页设计品味、配图和浏览器自检的技能 | 其他 | JavaScript | 131.8k | +2.8k | 79 |  |
-| [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | 开源销售外联代理，自动寻找客户、验证邮箱、撰写并发送冷邮件。 | 自托管服务 | Python | 12.1k | +823 | 79 |  |
-| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 极简 AI 编码智能体框架，只给模型一个 bash 工具和自管理上下文 | CLI工具 | Python | 14.1k | +2.3k | 78 |  |
-| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 为 Gemini API 提供可安装的 Agent Skills，补充 SDK 与最佳实践知识。 | 库 | Python | 7.7k | +2.6k | 78 |  |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 为编码代理提供设计审查、打磨与 AI 感检测的 Agent 技能和 CLI | CLI工具 | Rust | 129.9k | +2.7k | 79 |  |
+| [MengTo/Skills](https://github.com/MengTo/Skills) | 面向 AI 编程代理的设计与游戏开发技能集合，可加载 SKILL.md 复用。 | 资源列表 | HTML | 13.3k | +2.8k | 79 |  |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 将 Claude Code 等编码代理接入多家模型提供商，聚合免费额度。 | CLI工具 | Python | 81.7k | +1.1k | 78 |  |
+| [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 为编码代理注入现代 Web 平台知识与最佳实践的技能源仓库 | CLI工具 | TypeScript | 13.1k | +100 | 78 |  |
+| [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | 开源销售外联代理，自动寻找客户、验证邮箱、撰写并发送冷邮件。 | 自托管服务 | Python | 12.2k | +667 | 78 |  |
+| [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | DeepSeek Harness 社区插件，提供提示词管理、状态诊断与备份回滚。 | 其他 | JavaScript | 21.2k | +2.2k | 78 |  |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust 编写的高性能终端编码 Agent，支持多 Agent 并行协作并共享后台进程。 | CLI工具 | Rust | 23.8k | +1.3k | 78 |  |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 开源的多AI Agent团队编排与任务管理应用 | Web应用 | TypeScript | 122.6k | +1.9k | 78 |  |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 面向 Claude Code/Codex 的多智能体编排与记忆框架 | 框架 | TypeScript | 84.9k | +560 | 78 |  |
-| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 让编码智能体分块形式化验证并生成可交付代码的技能 | CLI工具 | JavaScript | 8.9k | +1.8k | 78 |  |
+| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 极简 AI 编码智能体框架，只给模型一个 bash 工具和自管理上下文 | CLI工具 | Python | 14.3k | +1.8k | 78 |  |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 面向 Claude Code/Codex 的多智能体编排与记忆框架 | 框架 | TypeScript | 85.0k | +542 | 78 |  |
 | [openbot-hub/openbot](https://github.com/openbot-hub/openbot) | 本地优先的桌面 AI 代理工作区，管理多代理任务队列与协作 | 桌面应用 | TypeScript | 18.7k | +1.7k | 77 |  |
-| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 把学习主题变成可玩浏览器游戏的 AI 智能体工具链 | CLI工具 | JavaScript | 8.9k | +1.5k | 77 |  |
-| [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 可自托管的开源AI同事平台，为每个智能体分配独立电脑并审计其操作。 | 自托管服务 | TypeScript | 16.7k | +905 | 76 |  |
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 让编码 AI 助手用更少 token 回答并压缩输入，降低使用成本 | CLI工具 | Go | 128.1k | +1.4k | 76 |  |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 为 AI 编程代理提供工程化技能包，覆盖从需求到上线的开发流程。 | 资源列表 | JavaScript | 126.1k | +1.4k | 76 |  |
-| [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust 编写的高性能终端编码 Agent，支持多 Agent 并行协作并共享后台进程。 | CLI工具 | Rust | 23.5k | +1.3k | 76 |  |
-| [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | 检测并修复应用界面中过度AI生成感的UI/UX问题的智能体技能与CLI | CLI工具 | JavaScript | 5.0k | +1.1k | 76 |  |
-| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 基于多智能体LLM协作的金融交易分析框架，模拟投研团队分工决策。 | 框架 | TypeScript | 127.0k | +665 | 75 |  |
-| [MengTo/Skills](https://github.com/MengTo/Skills) | 面向 AI 编程代理的设计与游戏开发技能集合，可加载 SKILL.md 复用。 | 资源列表 | HTML | 12.7k | +1.5k | 75 |  |
-| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 面向个人投资者的 LLM 交易智能体，支持回测、模拟盘与量化研究。 | CLI工具 | Python | 41.9k | +933 | 75 |  |
-| [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | 开源智能编码 Agent 运行时，提供终端 TUI、CLI 与多语言 SDK。 | CLI工具 | TypeScript | 4.0k | +383 | 75 |  |
-| [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) | 用AI智能体规划并教授课程，构建跨会话知识图谱。 | 桌面应用 | TypeScript | 18.8k | +834 | 75 |  |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 为AI编程代理提供跨会话持久记忆压缩与检索 | CLI工具 | TypeScript | 123.8k | +841 | 75 |  |
-| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 面向 AI 编程代理的软件设计评审插件，用全新上下文审查设计文档。 | 其他 | Python | 27.9k | +684 | 74 |  |
-| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 开源Grok Bot替代品：聊天式多AI智能体桌面应用，可操作电脑 | 桌面应用 | TypeScript | 33.0k | +690 | 74 |  |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 让编码智能体分块形式化验证并生成可交付代码的技能 | CLI工具 | JavaScript | 9.1k | +1.7k | 77 |  |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 让编码 AI 助手用更少 token 回答并压缩输入，降低使用成本 | CLI工具 | Go | 128.3k | +1.3k | 76 |  |
+| [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 可自托管的开源AI同事平台，为每个智能体分配独立电脑并审计其操作。 | 自托管服务 | TypeScript | 16.7k | +865 | 76 |  |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 为 AI 编程代理提供工程化技能包，覆盖从需求到上线的开发流程。 | 资源列表 | JavaScript | 126.3k | +1.2k | 76 |  |
+| [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | 检测并修复应用界面中过度AI生成感的UI/UX问题的智能体技能与CLI | CLI工具 | JavaScript | 5.1k | +1.1k | 76 |  |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 把学习主题变成可玩浏览器游戏的 AI 智能体工具链 | CLI工具 | JavaScript | 9.1k | +1.1k | 76 |  |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 基于多智能体LLM协作的金融交易分析框架，模拟投研团队分工决策。 | 框架 | TypeScript | 127.1k | +641 | 75 |  |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 为AI编程代理提供跨会话持久记忆压缩与检索 | CLI工具 | TypeScript | 123.9k | +808 | 75 |  |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 为 AI 编程助手提供 UI/UX 设计知识与设计系统生成能力的技能。 | CLI工具 | Python | 167.7k | +1.3k | 75 |  |
+| [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) | 用AI智能体规划并教授课程，构建跨会话知识图谱。 | 桌面应用 | TypeScript | 18.9k | +790 | 75 |  |
+| [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | 开源智能编码 Agent 运行时，提供终端 TUI、CLI 与多语言 SDK。 | CLI工具 | TypeScript | 4.0k | +348 | 74 |  |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | Claude Code 的开源 SEO 审计插件，内置多智能体和 30 条命令。 | 其他 | Python | 36.3k | +674 | 74 |  |
-| [future-agi/omega](https://github.com/future-agi/omega) | 面向长期运行、自我改进的自主多智能体团队的开源 TypeScript 框架 | 框架 | TypeScript | 2.7k | +1.6k | 74 |  |
-| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 为编码智能体提供终端运行时的多路复用器 | CLI工具 | Rust | 56.2k | +668 | 74 |  |
-| [wangzan101/Mika](https://github.com/wangzan101/Mika) | 安卓端AI助手，通过无障碍控制手机应用和网页完成任务。 | 移动应用 | Kotlin | 12.0k | +581 | 74 |  |
-| [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Salesforce 官方 Agent 技能与插件库，让 Claude Code、Codex 等 AI 工具生成并部署 Salesforce 应用。 | 其他 | Python | 1.8k | +151 | 73 |  |
-| [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | 用于制作像素画游戏与动画的智能体技能，含WebGL2引擎与Node工具 | 其他 | JavaScript | 3.4k | +443 | 72 |  |
-| [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | 面向编码智能体的跨会话 token 成本优化插件 | 其他 | Python | 9.6k | +427 | 72 |  |
-| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 卡兹克开源的 7 个 AI Agent Skill 合集，覆盖多模型协作、磁盘分析、AI 资讯与写作等场景 | 其他 | Python | 24.4k | +587 | 72 |  |
+| [future-agi/omega](https://github.com/future-agi/omega) | 面向长期运行、自我改进的自主多智能体团队的开源 TypeScript 框架 | 框架 | TypeScript | 2.9k | +1.5k | 74 |  |
+| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 面向 AI 编程代理的软件设计评审插件，用全新上下文审查设计文档。 | 其他 | Python | 28.0k | +668 | 74 |  |
+| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 为编码智能体提供终端运行时的多路复用器 | CLI工具 | Rust | 56.2k | +608 | 74 |  |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 开源Grok Bot替代品：聊天式多AI智能体桌面应用，可操作电脑 | 桌面应用 | TypeScript | 33.2k | +609 | 74 |  |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | Pi 是一个可扩展的编码 AI agent 工具包，包含统一 LLM API、agent 运行时与终端 CLI。 | CLI工具 | TypeScript | 128.7k | +963 | 74 |  |
+| [wangzan101/Mika](https://github.com/wangzan101/Mika) | 安卓端AI助手，通过无障碍控制手机应用和网页完成任务。 | 移动应用 | Kotlin | 12.0k | +553 | 73 |  |
+| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 卡兹克开源的 7 个 AI Agent Skill 合集，覆盖多模型协作、磁盘分析、AI 资讯与写作等场景 | 其他 | Python | 24.5k | +581 | 72 |  |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 为 Claude Code 提供角色化开发流程的斜杠命令工具集 | 其他 | TypeScript | 145.2k | +1.3k | 72 |  |
-| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 让 AI Agent 通过系统无障碍树读取并操作桌面应用的 CLI 工具 | CLI工具 | Rust | 29.4k | +404 | 72 |  |
+| [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | 用于制作像素画游戏与动画的智能体技能，含WebGL2引擎与Node工具 | 其他 | JavaScript | 3.5k | +404 | 72 |  |
 | [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot) | 为 DeepSeek Harness 提供多智能体机器人、群聊与记忆的插件。 | 桌面应用 | JavaScript | 10.8k | +394 | 72 |  |
+| [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | 免费开源的 Windows 语音助手，可语音问答并接管鼠标操作电脑 | 桌面应用 | Python | 3.2k | +893 | 72 |  |
 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | 用 Zig 编写的轻量无头浏览器，为 AI 代理与自动化提供 CDP 服务 | CLI工具 | Zig | 43.4k | +380 | 72 |  |
-| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 为 AI 代理提供浏览器自动化操作的 Rust CLI | CLI工具 | Rust | 56.7k | +379 | 72 |  |
-| [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | 免费开源的 Windows 语音助手，可语音问答并接管鼠标操作电脑 | 桌面应用 | Python | 2.8k | +814 | 72 |  |
+| [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | 自托管工作流平台，编排编码智能体执行任务并加入人工审批环节 | 自托管服务 | Go | 7.1k | +348 | 72 |  |
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 为 AI 代理提供浏览器自动化操作的 Rust CLI | CLI工具 | Rust | 56.7k | +349 | 72 |  |
+| [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | 面向编码智能体的跨会话 token 成本优化插件 | 其他 | Python | 9.6k | +326 | 72 |  |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 让 AI Agent 通过系统无障碍树读取并操作桌面应用的 CLI 工具 | CLI工具 | Rust | 29.4k | +332 | 72 |  |
+| [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Salesforce 官方 Agent 技能与插件库，让 Claude Code、Codex 等 AI 工具生成并部署 Salesforce 应用。 | 其他 | Python | 1.8k | +96 | 71 |  |
 | [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | 面向 AI 编程代理的开源技能合集，覆盖网页设计、知识检索和图像生成。 | 资源列表 | JavaScript | 17.0k | +313 | 71 |  |
-| [heydamir/unslop](https://github.com/heydamir/unslop) | 把 AI 味浓重的界面逐步改造成有设计感 UI 的 Claude/Codex 技能 | 其他 | JavaScript | 32.7k | +2.5k | 71 |  |
-| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 开源 AI Agent 聊天机器人平台，可接入 QQ、Telegram 等 IM 与多种大模型 | 自托管服务 | Python | 48.5k | +297 | 71 |  |
-| [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | 自托管工作流平台，编排编码智能体执行任务并加入人工审批环节 | 自托管服务 | Go | 7.0k | +297 | 71 |  |
-| [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | 可离线运行的 Python 多智能体框架，支持私有部署、工具与RAG | 框架 | Python | 10.6k | +130 | 71 |  |
-| [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | 为编码智能体压缩上下文，支持超长会话并大幅节省 token | CLI工具 | TypeScript | 9.6k | +240 | 70 |  |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 纯 Rust 逆向引擎，用 AI 代理分析网站、应用或游戏并重建类似项目 | 桌面应用 | Rust | 54.8k | +2.1k | 70 |  |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | 把 AI 味浓重的界面逐步改造成有设计感 UI 的 Claude/Codex 技能 | 其他 | JavaScript | 33.1k | +2.4k | 71 |  |
+| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 开源 AI Agent 聊天机器人平台，可接入 QQ、Telegram 等 IM 与多种大模型 | 自托管服务 | Python | 48.7k | +230 | 70 |  |
+| [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | 为编码智能体压缩上下文，支持超长会话并大幅节省 token | CLI工具 | TypeScript | 9.7k | +228 | 70 |  |
+| [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | 可离线运行的 Python 多智能体框架，支持私有部署、工具与RAG | 框架 | Python | 10.6k | +101 | 70 |  |
 | [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops) | DSH 底层操作插件，降低 Token 消耗与任务耗时。 | 其他 | JavaScript | 6.5k | +209 | 70 |  |
-| [yc-software/qm](https://github.com/yc-software/qm) | 面向团队的多人在线 AI 助手运行框架，可自托管并接入 Slack 与网页。 | 自托管服务 | TypeScript | 16.7k | +62 | 70 |  |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 纯 Rust 逆向引擎，用 AI 代理分析网站、应用或游戏并重建类似项目 | 桌面应用 | Rust | 55.1k | +1.9k | 70 |  |
+| [danielwh2/ply2d](https://github.com/danielwh2/ply2d) | Agent skill：把四视图像素画雕刻成可旋转的伪3D精灵堆叠，能导出切片、法线图和旋转精灵表。 | CLI工具 | TypeScript | 3.1k | +551 | 70 |  |
 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 用等距 SVG/WebGL 图解机器与复杂系统的 Agent 技能 | 其他 | JavaScript | 32.1k | +723 | 69 |  |
-| [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | 让命令行 Agent 在后台自动接活并按规则跟进，需拍板时推送卡片。 | 自托管服务 | TypeScript | 7.6k | +160 | 69 |  |
-| [lobehub/lobehub](https://github.com/lobehub/lobehub) | 可自托管的多智能体协作平台，将 AI 代理接入团队聊天并自动处理任务。 | 自托管服务 | TypeScript | 86.8k | +155 | 69 |  |
-| [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | 跨多种编码代理捕获会话历史并沉淀为可复用记忆的本地优先工具 | CLI工具 | Go | 4.5k | +61 | 68 |  |
-| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 开源终端 AI 编程代理，支持多模型、IDE 插件与聊天集成 | CLI工具 | TypeScript | 31.5k | +137 | 68 |  |
-| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 开源 AI 代码审查工具，可自动对 PR 生成描述、审查意见与改进建议。 | CLI工具 | Python | 17.2k | +123 | 68 |  |
-| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 为编码代理提供 132 套 Three.js/Canvas 动画风格模板，用纯代码生成讲解视频。 | 库 | HTML | 5.2k | +2.9k | 68 |  |
-| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | 评估 AI Agent 技能质量与安全，并量化其对任务效果的影响 | CLI工具 | Python | 5.1k | +103 | 67 |  |
+| [yc-software/qm](https://github.com/yc-software/qm) | 面向团队的多人在线 AI 助手运行框架，可自托管并接入 Slack 与网页。 | 自托管服务 | TypeScript | 16.7k | +52 | 69 |  |
+| [lobehub/lobehub](https://github.com/lobehub/lobehub) | 可自托管的多智能体协作平台，将 AI 代理接入团队聊天并自动处理任务。 | 自托管服务 | TypeScript | 86.9k | +150 | 69 |  |
+| [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | 跨多种编码代理捕获会话历史并沉淀为可复用记忆的本地优先工具 | CLI工具 | Go | 4.6k | +56 | 68 |  |
+| [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | 让命令行 Agent 在后台自动接活并按规则跟进，需拍板时推送卡片。 | 自托管服务 | TypeScript | 7.6k | +126 | 68 |  |
+| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 开源终端 AI 编程代理，支持多模型、IDE 插件与聊天集成 | CLI工具 | TypeScript | 31.5k | +127 | 68 |  |
+| [google/skills](https://github.com/google/skills) | 面向 Google 产品的 Agent Skills 集合，可通过 npx 安装使用。 | 资源列表 | Python | 26.9k | +696 | 68 |  |
+| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 为编码代理提供 132 套 Three.js/Canvas 动画风格模板，用纯代码生成讲解视频。 | 库 | HTML | 5.5k | +2.8k | 68 |  |
+| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 开源 AI 代码审查工具，可自动对 PR 生成描述、审查意见与改进建议。 | CLI工具 | Python | 17.2k | +115 | 68 |  |
 | [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) | 让 AI Agent 用一页可读 HTML 回答复杂问题，自带 CLI 渲染。 | CLI工具 | JavaScript | 7.1k | +101 | 67 |  |
-| [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram) | 用一句话描述技术栈，生成带官方图标的架构图 | 其他 | TypeScript | 3.4k | +96 | 67 |  |
-| [block/buzz](https://github.com/block/buzz) | 可自托管的协作空间，让人与 AI Agent 在同一频道协作 | 自托管服务 | Rust | 38.2k | +94 | 67 |  |
-| [garrytan/gbrain](https://github.com/garrytan/gbrain) | 为AI代理提供可自托管的持久记忆与知识检索服务 | 自托管服务 | TypeScript | 34.6k | +241 | 66 |  |
-| [govijr/terminal-mac](https://github.com/govijr/terminal-mac) | 在终端中运行并控制独立 macOS 虚拟机，供 AI 代理执行计算机操作。 | CLI工具 | Swift | 3.2k | +63 | 66 |  |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 把本地编程智能体变成AI游戏工作室，可改模板并发布小游戏 | Web应用 | TypeScript | 7.4k | +517 | 66 |  |
-| [xikhar/papercraft](https://github.com/xikhar/papercraft) | 生成纸质立体书风格游戏、网页与动画的 Agent 技能 | 库 | JavaScript | 5.1k | +452 | 65 |  |
-| [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) | 多智能体框架，将研究思路与实验日志自动写成 LaTeX 论文。 | 框架 | Python | 8.1k | +442 | 65 |  |
-| [google/skills](https://github.com/google/skills) | 面向 Google 产品的 Agent Skills 集合，可通过 npx 安装使用。 | 资源列表 | Python | 26.5k | +413 | 65 |  |
-| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 面向编码智能体的网页设计技能，避免生成千篇一律的 AI 风格页面。 | 其他 | CSS | 72.0k | +1.6k | 65 |  |
+| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | 评估 AI Agent 技能质量与安全，并量化其对任务效果的影响 | CLI工具 | Python | 5.1k | +86 | 67 |  |
+| [block/buzz](https://github.com/block/buzz) | 可自托管的协作空间，让人与 AI Agent 在同一频道协作 | 自托管服务 | Rust | 38.2k | +79 | 66 |  |
+| [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram) | 用一句话描述技术栈，生成带官方图标的架构图 | 其他 | TypeScript | 3.4k | +78 | 66 |  |
+| [garrytan/gbrain](https://github.com/garrytan/gbrain) | 为AI代理提供可自托管的持久记忆与知识检索服务 | 自托管服务 | TypeScript | 34.6k | +198 | 66 |  |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 把本地编程智能体变成AI游戏工作室，可改模板并发布小游戏 | Web应用 | TypeScript | 7.5k | +470 | 65 |  |
+| [govijr/terminal-mac](https://github.com/govijr/terminal-mac) | 在终端中运行并控制独立 macOS 虚拟机，供 AI 代理执行计算机操作。 | CLI工具 | Swift | 3.2k | +54 | 65 |  |
+| [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) | 多智能体框架，将研究思路与实验日志自动写成 LaTeX 论文。 | 框架 | Python | 8.2k | +433 | 65 |  |
+| [xikhar/papercraft](https://github.com/xikhar/papercraft) | 生成纸质立体书风格游戏、网页与动画的 Agent 技能 | 库 | JavaScript | 5.1k | +399 | 65 |  |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 面向编码智能体的网页设计技能，避免生成千篇一律的 AI 风格页面。 | 其他 | CSS | 72.2k | +1.5k | 64 |  |
 | [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | 基于 pi 代理的 AI 编程 IDE，提供隔离工作区与规格驱动开发。 | 桌面应用 | TypeScript | 8.6k | +40 | 64 |  |
-| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 将流程、想法或现有目录设计成文件夹式 Agent 工作区 | 其他 | Python | 14.6k | +2.2k | 64 |  |
-| [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | 可在个人电脑本地运行的开源 AI 个人助手，具备本地模型与长期记忆 | 桌面应用 | TypeScript | 6.9k | +35 | 64 |  |
-| [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | 面向 UI 设计的 AI 智能体技能合集，覆盖排版、配色、无障碍与布局。 | 资源列表 | Markdown | 14.4k | +286 | 64 |  |
+| [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | 面向 UI 设计的 AI 智能体技能合集，覆盖排版、配色、无障碍与布局。 | 资源列表 | Markdown | 14.5k | +307 | 64 |  |
+| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 将流程、想法或现有目录设计成文件夹式 Agent 工作区 | 其他 | Python | 14.8k | +1.9k | 64 |  |
 | [alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | 面向编码 Agent 的艺术动画 Skill，用代码生成多风格动画。 | 其他 | JavaScript | 8.9k | +262 | 63 |  |
-| [anthropics/skills](https://github.com/anthropics/skills) | Claude 的 Agent Skills 示例与规范集合，可安装为插件扩展专项能力。 | 其他 | Python | 210.7k | +2.6k | 63 |  |
-| [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | Jane Street 的 AI Agent 技能合集，目前含苏格拉底式导师技能。 | 资源列表 |  | 21.2k | +2.3k | 63 |  |
-| [danielwh2/ply2d](https://github.com/danielwh2/ply2d) | Agent skill：把四视图像素画雕刻成可旋转的伪3D精灵堆叠，能导出切片、法线图和旋转精灵表。 | CLI工具 | TypeScript | 3.0k | +574 | 62 |  |
-| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 将 Claude Code 配置成游戏开发工作室的多智能体工作流模板 | 其他 | Shell | 44.0k | +745 | 62 |  |
+| [anthropics/skills](https://github.com/anthropics/skills) | Claude 的 Agent Skills 示例与规范集合，可安装为插件扩展专项能力。 | 其他 | Python | 211.0k | +2.5k | 63 |  |
+| [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | Jane Street 的 AI Agent 技能合集，目前含苏格拉底式导师技能。 | 资源列表 |  | 21.3k | +2.1k | 62 |  |
+| [google-research/harness2](https://github.com/google-research/harness2) | 递归优化智能体 harness 的框架，自动改进提示、工具与记忆配置 | 框架 | Python | 32.7k | +3.6k | 62 |  |
+| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 将 Claude Code 配置成游戏开发工作室的多智能体工作流模板 | 其他 | Shell | 44.1k | +704 | 62 |  |
 | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | 为 Claude Cowork/Code 提供按岗位定制的技能与工具连接插件集。 | 其他 | Python | 38.5k | +456 | 61 |  |
-| [google-research/harness2](https://github.com/google-research/harness2) | 递归优化智能体 harness 的框架，自动改进提示、工具与记忆配置 | 框架 | Python | 31.9k | +3.1k | 60 |  |
-| [modelflare-ai/AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) | 本地优先的多模型 AI 机器人桌面应用，可接入聊天渠道并操作电脑。 | 桌面应用 | TypeScript | 5.4k | +10 | 60 |  |
-| [sarpstar/cinecode](https://github.com/sarpstar/cinecode) | 让 AI 编码代理写剧本、用代码渲染画面与声音并输出 MP4 的电影生成工具 | 其他 | Python | 3.6k | +86 | 59 |  |
+| [sarpstar/cinecode](https://github.com/sarpstar/cinecode) | 让 AI 编码代理写剧本、用代码渲染画面与声音并输出 MP4 的电影生成工具 | 其他 | Python | 3.6k | +96 | 60 |  |
+| [modelflare-ai/AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) | 本地优先的多模型 AI 机器人桌面应用，可接入聊天渠道并操作电脑。 | 桌面应用 | TypeScript | 5.4k | +9 | 59 |  |
 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 让 AI 编码代理为任意 PC 游戏制作模组的技能与工具集 | 其他 | Python | 10.2k | +81 | 59 |  |
-| [ibelick/skills](https://github.com/ibelick/skills) | 面向编码 Agent 的 UI 与设计类技能合集，涵盖取色、截图框、无障碍审计等。 | 资源列表 | JavaScript | 3.7k | +461 | 58 |  |
 | [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) | 为 AI 编码工具提供可安装的落地页设计技能规则 | 资源列表 | Python | 17.8k | +198 | 57 |  |
+| [ibelick/skills](https://github.com/ibelick/skills) | 面向编码 Agent 的 UI 与设计类技能合集，涵盖取色、截图框、无障碍审计等。 | 资源列表 | JavaScript | 3.8k | +387 | 57 |  |
 | [expo/skills](https://github.com/expo/skills) | Expo 官方 AI 编码代理技能集，覆盖 Expo 与 EAS 开发部署。 | 资源列表 | Python | 4.4k | +27 | 55 |  |
-| [elvarofficial/teardown](https://github.com/elvarofficial/teardown) | 把任意机械变成可拆解3D模拟网页的 Claude Code 技能 | 其他 | JavaScript | 5.4k | +225 | 55 |  |
-| [t3dotgg/tstack](https://github.com/t3dotgg/tstack) | 面向 Claude Code 和 Codex 的日常开发 Agent 技能集合。 | 其他 | Python | 5.4k | +678 | 55 |  |
+
+<h2 class="radar-sub-heading">AI应用（22）</h2>
+
+| 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
+|---|---|---|---|---|---|---|---|
+| [google/GNM](https://github.com/google/GNM) | 开源3D参数化人头模型与单目图像/视频拟合工具链，支持多框架后端。 | 库 | Python | 8.5k | +12.4k | 90 |  |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | 面向大模型的生成式 UI 框架，用紧凑语言流式渲染模型生成的界面。 | 框架 | TypeScript | 24.9k | +829 | 89 |  |
+| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 本地优先的开源 AI 会议笔记桌面应用，无需机器人入会，数据存本地。 | 桌面应用 | Rust | 13.4k | +4.8k | 88 |  |
+| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | 集聊天、图像视频生成与编码代理于一体的本地 AI 桌面应用 | 桌面应用 | TypeScript | 10.1k | +596 | 85 |  |
+| [PopostAI/popost](https://github.com/PopostAI/popost) | 将社交平台爆款视频或图文链接交给AI Agent，二创为可编辑项目。 | CLI工具 | TypeScript | 9.2k | +6.6k | 82 |  |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 本地开源的 ElevenLabs 替代品，支持语音克隆、配音、转写和有声书制作。 | 桌面应用 | Python | 134.3k | +4.9k | 81 |  |
+| [ruvnet/RuView](https://github.com/ruvnet/RuView) | 用WiFi信号实现穿墙人体感知、呼吸心率监测与智能家居联动 | 自托管服务 | Rust | 109.9k | +2.3k | 78 |  |
+| [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | LLM 驱动的多市场股票分析系统，生成决策仪表盘并自动推送。 | Web应用 | Python | 78.6k | +1.2k | 77 |  |
+| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 用 AI 将文档或主题生成可原生编辑的 PowerPoint 演示文稿 | CLI工具 | Python | 85.9k | +1.5k | 77 |  |
+| [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | 把任意主题或文档一键生成多智能体互动课堂的开源 AI 教学平台 | Web应用 | TypeScript | 48.8k | +1.3k | 76 |  |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 基于多智能体与RAG的个性化AI导师和学习工作台 | Web应用 | Python | 68.7k | +1.2k | 76 |  |
+| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 开源 AI 原生录屏工具，将屏幕与语音转为转录、关键时刻和截图供 Agent 使用。 | 桌面应用 | Rust | 5.2k | +1.2k | 76 |  |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 输入主题即可自动生成脚本、素材、字幕和配乐的AI短视频工具 | Web应用 | Python | 149.9k | +880 | 75 |  |
+| [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 面向个人投资者的 Claude 交易工作流技能包，覆盖市场分析、复盘与风控。 | 其他 | Python | 11.2k | +190 | 73 |  |
+| [XinaTian/MROffice](https://github.com/XinaTian/MROffice) | 开源 AI 办公套件编辑器，支持文档表格演示 PDF，AI 可编辑 Office 文件。 | Web应用 | TypeScript | 4.9k | +439 | 72 |  |
+| [AienTech/dossier](https://github.com/AienTech/dossier) | 自托管求职管理应用，用 LLM 根据个人档案为每份工作生成定制简历和求职信。 | 自托管服务 | TypeScript | 6.3k | +313 | 71 |  |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 将 AI 编程助手变成视频制作工作室，自动完成脚本、素材、剪辑与渲染。 | 框架 | Python | 90.3k | +2.6k | 71 |  |
+| [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | 本地运行的私密 AI 会议笔记与转写桌面应用，无需会议机器人。 | 桌面应用 | TypeScript | 5.2k | +276 | 71 |  |
+| [wquguru/cicada](https://github.com/wquguru/cicada) | 跨平台实时字幕、同声传译与 AI 会议纪要工具 | 桌面应用 | Swift | 4.8k | +172 | 69 |  |
+| [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) | 用 Claude/Codex 把代码库画成可交互架构地图 | CLI工具 | JavaScript | 8.6k | +254 | 66 |  |
+| [ARahim3/DigUp](https://github.com/ARahim3/DigUp) | 本地多模态文件语义搜索桌面应用，用自然语言查找照片、音频、视频和文档。 | 桌面应用 | Swift | 7.1k | +226 | 65 |  |
+| [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | 基于 DeepSeek API 的静态网页聊天应用，浏览器直连 API。 | Web应用 | TypeScript | 5.9k | +50 | 61 |  |
 
 <h2 class="radar-sub-heading">模型推理与部署（21）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 在本地 GPU、内存和 SSD 间分层运行大模型的推理引擎。 | 桌面应用 | Rust | 24.0k | +4.3k | 95 |  |
-| [jesdga95/basalt](https://github.com/jesdga95/basalt) | 面向 NVIDIA Blackwell 的本地大模型推理引擎，兼容 OpenAI/Anthropic API | 自托管服务 | C++ | 9.3k | +2.1k | 92 |  |
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 一键在消费级电脑本地运行大模型的推理引擎与桌面应用。 | 桌面应用 | C++ | 67.5k | +4.0k | 88 |  |
-| [jundot/omlx](https://github.com/jundot/omlx) | 面向 Apple Silicon 的本地 LLM 推理服务器，支持连续批处理与 SSD KV 缓存。 | 自托管服务 | Python | 26.1k | +365 | 83 |  |
-| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检测硬件并推荐可本地运行的 LLM 模型与量化方案 | CLI工具 | Rust | 41.8k | +1.0k | 80 |  |
-| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 开源工具包，用于优化和部署深度学习模型推理。 | 库 | C++ | 13.9k | +48 | 77 |  |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 用 C/C++ 实现的高性能 LLM 本地推理引擎，支持多硬件与量化 | 库 | C++ | 140.2k | +970 | 77 |  |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 在本地 GPU、内存和 SSD 间分层运行大模型的推理引擎。 | 桌面应用 | Rust | 24.5k | +3.6k | 94 |  |
+| [jesdga95/basalt](https://github.com/jesdga95/basalt) | 面向 NVIDIA Blackwell 的本地大模型推理引擎，兼容 OpenAI/Anthropic API | 自托管服务 | C++ | 9.5k | +1.9k | 92 |  |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 一键在消费级电脑本地运行大模型的推理引擎与桌面应用。 | 桌面应用 | C++ | 68.1k | +3.4k | 87 |  |
+| [jundot/omlx](https://github.com/jundot/omlx) | 面向 Apple Silicon 的本地 LLM 推理服务器，支持连续批处理与 SSD KV 缓存。 | 自托管服务 | Python | 26.2k | +318 | 83 |  |
+| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检测硬件并推荐可本地运行的 LLM 模型与量化方案 | CLI工具 | Rust | 41.8k | +606 | 78 |  |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 用 C/C++ 实现的高性能 LLM 本地推理引擎，支持多硬件与量化 | 库 | C++ | 140.3k | +921 | 76 |  |
 | [JustVugg/colibri](https://github.com/JustVugg/colibri) | 纯 C 编写的 MoE 推理引擎，专家权重从磁盘流式加载，让普通硬件也能跑超大模型 | CLI工具 | C | 57.1k | +1.1k | 76 |  |
-| [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | vLLM 的华为昇腾 NPU 硬件插件，让大模型推理无缝运行在昇腾 NPU 上。 | 库 | Python | 3.6k | +303 | 75 |  |
-| [sfumato-ai/tela](https://github.com/sfumato-ai/tela) | C++/CUDA 单二进制推理引擎，低显存加速 MiniMax-H3 视频与图像生成 | CLI工具 | C++ | 2.8k | +842 | 72 |  |
-| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 命令行工具检测硬件并自动挑选、安装和调优本地无审查大模型 | CLI工具 | Python | 8.4k | +1.7k | 70 |  |
-| [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) | 解锁 GeForce 显卡被限制的 Tensor Core 算力，提升 AI 训练与推理速度 | 其他 | C | 24.6k | +572 | 69 |  |
-| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 用纯 x86-64 汇编实现 Qwen3 推理、裸机系统和 Mini-GPT 训练 | CLI工具 | Assembly | 9.4k | +1.1k | 68 |  |
-| [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | 百度开源多模态模型，将图片重绘为可编辑SVG | 模型或数据集 | Python | 5.9k | +691 | 67 |  |
-| [ashhart/TensorFold](https://github.com/ashhart/TensorFold) | 用 Zig 编写的本地 LLM 推理与服务引擎，支持 Metal、CUDA 和 Vulkan。 | CLI工具 | Zig | 2.8k | +79 | 66 |  |
-| [weave-os/router](https://github.com/weave-os/router) | 面向智能体应用的模型路由代理，按请求选择模型以降低成本 | 自托管服务 | Go | 6.5k | +52 | 66 |  |
+| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 开源工具包，用于优化和部署深度学习模型推理。 | 库 | C++ | 13.9k | +42 | 76 |  |
+| [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | vLLM 的华为昇腾 NPU 硬件插件，让大模型推理无缝运行在昇腾 NPU 上。 | 库 | Python | 3.6k | +268 | 75 |  |
+| [sfumato-ai/tela](https://github.com/sfumato-ai/tela) | C++/CUDA 单二进制推理引擎，低显存加速 MiniMax-H3 视频与图像生成 | CLI工具 | C++ | 2.8k | +511 | 73 |  |
+| [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) | 解锁 GeForce 显卡被限制的 Tensor Core 算力，提升 AI 训练与推理速度 | 其他 | C | 24.6k | +555 | 69 |  |
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 命令行工具检测硬件并自动挑选、安装和调优本地无审查大模型 | CLI工具 | Python | 8.4k | +1.4k | 69 |  |
+| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 用纯 x86-64 汇编实现 Qwen3 推理、裸机系统和 Mini-GPT 训练 | CLI工具 | Assembly | 9.4k | +767 | 67 |  |
+| [ashhart/TensorFold](https://github.com/ashhart/TensorFold) | 用 Zig 编写的本地 LLM 推理与服务引擎，支持 Metal、CUDA 和 Vulkan。 | CLI工具 | Zig | 2.8k | +76 | 66 |  |
+| [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | 百度开源多模态模型，将图片重绘为可编辑SVG | 模型或数据集 | Python | 6.0k | +564 | 66 |  |
+| [antirez/ds4](https://github.com/antirez/ds4) | 专为 DeepSeek 等大模型优化的本地推理引擎，支持 Metal/CUDA/ROCm。 | CLI工具 | C | 25.2k | +775 | 66 |  |
+| [weave-os/router](https://github.com/weave-os/router) | 面向智能体应用的模型路由代理，按请求选择模型以降低成本 | 自托管服务 | Go | 6.5k | +41 | 66 |  |
 | [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | 在个人电脑上本地高效运行大规模 MoE 模型的边缘推理引擎 | 框架 | Python | 18.0k | +45 | 64 |  |
-| [nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan) | 用 ncnn 与 Vulkan 在本地推理 MiniMax-H3，从文本、关键帧或多模态参考生成视频与立体声音频 | CLI工具 | C++ | 2.7k | +259 | 63 |  |
+| [nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan) | 用 ncnn 与 Vulkan 在本地推理 MiniMax-H3，从文本、关键帧或多模态参考生成视频与立体声音频 | CLI工具 | C++ | 2.9k | +350 | 64 |  |
 | [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) | 纯 C99 实现的 CPU 推理引擎，可在 8GB 内存流式运行 Kimi K3 | CLI工具 | C | 13.4k | +116 | 63 |  |
-| [antirez/ds4](https://github.com/antirez/ds4) | 专为 DeepSeek 等大模型优化的本地推理引擎，支持 Metal/CUDA/ROCm。 | CLI工具 | C | 25.2k | +606 | 62 |  |
-| [ggml-org/ggml](https://github.com/ggml-org/ggml) | 无依赖的 C/C++ 张量库，为机器学习提供可移植的高效计算与量化支持。 | 库 | C++ | 16.4k | +39 | 60 |  |
+| [ggml-org/ggml](https://github.com/ggml-org/ggml) | 无依赖的 C/C++ 张量库，为机器学习提供可移植的高效计算与量化支持。 | 库 | C++ | 16.4k | +32 | 59 |  |
 
-<h2 class="radar-sub-heading">AI应用（21）</h2>
-
-| 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
-|---|---|---|---|---|---|---|---|
-| [thesysdev/openui](https://github.com/thesysdev/openui) | 面向大模型的生成式 UI 框架，用紧凑语言流式渲染模型生成的界面。 | 框架 | TypeScript | 24.8k | +1.1k | 90 |  |
-| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | 集聊天、图像视频生成与编码代理于一体的本地 AI 桌面应用 | 桌面应用 | TypeScript | 10.1k | +995 | 87 |  |
-| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 本地优先的开源 AI 会议笔记桌面应用，无需机器人入会，数据存本地。 | 桌面应用 | Rust | 12.8k | +4.9k | 87 |  |
-| [google/GNM](https://github.com/google/GNM) | 开源3D参数化人头模型与单目图像/视频拟合工具链，支持多框架后端。 | 库 | Python | 7.3k | +5.5k | 83 |  |
-| [PopostAI/popost](https://github.com/PopostAI/popost) | 将社交平台爆款视频或图文链接交给AI Agent，二创为可编辑项目。 | CLI工具 | TypeScript | 8.3k | +6.6k | 82 |  |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 本地开源的 ElevenLabs 替代品，支持语音克隆、配音、转写和有声书制作。 | 桌面应用 | Python | 133.6k | +4.9k | 81 |  |
-| [ruvnet/RuView](https://github.com/ruvnet/RuView) | 用WiFi信号实现穿墙人体感知、呼吸心率监测与智能家居联动 | 自托管服务 | Rust | 109.0k | +1.6k | 77 |  |
-| [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | LLM 驱动的多市场股票分析系统，生成决策仪表盘并自动推送。 | Web应用 | Python | 78.4k | +1.0k | 77 |  |
-| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 用 AI 将文档或主题生成可原生编辑的 PowerPoint 演示文稿 | CLI工具 | Python | 85.9k | +1.5k | 77 |  |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 基于多智能体与RAG的个性化AI导师和学习工作台 | Web应用 | Python | 68.7k | +1.2k | 76 |  |
-| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 开源 AI 原生录屏工具，将屏幕与语音转为转录、关键时刻和截图供 Agent 使用。 | 桌面应用 | Rust | 5.0k | +1.2k | 76 |  |
-| [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | 把任意主题或文档一键生成多智能体互动课堂的开源 AI 教学平台 | Web应用 | TypeScript | 47.6k | +1.1k | 76 |  |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 输入主题即可自动生成脚本、素材、字幕和配乐的AI短视频工具 | Web应用 | Python | 149.9k | +880 | 75 |  |
-| [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 面向个人投资者的 Claude 交易工作流技能包，覆盖市场分析、复盘与风控。 | 其他 | Python | 11.2k | +197 | 75 |  |
-| [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | 本地运行的私密 AI 会议笔记与转写桌面应用，无需会议机器人。 | 桌面应用 | TypeScript | 5.2k | +313 | 71 |  |
-| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 将 AI 编程助手变成视频制作工作室，自动完成脚本、素材、剪辑与渲染。 | 框架 | Python | 90.3k | +2.6k | 71 |  |
-| [AienTech/dossier](https://github.com/AienTech/dossier) | 自托管求职管理应用，用 LLM 根据个人档案为每份工作生成定制简历和求职信。 | 自托管服务 | TypeScript | 6.0k | +296 | 71 |  |
-| [wquguru/cicada](https://github.com/wquguru/cicada) | 跨平台实时字幕、同声传译与 AI 会议纪要工具 | 桌面应用 | Swift | 4.8k | +210 | 70 |  |
-| [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) | 用 Claude/Codex 把代码库画成可交互架构地图 | CLI工具 | JavaScript | 8.6k | +338 | 67 |  |
-| [ARahim3/DigUp](https://github.com/ARahim3/DigUp) | 本地多模态文件语义搜索桌面应用，用自然语言查找照片、音频、视频和文档。 | 桌面应用 | Swift | 7.1k | +226 | 65 |  |
-| [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) | 基于 DeepSeek API 的静态网页聊天应用，浏览器直连 API。 | Web应用 | TypeScript | 5.9k | +73 | 62 |  |
-
-<h2 class="radar-sub-heading">MCP与工具集成（16）</h2>
+<h2 class="radar-sub-heading">MCP与工具集成（17）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 本地插件将工具输出存入 SQLite，减少编码代理上下文占用。 | 其他 | JavaScript | 43.8k | +3.4k | 94 |  |
-| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 为编码助手提供本地 FFmpeg 视频剪辑工具的 MCP 服务 | CLI工具 | Python | 18.5k | +1.7k | 90 |  |
-| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 面向 Stitch MCP 的 Agent Skills 集合，用于在编码代理中生成和管理设计。 | 库 | TypeScript | 18.7k | +575 | 88 |  |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 让编码代理通过 MCP 控制并调试 Chrome 浏览器的工具 | CLI工具 | TypeScript | 64.1k | +389 | 86 |  |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 面向AI代理的纯Rust无头3D建模引擎，提供CLI、WASM与MCP服务 | CLI工具 | Rust | 35.5k | +9.2k | 83 |  |
-| [cursor/plugins](https://github.com/cursor/plugins) | Cursor 官方插件规范与插件集合，用于扩展 AI 编程助手能力。 | 其他 | TypeScript | 27.0k | +2.2k | 77 |  |
-| [Bndrwe/bob](https://github.com/Bndrwe/bob) | 面向 AI 智能体的 3D 建模、灯光与路径追踪渲染引擎 | CLI工具 | Python | 2.9k | +2.9k | 76 |  |
-| [scenario-labs/skills](https://github.com/scenario-labs/skills) | 让 AI 编程代理通过 Scenario MCP 生成图像、视频、音频和 3D 素材的技能集。 | 其他 | Python | 5.9k | +768 | 76 |  |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 把任意网站和登录态 Chrome 变成 AI Agent 可调用的 CLI | CLI工具 | JavaScript | 33.7k | +243 | 75 |  |
-| [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | Antigravity的MCP加速插件，减少LLM轮次与token消耗。 | 其他 | TypeScript | 6.2k | +504 | 73 |  |
-| [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | 让编程 AI 智能体听得懂声音：音频描述、匹配、评测与代码合成音效 | CLI工具 | Python | 7.6k | +448 | 73 |  |
-| [DIYgod/pinky](https://github.com/DIYgod/pinky) | 让 AI 代理通过 MCP 操作 iPhone/Android，关键步骤需人工审批 | 桌面应用 | Go | 3.6k | +134 | 68 |  |
-| [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Windows 常驻命令执行器与 MCP 服务，加速 AI 编程代理 | CLI工具 | Rust | 2.8k | +301 | 67 |  |
-| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 通过 MCP 让 AI 助手配置和自动化 Home Assistant。 | 自托管服务 | Python | 8.5k | +84 | 67 |  |
-| [openai/plugins](https://github.com/openai/plugins) | OpenAI Codex 插件示例合集，展示 skills、MCP 等插件扩展写法。 | 资源列表 | JavaScript | 12.7k | +3.7k | 61 |  |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 本地插件将工具输出存入 SQLite，减少编码代理上下文占用。 | 其他 | JavaScript | 44.0k | +2.4k | 93 |  |
+| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 为编码助手提供本地 FFmpeg 视频剪辑工具的 MCP 服务 | CLI工具 | Python | 18.6k | +1.4k | 88 |  |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 面向 Stitch MCP 的 Agent Skills 集合，用于在编码代理中生成和管理设计。 | 库 | TypeScript | 18.8k | +535 | 87 |  |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 让编码代理通过 MCP 控制并调试 Chrome 浏览器的工具 | CLI工具 | TypeScript | 64.1k | +326 | 86 |  |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 面向AI代理的纯Rust无头3D建模引擎，提供CLI、WASM与MCP服务 | CLI工具 | Rust | 36.3k | +7.1k | 82 |  |
+| [Bndrwe/bob](https://github.com/Bndrwe/bob) | 面向 AI 智能体的 3D 建模、灯光与路径追踪渲染引擎 | CLI工具 | Python | 3.2k | +3.2k | 76 |  |
+| [scenario-labs/skills](https://github.com/scenario-labs/skills) | 让 AI 编程代理通过 Scenario MCP 生成图像、视频、音频和 3D 素材的技能集。 | 其他 | Python | 6.0k | +860 | 76 |  |
+| [cursor/plugins](https://github.com/cursor/plugins) | Cursor 官方插件规范与插件集合，用于扩展 AI 编程助手能力。 | 其他 | TypeScript | 27.2k | +1.7k | 76 |  |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 把任意网站和登录态 Chrome 变成 AI Agent 可调用的 CLI | CLI工具 | JavaScript | 33.7k | +198 | 74 |  |
+| [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | Antigravity的MCP加速插件，减少LLM轮次与token消耗。 | 其他 | TypeScript | 6.2k | +429 | 72 |  |
+| [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | 让编程 AI 智能体听得懂声音：音频描述、匹配、评测与代码合成音效 | CLI工具 | Python | 7.7k | +394 | 72 |  |
+| [DIYgod/pinky](https://github.com/DIYgod/pinky) | 让 AI 代理通过 MCP 操作 iPhone/Android，关键步骤需人工审批 | 桌面应用 | Go | 3.6k | +108 | 68 |  |
+| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 通过 MCP 让 AI 助手配置和自动化 Home Assistant。 | 自托管服务 | Python | 8.5k | +88 | 67 |  |
+| [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Windows 常驻命令执行器与 MCP 服务，加速 AI 编程代理 | CLI工具 | Rust | 2.8k | +271 | 67 |  |
+| [openai/plugins](https://github.com/openai/plugins) | OpenAI Codex 插件示例合集，展示 skills、MCP 等插件扩展写法。 | 资源列表 | JavaScript | 12.8k | +3.3k | 62 |  |
+| [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 让 AI Agent 通过 MCP 调用 150+ 安全工具，自动化渗透测试与漏洞发现。 | 自托管服务 | Python | 16.5k | +1.4k | 58 |  |
 | [spotify/portal-ai-plugins](https://github.com/spotify/portal-ai-plugins) | 把 Spotify Portal 接入 Claude Code、Cursor 等 AI 编程工具的插件集。 | 其他 | TypeScript | 3.6k | +45 | 57 |  |
 
 <h2 class="radar-sub-heading">模型训练与微调（5）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 本地运行和训练大模型及扩散模型的桌面应用，支持微调与部署。 | 桌面应用 | Python | 84.9k | +877 | 88 |  |
-| [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 从零训练64M小语言模型的开源项目，含完整训练链路与教程 | 库 | Python | 77.7k | +722 | 87 |  |
-| [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | 基于 PyTorch 的物理 AI 框架，用于构建、训练和部署科学计算代理模型 | 框架 | Python | 4.4k | +1.2k | 79 |  |
-| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 面向金融K线序列的开源基础模型，支持预测与微调。 | 模型或数据集 | Python | 50.5k | +1.2k | 66 |  |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 本地运行和训练大模型及扩散模型的桌面应用，支持微调与部署。 | 桌面应用 | Python | 85.0k | +673 | 87 |  |
+| [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 从零训练64M小语言模型的开源项目，含完整训练链路与教程 | 库 | Python | 77.7k | +560 | 85 |  |
+| [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | 基于 PyTorch 的物理 AI 框架，用于构建、训练和部署科学计算代理模型 | 框架 | Python | 4.4k | +954 | 78 |  |
+| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 面向金融K线序列的开源基础模型，支持预测与微调。 | 模型或数据集 | Python | 50.5k | +899 | 64 |  |
 | [kornia/kornia](https://github.com/kornia/kornia) | 基于 PyTorch 的可微计算机视觉库，提供图像处理与几何算法 | 库 | Python | 12.6k | +19 | 62 |  |
 
 <h2 class="radar-sub-heading">RAG与知识库（4）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 为 AI Agent 提供网页抓取、爬虫和搜索的开源 API | 自托管服务 | TypeScript | 222.8k | +2.4k | 91 |  |
-| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 面向 AI Agent 的可移植、可验证知识镜像框架，本地优先且无需向量库。 | 框架 | JavaScript | 1.3k | +1.4k | 78 |  |
-| [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | 为 LLM 与 Agent 构建语义本体和图推理层的 Python 框架 | 框架 | Python | 20.8k | +600 | 74 |  |
-| [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook) | 离线生存知识库桌面应用，含手册视频地图和本地AI问答 | 桌面应用 | Python | 3.4k | +45 | 64 |  |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 为 AI Agent 提供网页抓取、爬虫和搜索的开源 API | 自托管服务 | TypeScript | 223.2k | +2.3k | 90 |  |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 面向 AI Agent 的可移植、可验证知识镜像框架，本地优先且无需向量库。 | 框架 | JavaScript | 1.4k | +1.9k | 82 |  |
+| [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | 为 LLM 与 Agent 构建语义本体和图推理层的 Python 框架 | 框架 | Python | 20.8k | +517 | 73 |  |
+| [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook) | 离线生存知识库桌面应用，含手册视频地图和本地AI问答 | 桌面应用 | Python | 3.4k | +41 | 64 |  |

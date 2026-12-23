@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 7706,
+  "forks": 7743,
   "full_name": "mvanhorn/last30days-skill",
   "homepage": null,
   "install_hint": true,
@@ -40,21 +40,21 @@
   "last_seen": "2026-12-10",
   "latest_release": "v5.0.1",
   "license": "MIT",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "readme_chars": 39078,
   "readme_hash": "ac00d5174705",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2117,
+    "gain7": 1970,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 92.1,
-    "trending_days_30": 15,
+    "total": 91.8,
+    "trending_days_30": 14,
     "velocity": 0.77
   },
   "stars": {
@@ -87,7 +87,8 @@
     "2026-12-19": 85730,
     "2026-12-20": 85959,
     "2026-12-21": 86275,
-    "2026-12-22": 86592
+    "2026-12-22": 86592,
+    "2026-12-23": 86910
   },
   "topics": [
     "agent-skills",

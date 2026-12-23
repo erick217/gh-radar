@@ -32,7 +32,7 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 5516,
+  "forks": 5524,
   "full_name": "goharbor/harbor",
   "homepage": "https://goharbor.io",
   "install_hint": true,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-08",
   "latest_release": "v2.15.5",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-23",
   "readme_chars": 10588,
   "readme_hash": "ed91fd71da8d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 71,
+    "gain7": 67,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 67.5,
+    "total": 67.3,
     "trending_days_30": 1,
     "velocity": 0.43
   },
@@ -70,7 +70,8 @@
     "2026-12-19": 30223,
     "2026-12-20": 30231,
     "2026-12-21": 30234,
-    "2026-12-22": 30260
+    "2026-12-22": 30260,
+    "2026-12-23": 30273
   },
   "topics": [
     "cloud-native",

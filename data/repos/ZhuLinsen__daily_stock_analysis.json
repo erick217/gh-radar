@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-10",
   "fork": false,
-  "forks": 60302,
+  "forks": 60352,
   "full_name": "ZhuLinsen/daily_stock_analysis",
   "homepage": "https://dsa.zhulinsen.tech",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-12-22",
   "latest_release": "v3.36.0",
   "license": "MIT",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-22",
   "readme_chars": 12891,
   "readme_hash": "98a3c76bcbfa",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1025,
+    "gain7": 1172,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 76.9,
+    "total": 77.4,
     "trending_days_30": 1,
-    "velocity": 0.7
+    "velocity": 0.71
   },
   "stars": {
     "2026-11-10": 69318,
@@ -85,7 +85,8 @@
     "2026-12-19": 77570,
     "2026-12-20": 77668,
     "2026-12-21": 77772,
-    "2026-12-22": 78373
+    "2026-12-22": 78373,
+    "2026-12-23": 78578
   },
   "topics": [
     "a-stock",

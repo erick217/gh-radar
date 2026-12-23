@@ -29,10 +29,10 @@
   "contributors": 588,
   "created_at": "2019-04-11",
   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-  "details_at": "2026-12-16",
+  "details_at": "2026-12-23",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 1109,
+  "forks": 1117,
   "full_name": "aquasecurity/trivy",
   "homepage": "https://trivy.dev",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-19",
   "latest_release": "v0.77.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-22",
   "readme_chars": 5587,
   "readme_hash": "b100f8fae730",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1134,
-    "gain7_source": "snapshot-partial",
+    "gain7": 995,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 80.1,
+    "total": 79.6,
     "trending_days_30": 3,
-    "velocity": 0.71
+    "velocity": 0.7
   },
   "stars": {
     "2026-12-16": 40305,
@@ -63,7 +63,8 @@
     "2026-12-19": 41149,
     "2026-12-20": 41221,
     "2026-12-21": 41251,
-    "2026-12-22": 41277
+    "2026-12-22": 41277,
+    "2026-12-23": 41300
   },
   "topics": [
     "containers",

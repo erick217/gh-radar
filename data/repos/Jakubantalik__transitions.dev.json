@@ -1,0 +1,79 @@
+{
+  "ai": {
+    "at": "2026-12-23",
+    "category": "前端/UI组件",
+    "form": "库",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 npm CLI 和复制即用的 CSS 片段，文档完整，可直接集成到前端项目。",
+    "summary": "提供 43+ 可复用 CSS 过渡动效的库，支持 CLI 与 AI 技能接入。",
+    "tags": [
+      "CSS动效",
+      "UI组件",
+      "前端动画",
+      "Agent Skill",
+      "CLI"
+    ],
+    "usage": {
+      "completion_tokens": 309,
+      "cost_cny": 0.006514,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2008,
+      "prompt_tokens": 2648,
+      "reasoning_tokens": 219,
+      "total_tokens": 2957
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-04-21",
+  "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+  "details_at": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "fork": false,
+  "forks": 359,
+  "full_name": "Jakubantalik/transitions.dev",
+  "homepage": "https://transitions.dev/",
+  "install_hint": true,
+  "language": "HTML",
+  "last_seen": "2026-12-23",
+  "latest_release": null,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-22",
+  "readme_chars": 7361,
+  "readme_hash": "27ec04cfcd5f",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 381,
+    "gain7_source": "trending-daily",
+    "health": 0.4,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 55.4,
+    "trending_days_30": 1,
+    "velocity": 0.6
+  },
+  "stars": {
+    "2026-12-23": 7617
+  },
+  "topics": [
+    "design",
+    "motion",
+    "motionskill",
+    "product",
+    "skill",
+    "ui-design",
+    "ux",
+    "ux-design"
+  ],
+  "trending": {
+    "2026-12-23": {
+      "daily": 127
+    }
+  },
+  "url": "https://github.com/Jakubantalik/transitions.dev"
+}

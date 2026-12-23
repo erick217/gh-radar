@@ -37,25 +37,25 @@
   "homepage": "https://ibelick.com/skills",
   "install_hint": true,
   "language": "JavaScript",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-22",
   "readme_chars": 2321,
   "readme_hash": "434ae60b07fb",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 461,
+    "gain7": 387,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 57.7,
+    "total": 57.1,
     "trending_days_30": 0,
-    "velocity": 0.62
+    "velocity": 0.6
   },
   "stars": {
     "2026-12-08": 2678,
@@ -70,7 +70,8 @@
     "2026-12-19": 3505,
     "2026-12-20": 3521,
     "2026-12-21": 3539,
-    "2026-12-22": 3707
+    "2026-12-22": 3707,
+    "2026-12-23": 3766
   },
   "topics": [
     "skills"

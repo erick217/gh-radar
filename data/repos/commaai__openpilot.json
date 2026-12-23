@@ -32,37 +32,38 @@
   "details_at": "2026-12-17",
   "first_seen": "2026-12-17",
   "fork": false,
-  "forks": 11682,
+  "forks": 11694,
   "full_name": "commaai/openpilot",
   "homepage": "https://comma.ai/openpilot",
   "install_hint": false,
   "language": "Python",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-23",
   "latest_release": "v1.0",
   "license": "MIT",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "readme_chars": 8018,
   "readme_hash": "00b020011fb1",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1887,
+    "gain7": 1693,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.58,
     "practical": 1.0,
-    "total": 81.9,
-    "trending_days_30": 3,
-    "velocity": 0.76
+    "total": 82.9,
+    "trending_days_30": 4,
+    "velocity": 0.75
   },
   "stars": {
     "2026-12-17": 65146,
     "2026-12-19": 65904,
     "2026-12-20": 66267,
     "2026-12-21": 66407,
-    "2026-12-22": 66494
+    "2026-12-22": 66494,
+    "2026-12-23": 66597
   },
   "topics": [
     "advanced-driver-assistance-systems",
@@ -78,6 +79,9 @@
     },
     "2026-12-20": {
       "daily": 382
+    },
+    "2026-12-23": {
+      "weekly": 2160
     }
   },
   "url": "https://github.com/commaai/openpilot"

@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 577,
+  "forks": 582,
   "full_name": "jakubkrehel/skills",
   "homepage": "https://interfaces.dev/magazine/skills",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 286,
+    "gain7": 307,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 63.5,
+    "total": 63.8,
     "trending_days_30": 0,
-    "velocity": 0.57
+    "velocity": 0.58
   },
   "stars": {
     "2026-10-29": 9114,
@@ -97,7 +97,8 @@
     "2026-12-19": 14310,
     "2026-12-20": 14331,
     "2026-12-21": 14358,
-    "2026-12-22": 14434
+    "2026-12-22": 14434,
+    "2026-12-23": 14524
   },
   "topics": [],
   "trending": {

@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1311,
+  "forks": 1314,
   "full_name": "pengchujin/aerial-tv",
   "homepage": "https://aerial.qust.me",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-18",
   "latest_release": "v2.33",
   "license": "MIT",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-23",
   "readme_chars": 31876,
   "readme_hash": "930bc2726690",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 425,
+    "gain7": 398,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 72.4,
+    "total": 72.2,
     "trending_days_30": 0,
-    "velocity": 0.61
+    "velocity": 0.6
   },
   "stars": {
     "2026-10-29": 7674,
@@ -97,7 +97,8 @@
     "2026-12-19": 15052,
     "2026-12-20": 15096,
     "2026-12-21": 15134,
-    "2026-12-22": 15193
+    "2026-12-22": 15193,
+    "2026-12-23": 15264
   },
   "topics": [],
   "trending": {},

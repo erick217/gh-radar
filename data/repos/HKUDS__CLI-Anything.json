@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 6796,
+  "forks": 6811,
   "full_name": "HKUDS/CLI-Anything",
   "homepage": "https://clianything.cc/",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1684,
+    "gain7": 1377,
     "gain7_source": "snapshot",
     "health": 0.8,
     "included": true,
     "is_resource": false,
-    "persistence": 1.0,
+    "persistence": 0.93,
     "practical": 1.0,
-    "total": 86.3,
-    "trending_days_30": 10,
-    "velocity": 0.75
+    "total": 84.1,
+    "trending_days_30": 9,
+    "velocity": 0.73
   },
   "stars": {
     "2026-11-19": 60085,
@@ -85,7 +85,8 @@
     "2026-12-19": 74653,
     "2026-12-20": 74819,
     "2026-12-21": 75050,
-    "2026-12-22": 75250
+    "2026-12-22": 75250,
+    "2026-12-23": 75421
   },
   "topics": [],
   "trending": {

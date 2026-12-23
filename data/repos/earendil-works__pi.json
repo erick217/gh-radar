@@ -1,0 +1,70 @@
+{
+  "ai": {
+    "at": "2026-12-23",
+    "category": "AI/Agent",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 npm 包与 v1.11.0 版本，提供一键安装脚本和完整上手文档，可直接运行 pi 命令使用。",
+    "summary": "Pi 是一个可扩展的编码 AI agent 工具包，包含统一 LLM API、agent 运行时与终端 CLI。",
+    "tags": [
+      "AI Agent",
+      "编码代理",
+      "CLI",
+      "终端界面",
+      "LLM API"
+    ],
+    "usage": {
+      "completion_tokens": 191,
+      "cost_cny": 0.007636,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3041,
+      "prompt_tokens": 3681,
+      "reasoning_tokens": 88,
+      "total_tokens": 3872
+    }
+  },
+  "archived": false,
+  "contributors": 324,
+  "created_at": "2025-08-09",
+  "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+  "details_at": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "fork": false,
+  "forks": 16732,
+  "full_name": "earendil-works/pi",
+  "homepage": null,
+  "install_hint": true,
+  "language": "TypeScript",
+  "last_seen": "2026-12-23",
+  "latest_release": "v1.11.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-23",
+  "readme_chars": 11199,
+  "readme_hash": "010515ab7f9c",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 963,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 73.7,
+    "trending_days_30": 1,
+    "velocity": 0.69
+  },
+  "stars": {
+    "2026-12-23": 128683
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-23": {
+      "daily": 321
+    }
+  },
+  "url": "https://github.com/earendil-works/pi"
+}

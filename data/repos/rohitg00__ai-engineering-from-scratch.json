@@ -32,7 +32,7 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 15161,
+  "forks": 15171,
   "full_name": "rohitg00/ai-engineering-from-scratch",
   "homepage": "https://aiengineeringfromscratch.com",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 606,
+    "gain7": 564,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 75.0,
+    "total": 74.8,
     "trending_days_30": 1,
-    "velocity": 0.65
+    "velocity": 0.64
   },
   "stars": {
     "2026-12-08": 82136,
@@ -70,9 +70,11 @@
     "2026-12-19": 83619,
     "2026-12-20": 83695,
     "2026-12-21": 83773,
-    "2026-12-22": 83862
+    "2026-12-22": 83862,
+    "2026-12-23": 83932
   },
   "topics": [
+    "agent-swarm",
     "agents",
     "ai",
     "ai-agents",
@@ -82,7 +84,7 @@
     "deep-learning",
     "dsh",
     "from-scratch",
-    "generative-ai",
+    "genai",
     "llm",
     "machine-learning",
     "mcp",
@@ -90,7 +92,6 @@
     "rea",
     "reinforcement-learning",
     "rust",
-    "transformers",
     "tutorial",
     "typescript"
   ],

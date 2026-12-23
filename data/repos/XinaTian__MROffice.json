@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 0,
+    "gain7": 439,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": false,
+    "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 51.0,
+    "total": 72.5,
     "trending_days_30": 0,
-    "velocity": 0.0
+    "velocity": 0.61
   },
   "stars": {
     "2026-11-25": 4385,
@@ -80,7 +80,8 @@
     "2026-12-19": 4402,
     "2026-12-20": 4403,
     "2026-12-21": 4406,
-    "2026-12-22": 4712
+    "2026-12-22": 4712,
+    "2026-12-23": 4907
   },
   "topics": [
     "ai",

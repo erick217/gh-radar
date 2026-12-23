@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 11619,
+  "forks": 11634,
   "full_name": "firecrawl/firecrawl",
   "homepage": "https://firecrawl.dev",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2409,
+    "gain7": 2290,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.93,
+    "persistence": 0.86,
     "practical": 1.0,
-    "total": 91.1,
-    "trending_days_30": 9,
-    "velocity": 0.79
+    "total": 89.5,
+    "trending_days_30": 8,
+    "velocity": 0.78
   },
   "stars": {
     "2026-11-20": 204596,
@@ -84,7 +84,8 @@
     "2026-12-19": 221771,
     "2026-12-20": 222066,
     "2026-12-21": 222440,
-    "2026-12-22": 222843
+    "2026-12-22": 222843,
+    "2026-12-23": 223217
   },
   "topics": [
     "ai",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-26",
   "fork": false,
-  "forks": 1180,
+  "forks": 1191,
   "full_name": "n8n-io/nod",
   "homepage": "https://nod.n8n.io/",
   "install_hint": false,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-04",
   "latest_release": "nod-v0.11.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "readme_chars": 19332,
   "readme_hash": "1a82573e9438",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 343,
+    "gain7": 330,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.72,
     "practical": 1.0,
-    "total": 80.0,
+    "total": 79.9,
     "trending_days_30": 6,
     "velocity": 0.59
   },
@@ -79,7 +79,8 @@
     "2026-12-19": 7762,
     "2026-12-20": 7807,
     "2026-12-21": 7853,
-    "2026-12-22": 7899
+    "2026-12-22": 7899,
+    "2026-12-23": 7933
   },
   "topics": [
     "agents",

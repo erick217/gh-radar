@@ -23,30 +23,30 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 4634,
+  "forks": 4658,
   "full_name": "alibaba/open-code-review",
   "homepage": "https://open-codereview.ai",
   "install_hint": true,
   "language": "Go",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-23",
   "latest_release": "v1.14.15",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "readme_chars": 17124,
   "readme_hash": "8de581ffb92e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 347,
+    "gain7": 624,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.93,
     "practical": 1.0,
-    "total": 84.3,
+    "total": 86.4,
     "trending_days_30": 9,
-    "velocity": 0.59
+    "velocity": 0.65
   },
   "stars": {
     "2026-11-14": 51248,
@@ -81,7 +81,8 @@
     "2026-12-19": 59647,
     "2026-12-20": 59685,
     "2026-12-21": 59723,
-    "2026-12-22": 59771
+    "2026-12-22": 59771,
+    "2026-12-23": 60129
   },
   "topics": [
     "agent",
@@ -144,6 +145,9 @@
     },
     "2026-12-04": {
       "weekly": 1511
+    },
+    "2026-12-23": {
+      "daily": 63
     }
   },
   "url": "https://github.com/alibaba/open-code-review"

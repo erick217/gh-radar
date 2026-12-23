@@ -29,10 +29,10 @@
   "contributors": 5,
   "created_at": "2026-04-06",
   "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-  "details_at": "2026-12-16",
+  "details_at": "2026-12-23",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 2520,
+  "forks": 2526,
   "full_name": "KKKKhazix/khazix-skills",
   "homepage": null,
   "install_hint": false,
@@ -46,8 +46,8 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 587,
-    "gain7_source": "snapshot-partial",
+    "gain7": 581,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
@@ -63,7 +63,8 @@
     "2026-12-19": 24231,
     "2026-12-20": 24273,
     "2026-12-21": 24356,
-    "2026-12-22": 24427
+    "2026-12-22": 24427,
+    "2026-12-23": 24505
   },
   "topics": [
     "agent-skills",

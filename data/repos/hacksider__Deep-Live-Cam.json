@@ -1,0 +1,89 @@
+{
+  "ai": {
+    "at": "2026-12-23",
+    "category": "多媒体/音视频",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已有 2.9 发布版本，提供预构建包和详细安装文档，可通过 run.py 或预构建程序直接使用。",
+    "summary": "基于单张图片实现实时换脸与视频深度伪造的桌面工具",
+    "tags": [
+      "换脸",
+      "深度伪造",
+      "实时视频",
+      "Webcam",
+      "ONNX"
+    ],
+    "usage": {
+      "completion_tokens": 514,
+      "cost_cny": 0.011242,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3552,
+      "prompt_tokens": 4192,
+      "reasoning_tokens": 425,
+      "total_tokens": 4706
+    }
+  },
+  "archived": false,
+  "contributors": 86,
+  "created_at": "2023-09-24",
+  "description": "real time face swap and one-click video deepfake with only a single image",
+  "details_at": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "fork": false,
+  "forks": 14765,
+  "full_name": "hacksider/Deep-Live-Cam",
+  "homepage": "https://deeplivecam.net/",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-23",
+  "latest_release": "2.9",
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-12-20",
+  "readme_chars": 18354,
+  "readme_hash": "f2fe2eaa66c1",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1251,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 74.6,
+    "trending_days_30": 1,
+    "velocity": 0.72
+  },
+  "stars": {
+    "2026-12-23": 100940
+  },
+  "topics": [
+    "ai",
+    "ai-deep-fake",
+    "ai-face",
+    "ai-webcam",
+    "artificial-intelligence",
+    "deep-fake",
+    "deepfake",
+    "deepfake-webcam",
+    "faceswap",
+    "fake-webcam",
+    "gan",
+    "real-time-deepfake",
+    "realtime",
+    "realtime-deepfake",
+    "realtime-face-changer",
+    "video-deepfake",
+    "webcam",
+    "webcamera"
+  ],
+  "trending": {
+    "2026-12-23": {
+      "daily": 417
+    }
+  },
+  "url": "https://github.com/hacksider/Deep-Live-Cam"
+}

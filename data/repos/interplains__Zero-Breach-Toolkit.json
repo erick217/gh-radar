@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-30",
   "fork": false,
-  "forks": 579,
+  "forks": 581,
   "full_name": "interplains/Zero-Breach-Toolkit",
   "homepage": null,
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 85,
+    "gain7": 74,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 66.7,
+    "total": 66.3,
     "trending_days_30": 0,
-    "velocity": 0.45
+    "velocity": 0.44
   },
   "stars": {
     "2026-10-30": 3683,
@@ -96,7 +96,8 @@
     "2026-12-19": 5559,
     "2026-12-20": 5574,
     "2026-12-21": 5589,
-    "2026-12-22": 5607
+    "2026-12-22": 5607,
+    "2026-12-23": 5614
   },
   "topics": [],
   "trending": {},

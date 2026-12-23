@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-23",
+    "category": "学习资源/资源合集",
+    "form": "资源列表",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供在线画廊、可按应用和标签检索的交互记录及DESIGN.md指南，可直接查阅并借助AI代理套用到项目。",
+    "summary": "收录500+应用2400+真实UI交互与动效的设计参考库",
+    "tags": [
+      "UI交互",
+      "动效设计",
+      "设计参考",
+      "设计指南",
+      "AI辅助设计"
+    ],
+    "usage": {
+      "completion_tokens": 322,
+      "cost_cny": 0.011722,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 4560,
+      "prompt_tokens": 5200,
+      "reasoning_tokens": 230,
+      "total_tokens": 5522
+    }
+  },
+  "archived": false,
+  "contributors": 4,
+  "created_at": "2026-12-21",
+  "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+  "details_at": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "fork": false,
+  "forks": 327,
+  "full_name": "21ar/open-ui",
+  "homepage": "https://openui.lol/",
+  "install_hint": false,
+  "language": "Python",
+  "last_seen": "2026-12-23",
+  "latest_release": null,
+  "license": null,
+  "pushed_at": "2026-12-23",
+  "readme_chars": 90382,
+  "readme_hash": "9e0f44399211",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2938,
+    "gain7_source": "age",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.8,
+    "total": 64.7,
+    "trending_days_30": 0,
+    "velocity": 0.81
+  },
+  "stars": {
+    "2026-12-23": 2938
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/21ar/open-ui"
+}

@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 1221,
+  "forks": 1225,
   "full_name": "openai/codex-security",
   "homepage": "https://developers.openai.com/codex/security",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-19",
   "latest_release": "npm-v0.14.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "readme_chars": 4910,
   "readme_hash": "60336ea6f4d2",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 110,
+    "gain7": 95,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 67.6,
+    "total": 67.1,
     "trending_days_30": 0,
-    "velocity": 0.48
+    "velocity": 0.46
   },
   "stars": {
     "2026-11-12": 11958,
@@ -83,7 +83,8 @@
     "2026-12-19": 14792,
     "2026-12-20": 14803,
     "2026-12-21": 14826,
-    "2026-12-22": 14842
+    "2026-12-22": 14842,
+    "2026-12-23": 14857
   },
   "topics": [
     "ai-security",

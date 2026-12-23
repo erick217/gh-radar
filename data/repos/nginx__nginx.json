@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 8452,
+  "forks": 8451,
   "full_name": "nginx/nginx",
   "homepage": "https://nginx.org/",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-04",
   "latest_release": "release-1.31.11",
   "license": "BSD-2-Clause",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-22",
   "readme_chars": 14567,
   "readme_hash": "57321023b551",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 69,
+    "gain7": 83,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.93,
+    "persistence": 0.86,
     "practical": 1.0,
-    "total": 78.6,
-    "trending_days_30": 9,
-    "velocity": 0.43
+    "total": 77.9,
+    "trending_days_30": 8,
+    "velocity": 0.45
   },
   "stars": {
     "2026-11-20": 32425,
@@ -84,7 +84,8 @@
     "2026-12-19": 34530,
     "2026-12-20": 34549,
     "2026-12-21": 34562,
-    "2026-12-22": 34575
+    "2026-12-22": 34575,
+    "2026-12-23": 34595
   },
   "topics": [
     "content-cache",

@@ -28,34 +28,34 @@
   "archived": false,
   "contributors": 142,
   "created_at": "2026-12-09",
-  "description": "Open an app. You're in iOS.",
+  "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
   "details_at": "2026-12-19",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 2091,
+  "forks": 2181,
   "full_name": "tiann/iDroid",
   "homepage": "https://idroid.run/",
   "install_hint": true,
   "language": "C++",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "latest_release": "beta",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "readme_chars": 14238,
   "readme_hash": "562e0ec0f126",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5378,
+    "gain7": 4879,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 81.4,
+    "total": 81.0,
     "trending_days_30": 0,
-    "velocity": 0.87
+    "velocity": 0.86
   },
   "stars": {
     "2026-12-12": 9581,
@@ -67,12 +67,18 @@
     "2026-12-19": 16441,
     "2026-12-20": 17216,
     "2026-12-21": 17856,
-    "2026-12-22": 18419
+    "2026-12-22": 18419,
+    "2026-12-23": 19304
   },
   "topics": [
     "android",
+    "homeview",
     "ios",
-    "ios-on-android"
+    "ios-on-android",
+    "ipados",
+    "macos",
+    "tvos",
+    "watchos"
   ],
   "trending": {},
   "url": "https://github.com/tiann/iDroid"

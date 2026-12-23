@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 938,
+  "forks": 942,
   "full_name": "google-research/paper-orchestra",
   "homepage": "https://yiwen-song.github.io/paper_orchestra/",
   "install_hint": true,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 442,
+    "gain7": 433,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
@@ -55,7 +55,7 @@
     "practical": 1.0,
     "total": 65.0,
     "trending_days_30": 0,
-    "velocity": 0.62
+    "velocity": 0.61
   },
   "stars": {
     "2026-11-17": 1963,
@@ -87,7 +87,8 @@
     "2026-12-19": 7892,
     "2026-12-20": 7911,
     "2026-12-21": 8054,
-    "2026-12-22": 8140
+    "2026-12-22": 8140,
+    "2026-12-23": 8171
   },
   "topics": [
     "ai-research-assistant",

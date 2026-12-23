@@ -23,7 +23,7 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 218,
+  "forks": 221,
   "full_name": "mbillow/localthings",
   "homepage": null,
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-08",
   "latest_release": "v0.42.0",
   "license": "MIT",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "readme_chars": 18135,
   "readme_hash": "e7538127fabe",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 295,
+    "gain7": 229,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 67.1,
+    "total": 66.2,
     "trending_days_30": 0,
-    "velocity": 0.57
+    "velocity": 0.55
   },
   "stars": {
     "2026-11-08": 1103,
@@ -87,7 +87,8 @@
     "2026-12-19": 1901,
     "2026-12-20": 1933,
     "2026-12-21": 1956,
-    "2026-12-22": 1982
+    "2026-12-22": 1982,
+    "2026-12-23": 2002
   },
   "topics": [
     "coap-protocol",

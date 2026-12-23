@@ -32,30 +32,30 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 3725,
+  "forks": 3870,
   "full_name": "BitterSecurity/Decepticon",
   "homepage": "https://decepticon.red",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "latest_release": "v2.2.2",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "readme_chars": 21464,
   "readme_hash": "5ea1ed2baf70",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 8116,
+    "gain7": 5598,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 96.8,
-    "trending_days_30": 15,
-    "velocity": 0.91
+    "total": 95.5,
+    "trending_days_30": 16,
+    "velocity": 0.87
   },
   "stars": {
     "2026-12-05": 7362,
@@ -73,7 +73,8 @@
     "2026-12-19": 20109,
     "2026-12-20": 20673,
     "2026-12-21": 21288,
-    "2026-12-22": 22110
+    "2026-12-22": 22110,
+    "2026-12-23": 22794
   },
   "topics": [
     "agent",
@@ -137,6 +138,9 @@
     },
     "2026-12-22": {
       "weekly": 8514
+    },
+    "2026-12-23": {
+      "weekly": 7614
     }
   },
   "url": "https://github.com/BitterSecurity/Decepticon"

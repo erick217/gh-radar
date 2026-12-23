@@ -1,0 +1,74 @@
+{
+  "ai": {
+    "at": "2026-12-23",
+    "category": "前端/框架",
+    "form": "框架",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 0.4.3 crate，提供完整文档、示例和组件目录，可直接用于构建桌面应用。",
+    "summary": "基于 Rust 的 CPU 渲染原生桌面 UI 框架，即时模式、轻量可交互。",
+    "tags": [
+      "Rust",
+      "桌面应用",
+      "GUI框架",
+      "即时模式",
+      "CPU渲染"
+    ],
+    "usage": {
+      "completion_tokens": 259,
+      "cost_cny": 0.006704,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2303,
+      "prompt_tokens": 2943,
+      "reasoning_tokens": 170,
+      "total_tokens": 3202
+    }
+  },
+  "archived": false,
+  "contributors": 19,
+  "created_at": "2026-11-28",
+  "description": "Native desktop apps in Rust, rendered on the CPU.",
+  "details_at": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "fork": false,
+  "forks": 162,
+  "full_name": "DEEIX-AI/cpui",
+  "homepage": "https://cpui.io",
+  "install_hint": false,
+  "language": "Rust",
+  "last_seen": "2026-12-23",
+  "latest_release": "v0.4.3",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-22",
+  "readme_chars": 7493,
+  "readme_hash": "ea3f7467b719",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 746,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 71.4,
+    "trending_days_30": 0,
+    "velocity": 0.67
+  },
+  "stars": {
+    "2026-12-23": 2666
+  },
+  "topics": [
+    "cpui",
+    "framework",
+    "gui",
+    "icons",
+    "immediate-mode",
+    "rust",
+    "ui"
+  ],
+  "trending": {},
+  "url": "https://github.com/DEEIX-AI/cpui"
+}

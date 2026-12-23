@@ -32,7 +32,7 @@
   "details_at": "2026-12-21",
   "first_seen": "2026-11-23",
   "fork": false,
-  "forks": 764,
+  "forks": 771,
   "full_name": "toyxyz/toyxyz_RGBMocap",
   "homepage": null,
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-23",
   "latest_release": "unreal-live-link-win64-v0.6.1",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-22",
   "readme_chars": 21843,
   "readme_hash": "469f8b0a0993",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 441,
+    "gain7": 430,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 68.5,
+    "total": 68.4,
     "trending_days_30": 0,
-    "velocity": 0.62
+    "velocity": 0.61
   },
   "stars": {
     "2026-11-23": 3052,
@@ -81,7 +81,8 @@
     "2026-12-19": 5548,
     "2026-12-20": 5604,
     "2026-12-21": 5670,
-    "2026-12-22": 5717
+    "2026-12-22": 5717,
+    "2026-12-23": 5795
   },
   "topics": [],
   "trending": {},

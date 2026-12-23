@@ -1,0 +1,76 @@
+{
+  "ai": {
+    "at": "2026-12-23",
+    "category": "前端/构建与工程化",
+    "form": "库",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已有稳定 npm 版本与完整文档，可直接安装用于项目开发与构建。",
+    "summary": "基于原生 ESM 的新一代前端构建工具，提供极速开发服务器与热更新。",
+    "tags": [
+      "构建工具",
+      "前端工程化",
+      "HMR",
+      "dev-server",
+      "TypeScript"
+    ],
+    "usage": {
+      "completion_tokens": 84,
+      "cost_cny": 0.002932,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1117,
+      "prompt_tokens": 1757,
+      "reasoning_tokens": 0,
+      "total_tokens": 1841
+    }
+  },
+  "archived": false,
+  "contributors": 1411,
+  "created_at": "2020-04-21",
+  "description": "Next generation frontend tooling. It's fast!",
+  "details_at": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "fork": false,
+  "forks": 9339,
+  "full_name": "vitejs/vite",
+  "homepage": "http://vite.dev",
+  "install_hint": false,
+  "language": "TypeScript",
+  "last_seen": "2026-12-23",
+  "latest_release": "plugin-legacy@8.2.7",
+  "license": "MIT",
+  "pushed_at": "2026-12-23",
+  "readme_chars": 3392,
+  "readme_hash": "21ea6676622b",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 126,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 66.5,
+    "trending_days_30": 1,
+    "velocity": 0.49
+  },
+  "stars": {
+    "2026-12-23": 84871
+  },
+  "topics": [
+    "build-tool",
+    "dev-server",
+    "frontend",
+    "hmr",
+    "vite"
+  ],
+  "trending": {
+    "2026-12-23": {
+      "daily": 42
+    }
+  },
+  "url": "https://github.com/vitejs/vite"
+}

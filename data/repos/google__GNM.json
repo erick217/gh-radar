@@ -32,12 +32,12 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 643,
+  "forks": 767,
   "full_name": "google/GNM",
   "homepage": "https://google.github.io/GNM/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "latest_release": "website-assets",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-21",
@@ -46,21 +46,22 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5517,
-    "gain7_source": "trending-daily",
+    "gain7": 12355,
+    "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.36,
+    "persistence": 0.58,
     "practical": 1.0,
-    "total": 82.6,
-    "trending_days_30": 3,
-    "velocity": 0.87
+    "total": 89.9,
+    "trending_days_30": 4,
+    "velocity": 0.95
   },
   "stars": {
     "2026-12-20": 3209,
     "2026-12-21": 4818,
-    "2026-12-22": 7304
+    "2026-12-22": 7304,
+    "2026-12-23": 8504
   },
   "topics": [
     "3dmm",
@@ -77,6 +78,9 @@
     },
     "2026-12-22": {
       "daily": 1839
+    },
+    "2026-12-23": {
+      "daily": 2312
     }
   },
   "url": "https://github.com/google/GNM"

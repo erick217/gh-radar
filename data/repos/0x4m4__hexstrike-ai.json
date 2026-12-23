@@ -32,12 +32,12 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 3345,
+  "forks": 3362,
   "full_name": "0x4m4/hexstrike-ai",
   "homepage": "https://www.hexstrike.com/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-23",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-08-03",
@@ -46,21 +46,22 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 897,
-    "gain7_source": "trending-daily",
+    "gain7": 1430,
+    "gain7_source": "snapshot-partial",
     "health": 0.15,
-    "included": false,
+    "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 52.2,
-    "trending_days_30": 1,
-    "velocity": 0.69
+    "total": 58.2,
+    "trending_days_30": 2,
+    "velocity": 0.73
   },
   "stars": {
     "2026-12-20": 15860,
     "2026-12-21": 16191,
-    "2026-12-22": 16300
+    "2026-12-22": 16300,
+    "2026-12-23": 16473
   },
   "topics": [
     "0x4m4",
@@ -87,6 +88,9 @@
   "trending": {
     "2026-12-20": {
       "daily": 299
+    },
+    "2026-12-23": {
+      "weekly": 1867
     }
   },
   "url": "https://github.com/0x4m4/hexstrike-ai"

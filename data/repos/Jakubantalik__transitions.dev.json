@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 359,
+  "forks": 371,
   "full_name": "Jakubantalik/transitions.dev",
   "homepage": "https://transitions.dev/",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-23",
   "latest_release": null,
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "readme_chars": 7361,
   "readme_hash": "27ec04cfcd5f",
   "score": {
@@ -58,7 +58,8 @@
     "velocity": 0.6
   },
   "stars": {
-    "2026-12-23": 7617
+    "2026-12-23": 7617,
+    "2026-12-24": 7924
   },
   "topics": [
     "design",

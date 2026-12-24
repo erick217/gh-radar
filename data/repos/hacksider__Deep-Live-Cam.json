@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 14765,
+  "forks": 14821,
   "full_name": "hacksider/Deep-Live-Cam",
   "homepage": "https://deeplivecam.net/",
   "install_hint": true,
@@ -58,7 +58,8 @@
     "velocity": 0.72
   },
   "stars": {
-    "2026-12-23": 100940
+    "2026-12-23": 100940,
+    "2026-12-24": 101543
   },
   "topics": [
     "ai",

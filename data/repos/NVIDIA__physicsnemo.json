@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-19",
   "fork": false,
-  "forks": 931,
+  "forks": 935,
   "full_name": "NVIDIA/physicsnemo",
   "homepage": "https://developer.nvidia.com/physicsnemo",
   "install_hint": true,
@@ -46,23 +46,24 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 954,
+    "gain7": 787,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 78.0,
+    "total": 77.4,
     "trending_days_30": 2,
-    "velocity": 0.69
+    "velocity": 0.67
   },
   "stars": {
     "2026-12-19": 3875,
     "2026-12-20": 4182,
     "2026-12-21": 4351,
     "2026-12-22": 4408,
-    "2026-12-23": 4420
+    "2026-12-23": 4420,
+    "2026-12-24": 4437
   },
   "topics": [
     "cfd",

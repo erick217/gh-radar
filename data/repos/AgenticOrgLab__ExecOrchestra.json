@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 19,
+  "forks": 14,
   "full_name": "AgenticOrgLab/ExecOrchestra",
   "homepage": null,
   "install_hint": true,
@@ -70,7 +70,8 @@
     "2026-12-20": 3202,
     "2026-12-21": 3203,
     "2026-12-22": 3203,
-    "2026-12-23": 3202
+    "2026-12-23": 3202,
+    "2026-12-24": 2234
   },
   "topics": [],
   "trending": {},

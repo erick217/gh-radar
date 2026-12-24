@@ -22,7 +22,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 823,
+  "forks": 824,
   "full_name": "JoasASantos/REA-Prompts",
   "homepage": null,
   "install_hint": true,
@@ -36,16 +36,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 88,
+    "gain7": 77,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 54.4,
+    "total": 53.9,
     "trending_days_30": 0,
-    "velocity": 0.45
+    "velocity": 0.44
   },
   "stars": {
     "2026-10-31": 3314,
@@ -95,7 +95,8 @@
     "2026-12-20": 4772,
     "2026-12-21": 4787,
     "2026-12-22": 4797,
-    "2026-12-23": 4807
+    "2026-12-23": 4807,
+    "2026-12-24": 4816
   },
   "topics": [
     "prompt-engineering",

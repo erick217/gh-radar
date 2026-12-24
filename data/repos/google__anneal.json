@@ -29,10 +29,10 @@
   "contributors": 4,
   "created_at": "2026-11-24",
   "description": "Formal verification for Rust programs in Lean 4",
-  "details_at": "2026-12-17",
+  "details_at": "2026-12-24",
   "first_seen": "2026-12-10",
   "fork": false,
-  "forks": 164,
+  "forks": 165,
   "full_name": "google/anneal",
   "homepage": "https://anneal.rs",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 165,
+    "gain7": 155,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 61.1,
+    "total": 60.8,
     "trending_days_30": 0,
-    "velocity": 0.52
+    "velocity": 0.51
   },
   "stars": {
     "2026-12-10": 2870,
@@ -69,7 +69,8 @@
     "2026-12-20": 4758,
     "2026-12-21": 4788,
     "2026-12-22": 4809,
-    "2026-12-23": 4826
+    "2026-12-23": 4826,
+    "2026-12-24": 4850
   },
   "topics": [
     "formal-verification",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1314,
+  "forks": 1318,
   "full_name": "pengchujin/aerial-tv",
   "homepage": "https://aerial.qust.me",
   "install_hint": false,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 398,
+    "gain7": 378,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 72.2,
+    "total": 72.0,
     "trending_days_30": 0,
     "velocity": 0.6
   },
@@ -98,7 +98,8 @@
     "2026-12-20": 15096,
     "2026-12-21": 15134,
     "2026-12-22": 15193,
-    "2026-12-23": 15264
+    "2026-12-23": 15264,
+    "2026-12-24": 15342
   },
   "topics": [],
   "trending": {},

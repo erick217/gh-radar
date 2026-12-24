@@ -1,0 +1,76 @@
+{
+  "ai": {
+    "at": "2026-12-24",
+    "category": "开发工具/代码质量与构建",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "可通过 npm 直接安装并运行 npx eslint，文档和配置体系完整，广泛用于实际项目。",
+    "summary": "可插拔的 JavaScript 代码检查工具，通过规则发现并修复代码问题。",
+    "tags": [
+      "JavaScript",
+      "代码检查",
+      "静态分析",
+      "linter",
+      "规则插件"
+    ],
+    "usage": {
+      "completion_tokens": 175,
+      "cost_cny": 0.007712,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3143,
+      "prompt_tokens": 3783,
+      "reasoning_tokens": 87,
+      "total_tokens": 3958
+    }
+  },
+  "archived": false,
+  "contributors": 1270,
+  "created_at": "2013-06-29",
+  "description": "Find and fix problems in your JavaScript code.",
+  "details_at": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "fork": false,
+  "forks": 5241,
+  "full_name": "eslint/eslint",
+  "homepage": "https://eslint.org",
+  "install_hint": true,
+  "language": "JavaScript",
+  "last_seen": "2026-12-24",
+  "latest_release": "v10.17.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-24",
+  "readme_chars": 20393,
+  "readme_hash": "026fe8ad7b96",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 12,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 58.5,
+    "trending_days_30": 1,
+    "velocity": 0.26
+  },
+  "stars": {
+    "2026-12-24": 27797
+  },
+  "topics": [
+    "ecmascript",
+    "eslint",
+    "javascript",
+    "linter",
+    "static-code-analysis"
+  ],
+  "trending": {
+    "2026-12-24": {
+      "daily": 4
+    }
+  },
+  "url": "https://github.com/eslint/eslint"
+}

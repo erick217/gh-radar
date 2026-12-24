@@ -32,7 +32,7 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-22",
   "fork": false,
-  "forks": 1883,
+  "forks": 1912,
   "full_name": "NVIDIA/garak",
   "homepage": "https://discord.gg/uVch4puUCs",
   "install_hint": true,
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-22": 12121,
-    "2026-12-23": 12651
+    "2026-12-23": 12651,
+    "2026-12-24": 12933
   },
   "topics": [
     "ai",

@@ -1,0 +1,91 @@
+{
+  "ai": {
+    "at": "2026-12-24",
+    "category": "AI/模型推理与部署",
+    "form": "库",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可pip安装的库和vllm命令，文档完整，支持大量模型与硬件，可直接部署使用。",
+    "summary": "高吞吐、显存高效的LLM推理与服务引擎，支持PagedAttention与OpenAI兼容API。",
+    "tags": [
+      "LLM推理",
+      "模型服务",
+      "PagedAttention",
+      "OpenAI兼容",
+      "高吞吐"
+    ],
+    "usage": {
+      "completion_tokens": 99,
+      "cost_cny": 0.004558,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1870,
+      "prompt_tokens": 2510,
+      "reasoning_tokens": 3,
+      "total_tokens": 2609
+    }
+  },
+  "archived": false,
+  "contributors": 4548,
+  "created_at": "2023-02-09",
+  "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+  "details_at": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "fork": false,
+  "forks": 26734,
+  "full_name": "vllm-project/vllm",
+  "homepage": "https://vllm.ai",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-24",
+  "latest_release": "v0.35.0",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-24",
+  "readme_chars": 5789,
+  "readme_hash": "fc38df901c1e",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 165,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 67.5,
+    "trending_days_30": 1,
+    "velocity": 0.52
+  },
+  "stars": {
+    "2026-12-24": 99473
+  },
+  "topics": [
+    "amd",
+    "blackwell",
+    "cuda",
+    "deepseek",
+    "deepseek-v3",
+    "gpt",
+    "gpt-oss",
+    "inference",
+    "kimi",
+    "llama",
+    "llm",
+    "llm-serving",
+    "model-serving",
+    "moe",
+    "openai",
+    "pytorch",
+    "qwen",
+    "qwen3",
+    "tpu",
+    "transformer"
+  ],
+  "trending": {
+    "2026-12-24": {
+      "daily": 55
+    }
+  },
+  "url": "https://github.com/vllm-project/vllm"
+}

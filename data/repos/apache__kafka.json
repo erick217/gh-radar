@@ -1,0 +1,75 @@
+{
+  "ai": {
+    "at": "2026-12-24",
+    "category": "后端/消息与任务队列",
+    "form": "框架",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "有正式发布包与 Docker 镜像，可本地启动 broker，文档与 quickstart 完整，生产广泛使用。",
+    "summary": "Apache Kafka：开源分布式事件流平台，用于高吞吐数据管道与流式分析",
+    "tags": [
+      "消息队列",
+      "事件流",
+      "分布式",
+      "流处理",
+      "Java"
+    ],
+    "usage": {
+      "completion_tokens": 87,
+      "cost_cny": 0.007242,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3260,
+      "prompt_tokens": 3900,
+      "reasoning_tokens": 0,
+      "total_tokens": 3987
+    }
+  },
+  "archived": false,
+  "contributors": 1843,
+  "created_at": "2011-08-15",
+  "description": "Apache Kafka - A distributed event streaming platform",
+  "details_at": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "fork": false,
+  "forks": 15793,
+  "full_name": "apache/kafka",
+  "homepage": "https://kafka.apache.org/",
+  "install_hint": true,
+  "language": "Java",
+  "last_seen": "2026-12-24",
+  "latest_release": null,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-24",
+  "readme_chars": 14713,
+  "readme_hash": "5133a48d03d3",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 51,
+    "gain7_source": "trending-daily",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 55.9,
+    "trending_days_30": 1,
+    "velocity": 0.4
+  },
+  "stars": {
+    "2026-12-24": 34505
+  },
+  "topics": [
+    "java",
+    "kafka",
+    "scala",
+    "streaming"
+  ],
+  "trending": {
+    "2026-12-24": {
+      "daily": 17
+    }
+  },
+  "url": "https://github.com/apache/kafka"
+}

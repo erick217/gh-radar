@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 1709,
+  "forks": 1730,
   "full_name": "patch-gg/pixelfx",
   "homepage": "https://patch-gg.github.io/pixelfx/",
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 759,
+    "gain7": 781,
     "gain7_source": "snapshot",
     "health": 0.35,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 58.2,
+    "total": 58.3,
     "trending_days_30": 0,
     "velocity": 0.67
   },
@@ -93,7 +93,8 @@
     "2026-12-20": 13357,
     "2026-12-21": 13496,
     "2026-12-22": 13634,
-    "2026-12-23": 13773
+    "2026-12-23": 13773,
+    "2026-12-24": 13919
   },
   "topics": [
     "agent-skills",

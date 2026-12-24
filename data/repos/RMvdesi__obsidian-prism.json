@@ -28,11 +28,11 @@
   "archived": false,
   "contributors": 1,
   "created_at": "2026-11-17",
-  "description": "Modular optical UI, Borealis theme DLC gallery, 30 on-demand channels, 11 locales, 512K vial & Codex workflow suite for Antigravity (GPL-3.0)",
+  "description": "Modular optical UI, Borealis theme DLC gallery, 31 on-demand channels, 11 locales, 512K vial & Codex workflow suite for Antigravity (GPL-3.0)",
   "details_at": "2026-12-19",
   "first_seen": "2026-11-28",
   "fork": false,
-  "forks": 292,
+  "forks": 290,
   "full_name": "RMvdesi/obsidian-prism",
   "homepage": "https://github.com/RMvdesi/obsidian-prism#readme",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-16",
   "latest_release": "v1.1.0-beta.6",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-23",
   "readme_chars": 44515,
   "readme_hash": "e2afb11521ef",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 407,
+    "gain7": 361,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 64.7,
+    "total": 64.3,
     "trending_days_30": 0,
-    "velocity": 0.61
+    "velocity": 0.59
   },
   "stars": {
     "2026-11-28": 3044,
@@ -78,7 +78,8 @@
     "2026-12-20": 5986,
     "2026-12-21": 6050,
     "2026-12-22": 6101,
-    "2026-12-23": 6154
+    "2026-12-23": 6154,
+    "2026-12-24": 6202
   },
   "topics": [
     "antigravity",

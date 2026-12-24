@@ -1,0 +1,82 @@
+{
+  "ai": {
+    "at": "2026-12-24",
+    "category": "数据/数据处理",
+    "form": "库",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 v2.14.4，pip 可安装，文档完整，广泛用于生产环境的 Python 数据校验。",
+    "summary": "基于 Python 类型提示的数据校验与解析库，用于定义并校验结构化数据模型。",
+    "tags": [
+      "Python",
+      "数据校验",
+      "类型提示",
+      "JSON Schema",
+      "序列化"
+    ],
+    "usage": {
+      "completion_tokens": 168,
+      "cost_cny": 0.00384,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1235,
+      "prompt_tokens": 1875,
+      "reasoning_tokens": 81,
+      "total_tokens": 2043
+    }
+  },
+  "archived": false,
+  "contributors": 853,
+  "created_at": "2017-05-03",
+  "description": "Data validation using Python type hints",
+  "details_at": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "fork": false,
+  "forks": 3412,
+  "full_name": "pydantic/pydantic",
+  "homepage": "https://pydantic.dev/docs/validation",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-24",
+  "latest_release": "v2.14.4",
+  "license": "MIT",
+  "pushed_at": "2026-12-22",
+  "readme_chars": 3560,
+  "readme_hash": "74ea1d900874",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 102,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 65.8,
+    "trending_days_30": 1,
+    "velocity": 0.47
+  },
+  "stars": {
+    "2026-12-24": 30312
+  },
+  "topics": [
+    "hints",
+    "json-schema",
+    "parsing",
+    "pydantic",
+    "python",
+    "python310",
+    "python311",
+    "python312",
+    "python313",
+    "python314",
+    "validation"
+  ],
+  "trending": {
+    "2026-12-24": {
+      "daily": 34
+    }
+  },
+  "url": "https://github.com/pydantic/pydantic"
+}

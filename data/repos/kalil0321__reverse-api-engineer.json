@@ -1,0 +1,71 @@
+{
+  "ai": {
+    "at": "2026-12-24",
+    "category": "开发工具/CLI工具",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 PyPI 包和多个版本，安装即用，具备完整的浏览器抓包与客户端生成流程及文档。",
+    "summary": "抓取网站流量后用 AI 生成类型化 API 客户端",
+    "tags": [
+      "API客户端生成",
+      "流量逆向",
+      "HAR",
+      "LLM",
+      "浏览器抓包"
+    ],
+    "usage": {
+      "completion_tokens": 503,
+      "cost_cny": 0.011108,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3529,
+      "prompt_tokens": 4169,
+      "reasoning_tokens": 414,
+      "total_tokens": 4672
+    }
+  },
+  "archived": false,
+  "contributors": 23,
+  "created_at": "2025-12-23",
+  "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+  "details_at": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "fork": false,
+  "forks": 879,
+  "full_name": "kalil0321/reverse-api-engineer",
+  "homepage": "https://reverseapi.dev",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-24",
+  "latest_release": "v0.19.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-23",
+  "readme_chars": 21500,
+  "readme_hash": "b77ee578c367",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2748,
+    "gain7_source": "trending-weekly",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 77.4,
+    "trending_days_30": 1,
+    "velocity": 0.8
+  },
+  "stars": {
+    "2026-12-24": 9005
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-24": {
+      "daily": 851,
+      "weekly": 2748
+    }
+  },
+  "url": "https://github.com/kalil0321/reverse-api-engineer"
+}

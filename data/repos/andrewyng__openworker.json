@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 3406,
+  "forks": 3407,
   "full_name": "andrewyng/openworker",
   "homepage": "http://openworker.com",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 483,
+    "gain7": 375,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.93,
     "practical": 1.0,
-    "total": 85.4,
+    "total": 84.6,
     "trending_days_30": 9,
-    "velocity": 0.62
+    "velocity": 0.6
   },
   "stars": {
     "2026-12-05": 20573,
@@ -74,7 +74,8 @@
     "2026-12-20": 23994,
     "2026-12-21": 24059,
     "2026-12-22": 24105,
-    "2026-12-23": 24151
+    "2026-12-23": 24151,
+    "2026-12-24": 24181
   },
   "topics": [],
   "trending": {

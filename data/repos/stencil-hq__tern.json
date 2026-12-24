@@ -32,21 +32,21 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-22",
   "fork": false,
-  "forks": 277,
+  "forks": 304,
   "full_name": "stencil-hq/tern",
   "homepage": "https://stencil.so/tern",
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-24",
   "readme_chars": 12422,
   "readme_hash": "f5fdbd49306d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1356,
+    "gain7": 1350,
     "gain7_source": "age",
     "health": 0.7,
     "included": true,
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-22": 2673,
-    "2026-12-23": 2905
+    "2026-12-23": 2905,
+    "2026-12-24": 3085
   },
   "topics": [
     "ai-agents",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 145,
+  "forks": 147,
   "full_name": "ybblab/Jiumi",
   "homepage": "https://jiumi.ybblab.com",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 333,
+    "gain7": 285,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.5,
+    "total": 71.0,
     "trending_days_30": 0,
-    "velocity": 0.59
+    "velocity": 0.57
   },
   "stars": {
     "2026-12-12": 2671,
@@ -68,7 +68,8 @@
     "2026-12-20": 3290,
     "2026-12-21": 3340,
     "2026-12-22": 3369,
-    "2026-12-23": 3416
+    "2026-12-23": 3416,
+    "2026-12-24": 3453
   },
   "topics": [
     "android",

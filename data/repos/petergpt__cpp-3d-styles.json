@@ -32,12 +32,12 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-22",
   "fork": false,
-  "forks": 381,
+  "forks": 394,
   "full_name": "petergpt/cpp-3d-styles",
   "homepage": "https://cpp-3d-styles.petergostev.chatgpt.site/",
   "install_hint": false,
   "language": "C++",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
   "latest_release": "sora-in-cpp-v1.0.0",
   "license": "MIT",
   "pushed_at": "2026-12-20",
@@ -46,20 +46,21 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1654,
+    "gain7": 1551,
     "gain7_source": "age",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 1.0,
-    "total": 66.7,
+    "total": 66.5,
     "trending_days_30": 0,
-    "velocity": 0.75
+    "velocity": 0.74
   },
   "stars": {
     "2026-12-22": 2732,
-    "2026-12-23": 2836
+    "2026-12-23": 2836,
+    "2026-12-24": 2881
   },
   "topics": [],
   "trending": {},

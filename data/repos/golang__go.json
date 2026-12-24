@@ -1,0 +1,74 @@
+{
+  "ai": {
+    "at": "2026-12-24",
+    "category": "其他/其他",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "官方发布二进制安装包与完整文档，可直接下载安装并用于生产开发。",
+    "summary": "Go 语言官方源码仓库，提供简洁高效的编译型语言与工具链。",
+    "tags": [
+      "Go",
+      "编程语言",
+      "编译器",
+      "标准库"
+    ],
+    "usage": {
+      "completion_tokens": 143,
+      "cost_cny": 0.002178,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 504,
+      "prompt_tokens": 1144,
+      "reasoning_tokens": 71,
+      "total_tokens": 1287
+    }
+  },
+  "archived": false,
+  "contributors": 3089,
+  "created_at": "2014-08-19",
+  "description": "The Go programming language",
+  "details_at": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "fork": false,
+  "forks": 19595,
+  "full_name": "golang/go",
+  "homepage": "https://go.dev",
+  "install_hint": false,
+  "language": "Go",
+  "last_seen": "2026-12-24",
+  "latest_release": null,
+  "license": "BSD-3-Clause",
+  "pushed_at": "2026-12-23",
+  "readme_chars": 1454,
+  "readme_hash": "b250c8e06c9b",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 135,
+    "gain7_source": "trending-daily",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 0.8,
+    "total": 55.3,
+    "trending_days_30": 1,
+    "velocity": 0.5
+  },
+  "stars": {
+    "2026-12-24": 138451
+  },
+  "topics": [
+    "go",
+    "golang",
+    "language",
+    "programming-language"
+  ],
+  "trending": {
+    "2026-12-24": {
+      "daily": 45
+    }
+  },
+  "url": "https://github.com/golang/go"
+}

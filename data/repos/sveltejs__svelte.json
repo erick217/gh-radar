@@ -32,12 +32,12 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 5469,
+  "forks": 5442,
   "full_name": "sveltejs/svelte",
   "homepage": "https://svelte.dev",
   "install_hint": false,
   "language": "JavaScript",
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-12-24",
   "latest_release": "svelte@5.61.1",
   "license": "MIT",
   "pushed_at": "2026-12-23",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 164,
+    "gain7": 84,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.3,
+    "persistence": 0.37,
     "practical": 0.8,
-    "total": 65.0,
-    "trending_days_30": 0,
-    "velocity": 0.52
+    "total": 64.1,
+    "trending_days_30": 1,
+    "velocity": 0.45
   },
   "stars": {
     "2026-11-17": 89150,
@@ -88,7 +88,8 @@
     "2026-12-20": 90278,
     "2026-12-21": 90293,
     "2026-12-22": 90315,
-    "2026-12-23": 90342
+    "2026-12-23": 90342,
+    "2026-12-24": 90286
   },
   "topics": [
     "compiler",
@@ -104,6 +105,9 @@
     },
     "2026-11-19": {
       "daily": 692
+    },
+    "2026-12-24": {
+      "daily": 24
     }
   },
   "url": "https://github.com/sveltejs/svelte"

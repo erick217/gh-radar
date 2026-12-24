@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 78585,
+  "forks": 78592,
   "full_name": "twbs/bootstrap",
   "homepage": "https://getbootstrap.com",
   "install_hint": true,
@@ -58,7 +58,8 @@
     "velocity": 0.42
   },
   "stars": {
-    "2026-12-23": 175487
+    "2026-12-23": 175487,
+    "2026-12-24": 175663
   },
   "topics": [
     "bootstrap",

@@ -19,36 +19,34 @@
   "archived": false,
   "contributors": 566,
   "created_at": "2026-10-03",
-  "description": "Minecraft 26.3 rewritten in Rust.",
+  "description": "Minecraft 26.4 rewritten in Rust.",
   "details_at": "2026-12-22",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2636,
+  "forks": 2658,
   "full_name": "horizon-rust/horizon",
   "homepage": "https://playhorizon.dev",
   "install_hint": false,
   "language": "Rust",
   "last_seen": "2026-12-23",
   "latest_release": "launcher@0.2.112",
-  "license": "NOASSERTION",
-  "pushed_at": "2026-12-23",
+  "license": "LGPL-3.0",
+  "pushed_at": "2026-12-24",
   "readme_chars": 7238,
   "readme_hash": "23ebfe3f8e4e",
   "score": {
     "excluded": null,
-    "flags": [
-      "单日暴涨"
-    ],
-    "gain7": 1346,
+    "flags": [],
+    "gain7": 880,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.35,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 67.5,
+    "total": 82.0,
     "trending_days_30": 5,
-    "velocity": 0.73
+    "velocity": 0.68
   },
   "stars": {
     "2026-10-29": 4068,
@@ -84,7 +82,8 @@
     "2026-12-20": 15378,
     "2026-12-21": 15460,
     "2026-12-22": 15634,
-    "2026-12-23": 15832
+    "2026-12-23": 15832,
+    "2026-12-24": 15988
   },
   "topics": [
     "game-engine",

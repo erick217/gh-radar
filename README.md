@@ -12,30 +12,30 @@
 
 | 日期 | 总 Tokens | 花费 (¥) |
 |---|---|---|
+| 2026-12-24 | 42,844 | ¥0.0894 |
 | 2026-12-23 | 34,964 | ¥0.0751 |
 | 2026-12-22 | 39,158 | ¥0.0945 |
 | 2026-12-21 | 33,497 | ¥0.0713 |
 | 2026-12-20 | 44,358 | ¥0.1058 |
 | 2026-12-19 | 38,580 | ¥0.0871 |
 | 2026-12-17 | 29,849 | ¥0.0678 |
-| 2026-12-16 | 65,794 | ¥0.1380 |
 
-> 累计已记录 264 次 DeepSeek 分类，共消耗 1,130,184 tokens，合计费用 ¥2.5490（另有 221 个早期分类未记录接口 usage）。
+> 累计已记录 279 次 DeepSeek 分类，共消耗 1,173,028 tokens，合计费用 ¥2.6384（另有 221 个早期分类未记录接口 usage）。
 
-**本周增速 Top 10**（2026-12-23 更新，共收录 409 个，[查看全部分类](docs/index.md)）
+**本周增速 Top 10**（2026-12-24 更新，共收录 427 个，[查看全部分类](docs/index.md)）
 
 | 项目 | 简介 | 分类 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | macOS 语音与屏幕代理，支持任意模型，可听懂指令并操作屏幕。 | AI/Agent | 桌面应用 | Python | 40.7k | +27.3k | 86 |  |
-| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 206.0k | +18.2k | 100 |  |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 70.9k | +12.7k | 84 |  |
-| [google/GNM](https://github.com/google/GNM) | 开源3D参数化人头模型与单目图像/视频拟合工具链，支持多框架后端。 | AI/AI应用 | 库 | Python | 8.5k | +12.4k | 90 |  |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 33.4k | +12.2k | 91 |  |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 面向编码代理的动效设计技能，用代码生成可编辑的发布短片。 | AI/Agent | 其他 | TypeScript | 10.8k | +11.4k | 91 |  |
-| [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | 用 Rust 和 GPUI 构建的 Windows 文件资源管理器，界面流畅不卡顿。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 24.5k | +8.7k | 79 |  |
-| [azakhary/humanoit](https://github.com/azakhary/humanoit) | 浏览器端3D角色编辑器，支持面部雕刻、毛发梳理、服装设计与动画。 | 其他/其他 | Web应用 | JavaScript | 7.0k | +7.6k | 75 |  |
-| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 在隔离机器上运行可操作桌面、浏览器与终端的 AI 智能体，附 Go CLI 与评测工具 | AI/Agent | CLI工具 | Python | 9.6k | +7.6k | 81 |  |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 面向AI代理的纯Rust无头3D建模引擎，提供CLI、WASM与MCP服务 | AI/MCP与工具集成 | CLI工具 | Rust | 36.3k | +7.1k | 82 |  |
+| [anthropics/rattle](https://github.com/anthropics/rattle) | 类 Rust 的依赖类型语言及编译器，支持程序端到端形式化验证。 | 其他/其他 | 其他 | Rust | 32.6k | +28.9k | 59 |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 209.0k | +17.5k | 100 |  |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | macOS 语音与屏幕代理，支持任意模型，可听懂指令并操作屏幕。 | AI/Agent | 桌面应用 | Python | 42.0k | +17.5k | 86 |  |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 35.2k | +12.2k | 93 |  |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 73.5k | +12.2k | 84 |  |
+| [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | 用 ESP32-S3 的 Wi-Fi 射频软件实现 LTE 协议栈与 SoftSIM，无需基带芯片和 SIM 卡。 | 其他/其他 | 其他 | C | 11.1k | +11.4k | 57 |  |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 面向编码代理的动效设计技能，用代码生成可编辑的发布短片。 | AI/Agent | 其他 | TypeScript | 11.9k | +10.6k | 92 |  |
+| [google/GNM](https://github.com/google/GNM) | 开源3D参数化人头模型与单目图像/视频拟合工具链，支持多框架后端。 | AI/AI应用 | 库 | Python | 9.1k | +10.4k | 89 |  |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 一个零 unsafe、带类型化效应与值语义的安全系统编程语言，配套自举编译器。 | 开发工具/CLI工具 | CLI工具 | C | 8.0k | +9.5k | 60 |  |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 在隔离机器上运行可操作桌面、浏览器与终端的 AI 智能体，附 Go CLI 与评测工具 | AI/Agent | CLI工具 | Python | 11.5k | +8.9k | 83 |  |
 
 <!-- radar:end -->
 

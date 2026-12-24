@@ -10,9 +10,9 @@ nav_active: usage
 <div class="section-head" style="margin-bottom:var(--s-6)">
 <a class="radar-back-link" href="index.html"><svg class="radar-icon" width="16" height="16" viewBox="0 0 256 256" fill="none" aria-hidden="true"><path d="M216 128H40M112 56L40 128L112 200" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg><span>返回首页概览</span></a>
 <h1>DeepSeek 每日 Usage 与花费</h1>
-<p>更新于 2026-12-23 15:16（北京时间） · 仅针对新增或未缓存项目调用 DeepSeek API，按实际返回总 Token 与单价每日汇总。</p>
+<p>更新于 2026-12-24 15:28（北京时间） · 仅针对新增或未缓存项目调用 DeepSeek API，按实际返回总 Token 与单价每日汇总。</p>
 </div>
-<div class="radar-stats-grid"><div class="radar-kpi is-cost"><span class="radar-kpi-label">累计花费</span><strong class="radar-kpi-value mono-num">¥2.5490</strong><span class="radar-kpi-sub">今日 ¥0.0751</span></div><div class="radar-kpi"><span class="radar-kpi-label">累计 Token</span><strong class="radar-kpi-value mono-num">1130.2k</strong><span class="radar-kpi-sub">已记录 264 次分类</span></div><div class="radar-kpi"><span class="radar-kpi-label">缓存命中率</span><strong class="radar-kpi-value mono-num">16.4%</strong><span class="radar-kpi-sub">命中 168.3k / 输入 1027.1k</span></div><div class="radar-kpi"><span class="radar-kpi-label">已记录天数</span><strong class="radar-kpi-value mono-num">34</strong><span class="radar-kpi-sub">历史结果永久缓存不重复扣费</span></div></div>
+<div class="radar-stats-grid"><div class="radar-kpi is-cost"><span class="radar-kpi-label">累计花费</span><strong class="radar-kpi-value mono-num">¥2.6384</strong><span class="radar-kpi-sub">今日 ¥0.0894</span></div><div class="radar-kpi"><span class="radar-kpi-label">累计 Token</span><strong class="radar-kpi-value mono-num">1173.0k</strong><span class="radar-kpi-sub">已记录 279 次分类</span></div><div class="radar-kpi"><span class="radar-kpi-label">缓存命中率</span><strong class="radar-kpi-value mono-num">16.7%</strong><span class="radar-kpi-sub">命中 177.9k / 输入 1066.2k</span></div><div class="radar-kpi"><span class="radar-kpi-label">已记录天数</span><strong class="radar-kpi-value mono-num">35</strong><span class="radar-kpi-sub">历史结果永久缓存不重复扣费</span></div></div>
 </div>
 </section>
 
@@ -20,6 +20,7 @@ nav_active: usage
 
 | 日期 | 总 Tokens | 花费 (¥) |
 |---|---|---|
+| 2026-12-24 | 42,844 | ¥0.0894 |
 | 2026-12-23 | 34,964 | ¥0.0751 |
 | 2026-12-22 | 39,158 | ¥0.0945 |
 | 2026-12-21 | 33,497 | ¥0.0713 |
@@ -55,4 +56,4 @@ nav_active: usage
 | 2026-11-15 | 17,276 | ¥0.0367 |
 | 2026-11-14 | 24,914 | ¥0.0614 |
 
-<p class="radar-usage-summary">累计已记录 264 次 DeepSeek 分类，共消耗 1,130,184 tokens，合计费用 ¥2.5490（另有 221 个早期分类未记录接口 usage）。</p>
+<p class="radar-usage-summary">累计已记录 279 次 DeepSeek 分类，共消耗 1,173,028 tokens，合计费用 ¥2.6384（另有 221 个早期分类未记录接口 usage）。</p>

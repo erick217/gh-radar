@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "其他"
-description: "其他分类下的热门开源项目，共收录 36 个。"
+description: "其他分类下的热门开源项目，共收录 39 个。"
 ---
 
 <section class="section">
@@ -9,48 +9,51 @@ description: "其他分类下的热门开源项目，共收录 36 个。"
 <div class="section-head" style="margin-bottom:0">
 <a class="radar-back-link" href="../index.html"><svg class="radar-icon" width="16" height="16" viewBox="0 0 256 256" fill="none" aria-hidden="true"><path d="M216 128H40M112 56L40 128L112 200" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg><span>返回首页概览</span></a>
 <h1>其他</h1>
-<p>共收录 36 个项目，各子分类按综合评分由高到低排列。</p>
+<p>共收录 39 个项目，各子分类按综合评分由高到低排列。</p>
 </div>
 </div>
 </section>
 
-<h2 class="radar-sub-heading">其他（36）</h2>
+<h2 class="radar-sub-heading">其他（39）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端，支持搜索、阅读播放、订阅追更与离线下载。 | 移动应用 | TypeScript | 24.6k | +6.3k | 92 |  |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 开源实时全球情报仪表盘，聚合新闻、地缘冲突与市场风险数据。 | Web应用 | TypeScript | 96.1k | +927 | 86 |  |
-| [commaai/openpilot](https://github.com/commaai/openpilot) | 面向机器人与汽车辅助驾驶的开源操作系统，支持 325+ 车型。 | 其他 | Python | 66.6k | +1.7k | 83 |  |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | 在安卓手机上以普通应用方式原生运行未修改的 iOS，无需 root 或刷机 | 移动应用 | C++ | 19.3k | +4.9k | 81 |  |
-| [pookjw/HermesEnabler](https://github.com/pookjw/HermesEnabler) | 在任意 Apple Watch 上启用 Hermès 表盘的侧载应用 | 移动应用 | Objective-C | 3.0k | +133 | 76 |  |
-| [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 比特币核心客户端，用于下载验证区块链并管理钱包。 | 其他 | C++ | 92.5k | +61 | 75 |  |
-| [azakhary/humanoit](https://github.com/azakhary/humanoit) | 浏览器端3D角色编辑器，支持面部雕刻、毛发梳理、服装设计与动画。 | Web应用 | JavaScript | 7.0k | +7.6k | 75 |  |
-| [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | 为 OPPO Pad Mini 平板移植原生 macOS 27.3，提供启动镜像与双系统引导指南。 | 其他 | C++ | 3.4k | +3.4k | 73 |  |
-| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 在 iPhone/iPad 上原生运行自备 Switch 游戏的 macOS 图形化构建工具 | 桌面应用 | Swift | 10.8k | +424 | 72 |  |
-| [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | 把 Echo 智能屏刷成 Alpine Linux，作为本地 Home Assistant 语音终端。 | 其他 | Go | 1.9k | +477 | 71 |  |
-| [huami1314/GestaltX](https://github.com/huami1314/GestaltX) | iOS 27 上的 MobileGestalt 编辑器，可修改区域码与设备功能开关。 | 移动应用 | Swift | 10.8k | +887 | 71 |  |
+| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端，支持搜索、阅读播放、订阅追更与离线下载。 | 移动应用 | TypeScript | 25.0k | +5.8k | 92 |  |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 开源实时全球情报仪表盘，聚合新闻、地缘冲突与市场风险数据。 | Web应用 | TypeScript | 96.1k | +753 | 86 |  |
+| [commaai/openpilot](https://github.com/commaai/openpilot) | 面向机器人与汽车辅助驾驶的开源操作系统，支持 325+ 车型。 | 其他 | Python | 66.7k | +1.5k | 84 |  |
+| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 用 Rust 重写 Minecraft Java 版，可通过启动器安装游玩 | 桌面应用 | Rust | 16.0k | +880 | 82 |  |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | 在安卓手机上以普通应用方式原生运行未修改的 iOS，无需 root 或刷机 | 移动应用 | C++ | 20.2k | +4.8k | 81 |  |
+| [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 比特币核心客户端，用于下载验证区块链并管理钱包。 | 其他 | C++ | 92.5k | +51 | 75 |  |
+| [azakhary/humanoit](https://github.com/azakhary/humanoit) | 浏览器端3D角色编辑器，支持面部雕刻、毛发梳理、服装设计与动画。 | Web应用 | JavaScript | 7.3k | +6.6k | 75 |  |
+| [pookjw/HermesEnabler](https://github.com/pookjw/HermesEnabler) | 在任意 Apple Watch 上启用 Hermès 表盘的侧载应用 | 移动应用 | Objective-C | 3.0k | +127 | 74 |  |
+| [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | 为 OPPO Pad Mini 平板移植原生 macOS 27.3，提供启动镜像与双系统引导指南。 | 其他 | C++ | 3.6k | +3.1k | 72 |  |
+| [huami1314/GestaltX](https://github.com/huami1314/GestaltX) | iOS 27 上的 MobileGestalt 编辑器，可修改区域码与设备功能开关。 | 移动应用 | Swift | 11.2k | +1.2k | 72 |  |
+| [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) | 在 iPhone/iPad 上原生运行自备 Switch 游戏的 macOS 图形化构建工具 | 桌面应用 | Swift | 10.9k | +375 | 72 |  |
+| [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | 面向 AI 训练与推理的高性能分布式文件系统，提供共享存储层。 | 自托管服务 | C++ | 12.6k | +1.8k | 71 |  |
+| [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | 把 Echo 智能屏刷成 Alpine Linux，作为本地 Home Assistant 语音终端。 | 其他 | Go | 2.0k | +477 | 71 |  |
 | [net-merge/net-merge](https://github.com/net-merge/net-merge) | 把 Wi-Fi、以太网和手机热点等多条网络同时叠加使用，提升下载速度 | 桌面应用 | Go | 5.2k | +285 | 71 |  |
-| [seedds/nxnative](https://github.com/seedds/nxnative) | 将 Switch 游戏 NSP 转为可侧载 IPA，在 iPhone/iPad/Mac 原生运行 | CLI工具 | Objective-C | 18.0k | +272 | 71 |  |
+| [seedds/nxnative](https://github.com/seedds/nxnative) | 将 Switch 游戏 NSP 转为可侧载 IPA，在 iPhone/iPad/Mac 原生运行 | CLI工具 | Objective-C | 18.1k | +275 | 71 |  |
 | [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) | 基于倪海厦《天纪》体系的紫微斗数开源排盘引擎，含排盘算法、四化、格局知识库与命盘解读数据集 | 库 | TypeScript | 21.7k | +254 | 71 |  |
-| [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | 通用物理仿真引擎，用于机器人、生物力学与强化学习研究。 | 库 | C++ | 19.2k | +167 | 69 |  |
-| [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) | 把 Switch 游戏重编译为 ARM64，在 iPhone/iPad/Mac 原生运行。 | 桌面应用 | C# | 5.2k | +163 | 69 |  |
-| [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | 面向 AI 训练与推理的高性能分布式文件系统，提供共享存储层。 | 自托管服务 | C++ | 12.3k | +1.4k | 69 |  |
-| [imxieyi/Kernarium](https://github.com/imxieyi/Kernarium) | 在 iOS 上原生运行 Linux 内核的模拟器运行时，可运行 Android。 | 移动应用 | C++ | 3.9k | +150 | 69 |  |
-| [igawa6/peanuts-native](https://github.com/igawa6/peanuts-native) | 把自有 Switch 游戏转成 Android 原生应用，支持双屏掌机副屏伴侣 | 移动应用 | C | 3.9k | +450 | 69 |  |
-| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 用 Rust 重写 Minecraft Java 版，可通过启动器安装游玩<br>提醒：单日暴涨 | 桌面应用 | Rust | 15.8k | +1.3k | 68 |  |
+| [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | 通用物理仿真引擎，用于机器人、生物力学与强化学习研究。 | 库 | C++ | 19.2k | +168 | 69 |  |
+| [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) | 把 Switch 游戏重编译为 ARM64，在 iPhone/iPad/Mac 原生运行。 | 桌面应用 | C# | 5.3k | +160 | 69 |  |
+| [igawa6/peanuts-native](https://github.com/igawa6/peanuts-native) | 把自有 Switch 游戏转成 Android 原生应用，支持双屏掌机副屏伴侣 | 移动应用 | C | 4.0k | +459 | 69 |  |
+| [imxieyi/Kernarium](https://github.com/imxieyi/Kernarium) | 在 iOS 上原生运行 Linux 内核的模拟器运行时，可运行 Android。 | 移动应用 | C++ | 4.0k | +125 | 68 |  |
+| [zortos293/Lichii](https://github.com/zortos293/Lichii) | 实验性开源 Nintendo Switch / Switch 2 模拟器，基于 yuzu 等分支开发 | 桌面应用 | C++ | 11.0k | +89 | 67 |  |
 | [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) | 生成可在光盘盘面显示图像并刻录的 CD/DVD/BD 工具 | 桌面应用 | C# | 12.2k | +220 | 66 |  |
-| [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) | 将《塞尔达传说：旷野之息》静态重编译为 Windows/Linux 原生应用 | 桌面应用 | C | 6.2k | +176 | 65 |  |
-| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 将《王国之泪》静态重编译为 Windows/Linux 原生版，需自备游戏文件 | 桌面应用 | C | 9.4k | +174 | 65 |  |
 | [nullmoth/nvidia-macos-driver](https://github.com/nullmoth/nvidia-macos-driver) | 为 macOS 提供 NVIDIA GeForce 显卡的 Metal 驱动 | 其他 | Rust | 4.8k | +50 | 65 |  |
-| [HeyPuter/everything](https://github.com/HeyPuter/everything) | 开源重建 Office、Photoshop、Slack 等商业软件的多应用合集 | Web应用 | JavaScript | 11.3k | +338 | 64 |  |
-| [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | 用 Rust 编写的开源 NVIDIA GPU Linux 内核驱动，目标是替代官方驱动 | 其他 | Rust | 10.0k | +1.1k | 64 |  |
-| [zortos293/Lichii](https://github.com/zortos293/Lichii) | 实验性开源 Nintendo Switch / Switch 2 模拟器，基于 yuzu 等分支开发 | 桌面应用 | C++ | 11.0k | +103 | 63 |  |
-| [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN) | 国行 iOS 系统配置工具箱，可解锁 Apple 智能、eSIM 等。 | 移动应用 | Swift | 3.8k | +277 | 63 |  |
-| [jhaizhou-ops/d2r-mobile](https://github.com/jhaizhou-ops/d2r-mobile) | 将 Switch 版《暗黑破坏神 II：狱火重生》移植到手机和 Mac 的开源兼容层 | 移动应用 | C | 5.5k | +28 | 63 |  |
-| [anthropics/formal-math](https://github.com/anthropics/formal-math) | Anthropic 发布的 Lean 4 机器验证数学形式化项目合集。 | 其他 | Lean | 2.6k | +59 | 62 |  |
-| [ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames) | 将Switch游戏原生移植到Apple芯片的技术项目 | 其他 | C | 8.8k | +78 | 62 |  |
+| [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | 将《王国之泪》静态重编译为 Windows/Linux 原生版，需自备游戏文件 | 桌面应用 | C | 9.4k | +154 | 65 |  |
+| [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) | 将《塞尔达传说：旷野之息》静态重编译为 Windows/Linux 原生应用 | 桌面应用 | C | 6.2k | +142 | 64 |  |
+| [HeyPuter/everything](https://github.com/HeyPuter/everything) | 开源重建 Office、Photoshop、Slack 等商业软件的多应用合集 | Web应用 | JavaScript | 11.3k | +258 | 63 |  |
+| [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | 用 Rust 编写的开源 NVIDIA GPU Linux 内核驱动，目标是替代官方驱动 | 其他 | Rust | 10.1k | +855 | 63 |  |
+| [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN) | 国行 iOS 系统配置工具箱，可解锁 Apple 智能、eSIM 等。 | 移动应用 | Swift | 3.8k | +249 | 63 |  |
+| [jhaizhou-ops/d2r-mobile](https://github.com/jhaizhou-ops/d2r-mobile) | 将 Switch 版《暗黑破坏神 II：狱火重生》移植到手机和 Mac 的开源兼容层 | 移动应用 | C | 5.5k | +27 | 63 |  |
 | [t4t5/owly](https://github.com/t4t5/owly) | 在 Linux 上通过 Wi-Fi 实现与 iPhone 的 AirDrop 文件互传。 | CLI工具 | Rust | 3.5k | +24 | 62 |  |
-| [JustAResearcher/gpu-unlock-ada](https://github.com/JustAResearcher/gpu-unlock-ada) | 本地生成固件解锁 RTX 4090 等 Ada 显卡张量性能的 Linux 内核模块。 | 其他 | C | 5.1k | +19 | 62 |  |
-| [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 在 arm64 Linux 中以内核模块运行 XNU，让 macOS 用户态与 Linux 并存。 | 其他 | C | 6.9k | +284 | 59 |  |
+| [anthropics/formal-math](https://github.com/anthropics/formal-math) | Anthropic 发布的 Lean 4 机器验证数学形式化项目合集。 | 其他 | Lean | 2.6k | +55 | 62 |  |
+| [ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames) | 将Switch游戏原生移植到Apple芯片的技术项目 | 其他 | C | 8.8k | +63 | 62 |  |
+| [JustAResearcher/gpu-unlock-ada](https://github.com/JustAResearcher/gpu-unlock-ada) | 本地生成固件解锁 RTX 4090 等 Ada 显卡张量性能的 Linux 内核模块。 | 其他 | C | 5.1k | +16 | 61 |  |
+| [anthropics/rattle](https://github.com/anthropics/rattle) | 类 Rust 的依赖类型语言及编译器，支持程序端到端形式化验证。 | 其他 | Rust | 32.6k | +28.9k | 59 |  |
 | [openai/math](https://github.com/openai/math) | OpenAI 模型生成的数学手稿与 Lean 形式化证明合集 | 资源列表 | Lean | 21.4k | +2.3k | 59 |  |
-| [UniXNU/UniXNU](https://github.com/UniXNU/UniXNU) | 通过 UEFI 在非苹果 ARM64 硬件上运行 iOS 和 macOS 的启动环境。 | 框架 | Python | 3.9k | +449 | 57 |  |
+| [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 在 arm64 Linux 中以内核模块运行 XNU，让 macOS 用户态与 Linux 并存。 | 其他 | C | 6.9k | +268 | 59 |  |
+| [UniXNU/UniXNU](https://github.com/UniXNU/UniXNU) | 通过 UEFI 在非苹果 ARM64 硬件上运行 iOS 和 macOS 的启动环境。 | 框架 | Python | 4.0k | +494 | 57 |  |
+| [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | 用 ESP32-S3 的 Wi-Fi 射频软件实现 LTE 协议栈与 SoftSIM，无需基带芯片和 SIM 卡。 | 其他 | C | 11.1k | +11.4k | 57 |  |
+| [golang/go](https://github.com/golang/go) | Go 语言官方源码仓库，提供简洁高效的编译型语言与工具链。 | 其他 | Go | 138.5k | +135 | 55 |  |

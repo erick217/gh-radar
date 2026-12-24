@@ -32,7 +32,7 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 3274,
+  "forks": 3275,
   "full_name": "rancher/rancher",
   "homepage": "http://rancher.com",
   "install_hint": true,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-10",
   "latest_release": "v2.15.5",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-24",
   "readme_chars": 3863,
   "readme_hash": "402c6df1c82a",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 36,
+    "gain7": 35,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 68.0,
+    "total": 67.9,
     "trending_days_30": 3,
     "velocity": 0.36
   },
@@ -71,7 +71,8 @@
     "2026-12-20": 26460,
     "2026-12-21": 26458,
     "2026-12-22": 26476,
-    "2026-12-23": 26490
+    "2026-12-23": 26490,
+    "2026-12-24": 26489
   },
   "topics": [
     "cattle",

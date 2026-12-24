@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-25",
   "fork": false,
-  "forks": 488,
+  "forks": 490,
   "full_name": "Noniv/abyssal-garden",
   "homepage": "https://noniv.github.io/abyssal-garden/",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 43,
+    "gain7": 50,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 36.4,
+    "total": 36.9,
     "trending_days_30": 0,
-    "velocity": 0.38
+    "velocity": 0.4
   },
   "stars": {
     "2026-11-25": 2957,
@@ -81,7 +81,8 @@
     "2026-12-20": 3390,
     "2026-12-21": 3392,
     "2026-12-22": 3393,
-    "2026-12-23": 3402
+    "2026-12-23": 3402,
+    "2026-12-24": 3417
   },
   "topics": [],
   "trending": {},

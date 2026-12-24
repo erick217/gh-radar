@@ -32,12 +32,12 @@
   "details_at": "2026-12-21",
   "first_seen": "2026-11-30",
   "fork": false,
-  "forks": 1708,
+  "forks": 1716,
   "full_name": "Reukix/Reloc",
   "homepage": null,
   "install_hint": true,
   "language": "Swift",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
   "latest_release": "v1.0.7",
   "license": "AGPL-3.0",
   "pushed_at": "2026-12-22",
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 184,
+    "gain7": 181,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
@@ -76,7 +76,8 @@
     "2026-12-20": 5641,
     "2026-12-21": 5677,
     "2026-12-22": 5701,
-    "2026-12-23": 5722
+    "2026-12-23": 5722,
+    "2026-12-24": 5752
   },
   "topics": [],
   "trending": {},

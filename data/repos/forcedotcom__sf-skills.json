@@ -32,7 +32,7 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 481,
+  "forks": 484,
   "full_name": "forcedotcom/sf-skills",
   "homepage": null,
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 96,
+    "gain7": 51,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 71.4,
+    "total": 69.2,
     "trending_days_30": 3,
-    "velocity": 0.46
+    "velocity": 0.4
   },
   "stars": {
     "2026-12-15": 1639,
@@ -65,7 +65,8 @@
     "2026-12-20": 1781,
     "2026-12-21": 1785,
     "2026-12-22": 1790,
-    "2026-12-23": 1792
+    "2026-12-23": 1792,
+    "2026-12-24": 1796
   },
   "topics": [],
   "trending": {

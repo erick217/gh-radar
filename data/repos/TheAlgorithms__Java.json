@@ -22,7 +22,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 21591,
+  "forks": 21590,
   "full_name": "TheAlgorithms/Java",
   "homepage": null,
   "install_hint": false,
@@ -30,22 +30,22 @@
   "last_seen": "2026-11-12",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-23",
   "readme_chars": 1315,
   "readme_hash": "29c5f8c4a028",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 125,
+    "gain7": 94,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.2,
-    "total": 44.6,
+    "total": 43.6,
     "trending_days_30": 0,
-    "velocity": 0.49
+    "velocity": 0.46
   },
   "stars": {
     "2026-11-12": 67164,
@@ -83,7 +83,8 @@
     "2026-12-20": 67607,
     "2026-12-21": 67617,
     "2026-12-22": 67627,
-    "2026-12-23": 67636
+    "2026-12-23": 67636,
+    "2026-12-24": 67642
   },
   "topics": [
     "algorithm",

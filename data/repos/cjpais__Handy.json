@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 197,
+  "contributors": 200,
   "created_at": "2025-02-13",
   "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
-  "details_at": "2026-12-14",
+  "details_at": "2026-12-24",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 4129,
+  "forks": 4247,
   "full_name": "cjpais/Handy",
   "homepage": "https://handy.computer",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-02",
   "latest_release": "v0.10.3",
   "license": "MIT",
-  "pushed_at": "2026-12-09",
-  "readme_chars": 29521,
-  "readme_hash": "1c9bf483fbc1",
+  "pushed_at": "2026-12-22",
+  "readme_chars": 29692,
+  "readme_hash": "e9a6341c549d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 972,
+    "gain7": 752,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 75.3,
+    "total": 74.4,
     "trending_days_30": 0,
-    "velocity": 0.69
+    "velocity": 0.67
   },
   "stars": {
     "2026-11-02": 36856,
@@ -89,7 +89,8 @@
     "2026-12-14": 42460,
     "2026-12-15": 42608,
     "2026-12-16": 42805,
-    "2026-12-17": 42967
+    "2026-12-17": 42967,
+    "2026-12-24": 43719
   },
   "topics": [
     "accessibility",

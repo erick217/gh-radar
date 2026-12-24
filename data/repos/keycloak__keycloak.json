@@ -1,0 +1,74 @@
+{
+  "ai": {
+    "at": "2026-12-24",
+    "category": "安全/安全工具",
+    "form": "自托管服务",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供官方发行包与 Docker 镜像，一条命令即可启动 dev 模式，文档完善可直接部署使用。",
+    "summary": "开源身份与访问管理服务，为应用提供 SSO、OIDC/SAML 认证与细粒度授权。",
+    "tags": [
+      "身份认证",
+      "SSO",
+      "OIDC",
+      "SAML",
+      "IAM"
+    ],
+    "usage": {
+      "completion_tokens": 101,
+      "cost_cny": 0.003492,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1329,
+      "prompt_tokens": 1969,
+      "reasoning_tokens": 7,
+      "total_tokens": 2070
+    }
+  },
+  "archived": false,
+  "contributors": 2047,
+  "created_at": "2013-07-02",
+  "description": "Open Source Identity and Access Management For Modern Applications and Services",
+  "details_at": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "fork": false,
+  "forks": 9424,
+  "full_name": "keycloak/keycloak",
+  "homepage": "https://www.keycloak.org",
+  "install_hint": true,
+  "language": "Java",
+  "last_seen": "2026-12-24",
+  "latest_release": "nightly",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-24",
+  "readme_chars": 4410,
+  "readme_hash": "e51be9b0085e",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 69,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 64.4,
+    "trending_days_30": 1,
+    "velocity": 0.43
+  },
+  "stars": {
+    "2026-12-24": 38676
+  },
+  "topics": [
+    "keycloak",
+    "oidc",
+    "saml"
+  ],
+  "trending": {
+    "2026-12-24": {
+      "daily": 23
+    }
+  },
+  "url": "https://github.com/keycloak/keycloak"
+}

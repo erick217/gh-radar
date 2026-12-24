@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 18086,
+  "forks": 18394,
   "full_name": "BaaRai/ARTEX",
   "homepage": null,
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-12",
   "latest_release": "v0.7.2",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-24",
   "readme_chars": 71236,
   "readme_hash": "7a361a19127e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 6637,
+    "gain7": 6205,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 83.5,
+    "total": 83.3,
     "trending_days_30": 1,
-    "velocity": 0.89
+    "velocity": 0.88
   },
   "stars": {
     "2026-12-12": 38739,
@@ -68,7 +68,8 @@
     "2026-12-20": 47011,
     "2026-12-21": 48009,
     "2026-12-22": 49062,
-    "2026-12-23": 50130
+    "2026-12-23": 50130,
+    "2026-12-24": 51052
   },
   "topics": [
     "ai",

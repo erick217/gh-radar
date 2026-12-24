@@ -1,0 +1,82 @@
+{
+  "ai": {
+    "at": "2026-12-24",
+    "category": "前端/构建与工程化",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已有稳定版本、完整文档和 CLI/JS/Go API，可直接用于项目打包构建。",
+    "summary": "极快的 JavaScript/TypeScript/CSS 打包工具，显著提升构建速度。",
+    "tags": [
+      "bundler",
+      "JavaScript",
+      "TypeScript",
+      "构建工具",
+      "性能"
+    ],
+    "usage": {
+      "completion_tokens": 242,
+      "cost_cny": 0.003536,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 787,
+      "prompt_tokens": 1427,
+      "reasoning_tokens": 159,
+      "total_tokens": 1669
+    }
+  },
+  "archived": false,
+  "contributors": 130,
+  "created_at": "2016-06-14",
+  "description": "An extremely fast bundler for the web",
+  "details_at": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "fork": false,
+  "forks": 1448,
+  "full_name": "evanw/esbuild",
+  "homepage": "https://esbuild.github.io/",
+  "install_hint": false,
+  "language": "Go",
+  "last_seen": "2026-12-24",
+  "latest_release": "v0.28.2",
+  "license": "MIT",
+  "pushed_at": "2026-08-09",
+  "readme_chars": 2104,
+  "readme_hash": "951ce76df693",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 12,
+    "gain7_source": "trending-daily",
+    "health": 0.6,
+    "included": false,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 48.5,
+    "trending_days_30": 1,
+    "velocity": 0.26
+  },
+  "stars": {
+    "2026-12-24": 40360
+  },
+  "topics": [
+    "bundler",
+    "commonjs",
+    "compiler",
+    "css",
+    "esm",
+    "javascript",
+    "jsx",
+    "minifier",
+    "react",
+    "tsx",
+    "typescript"
+  ],
+  "trending": {
+    "2026-12-24": {
+      "daily": 4
+    }
+  },
+  "url": "https://github.com/evanw/esbuild"
+}

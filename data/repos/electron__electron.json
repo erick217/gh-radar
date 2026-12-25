@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 18010,
+  "forks": 18015,
   "full_name": "electron/electron",
   "homepage": "https://electronjs.org",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-24",
   "latest_release": "v46.0.0-beta.7",
   "license": "MIT",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-25",
   "readme_chars": 4402,
   "readme_hash": "a00adb3a7c95",
   "score": {
@@ -58,7 +58,8 @@
     "velocity": 0.4
   },
   "stars": {
-    "2026-12-24": 124579
+    "2026-12-24": 124579,
+    "2026-12-25": 124623
   },
   "topics": [
     "c-plus-plus",

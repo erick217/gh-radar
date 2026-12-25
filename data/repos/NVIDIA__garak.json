@@ -32,12 +32,12 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-22",
   "fork": false,
-  "forks": 1912,
+  "forks": 1931,
   "full_name": "NVIDIA/garak",
   "homepage": "https://discord.gg/uVch4puUCs",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-25",
   "latest_release": "v0.18.0",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-22",
@@ -46,21 +46,22 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3075,
-    "gain7_source": "trending-daily",
+    "gain7": 2219,
+    "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.29,
+    "persistence": 0.51,
     "practical": 1.0,
-    "total": 79.2,
-    "trending_days_30": 2,
-    "velocity": 0.81
+    "total": 82.4,
+    "trending_days_30": 3,
+    "velocity": 0.78
   },
   "stars": {
     "2026-12-22": 12121,
     "2026-12-23": 12651,
-    "2026-12-24": 12933
+    "2026-12-24": 12933,
+    "2026-12-25": 13072
   },
   "topics": [
     "ai",
@@ -75,6 +76,9 @@
     },
     "2026-12-23": {
       "daily": 1025
+    },
+    "2026-12-25": {
+      "weekly": 2487
     }
   },
   "url": "https://github.com/NVIDIA/garak"

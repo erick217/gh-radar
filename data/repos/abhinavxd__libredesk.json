@@ -32,7 +32,7 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-13",
   "fork": false,
-  "forks": 537,
+  "forks": 542,
   "full_name": "abhinavxd/libredesk",
   "homepage": "https://libredesk.io",
   "install_hint": true,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 309,
+    "gain7": 325,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.58,
     "practical": 1.0,
-    "total": 76.9,
+    "total": 77.1,
     "trending_days_30": 4,
     "velocity": 0.58
   },
@@ -68,7 +68,8 @@
     "2026-12-21": 5646,
     "2026-12-22": 5688,
     "2026-12-23": 5703,
-    "2026-12-24": 5717
+    "2026-12-24": 5717,
+    "2026-12-25": 5733
   },
   "topics": [
     "ai-agent",

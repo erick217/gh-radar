@@ -1,0 +1,70 @@
+{
+  "ai": {
+    "at": "2026-12-25",
+    "category": "安全/安全工具",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可全局安装的 srt CLI 与库，文档完整，可直接用于约束命令、MCP 服务器等进程；虽为 Beta 但已可运行",
+    "summary": "基于操作系统原语的轻量沙箱，为进程限制文件系统和网络访问",
+    "tags": [
+      "沙箱",
+      "安全",
+      "网络隔离",
+      "文件系统隔离",
+      "AI Agent"
+    ],
+    "usage": {
+      "completion_tokens": 213,
+      "cost_cny": 0.008028,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3149,
+      "prompt_tokens": 3789,
+      "reasoning_tokens": 116,
+      "total_tokens": 4002
+    }
+  },
+  "archived": false,
+  "contributors": 39,
+  "created_at": "2025-10-20",
+  "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+  "details_at": "2026-12-25",
+  "first_seen": "2026-12-25",
+  "fork": false,
+  "forks": 762,
+  "full_name": "anthropics/sandbox-runtime",
+  "homepage": null,
+  "install_hint": true,
+  "language": "TypeScript",
+  "last_seen": "2026-12-25",
+  "latest_release": "v0.0.84",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-23",
+  "readme_chars": 173750,
+  "readme_hash": "ef000af59a02",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1305,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 74.8,
+    "trending_days_30": 1,
+    "velocity": 0.72
+  },
+  "stars": {
+    "2026-12-25": 8507
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-25": {
+      "daily": 435
+    }
+  },
+  "url": "https://github.com/anthropics/sandbox-runtime"
+}

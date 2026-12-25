@@ -1,0 +1,89 @@
+{
+  "ai": {
+    "at": "2026-12-25",
+    "category": "学习资源/资源合集",
+    "form": "资源列表",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "有在线站点、CSV/MD 数据集、npx CLI 与 MCP 服务及自托管部署文档，普通开发者可直接使用。",
+    "summary": "开源提示词库与合集，收录社区 AI 提示词，支持浏览、自托管及 CLI/MCP 调用。",
+    "tags": [
+      "提示词",
+      "Prompt",
+      "ChatGPT",
+      "awesome列表",
+      "自托管"
+    ],
+    "usage": {
+      "completion_tokens": 266,
+      "cost_cny": 0.009924,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3885,
+      "prompt_tokens": 4525,
+      "reasoning_tokens": 164,
+      "total_tokens": 4791
+    }
+  },
+  "archived": false,
+  "contributors": 1616,
+  "created_at": "2022-12-05",
+  "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+  "details_at": "2026-12-25",
+  "first_seen": "2026-12-25",
+  "fork": false,
+  "forks": 22939,
+  "full_name": "f/prompts.chat",
+  "homepage": "https://prompts.chat",
+  "install_hint": true,
+  "language": "MDX",
+  "last_seen": "2026-12-25",
+  "latest_release": null,
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-24",
+  "readme_chars": 13601,
+  "readme_hash": "4227f3143f9e",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 381,
+    "gain7_source": "trending-daily",
+    "health": 0.7,
+    "included": true,
+    "is_resource": true,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 62.9,
+    "trending_days_30": 1,
+    "velocity": 0.6
+  },
+  "stars": {
+    "2026-12-25": 181364
+  },
+  "topics": [
+    "ai",
+    "artificial-intelligence",
+    "awesome-list",
+    "chatgpt",
+    "chatgpt-prompts",
+    "claude",
+    "gemini",
+    "gpt",
+    "gpt-4",
+    "llm",
+    "machine-learning",
+    "nextjs",
+    "open-source",
+    "openai",
+    "prompt-engineering",
+    "prompts",
+    "prompts-chat",
+    "typescript"
+  ],
+  "trending": {
+    "2026-12-25": {
+      "daily": 127
+    }
+  },
+  "url": "https://github.com/f/prompts.chat"
+}

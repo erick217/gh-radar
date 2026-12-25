@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 3074,
+  "forks": 3079,
   "full_name": "zhouxiaoka/autoclip",
   "homepage": "https://autoclip.tv/",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-08",
   "latest_release": "v1.7.9",
   "license": "MIT",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 35246,
   "readme_hash": "a690ac9f2e7d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 533,
+    "gain7": 587,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 87.2,
+    "total": 87.5,
     "trending_days_30": 11,
-    "velocity": 0.63
+    "velocity": 0.64
   },
   "stars": {
     "2026-11-20": 11683,
@@ -86,7 +86,8 @@
     "2026-12-21": 24721,
     "2026-12-22": 24811,
     "2026-12-23": 24880,
-    "2026-12-24": 24959
+    "2026-12-24": 24959,
+    "2026-12-25": 25013
   },
   "topics": [
     "ai-agent",

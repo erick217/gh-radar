@@ -32,7 +32,7 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 8269,
+  "forks": 8289,
   "full_name": "ArnasDon/wacrm",
   "homepage": "https://fabulacrm.tech",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-17",
   "latest_release": "v0.8.0",
   "license": "MIT",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-24",
   "readme_chars": 12127,
   "readme_hash": "2ccff6c2156d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 204,
+    "gain7": 228,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.79,
     "practical": 1.0,
-    "total": 79.6,
+    "total": 80.0,
     "trending_days_30": 7,
-    "velocity": 0.54
+    "velocity": 0.55
   },
   "stars": {
     "2026-12-06": 3362,
@@ -74,7 +74,8 @@
     "2026-12-21": 5061,
     "2026-12-22": 5097,
     "2026-12-23": 5146,
-    "2026-12-24": 5165
+    "2026-12-24": 5165,
+    "2026-12-25": 5189
   },
   "topics": [
     "crm",

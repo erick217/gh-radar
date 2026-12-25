@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 63213,
+  "forks": 63320,
   "full_name": "NousResearch/hermes-agent",
   "homepage": "https://hermesagent.com",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-22",
   "latest_release": "v1.0.7",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 17658,
   "readme_hash": "5963f1a0b820",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1987,
+    "gain7": 2217,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 91.8,
+    "total": 92.2,
     "trending_days_30": 10,
-    "velocity": 0.77
+    "velocity": 0.78
   },
   "stars": {
     "2026-12-12": 270925,
@@ -69,7 +69,8 @@
     "2026-12-21": 274983,
     "2026-12-22": 275311,
     "2026-12-23": 275566,
-    "2026-12-24": 275830
+    "2026-12-24": 275830,
+    "2026-12-25": 276060
   },
   "topics": [
     "ai",

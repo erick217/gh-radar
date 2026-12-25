@@ -32,12 +32,12 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-19",
   "fork": false,
-  "forks": 1476,
+  "forks": 1529,
   "full_name": "jonathanmuller/NoModem",
   "homepage": null,
   "install_hint": false,
   "language": "C",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "latest_release": null,
   "license": "AGPL-3.0",
   "pushed_at": "2026-12-23",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 11437,
+    "gain7": 9905,
     "gain7_source": "snapshot-partial",
     "health": 0.4,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.4,
-    "total": 57.0,
+    "total": 56.5,
     "trending_days_30": 0,
-    "velocity": 0.94
+    "velocity": 0.93
   },
   "stars": {
     "2026-12-19": 2931,
@@ -63,7 +63,8 @@
     "2026-12-21": 8185,
     "2026-12-22": 9940,
     "2026-12-23": 10729,
-    "2026-12-24": 11100
+    "2026-12-24": 11100,
+    "2026-12-25": 11421
   },
   "topics": [],
   "trending": {},

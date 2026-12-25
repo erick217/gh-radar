@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 78592,
+  "forks": 78580,
   "full_name": "twbs/bootstrap",
   "homepage": "https://getbootstrap.com",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-23",
   "latest_release": "v6.0.0-alpha.2",
   "license": "MIT",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-24",
   "readme_chars": 12475,
   "readme_hash": "e81d59c9f892",
   "score": {
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-23": 175487,
-    "2026-12-24": 175663
+    "2026-12-24": 175663,
+    "2026-12-25": 175663
   },
   "topics": [
     "bootstrap",

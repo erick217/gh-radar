@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 8579,
+  "forks": 8580,
   "full_name": "php/php-src",
   "homepage": "https://www.php.net",
   "install_hint": true,
@@ -31,20 +31,20 @@
   "last_seen": "2026-12-19",
   "latest_release": "php-8.6.1",
   "license": "BSD-3-Clause",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-24",
   "readme_chars": 5413,
   "readme_hash": "a8cbdf9c8d1b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 150,
+    "gain7": 155,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 70.1,
+    "total": 70.2,
     "trending_days_30": 1,
     "velocity": 0.51
   },
@@ -96,7 +96,8 @@
     "2026-12-21": 42021,
     "2026-12-22": 42037,
     "2026-12-23": 42051,
-    "2026-12-24": 42053
+    "2026-12-24": 42053,
+    "2026-12-25": 42058
   },
   "topics": [],
   "trending": {

@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 61975,
+  "forks": 61992,
   "full_name": "n8n-io/n8n",
   "homepage": "https://n8n.io",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-24",
   "latest_release": "v2",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 3971,
   "readme_hash": "57e6c976bc1e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 808,
+    "gain7": 1007,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 76.1,
+    "total": 76.8,
     "trending_days_30": 1,
-    "velocity": 0.68
+    "velocity": 0.7
   },
   "stars": {
     "2026-11-19": 211300,
@@ -87,7 +87,8 @@
     "2026-12-21": 214814,
     "2026-12-22": 214922,
     "2026-12-23": 215019,
-    "2026-12-24": 215261
+    "2026-12-24": 215261,
+    "2026-12-25": 215460
   },
   "topics": [
     "ai",

@@ -32,30 +32,30 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 13568,
+  "forks": 13767,
   "full_name": "stablyai/orca",
   "homepage": "https://orca.dev",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-25",
   "latest_release": "v1.4.314",
   "license": "MIT",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 21908,
   "readme_hash": "ed82519f9a4c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 17474,
+    "gain7": 20413,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 99.5,
-    "trending_days_30": 15,
-    "velocity": 0.99
+    "total": 100.0,
+    "trending_days_30": 16,
+    "velocity": 1.0
   },
   "stars": {
     "2026-12-05": 157143,
@@ -75,7 +75,8 @@
     "2026-12-21": 200138,
     "2026-12-22": 203206,
     "2026-12-23": 205991,
-    "2026-12-24": 208970
+    "2026-12-24": 208970,
+    "2026-12-25": 211909
   },
   "topics": [
     "ade",
@@ -144,6 +145,9 @@
     },
     "2026-12-21": {
       "weekly": 19558
+    },
+    "2026-12-25": {
+      "daily": 3035
     }
   },
   "url": "https://github.com/stablyai/orca"

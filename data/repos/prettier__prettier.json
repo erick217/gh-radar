@@ -32,7 +32,7 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 5075,
+  "forks": 5079,
   "full_name": "prettier/prettier",
   "homepage": "https://prettier.io",
   "install_hint": false,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 34,
+    "gain7": 36,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 65.0,
+    "total": 65.2,
     "trending_days_30": 1,
     "velocity": 0.36
   },
@@ -72,7 +72,8 @@
     "2026-12-21": 52828,
     "2026-12-22": 52835,
     "2026-12-23": 52851,
-    "2026-12-24": 52852
+    "2026-12-24": 52852,
+    "2026-12-25": 52854
   },
   "topics": [
     "angular",

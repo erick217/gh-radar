@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-27",
   "fork": false,
-  "forks": 4146,
+  "forks": 4149,
   "full_name": "obsidianmd/obsidian-skills",
   "homepage": null,
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 623,
+    "gain7": 725,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.65,
     "practical": 1.0,
-    "total": 80.7,
+    "total": 81.3,
     "trending_days_30": 5,
-    "velocity": 0.65
+    "velocity": 0.67
   },
   "stars": {
     "2026-11-27": 54151,
@@ -80,7 +80,8 @@
     "2026-12-21": 59473,
     "2026-12-22": 59567,
     "2026-12-23": 59679,
-    "2026-12-24": 59767
+    "2026-12-24": 59767,
+    "2026-12-25": 59869
   },
   "topics": [
     "agents",

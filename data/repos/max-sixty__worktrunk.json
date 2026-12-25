@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 540,
+  "forks": 542,
   "full_name": "max-sixty/worktrunk",
   "homepage": "https://worktrunk.dev",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-11",
   "latest_release": "v0.85.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 15207,
   "readme_hash": "6f569f597fb0",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 52,
+    "gain7": 66,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 65.0,
+    "total": 65.9,
     "trending_days_30": 0,
-    "velocity": 0.4
+    "velocity": 0.42
   },
   "stars": {
     "2026-11-03": 10170,
@@ -94,7 +94,8 @@
     "2026-12-21": 13091,
     "2026-12-22": 13093,
     "2026-12-23": 13107,
-    "2026-12-24": 13118
+    "2026-12-24": 13118,
+    "2026-12-25": 13132
   },
   "topics": [
     "agents",

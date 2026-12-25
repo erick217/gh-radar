@@ -1,0 +1,74 @@
+{
+  "ai": {
+    "at": "2026-12-25",
+    "category": "AI/Agent",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可直接拷贝到智能体 skills 目录的 SKILL.md，并含 nanolize Python 核心与 CLI；完整 Code2Video 渲染需 Slurm 与 GPU，但基础技能可立即使用。",
+    "summary": "为编程智能体提供精简编码技能、仓库瘦身工具及代码生成视频工作流。",
+    "tags": [
+      "AI Agent",
+      "编程助手",
+      "代码精简",
+      "MCP",
+      "Code2Video"
+    ],
+    "usage": {
+      "completion_tokens": 517,
+      "cost_cny": 0.012218,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 4028,
+      "prompt_tokens": 4668,
+      "reasoning_tokens": 408,
+      "total_tokens": 5185
+    }
+  },
+  "archived": false,
+  "contributors": 15,
+  "created_at": "2026-12-04",
+  "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+  "details_at": "2026-12-25",
+  "first_seen": "2026-12-25",
+  "fork": false,
+  "forks": 192,
+  "full_name": "NVlabs/nanolize",
+  "homepage": "https://nvlabs.github.io/nanolize/",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-25",
+  "latest_release": null,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-25",
+  "readme_chars": 18919,
+  "readme_hash": "6a302465bd68",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 904,
+    "gain7_source": "age",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 64.6,
+    "trending_days_30": 0,
+    "velocity": 0.69
+  },
+  "stars": {
+    "2026-12-25": 2712
+  },
+  "topics": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "llm",
+    "mcp",
+    "token-efficiency"
+  ],
+  "trending": {},
+  "url": "https://github.com/NVlabs/nanolize"
+}

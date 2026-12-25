@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 6813,
+  "forks": 6830,
   "full_name": "mlflow/mlflow",
   "homepage": "https://mlflow.org",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-24",
   "latest_release": "model-catalog/latest",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 33513,
   "readme_hash": "3010ef089884",
   "score": {
@@ -58,7 +58,8 @@
     "velocity": 0.38
   },
   "stars": {
-    "2026-12-24": 29821
+    "2026-12-24": 29821,
+    "2026-12-25": 30081
   },
   "topics": [
     "agentops",

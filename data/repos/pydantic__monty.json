@@ -1,0 +1,75 @@
+{
+  "ai": {
+    "at": "2026-12-25",
+    "category": "AI/Agent",
+    "form": "库",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 PyPI、npm 和 crates.io 可安装包，并提供快速上手文档，可直接集成到应用中执行受限代码。",
+    "summary": "用 Rust 实现的 Python 安全沙箱，用于低延迟执行 AI 生成代码。",
+    "tags": [
+      "Python沙箱",
+      "Rust",
+      "AI代码执行",
+      "安全隔离",
+      "沙箱"
+    ],
+    "usage": {
+      "completion_tokens": 354,
+      "cost_cny": 0.00652,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1831,
+      "prompt_tokens": 2471,
+      "reasoning_tokens": 261,
+      "total_tokens": 2825
+    }
+  },
+  "archived": false,
+  "contributors": 102,
+  "created_at": "2023-05-28",
+  "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+  "details_at": "2026-12-25",
+  "first_seen": "2026-12-25",
+  "fork": false,
+  "forks": 588,
+  "full_name": "pydantic/monty",
+  "homepage": "https://pydantic.dev/docs/monty/",
+  "install_hint": true,
+  "language": "Rust",
+  "last_seen": "2026-12-25",
+  "latest_release": "v1.8.0-beta.4",
+  "license": "MIT",
+  "pushed_at": "2026-12-24",
+  "readme_chars": 5170,
+  "readme_hash": "22486f40e6c5",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 354,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 70.2,
+    "trending_days_30": 1,
+    "velocity": 0.59
+  },
+  "stars": {
+    "2026-12-25": 9958
+  },
+  "topics": [
+    "python",
+    "rust",
+    "sandbox",
+    "sandboxing"
+  ],
+  "trending": {
+    "2026-12-25": {
+      "daily": 118
+    }
+  },
+  "url": "https://github.com/pydantic/monty"
+}

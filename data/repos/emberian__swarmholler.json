@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-25",
+    "category": "效率与自托管/自托管服务",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可运行的 CLI、安装步骤和索引构建流程，可直接按 DOI 抓取论文或构建本地索引。",
+    "summary": "为图书与论文构建本地 SQLite 索引，支持离线检索并按需抓取文件。",
+    "tags": [
+      "离线搜索",
+      "图书检索",
+      "BitTorrent",
+      "SQLite",
+      "论文"
+    ],
+    "usage": {
+      "completion_tokens": 406,
+      "cost_cny": 0.005728,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1227,
+      "prompt_tokens": 1867,
+      "reasoning_tokens": 312,
+      "total_tokens": 2273
+    }
+  },
+  "archived": false,
+  "contributors": 4,
+  "created_at": "2026-12-16",
+  "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+  "details_at": "2026-12-25",
+  "first_seen": "2026-12-25",
+  "fork": false,
+  "forks": 308,
+  "full_name": "emberian/swarmholler",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-25",
+  "latest_release": null,
+  "license": null,
+  "pushed_at": "2026-12-23",
+  "readme_chars": 3835,
+  "readme_hash": "bbdf928da25c",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2137,
+    "gain7_source": "age",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.8,
+    "total": 63.6,
+    "trending_days_30": 0,
+    "velocity": 0.77
+  },
+  "stars": {
+    "2026-12-25": 2747
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/emberian/swarmholler"
+}

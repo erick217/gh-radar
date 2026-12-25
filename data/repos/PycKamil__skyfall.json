@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-25",
+    "category": "AI/Agent",
+    "form": "桌面应用",
+    "is_practical": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "仍为 alpha 阶段，依赖 nightly 运行时且要求 macOS 27+ 与 Apple silicon，普通用户当前难以直接稳定使用。",
+    "summary": "本地运行的 macOS 屏幕理解与操作代理，读取屏幕并提议下一步操作。",
+    "tags": [
+      "macOS",
+      "本地推理",
+      "Computer Use",
+      "Gemma",
+      "AI Agent"
+    ],
+    "usage": {
+      "completion_tokens": 460,
+      "cost_cny": 0.010448,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3371,
+      "prompt_tokens": 4011,
+      "reasoning_tokens": 370,
+      "total_tokens": 4471
+    }
+  },
+  "archived": false,
+  "contributors": 18,
+  "created_at": "2026-12-19",
+  "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+  "details_at": "2026-12-25",
+  "first_seen": "2026-12-25",
+  "fork": false,
+  "forks": 187,
+  "full_name": "PycKamil/skyfall",
+  "homepage": "https://skyfallmac.github.io/",
+  "install_hint": false,
+  "language": "Swift",
+  "last_seen": "2026-12-25",
+  "latest_release": "v0.3.3",
+  "license": "MIT",
+  "pushed_at": "2026-12-25",
+  "readme_chars": 36732,
+  "readme_hash": "5b433819810d",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2766,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.6,
+    "total": 68.0,
+    "trending_days_30": 0,
+    "velocity": 0.8
+  },
+  "stars": {
+    "2026-12-25": 2766
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/PycKamil/skyfall"
+}

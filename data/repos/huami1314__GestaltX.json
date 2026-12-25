@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-10",
   "fork": false,
-  "forks": 2908,
+  "forks": 2916,
   "full_name": "huami1314/GestaltX",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1229,
+    "gain7": 1372,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 72.1,
+    "total": 72.5,
     "trending_days_30": 0,
-    "velocity": 0.72
+    "velocity": 0.73
   },
   "stars": {
     "2026-11-10": 3372,
@@ -87,7 +87,8 @@
     "2026-12-21": 10052,
     "2026-12-22": 10092,
     "2026-12-23": 10755,
-    "2026-12-24": 11174
+    "2026-12-24": 11174,
+    "2026-12-25": 11317
   },
   "topics": [],
   "trending": {},

@@ -28,11 +28,11 @@
   "archived": false,
   "contributors": 16,
   "created_at": "2026-06-06",
-  "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+  "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 122 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
   "details_at": "2026-12-19",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 784,
+  "forks": 785,
   "full_name": "mjmirza/app-store-compliance",
   "homepage": "https://mjmirza.github.io/app-store-compliance/",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-06",
   "latest_release": "v2.5.7",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-24",
   "readme_chars": 48092,
   "readme_hash": "a0b12c11f910",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 286,
+    "gain7": 304,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.86,
     "practical": 1.0,
-    "total": 82.2,
+    "total": 82.4,
     "trending_days_30": 8,
-    "velocity": 0.57
+    "velocity": 0.58
   },
   "stars": {
     "2026-11-20": 2218,
@@ -86,7 +86,8 @@
     "2026-12-21": 12203,
     "2026-12-22": 12253,
     "2026-12-23": 12273,
-    "2026-12-24": 12306
+    "2026-12-24": 12306,
+    "2026-12-25": 12324
   },
   "topics": [
     "accessibility",

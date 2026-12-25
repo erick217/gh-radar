@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 425,
+  "forks": 434,
   "full_name": "danieldaeschle/rusty-teams",
   "homepage": "http://rusty-teams.app/",
   "install_hint": true,
@@ -40,22 +40,20 @@
   "last_seen": "2026-12-23",
   "latest_release": "v0.12.0-nightly.202612222000",
   "license": "MIT",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 17109,
   "readme_hash": "d8a48922acdd",
   "score": {
     "excluded": null,
-    "flags": [
-      "单日暴涨"
-    ],
-    "gain7": 888,
+    "flags": [],
+    "gain7": 918,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.21,
+    "persistence": 0.51,
     "practical": 1.0,
-    "total": 63.2,
+    "total": 79.3,
     "trending_days_30": 3,
     "velocity": 0.69
   },
@@ -67,7 +65,8 @@
     "2026-12-21": 3573,
     "2026-12-22": 3668,
     "2026-12-23": 3797,
-    "2026-12-24": 3866
+    "2026-12-24": 3866,
+    "2026-12-25": 3896
   },
   "topics": [
     "artcraft",

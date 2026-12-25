@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-25",
+    "category": "AI/AI应用",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 Surge/Loon/QuanX/Stash/Shadowrocket 可直接导入的模块与使用文档，并有真机验证记录，开启 MITM 后即可上手。",
+    "summary": "通过代理工具重写脚本，把 iOS 千问/Siri 的问答与画图换成自己的大模型",
+    "tags": [
+      "Siri",
+      "iOS",
+      "代理重写",
+      "大模型API",
+      "自托管"
+    ],
+    "usage": {
+      "completion_tokens": 338,
+      "cost_cny": 0.009168,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3219,
+      "prompt_tokens": 3859,
+      "reasoning_tokens": 230,
+      "total_tokens": 4197
+    }
+  },
+  "archived": false,
+  "contributors": 9,
+  "created_at": "2026-12-16",
+  "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+  "details_at": "2026-12-25",
+  "first_seen": "2026-12-25",
+  "fork": false,
+  "forks": 319,
+  "full_name": "SirilLM/siri-llm",
+  "homepage": "https://github.com/SirilLM/siri-llm",
+  "install_hint": false,
+  "language": "JavaScript",
+  "last_seen": "2026-12-25",
+  "latest_release": null,
+  "license": "MIT",
+  "pushed_at": "2026-12-20",
+  "readme_chars": 7568,
+  "readme_hash": "55a64d124408",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2160,
+    "gain7_source": "age",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 67.6,
+    "trending_days_30": 0,
+    "velocity": 0.78
+  },
+  "stars": {
+    "2026-12-25": 2777
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/SirilLM/siri-llm"
+}

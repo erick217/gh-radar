@@ -1,0 +1,81 @@
+{
+  "ai": {
+    "at": "2026-12-25",
+    "category": "AI/Agent",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布v1.1.0，支持brew/npm/cargo安装与各平台预编译二进制，文档覆盖配置、安全与多Agent适配，可直接上手使用",
+    "summary": "夜间自动调度本地AI编程Agent，用掉订阅剩余额度并产出项目",
+    "tags": [
+      "AI Agent",
+      "自动化",
+      "CLI",
+      "Rust",
+      "多Agent编排"
+    ],
+    "usage": {
+      "completion_tokens": 242,
+      "cost_cny": 0.009264,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3651,
+      "prompt_tokens": 4291,
+      "reasoning_tokens": 145,
+      "total_tokens": 4533
+    }
+  },
+  "archived": false,
+  "contributors": 65,
+  "created_at": "2026-12-08",
+  "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+  "details_at": "2026-12-25",
+  "first_seen": "2026-12-25",
+  "fork": false,
+  "forks": 251,
+  "full_name": "erkamyaman/sleepytoken",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Rust",
+  "last_seen": "2026-12-25",
+  "latest_release": "v1.1.0",
+  "license": "MIT",
+  "pushed_at": "2026-12-24",
+  "readme_chars": 32770,
+  "readme_hash": "90156d81212b",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1114,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 72.8,
+    "trending_days_30": 0,
+    "velocity": 0.71
+  },
+  "stars": {
+    "2026-12-25": 2706
+  },
+  "topics": [
+    "ai",
+    "ai-agents",
+    "automation",
+    "claude-code",
+    "cli",
+    "codex",
+    "coding-agents",
+    "gemini-cli",
+    "grok",
+    "llm",
+    "overnight",
+    "productivity",
+    "rust",
+    "tokens"
+  ],
+  "trending": {},
+  "url": "https://github.com/erkamyaman/sleepytoken"
+}

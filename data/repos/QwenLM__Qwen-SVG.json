@@ -32,12 +32,12 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 195,
+  "forks": 197,
   "full_name": "QwenLM/Qwen-SVG",
   "homepage": null,
   "install_hint": false,
   "language": null,
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "latest_release": null,
   "license": null,
   "pushed_at": "2026-12-11",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 432,
+    "gain7": 454,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.2,
-    "total": 49.0,
+    "total": 49.1,
     "trending_days_30": 0,
-    "velocity": 0.61
+    "velocity": 0.62
   },
   "stars": {
     "2026-12-12": 2830,
@@ -69,7 +69,8 @@
     "2026-12-21": 3736,
     "2026-12-22": 3819,
     "2026-12-23": 3855,
-    "2026-12-24": 3891
+    "2026-12-24": 3891,
+    "2026-12-25": 3913
   },
   "topics": [],
   "trending": {},

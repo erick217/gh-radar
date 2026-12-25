@@ -18,21 +18,21 @@ description: "后端分类下的热门开源项目，共收录 8 个。"
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [php/php-src](https://github.com/php/php-src) | PHP 语言官方解释器源码，提供运行 PHP 代码的运行时与扩展 | 其他 | C | 42.1k | +150 | 70 |  |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | 受 Express 启发的 Go 高性能 Web 框架，基于 Fasthttp 实现低内存占用与极快路由。 | 框架 | Go | 41.2k | +291 | 74 |  |
+| [php/php-src](https://github.com/php/php-src) | PHP 语言官方解释器源码，提供运行 PHP 代码的运行时与扩展 | 其他 | C | 42.1k | +155 | 70 |  |
+| [nodejs/node](https://github.com/nodejs/node) | 跨平台 JavaScript 运行时，让 JS 脱离浏览器在服务端运行 | 框架 | JavaScript | 122.6k | +60 | 67 |  |
 | [rails/rails](https://github.com/rails/rails) | 基于 MVC 的 Ruby 全栈 Web 应用框架，内置数据库、路由与模板等组件。 | 框架 | Ruby | 59.1k | +77 | 66 |  |
 | [symfony/symfony](https://github.com/symfony/symfony) | Symfony 是用于 Web 与控制台应用的 PHP 框架，并提供可复用组件集。 | 框架 | PHP | 31.5k | +21 | 62 |  |
-| [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat) | Rust 全栈 Web 框架，内置路由、模板、组件与资源打包 | 框架 | Rust | 7.6k | +46 | 61 |  |
-| [nodejs/node](https://github.com/nodejs/node) | 跨平台 JavaScript 运行时，让 JS 脱离浏览器在服务端运行 | 框架 | JavaScript | 122.6k | +5 | 59 |  |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | 受 Express 启发的 Go 高性能 Web 框架，基于 Fasthttp 实现低内存占用与极快路由。<br>提醒：单日暴涨 | 框架 | Go | 41.2k | +283 | 58 |  |
-
-<h2 class="radar-sub-heading">API与网关（1）</h2>
-
-| 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
-|---|---|---|---|---|---|---|---|
-| [nginx/nginx](https://github.com/nginx/nginx) | 官方 NGINX 源码仓库，高性能 Web 服务器、反向代理与负载均衡器。 | 自托管服务 | C | 34.6k | +100 | 77 |  |
+| [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat) | Rust 全栈 Web 框架，内置路由、模板、组件与资源打包 | 框架 | Rust | 7.6k | +51 | 61 |  |
 
 <h2 class="radar-sub-heading">消息与任务队列（1）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
 | [apache/kafka](https://github.com/apache/kafka) | Apache Kafka：开源分布式事件流平台，用于高吞吐数据管道与流式分析 | 框架 | Java | 34.5k | +51 | 56 |  |
+
+<h2 class="radar-sub-heading">API与网关（1）</h2>
+
+| 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
+|---|---|---|---|---|---|---|---|
+| [nginx/nginx](https://github.com/nginx/nginx) | 官方 NGINX 源码仓库，高性能 Web 服务器、反向代理与负载均衡器。 | 自托管服务 | C | 34.6k | +122 | 78 |  |

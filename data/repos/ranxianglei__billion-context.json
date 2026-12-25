@@ -31,22 +31,22 @@
   "last_seen": "2026-11-11",
   "latest_release": "v0.1.219",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 86616,
   "readme_hash": "2e94595c3c57",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 207,
+    "gain7": 231,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 69.9,
+    "total": 70.2,
     "trending_days_30": 0,
-    "velocity": 0.54
+    "velocity": 0.55
   },
   "stars": {
     "2026-11-08": 4736,
@@ -89,7 +89,8 @@
     "2026-12-21": 9599,
     "2026-12-22": 9632,
     "2026-12-23": 9667,
-    "2026-12-24": 9695
+    "2026-12-24": 9695,
+    "2026-12-25": 9719
   },
   "topics": [],
   "trending": {

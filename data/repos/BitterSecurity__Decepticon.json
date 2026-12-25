@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 3956,
+  "forks": 4038,
   "full_name": "BitterSecurity/Decepticon",
   "homepage": "https://decepticon.red",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-24",
   "latest_release": "v2.2.2",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-25",
   "readme_chars": 21464,
   "readme_hash": "5ea1ed2baf70",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4412,
+    "gain7": 4818,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 94.7,
+    "total": 95.0,
     "trending_days_30": 17,
-    "velocity": 0.85
+    "velocity": 0.86
   },
   "stars": {
     "2026-12-05": 7362,
@@ -75,7 +75,8 @@
     "2026-12-21": 21288,
     "2026-12-22": 22110,
     "2026-12-23": 22794,
-    "2026-12-24": 23296
+    "2026-12-24": 23296,
+    "2026-12-25": 23702
   },
   "topics": [
     "agent",

@@ -32,30 +32,30 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-19",
   "fork": false,
-  "forks": 1037,
+  "forks": 1056,
   "full_name": "fastrepl/anarlog",
   "homepage": "https://anarlog.so",
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "latest_release": "desktop_v2.0.20",
   "license": "MIT",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 21001,
   "readme_hash": "a966fc493477",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4456,
+    "gain7": 4241,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.72,
+    "persistence": 0.79,
     "practical": 1.0,
-    "total": 89.1,
-    "trending_days_30": 6,
-    "velocity": 0.85
+    "total": 90.3,
+    "trending_days_30": 7,
+    "velocity": 0.84
   },
   "stars": {
     "2026-12-19": 10682,
@@ -63,7 +63,8 @@
     "2026-12-21": 12004,
     "2026-12-22": 12794,
     "2026-12-23": 13431,
-    "2026-12-24": 13865
+    "2026-12-24": 13865,
+    "2026-12-25": 14317
   },
   "topics": [
     "ai-notetaker",
@@ -100,6 +101,10 @@
     },
     "2026-12-24": {
       "weekly": 3416
+    },
+    "2026-12-25": {
+      "daily": 373,
+      "weekly": 3757
     }
   },
   "url": "https://github.com/fastrepl/anarlog"

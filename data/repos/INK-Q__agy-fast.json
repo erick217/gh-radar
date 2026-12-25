@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 315,
+  "forks": 319,
   "full_name": "INK-Q/agy-fast",
   "homepage": null,
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 387,
+    "gain7": 440,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 72.1,
+    "total": 72.5,
     "trending_days_30": 0,
-    "velocity": 0.6
+    "velocity": 0.61
   },
   "stars": {
     "2026-12-04": 3699,
@@ -76,7 +76,8 @@
     "2026-12-21": 6077,
     "2026-12-22": 6154,
     "2026-12-23": 6217,
-    "2026-12-24": 6262
+    "2026-12-24": 6262,
+    "2026-12-25": 6315
   },
   "topics": [
     "ai-agent",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 2424,
+  "forks": 2435,
   "full_name": "twobirdsfly/Hentai-Park",
   "homepage": null,
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-23",
   "latest_release": "v0.17.4",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-24",
   "readme_chars": 4656,
   "readme_hash": "cc998c648acd",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5787,
+    "gain7": 6003,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 0.8,
-    "total": 91.6,
+    "total": 91.7,
     "trending_days_30": 11,
-    "velocity": 0.87
+    "velocity": 0.88
   },
   "stars": {
     "2026-12-12": 9376,
@@ -69,7 +69,8 @@
     "2026-12-21": 22174,
     "2026-12-22": 23956,
     "2026-12-23": 24594,
-    "2026-12-24": 24974
+    "2026-12-24": 24974,
+    "2026-12-25": 25190
   },
   "topics": [],
   "trending": {

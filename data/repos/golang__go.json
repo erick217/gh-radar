@@ -31,7 +31,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 19595,
+  "forks": 19602,
   "full_name": "golang/go",
   "homepage": "https://go.dev",
   "install_hint": false,
@@ -39,7 +39,7 @@
   "last_seen": "2026-12-24",
   "latest_release": null,
   "license": "BSD-3-Clause",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-25",
   "readme_chars": 1454,
   "readme_hash": "b250c8e06c9b",
   "score": {
@@ -57,7 +57,8 @@
     "velocity": 0.5
   },
   "stars": {
-    "2026-12-24": 138451
+    "2026-12-24": 138451,
+    "2026-12-25": 138530
   },
   "topics": [
     "go",

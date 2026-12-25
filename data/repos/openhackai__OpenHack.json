@@ -32,7 +32,7 @@
   "details_at": "2026-12-21",
   "first_seen": "2026-12-21",
   "fork": false,
-  "forks": 866,
+  "forks": 887,
   "full_name": "openhackai/OpenHack",
   "homepage": "https://openhack.com",
   "install_hint": true,
@@ -46,22 +46,23 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5917,
+    "gain7": 4630,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 85.9,
+    "total": 85.0,
     "trending_days_30": 3,
-    "velocity": 0.88
+    "velocity": 0.85
   },
   "stars": {
     "2026-12-21": 3270,
     "2026-12-22": 4398,
     "2026-12-23": 5231,
-    "2026-12-24": 5806
+    "2026-12-24": 5806,
+    "2026-12-25": 5916
   },
   "topics": [
     "agents",

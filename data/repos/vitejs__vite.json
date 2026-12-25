@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 9332,
+  "forks": 9336,
   "full_name": "vitejs/vite",
   "homepage": "http://vite.dev",
   "install_hint": false,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-23",
   "latest_release": "plugin-legacy@8.2.7",
   "license": "MIT",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 3392,
   "readme_hash": "21ea6676622b",
   "score": {
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-23": 84871,
-    "2026-12-24": 84998
+    "2026-12-24": 84998,
+    "2026-12-25": 85024
   },
   "topics": [
     "build-tool",

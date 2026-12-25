@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 5241,
+  "forks": 5243,
   "full_name": "eslint/eslint",
   "homepage": "https://eslint.org",
   "install_hint": true,
@@ -58,7 +58,8 @@
     "velocity": 0.26
   },
   "stars": {
-    "2026-12-24": 27797
+    "2026-12-24": 27797,
+    "2026-12-25": 27815
   },
   "topics": [
     "ecmascript",

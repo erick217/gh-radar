@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 2199,
+  "forks": 2206,
   "full_name": "gofiber/fiber",
   "homepage": "https://gofiber.io",
   "install_hint": true,
@@ -40,22 +40,20 @@
   "last_seen": "2026-12-17",
   "latest_release": "v3.8.0",
   "license": "MIT",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-25",
   "readme_chars": 38732,
   "readme_hash": "17691555375e",
   "score": {
     "excluded": null,
-    "flags": [
-      "单日暴涨"
-    ],
-    "gain7": 283,
+    "flags": [],
+    "gain7": 291,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.14,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 57.8,
+    "total": 73.9,
     "trending_days_30": 2,
     "velocity": 0.57
   },
@@ -67,7 +65,8 @@
     "2026-12-21": 41125,
     "2026-12-22": 41152,
     "2026-12-23": 41175,
-    "2026-12-24": 41185
+    "2026-12-24": 41185,
+    "2026-12-25": 41193
   },
   "topics": [
     "express",

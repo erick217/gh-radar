@@ -23,30 +23,32 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 2360,
+  "forks": 2491,
   "full_name": "Thysrael/Horizon",
   "homepage": "https://www.horizon1123.top",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-11-05",
+  "last_seen": "2026-12-25",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-25",
   "readme_chars": 25768,
   "readme_hash": "9f9d1215217c",
   "score": {
     "excluded": null,
-    "flags": [],
-    "gain7": 147,
+    "flags": [
+      "单日暴涨"
+    ],
+    "gain7": 1253,
     "gain7_source": "snapshot",
     "health": 0.7,
-    "included": true,
+    "included": false,
     "is_resource": false,
-    "persistence": 0.3,
+    "persistence": 0.07,
     "practical": 1.0,
-    "total": 61.2,
-    "trending_days_30": 0,
-    "velocity": 0.5
+    "total": 54.1,
+    "trending_days_30": 1,
+    "velocity": 0.72
   },
   "stars": {
     "2026-11-05": 12736,
@@ -88,7 +90,8 @@
     "2026-12-16": 15949,
     "2026-12-17": 16023,
     "2026-12-19": 16055,
-    "2026-12-20": 16068
+    "2026-12-20": 16068,
+    "2026-12-25": 17276
   },
   "topics": [
     "aggregator",
@@ -97,12 +100,16 @@
     "mcp",
     "news",
     "openclaw",
+    "personal-assistant",
     "python",
     "webhook"
   ],
   "trending": {
     "2026-11-05": {
       "daily": 121
+    },
+    "2026-12-25": {
+      "daily": 361
     }
   },
   "url": "https://github.com/Thysrael/Horizon"

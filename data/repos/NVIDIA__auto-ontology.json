@@ -23,7 +23,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 1994,
+  "forks": 2007,
   "full_name": "NVIDIA/auto-ontology",
   "homepage": null,
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 474,
+    "gain7": 517,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 72.8,
+    "total": 73.1,
     "trending_days_30": 0,
-    "velocity": 0.62
+    "velocity": 0.63
   },
   "stars": {
     "2026-11-05": 5883,
@@ -92,7 +92,8 @@
     "2026-12-21": 20683,
     "2026-12-22": 20761,
     "2026-12-23": 20826,
-    "2026-12-24": 20901
+    "2026-12-24": 20901,
+    "2026-12-25": 20944
   },
   "topics": [],
   "trending": {

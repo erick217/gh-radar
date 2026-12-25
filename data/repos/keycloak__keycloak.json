@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 9424,
+  "forks": 9429,
   "full_name": "keycloak/keycloak",
   "homepage": "https://www.keycloak.org",
   "install_hint": true,
@@ -58,7 +58,8 @@
     "velocity": 0.43
   },
   "stars": {
-    "2026-12-24": 38676
+    "2026-12-24": 38676,
+    "2026-12-25": 38734
   },
   "topics": [
     "keycloak",

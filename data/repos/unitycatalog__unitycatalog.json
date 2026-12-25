@@ -32,7 +32,7 @@
   "details_at": "2026-12-19",
   "first_seen": "2026-12-19",
   "fork": false,
-  "forks": 811,
+  "forks": 815,
   "full_name": "unitycatalog/unitycatalog",
   "homepage": "https://unitycatalog.io/",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 438,
+    "gain7": 387,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 73.9,
+    "total": 73.5,
     "trending_days_30": 1,
-    "velocity": 0.61
+    "velocity": 0.6
   },
   "stars": {
     "2026-12-19": 4105,
@@ -63,7 +63,8 @@
     "2026-12-21": 4333,
     "2026-12-22": 4366,
     "2026-12-23": 4396,
-    "2026-12-24": 4418
+    "2026-12-24": 4418,
+    "2026-12-25": 4437
   },
   "topics": [
     "apache-iceberg",

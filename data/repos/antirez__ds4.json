@@ -32,7 +32,7 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 2477,
+  "forks": 2481,
   "full_name": "antirez/ds4",
   "homepage": null,
   "install_hint": false,
@@ -46,23 +46,24 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 630,
+    "gain7": 526,
     "gain7_source": "snapshot-partial",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 0.8,
-    "total": 65.1,
+    "total": 64.4,
     "trending_days_30": 2,
-    "velocity": 0.65
+    "velocity": 0.63
   },
   "stars": {
     "2026-12-20": 24908,
     "2026-12-21": 25136,
     "2026-12-22": 25202,
     "2026-12-23": 25240,
-    "2026-12-24": 25268
+    "2026-12-24": 25268,
+    "2026-12-25": 25284
   },
   "topics": [],
   "trending": {

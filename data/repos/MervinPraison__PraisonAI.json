@@ -32,7 +32,7 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-13",
   "fork": false,
-  "forks": 1755,
+  "forks": 1760,
   "full_name": "MervinPraison/PraisonAI",
   "homepage": "https://praison.ai",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-14",
   "latest_release": "v4.9.8",
   "license": "MIT",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 73286,
   "readme_hash": "cbdd7c3ded3e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 78,
+    "gain7": 85,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 69.2,
+    "total": 69.5,
     "trending_days_30": 2,
-    "velocity": 0.44
+    "velocity": 0.45
   },
   "stars": {
     "2026-12-13": 10177,
@@ -68,7 +68,8 @@
     "2026-12-21": 10565,
     "2026-12-22": 10604,
     "2026-12-23": 10616,
-    "2026-12-24": 10617
+    "2026-12-24": 10617,
+    "2026-12-25": 10624
   },
   "topics": [
     "agents",

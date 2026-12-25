@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 8495,
+  "forks": 8498,
   "full_name": "gohugoio/hugo",
   "homepage": "https://gohugo.io",
   "install_hint": true,
@@ -58,7 +58,8 @@
     "velocity": 0.38
   },
   "stars": {
-    "2026-12-24": 90993
+    "2026-12-24": 90993,
+    "2026-12-25": 91050
   },
   "topics": [
     "blog-engine",

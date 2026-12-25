@@ -1,0 +1,87 @@
+{
+  "ai": {
+    "at": "2026-12-25",
+    "category": "AI/模型推理与部署",
+    "form": "自托管服务",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "有 PyPI 包和代理服务的安装命令，文档、多平台部署方式与正式版本齐全，可直接部署使用。",
+    "summary": "统一调用百余家 LLM 的开源 AI 网关，提供 OpenAI 兼容接口与成本、限流、日志管理",
+    "tags": [
+      "AI网关",
+      "LLM",
+      "OpenAI兼容",
+      "路由与负载均衡",
+      "可观测"
+    ],
+    "usage": {
+      "completion_tokens": 103,
+      "cost_cny": 0.008722,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3936,
+      "prompt_tokens": 4576,
+      "reasoning_tokens": 0,
+      "total_tokens": 4679
+    }
+  },
+  "archived": false,
+  "contributors": 2031,
+  "created_at": "2023-07-27",
+  "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+  "details_at": "2026-12-25",
+  "first_seen": "2026-12-25",
+  "fork": false,
+  "forks": 14392,
+  "full_name": "BerriAI/litellm",
+  "homepage": "https://docs.litellm.ai/docs/",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-25",
+  "latest_release": "v1.115.1",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-25",
+  "readme_chars": 41205,
+  "readme_hash": "1816dd881404",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 225,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 68.6,
+    "trending_days_30": 1,
+    "velocity": 0.55
+  },
+  "stars": {
+    "2026-12-25": 65863
+  },
+  "topics": [
+    "ai-gateway",
+    "anthropic",
+    "azure-openai",
+    "bedrock",
+    "gateway",
+    "langchain",
+    "litellm",
+    "llm",
+    "llm-gateway",
+    "llmops",
+    "mcp-gateway",
+    "openai",
+    "openai-proxy",
+    "rust",
+    "rust-ai",
+    "vertex-ai"
+  ],
+  "trending": {
+    "2026-12-25": {
+      "daily": 75
+    }
+  },
+  "url": "https://github.com/BerriAI/litellm"
+}

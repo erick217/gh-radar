@@ -32,7 +32,7 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-22",
   "fork": false,
-  "forks": 1433,
+  "forks": 1449,
   "full_name": "MengTo/Skills",
   "homepage": "https://designcode.io",
   "install_hint": false,
@@ -46,21 +46,22 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2760,
-    "gain7_source": "trending-daily",
+    "gain7": 2886,
+    "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.29,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 78.8,
+    "total": 82.0,
     "trending_days_30": 2,
     "velocity": 0.8
   },
   "stars": {
     "2026-12-22": 12710,
     "2026-12-23": 13308,
-    "2026-12-24": 13773
+    "2026-12-24": 13773,
+    "2026-12-25": 13947
   },
   "topics": [],
   "trending": {

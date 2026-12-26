@@ -18,32 +18,32 @@ description: "安全分类下的热门开源项目，共收录 29 个。"
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 自主红队攻击代理，用 LLM 驱动渗透测试与攻击链执行。 | 自托管服务 | Python | 23.7k | +4.8k | 95 |  |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 面向漏洞赏金与外部红队测试的 Claude Code 技能包，含 83 个技能与命令。 | 其他 | Python | 40.8k | +1.6k | 90 |  |
-| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 本地 AI 安全扫描器，审查源码并对授权 Web 应用做渗透测试。 | CLI工具 | TypeScript | 5.9k | +4.6k | 85 |  |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 自托管 AI 多智能体渗透测试平台，用真实工具执行并保留证据。 | 自托管服务 | Go | 51.9k | +7.1k | 84 |  |
-| [Infisical/infisical](https://github.com/Infisical/infisical) | 开源安全基础设施平台，统一管理密钥、证书、特权访问和 AI 凭证。 | 自托管服务 | TypeScript | 34.5k | +238 | 83 |  |
-| [NVIDIA/garak](https://github.com/NVIDIA/garak) | LLM 漏洞扫描器，检测提示注入、越狱、数据泄露等安全风险。 | CLI工具 | Python | 13.1k | +2.2k | 82 |  |
-| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Trivy 是全面安全扫描器，检测容器镜像、K8s、代码仓库中的漏洞、配置错误与密钥。 | CLI工具 | Go | 41.4k | +623 | 78 |  |
-| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 基于源码分析与真实漏洞利用的自主 AI 渗透测试工具 | CLI工具 | TypeScript | 55.2k | +490 | 77 |  |
-| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 通过 Wi-Fi 去除 Android TV 臃肿应用并换用简洁启动器。 | CLI工具 | Python | 66.5k | +1.3k | 76 |  |
-| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 通过用户名在 400+ 社交网络批量检索账号的 OSINT 命令行工具 | CLI工具 | Python | 124.2k | +939 | 75 |  |
-| [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) | 基于操作系统原语的轻量沙箱，为进程限制文件系统和网络访问 | CLI工具 | TypeScript | 8.5k | +1.3k | 75 |  |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 自主红队攻击代理，用 LLM 驱动渗透测试与攻击链执行。 | 自托管服务 | Python | 24.0k | +3.9k | 94 |  |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 面向漏洞赏金与外部红队测试的 Claude Code 技能包，含 83 个技能与命令。 | 其他 | Python | 41.0k | +1.4k | 88 |  |
+| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 本地 AI 安全扫描器，审查源码并对授权 Web 应用做渗透测试。 | CLI工具 | TypeScript | 6.0k | +3.8k | 84 |  |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 自托管 AI 多智能体渗透测试平台，用真实工具执行并保留证据。 | 自托管服务 | Go | 53.1k | +6.8k | 84 |  |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | LLM 漏洞扫描器，检测提示注入、越狱、数据泄露等安全风险。 | CLI工具 | Python | 13.3k | +2.0k | 84 |  |
+| [Infisical/infisical](https://github.com/Infisical/infisical) | 开源安全基础设施平台，统一管理密钥、证书、特权访问和 AI 凭证。 | 自托管服务 | TypeScript | 34.5k | +218 | 83 |  |
+| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 通过 Wi-Fi 去除 Android TV 臃肿应用并换用简洁启动器。 | CLI工具 | Python | 66.7k | +1.3k | 76 |  |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 基于源码分析与真实漏洞利用的自主 AI 渗透测试工具 | CLI工具 | TypeScript | 55.2k | +368 | 76 |  |
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 通过用户名在 400+ 社交网络批量检索账号的 OSINT 命令行工具 | CLI工具 | Python | 124.3k | +912 | 75 |  |
+| [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) | 基于操作系统原语的轻量沙箱，为进程限制文件系统和网络访问 | CLI工具 | TypeScript | 8.6k | +1.3k | 75 |  |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Trivy 是全面安全扫描器，检测容器镜像、K8s、代码仓库中的漏洞、配置错误与密钥。 | CLI工具 | Go | 41.4k | +245 | 75 |  |
 | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | 开源可自托管的 AI 安全运营中心，聚合告警、AI 分诊并审计调查过程。 | 自托管服务 | Python | 9.5k | +422 | 72 |  |
-| [sai2fast/zword](https://github.com/sai2fast/zword) | 面向 AI Agent 的二进制反编译引擎，秒级输出带字节依据的伪代码。 | CLI工具 | Rust | 6.5k | +3.2k | 72 |  |
-| [Eynnzerr/TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | 基于 Shizuku 免 Root 检测并卸载安卓预装运营商遥测组件的工具 | 移动应用 | Kotlin | 11.3k | +1.0k | 72 |  |
-| [ybblab/Jiumi](https://github.com/ybblab/Jiumi) | 查看安卓应用后台行为、权限与联网活动，无需 Root。 | 移动应用 | Kotlin | 3.5k | +317 | 71 |  |
-| [qybaihe/bla](https://github.com/qybaihe/bla) | 通过投毒、资源耗尽等手段干扰 AI 逆向分析软件产物的防御工具。 | CLI工具 | TypeScript | 9.2k | +275 | 71 |  |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 将编码代理变为安全审计员，分阶段产出可验证的漏洞发现。 | 其他 | JavaScript | 90.1k | +1.6k | 70 |  |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 用 Python 向数据经纪商批量发送删除与退出请求的隐私工具 | CLI工具 | Python | 11.8k | +1.4k | 69 |  |
-| [openai/codex-security](https://github.com/openai/codex-security) | OpenAI 的代码安全扫描 CLI/SDK，用于发现、验证和修复漏洞 | CLI工具 | TypeScript | 14.9k | +98 | 67 |  |
-| [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | 基于LLM多智能体的自主渗透测试框架，支持多语言界面与报告。 | 自托管服务 | Go | 6.9k | +265 | 67 |  |
-| [interplains/Zero-Breach-Toolkit](https://github.com/interplains/Zero-Breach-Toolkit) | 开源离线检测工具，用于排查设备中已知雇佣间谍软件的痕迹 | CLI工具 | Python | 5.6k | +77 | 66 |  |
-| [martin-olivier/airgorah](https://github.com/martin-olivier/airgorah) | Linux 上的 WiFi 安全审计桌面工具，可抓包、发现客户端、捕获握手包并破解密码。 | 桌面应用 | Rust | 7.9k | +75 | 66 |  |
-| [Verlintas/NOIR](https://github.com/Verlintas/NOIR) | 用 adb 扫描 Android 应用权限、上报端点与数据流向的审计工具 | CLI工具 | Kotlin | 4.0k | +66 | 66 |  |
+| [sai2fast/zword](https://github.com/sai2fast/zword) | 面向 AI Agent 的二进制反编译引擎，秒级输出带字节依据的伪代码。 | CLI工具 | Rust | 6.6k | +3.3k | 72 |  |
+| [Eynnzerr/TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | 基于 Shizuku 免 Root 检测并卸载安卓预装运营商遥测组件的工具 | 移动应用 | Kotlin | 11.4k | +892 | 71 |  |
+| [ybblab/Jiumi](https://github.com/ybblab/Jiumi) | 查看安卓应用后台行为、权限与联网活动，无需 Root。 | 移动应用 | Kotlin | 3.5k | +284 | 71 |  |
+| [qybaihe/bla](https://github.com/qybaihe/bla) | 通过投毒、资源耗尽等手段干扰 AI 逆向分析软件产物的防御工具。 | CLI工具 | TypeScript | 9.3k | +281 | 71 |  |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 将编码代理变为安全审计员，分阶段产出可验证的漏洞发现。 | 其他 | JavaScript | 90.3k | +1.5k | 69 |  |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 用 Python 向数据经纪商批量发送删除与退出请求的隐私工具 | CLI工具 | Python | 11.9k | +1.2k | 69 |  |
+| [openai/codex-security](https://github.com/openai/codex-security) | OpenAI 的代码安全扫描 CLI/SDK，用于发现、验证和修复漏洞 | CLI工具 | TypeScript | 14.9k | +103 | 67 |  |
+| [interplains/Zero-Breach-Toolkit](https://github.com/interplains/Zero-Breach-Toolkit) | 开源离线检测工具，用于排查设备中已知雇佣间谍软件的痕迹 | CLI工具 | Python | 5.7k | +93 | 67 |  |
+| [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | 基于LLM多智能体的自主渗透测试框架，支持多语言界面与报告。 | 自托管服务 | Go | 6.9k | +218 | 66 |  |
+| [martin-olivier/airgorah](https://github.com/martin-olivier/airgorah) | Linux 上的 WiFi 安全审计桌面工具，可抓包、发现客户端、捕获握手包并破解密码。 | 桌面应用 | Rust | 8.0k | +67 | 66 |  |
+| [Verlintas/NOIR](https://github.com/Verlintas/NOIR) | 用 adb 扫描 Android 应用权限、上报端点与数据流向的审计工具 | CLI工具 | Kotlin | 4.0k | +49 | 65 |  |
 | [openssl/openssl](https://github.com/openssl/openssl) | 通用 TLS 与密码学库，提供 SSL/TLS 协议实现及命令行加密工具 | 库 | C | 31.8k | +44 | 64 |  |
-| [keycloak/keycloak](https://github.com/keycloak/keycloak) | 开源身份与访问管理服务，为应用提供 SSO、OIDC/SAML 认证与细粒度授权。 | 自托管服务 | Java | 38.7k | +69 | 64 |  |
-| [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | 通过 Apple Find My 网络追踪自建蓝牙定位标签 | 桌面应用 | Swift | 15.3k | +402 | 64 |  |
-| [google/anneal](https://github.com/google/anneal) | 用 Lean 4 对 Rust 程序（含 unsafe 代码）做形式化验证的工具。 | CLI工具 | Lean | 4.9k | +168 | 61 |  |
-| [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | 光猫管理员凭据自查工具，通过 Telnet 解密配置提取账号密码，含多厂商适配 | CLI工具 | Python | 9.0k | +365 | 60 |  |
-| [mmparko/dsh-purge](https://github.com/mmparko/dsh-purge) | 针对 DeepSeek Harness 的越狱/红队插件，可切换模型提示词并修改本地策略。 | 其他 | JavaScript | 7.5k | +296 | 59 |  |
+| [keycloak/keycloak](https://github.com/keycloak/keycloak) | 开源身份与访问管理服务，为应用提供 SSO、OIDC/SAML 认证与细粒度授权。 | 自托管服务 | Java | 38.8k | +69 | 64 |  |
+| [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | 通过 Apple Find My 网络追踪自建蓝牙定位标签 | 桌面应用 | Swift | 15.3k | +337 | 63 |  |
+| [google/anneal](https://github.com/google/anneal) | 用 Lean 4 对 Rust 程序（含 unsafe 代码）做形式化验证的工具。 | CLI工具 | Lean | 4.9k | +147 | 61 |  |
+| [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | 光猫管理员凭据自查工具，通过 Telnet 解密配置提取账号密码，含多厂商适配 | CLI工具 | Python | 9.1k | +320 | 60 |  |
+| [mmparko/dsh-purge](https://github.com/mmparko/dsh-purge) | 针对 DeepSeek Harness 的越狱/红队插件，可切换模型提示词并修改本地策略。 | 其他 | JavaScript | 7.5k | +279 | 58 |  |

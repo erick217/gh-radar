@@ -32,12 +32,12 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 915,
+  "forks": 939,
   "full_name": "HKUDS/Game-Anything",
   "homepage": "https://agx.cool",
   "install_hint": true,
   "language": "JavaScript",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "latest_release": "v0.1.4",
   "license": "MIT",
   "pushed_at": "2026-12-24",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1139,
+    "gain7": 1057,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 75.9,
+    "total": 75.6,
     "trending_days_30": 0,
-    "velocity": 0.71
+    "velocity": 0.7
   },
   "stars": {
     "2026-12-08": 3190,
@@ -73,7 +73,8 @@
     "2026-12-22": 8934,
     "2026-12-23": 9084,
     "2026-12-24": 9207,
-    "2026-12-25": 9335
+    "2026-12-25": 9335,
+    "2026-12-26": 9474
   },
   "topics": [
     "agentic-ai",

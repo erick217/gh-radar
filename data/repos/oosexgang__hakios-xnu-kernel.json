@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 6,
+  "contributors": 7,
   "created_at": "2026-10-22",
   "description": "Apple's open-source XNU kernel on Android phones: its own loader and drivers, Metal on the Adreno.",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 601,
+  "forks": 602,
   "full_name": "oosexgang/hakios-xnu-kernel",
   "homepage": "https://hakios-developers.com",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 96,
+    "gain7": 71,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.4,
-    "total": 47.7,
+    "total": 46.6,
     "trending_days_30": 0,
-    "velocity": 0.46
+    "velocity": 0.43
   },
   "stars": {
     "2026-11-20": 2831,
@@ -87,7 +87,8 @@
     "2026-12-22": 3206,
     "2026-12-23": 3213,
     "2026-12-24": 3221,
-    "2026-12-25": 3229
+    "2026-12-25": 3229,
+    "2026-12-26": 3236
   },
   "topics": [],
   "trending": {},

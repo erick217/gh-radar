@@ -1,0 +1,79 @@
+{
+  "ai": {
+    "at": "2026-12-26",
+    "category": "效率与自托管/自托管服务",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供各平台安装包、Docker 镜像、Web 面板与 CLI 管理，文档完整可直接部署使用。",
+    "summary": "利用 Firefox 账号的免费不限量 VPN 客户端，通过 Mozilla/Fastly 服务器转发流量",
+    "tags": [
+      "VPN",
+      "跨平台",
+      "Firefox",
+      "代理",
+      "Docker"
+    ],
+    "usage": {
+      "completion_tokens": 473,
+      "cost_cny": 0.011204,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3697,
+      "prompt_tokens": 4337,
+      "reasoning_tokens": 379,
+      "total_tokens": 4810
+    }
+  },
+  "archived": false,
+  "contributors": 6,
+  "created_at": "2026-10-18",
+  "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+  "details_at": "2026-12-26",
+  "first_seen": "2026-12-26",
+  "fork": false,
+  "forks": 166,
+  "full_name": "armanlife/arman-vpn-client",
+  "homepage": "https://t.me/ArmanVPNClient",
+  "install_hint": true,
+  "language": "Go",
+  "last_seen": "2026-12-26",
+  "latest_release": "v1.0.24",
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-22",
+  "readme_chars": 12824,
+  "readme_hash": "9815cb89b398",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1020,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 73.9,
+    "trending_days_30": 1,
+    "velocity": 0.7
+  },
+  "stars": {
+    "2026-12-26": 2611
+  },
+  "topics": [
+    "android-vpn",
+    "fastly",
+    "firefox-vpn",
+    "free-to-use",
+    "masque",
+    "unofficial",
+    "vpn",
+    "vpn-client"
+  ],
+  "trending": {
+    "2026-12-26": {
+      "daily": 340
+    }
+  },
+  "url": "https://github.com/armanlife/arman-vpn-client"
+}

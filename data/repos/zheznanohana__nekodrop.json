@@ -32,7 +32,7 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 359,
+  "forks": 368,
   "full_name": "zheznanohana/nekodrop",
   "homepage": "https://nekodrop.studiozhe.com",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-16",
   "latest_release": "v3.6.0",
   "license": "GPL-2.0",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-26",
   "readme_chars": 35902,
   "readme_hash": "2055e63db2a7",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1031,
+    "gain7": 1127,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 75.5,
+    "total": 75.8,
     "trending_days_30": 0,
-    "velocity": 0.7
+    "velocity": 0.71
   },
   "stars": {
     "2026-12-08": 2792,
@@ -73,7 +73,8 @@
     "2026-12-22": 4565,
     "2026-12-23": 4621,
     "2026-12-24": 4912,
-    "2026-12-25": 5238
+    "2026-12-25": 5238,
+    "2026-12-26": 5430
   },
   "topics": [
     "airdrop",

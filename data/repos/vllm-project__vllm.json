@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 26788,
+  "forks": 26835,
   "full_name": "vllm-project/vllm",
   "homepage": "https://vllm.ai",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-24",
   "latest_release": "v0.35.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-26",
   "readme_chars": 5789,
   "readme_hash": "fc38df901c1e",
   "score": {
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-24": 99473,
-    "2026-12-25": 99557
+    "2026-12-25": 99557,
+    "2026-12-26": 99617
   },
   "topics": [
     "amd",

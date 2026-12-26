@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 3416,
+  "forks": 3421,
   "full_name": "pydantic/pydantic",
   "homepage": "https://pydantic.dev/docs/validation",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-24",
   "latest_release": "v2.14.4",
   "license": "MIT",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 3560,
   "readme_hash": "74ea1d900874",
   "score": {
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-24": 30312,
-    "2026-12-25": 30437
+    "2026-12-25": 30437,
+    "2026-12-26": 30466
   },
   "topics": [
     "hints",

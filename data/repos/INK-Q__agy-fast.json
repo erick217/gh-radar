@@ -29,10 +29,10 @@
   "contributors": 37,
   "created_at": "2026-11-19",
   "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 319,
+  "forks": 322,
   "full_name": "INK-Q/agy-fast",
   "homepage": null,
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-17",
   "latest_release": "v0.4.0",
   "license": "MIT",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 53994,
   "readme_hash": "448d1476682e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 440,
+    "gain7": 390,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 72.5,
+    "total": 72.1,
     "trending_days_30": 0,
-    "velocity": 0.61
+    "velocity": 0.6
   },
   "stars": {
     "2026-12-04": 3699,
@@ -77,7 +77,8 @@
     "2026-12-22": 6154,
     "2026-12-23": 6217,
     "2026-12-24": 6262,
-    "2026-12-25": 6315
+    "2026-12-25": 6315,
+    "2026-12-26": 6353
   },
   "topics": [
     "ai-agent",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 344,
+  "forks": 348,
   "full_name": "Verlintas/NOIR",
   "homepage": "https://verlintas.dev/noir/",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 66,
+    "gain7": 49,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 65.9,
+    "total": 64.8,
     "trending_days_30": 0,
-    "velocity": 0.42
+    "velocity": 0.4
   },
   "stars": {
     "2026-11-08": 3012,
@@ -90,7 +90,8 @@
     "2026-12-22": 3977,
     "2026-12-23": 3984,
     "2026-12-24": 3991,
-    "2026-12-25": 3994
+    "2026-12-25": 3994,
+    "2026-12-26": 4012
   },
   "topics": [
     "adb",

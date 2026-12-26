@@ -18,26 +18,26 @@ description: "开发工具分类下的热门开源项目，共收录 28 个。"
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 抓取网站流量后用 AI 生成类型化 API 客户端 | CLI工具 | Python | 10.5k | +3.4k | 80 |  |
-| [xtool-org/xtool](https://github.com/xtool-org/xtool) | 跨平台 Xcode 替代工具，用 SwiftPM 在 Linux/Windows/macOS 构建部署 iOS 应用。 | CLI工具 | Swift | 19.7k | +923 | 76 |  |
-| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 记录现有代码行为，逐步将应用重写为 Rust 并校验一致性。 | CLI工具 | Rust | 18.3k | +1.1k | 76 |  |
+| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 抓取网站流量后用 AI 生成类型化 API 客户端 | CLI工具 | Python | 11.9k | +5.0k | 82 |  |
+| [xtool-org/xtool](https://github.com/xtool-org/xtool) | 跨平台 Xcode 替代工具，用 SwiftPM 在 Linux/Windows/macOS 构建部署 iOS 应用。 | CLI工具 | Swift | 19.7k | +797 | 76 |  |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 记录现有代码行为，逐步将应用重写为 Rust 并校验一致性。 | CLI工具 | Rust | 18.4k | +919 | 75 |  |
 | [github/spec-kit](https://github.com/github/spec-kit) | 为 AI 编码代理提供规格驱动开发流程与模板的 CLI 工具包 | CLI工具 | Python | 156.6k | +819 | 75 |  |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 用 AI 代理将应用中较慢的少量函数移植到 Rust，并验证行为一致。 | CLI工具 | Rust | 8.3k | +535 | 73 |  |
-| [astral-sh/uv](https://github.com/astral-sh/uv) | 用 Rust 编写的极速 Python 包与项目管理器，可替代 pip、poetry 等工具。 | CLI工具 | Rust | 93.8k | +422 | 72 |  |
-| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 在电脑上镜像并键鼠控制 Android 设备，无需 root 或安装 App，低延迟开源工具。 | CLI工具 | C | 159.1k | +701 | 72 |  |
-| [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | Node.js 版本管理器，可在命令行快速安装和切换多个 Node 版本。 | CLI工具 | Shell | 96.7k | +266 | 71 |  |
-| [pithings/unkernel](https://github.com/pithings/unkernel) | 将真实 Linux 内核编译为 WebAssembly，可在浏览器或终端快速启动 Shell | CLI工具 | TypeScript | 7.8k | +242 | 70 |  |
-| [stencil-hq/tern](https://github.com/stencil-hq/tern) | Rust 编写的原生终端工作区，集成多路复用、原生 UI 渲染与 AI 智能体。 | 桌面应用 | Rust | 3.2k | +1.3k | 69 |  |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 用 AI 代理将应用中较慢的少量函数移植到 Rust，并验证行为一致。 | CLI工具 | Rust | 8.3k | +397 | 72 |  |
+| [astral-sh/uv](https://github.com/astral-sh/uv) | 用 Rust 编写的极速 Python 包与项目管理器，可替代 pip、poetry 等工具。 | CLI工具 | Rust | 93.8k | +386 | 72 |  |
+| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 在电脑上镜像并键鼠控制 Android 设备，无需 root 或安装 App，低延迟开源工具。 | CLI工具 | C | 159.2k | +678 | 71 |  |
+| [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | Node.js 版本管理器，可在命令行快速安装和切换多个 Node 版本。 | CLI工具 | Shell | 96.7k | +245 | 70 |  |
+| [pithings/unkernel](https://github.com/pithings/unkernel) | 将真实 Linux 内核编译为 WebAssembly，可在浏览器或终端快速启动 Shell | CLI工具 | TypeScript | 7.8k | +227 | 70 |  |
+| [stencil-hq/tern](https://github.com/stencil-hq/tern) | Rust 编写的原生终端工作区，集成多路复用、原生 UI 渲染与 AI 智能体。 | 桌面应用 | Rust | 3.3k | +1.1k | 68 |  |
 | [nushell/nushell](https://github.com/nushell/nushell) | 跨平台现代 shell，以结构化数据管道替代纯文本流。 | CLI工具 | Rust | 41.4k | +103 | 67 |  |
-| [tailscale/tailcat](https://github.com/tailscale/tailcat) | 基于 Tailscale 数据平面的 netcat 替代工具，实现端到端加密点对点传输 | CLI工具 | Go | 12.6k | +88 | 67 |  |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 一个零 unsafe、带类型化效应与值语义的安全系统编程语言，配套自举编译器。 | CLI工具 | C | 10.2k | +10.6k | 61 |  |
+| [tailscale/tailcat](https://github.com/tailscale/tailcat) | 基于 Tailscale 数据平面的 netcat 替代工具，实现端到端加密点对点传输 | CLI工具 | Go | 12.6k | +80 | 66 |  |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 一个零 unsafe、带类型化效应与值语义的安全系统编程语言，配套自举编译器。 | CLI工具 | C | 12.2k | +11.2k | 61 |  |
 
 <h2 class="radar-sub-heading">代码质量与构建（6）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 阿里开源的 AI 代码审查 CLI，用确定性流程加 LLM Agent 生成行级评论。 | CLI工具 | Go | 61.0k | +1.4k | 91 |  |
-| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | 扫描 iOS/Android 项目，提前发现上架审核拒绝风险并给出修复建议。 | CLI工具 | Shell | 12.3k | +304 | 82 |  |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 阿里开源的 AI 代码审查 CLI，用确定性流程加 LLM Agent 生成行级评论。 | CLI工具 | Go | 61.4k | +1.7k | 91 |  |
+| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | 扫描 iOS/Android 项目，提前发现上架审核拒绝风险并给出修复建议。 | CLI工具 | Shell | 12.3k | +295 | 81 |  |
 | [astral-sh/ruff](https://github.com/astral-sh/ruff) | 用 Rust 编写的极快 Python linter 与代码格式化工具，可替代 Flake8、Black 等 | CLI工具 | Rust | 52.1k | +207 | 70 |  |
 | [prettier/prettier](https://github.com/prettier/prettier) | 有主见的代码格式化工具，支持多语言，统一代码风格。 | CLI工具 | JavaScript | 52.9k | +36 | 65 |  |
 | [lz4/lz4](https://github.com/lz4/lz4) | 极快的无损压缩算法，提供库和命令行工具，压缩速度超500MB/s | 库 | C | 13.0k | +17 | 61 |  |
@@ -47,19 +47,19 @@ description: "开发工具分类下的热门开源项目，共收录 28 个。"
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | Rust 重写的 IntelliJ 风格跨平台 IDE，集成编辑、调试、Git 与终端。 | 桌面应用 | TypeScript | 17.1k | +1.8k | 78 |  |
-| [Zaneris/passenger](https://github.com/Zaneris/passenger) | 基于 Avalonia 的开源 C#/.NET 跨平台 IDE，内置调试器、热重载、性能分析器与 XAML 工具。 | 桌面应用 | C# | 2.6k | +450 | 75 |  |
-| [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | Antigravity 2.0 客户端增强插件，提供界面汉化、紧凑排版、上下文与用量统计、会话分支与代理 | 其他 | JavaScript | 7.4k | +603 | 74 |  |
-| [zed-industries/zed](https://github.com/zed-industries/zed) | Rust 编写的高性能多人协作代码编辑器，支持 macOS、Linux 和 Windows。 | 桌面应用 | Rust | 97.6k | +495 | 73 |  |
-| [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | 为 Antigravity 桌面端提供主题配色、动效与界面增强的开源 UI 插件套件。 | 其他 | JavaScript | 6.3k | +419 | 65 |  |
+| [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | Rust 重写的 IntelliJ 风格跨平台 IDE，集成编辑、调试、Git 与终端。 | 桌面应用 | TypeScript | 17.2k | +1.6k | 77 |  |
+| [Zaneris/passenger](https://github.com/Zaneris/passenger) | 基于 Avalonia 的开源 C#/.NET 跨平台 IDE，内置调试器、热重载、性能分析器与 XAML 工具。 | 桌面应用 | C# | 2.6k | +249 | 73 |  |
+| [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | Antigravity 2.0 客户端增强插件，提供界面汉化、紧凑排版、上下文与用量统计、会话分支与代理 | 其他 | JavaScript | 7.4k | +521 | 73 |  |
+| [zed-industries/zed](https://github.com/zed-industries/zed) | Rust 编写的高性能多人协作代码编辑器，支持 macOS、Linux 和 Windows。 | 桌面应用 | Rust | 97.6k | +430 | 72 |  |
+| [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | 为 Antigravity 桌面端提供主题配色、动效与界面增强的开源 UI 插件套件。 | 其他 | JavaScript | 6.3k | +372 | 72 |  |
 
 <h2 class="radar-sub-heading">测试与调试（3）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | 多个 Claude Code 代理在 iOS/Android 模拟器上并行探索并报告应用缺陷。 | 框架 | Python | 5.4k | +434 | 72 |  |
-| [anshpay/simbox](https://github.com/anshpay/simbox) | 在 Linux 上运行 Apple 模拟器和 macOS 虚拟机的命令行工具 | CLI工具 | Python | 3.8k | +164 | 69 |  |
+| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | 多个 Claude Code 代理在 iOS/Android 模拟器上并行探索并报告应用缺陷。 | 框架 | Python | 5.4k | +401 | 72 |  |
 | [floci-io/floci](https://github.com/floci-io/floci) | 本地模拟 AWS 服务的开源工具，用于开发、测试和 CI | 自托管服务 | Java | 32.6k | +129 | 68 |  |
+| [anshpay/simbox](https://github.com/anshpay/simbox) | 在 Linux 上运行 Apple 模拟器和 macOS 虚拟机的命令行工具 | CLI工具 | Python | 3.8k | +107 | 68 |  |
 
 <h2 class="radar-sub-heading">Git与协作（1）</h2>
 

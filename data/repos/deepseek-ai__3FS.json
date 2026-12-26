@@ -32,12 +32,12 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-22",
   "fork": false,
-  "forks": 1335,
+  "forks": 1345,
   "full_name": "deepseek-ai/3FS",
   "homepage": null,
   "install_hint": true,
   "language": "C++",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-25",
@@ -46,22 +46,23 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2158,
+    "gain7": 1782,
     "gain7_source": "snapshot-partial",
     "health": 0.7,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 76.2,
-    "trending_days_30": 4,
-    "velocity": 0.78
+    "total": 77.0,
+    "trending_days_30": 5,
+    "velocity": 0.76
   },
   "stars": {
     "2026-12-22": 11811,
     "2026-12-23": 12296,
     "2026-12-24": 12609,
-    "2026-12-25": 12736
+    "2026-12-25": 12736,
+    "2026-12-26": 12829
   },
   "topics": [
     "ai-infra",
@@ -84,6 +85,9 @@
     },
     "2026-12-25": {
       "weekly": 2094
+    },
+    "2026-12-26": {
+      "weekly": 2137
     }
   },
   "url": "https://github.com/deepseek-ai/3FS"

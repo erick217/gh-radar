@@ -32,34 +32,35 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 6830,
+  "forks": 6853,
   "full_name": "mlflow/mlflow",
   "homepage": "https://mlflow.org",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "latest_release": "model-catalog/latest",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-26",
   "readme_chars": 33513,
   "readme_hash": "3010ef089884",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 42,
+    "gain7": 207,
     "gain7_source": "trending-daily",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 1.0,
-    "total": 62.7,
-    "trending_days_30": 1,
-    "velocity": 0.38
+    "total": 69.7,
+    "trending_days_30": 2,
+    "velocity": 0.54
   },
   "stars": {
     "2026-12-24": 29821,
-    "2026-12-25": 30081
+    "2026-12-25": 30081,
+    "2026-12-26": 30405
   },
   "topics": [
     "agentops",
@@ -86,6 +87,9 @@
   "trending": {
     "2026-12-24": {
       "daily": 14
+    },
+    "2026-12-26": {
+      "daily": 69
     }
   },
   "url": "https://github.com/mlflow/mlflow"

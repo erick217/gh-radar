@@ -16,13 +16,13 @@
     ]
   },
   "archived": false,
-  "contributors": 2500,
+  "contributors": 2502,
   "created_at": "2021-02-20",
   "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 12247,
+  "forks": 12251,
   "full_name": "zed-industries/zed",
   "homepage": "https://zed.dev",
   "install_hint": false,
@@ -30,22 +30,22 @@
   "last_seen": "2026-11-14",
   "latest_release": "v1.34.0-pre",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-26",
   "readme_chars": 2903,
   "readme_hash": "94f722c6d3f2",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 495,
+    "gain7": 430,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 72.9,
+    "total": 72.4,
     "trending_days_30": 0,
-    "velocity": 0.63
+    "velocity": 0.61
   },
   "stars": {
     "2026-11-07": 93850,
@@ -90,7 +90,8 @@
     "2026-12-22": 97380,
     "2026-12-23": 97438,
     "2026-12-24": 97519,
-    "2026-12-25": 97598
+    "2026-12-25": 97598,
+    "2026-12-26": 97639
   },
   "topics": [
     "gpui",

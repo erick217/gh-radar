@@ -31,29 +31,29 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 8078,
+  "forks": 8095,
   "full_name": "immich-app/immich",
   "homepage": "https://immich.app",
   "install_hint": false,
   "language": "TypeScript",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "latest_release": "v4.0.0",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-26",
   "readme_chars": 5534,
   "readme_hash": "dc54449ebfcf",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2092,
+    "gain7": 1986,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.58,
     "practical": 1.0,
-    "total": 82.2,
-    "trending_days_30": 3,
+    "total": 83.4,
+    "trending_days_30": 4,
     "velocity": 0.77
   },
   "stars": {
@@ -62,7 +62,8 @@
     "2026-12-22": 123491,
     "2026-12-23": 123658,
     "2026-12-24": 123787,
-    "2026-12-25": 123949
+    "2026-12-25": 123949,
+    "2026-12-26": 124157
   },
   "topics": [
     "backup-tool",
@@ -91,6 +92,9 @@
     },
     "2026-12-25": {
       "weekly": 2210
+    },
+    "2026-12-26": {
+      "weekly": 2295
     }
   },
   "url": "https://github.com/immich-app/immich"

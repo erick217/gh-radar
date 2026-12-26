@@ -29,10 +29,10 @@
   "contributors": 4,
   "created_at": "2026-11-11",
   "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-11-25",
   "fork": false,
-  "forks": 678,
+  "forks": 680,
   "full_name": "Eynnzerr/TelemetryCleaner",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1041,
+    "gain7": 892,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 71.6,
+    "total": 71.0,
     "trending_days_30": 0,
-    "velocity": 0.7
+    "velocity": 0.69
   },
   "stars": {
     "2026-11-25": 2968,
@@ -83,7 +83,8 @@
     "2026-12-22": 11026,
     "2026-12-23": 11130,
     "2026-12-24": 11223,
-    "2026-12-25": 11310
+    "2026-12-25": 11310,
+    "2026-12-26": 11391
   },
   "topics": [],
   "trending": {},

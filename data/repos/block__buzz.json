@@ -20,10 +20,10 @@
   "contributors": 151,
   "created_at": "2026-03-06",
   "description": "A hive mind communication platform",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 4980,
+  "forks": 4983,
   "full_name": "block/buzz",
   "homepage": null,
   "install_hint": true,
@@ -33,20 +33,20 @@
   "license": "Apache-2.0",
   "pushed_at": "2026-12-24",
   "readme_chars": 14578,
-  "readme_hash": "0bee7fb78f19",
+  "readme_hash": "f79e65c3d5f2",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 79,
+    "gain7": 61,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 66.5,
+    "total": 65.6,
     "trending_days_30": 0,
-    "velocity": 0.44
+    "velocity": 0.42
   },
   "stars": {
     "2026-11-14": 37437,
@@ -84,7 +84,8 @@
     "2026-12-22": 38197,
     "2026-12-23": 38205,
     "2026-12-24": 38212,
-    "2026-12-25": 38223
+    "2026-12-25": 38223,
+    "2026-12-26": 38230
   },
   "topics": [],
   "trending": {

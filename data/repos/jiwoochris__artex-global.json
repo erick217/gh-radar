@@ -29,10 +29,10 @@
   "contributors": 20,
   "created_at": "2026-10-03",
   "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 4861,
+  "forks": 4867,
   "full_name": "jiwoochris/artex-global",
   "homepage": null,
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 265,
+    "gain7": 218,
     "gain7_source": "snapshot",
     "health": 0.8,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 67.1,
+    "total": 66.4,
     "trending_days_30": 1,
-    "velocity": 0.56
+    "velocity": 0.54
   },
   "stars": {
     "2026-12-04": 5824,
@@ -77,7 +77,8 @@
     "2026-12-22": 6766,
     "2026-12-23": 6790,
     "2026-12-24": 6827,
-    "2026-12-25": 6867
+    "2026-12-25": 6867,
+    "2026-12-26": 6880
   },
   "topics": [
     "ai-agent",

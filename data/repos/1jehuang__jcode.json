@@ -32,37 +32,38 @@
   "details_at": "2026-12-21",
   "first_seen": "2026-12-21",
   "fork": false,
-  "forks": 2800,
+  "forks": 2814,
   "full_name": "1jehuang/jcode",
   "homepage": "https://jcode.sh",
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-26",
   "latest_release": "v1.11.7",
   "license": "MIT",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-26",
   "readme_chars": 9017,
   "readme_hash": "33c40c70357d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1418,
+    "gain7": 1253,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.58,
     "practical": 1.0,
-    "total": 80.8,
-    "trending_days_30": 3,
-    "velocity": 0.73
+    "total": 81.8,
+    "trending_days_30": 4,
+    "velocity": 0.72
   },
   "stars": {
     "2026-12-21": 23215,
     "2026-12-22": 23545,
     "2026-12-23": 23811,
     "2026-12-24": 23982,
-    "2026-12-25": 24025
+    "2026-12-25": 24025,
+    "2026-12-26": 24110
   },
   "topics": [
     "ai",
@@ -87,6 +88,9 @@
     },
     "2026-12-23": {
       "daily": 338
+    },
+    "2026-12-26": {
+      "weekly": 1435
     }
   },
   "url": "https://github.com/1jehuang/jcode"

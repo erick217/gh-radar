@@ -32,7 +32,7 @@
   "details_at": "2026-12-25",
   "first_seen": "2026-12-25",
   "fork": false,
-  "forks": 22939,
+  "forks": 22959,
   "full_name": "f/prompts.chat",
   "homepage": "https://prompts.chat",
   "install_hint": true,
@@ -58,7 +58,8 @@
     "velocity": 0.6
   },
   "stars": {
-    "2026-12-25": 181364
+    "2026-12-25": 181364,
+    "2026-12-26": 181551
   },
   "topics": [
     "ai",

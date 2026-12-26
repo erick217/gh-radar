@@ -26,36 +26,36 @@
     }
   },
   "archived": false,
-  "contributors": 51,
+  "contributors": 54,
   "created_at": "2024-12-09",
   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-12-19",
   "fork": false,
-  "forks": 1056,
+  "forks": 1068,
   "full_name": "fastrepl/anarlog",
   "homepage": "https://anarlog.so",
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-25",
-  "latest_release": "desktop_v2.0.20",
+  "last_seen": "2026-12-26",
+  "latest_release": "desktop_v2.0.22",
   "license": "MIT",
-  "pushed_at": "2026-12-25",
-  "readme_chars": 21001,
-  "readme_hash": "a966fc493477",
+  "pushed_at": "2026-12-26",
+  "readme_chars": 21812,
+  "readme_hash": "9fb53cbd6cba",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4241,
-    "gain7_source": "snapshot-partial",
+    "gain7": 3848,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.79,
+    "persistence": 0.86,
     "practical": 1.0,
-    "total": 90.3,
-    "trending_days_30": 7,
-    "velocity": 0.84
+    "total": 91.4,
+    "trending_days_30": 8,
+    "velocity": 0.83
   },
   "stars": {
     "2026-12-19": 10682,
@@ -64,7 +64,8 @@
     "2026-12-22": 12794,
     "2026-12-23": 13431,
     "2026-12-24": 13865,
-    "2026-12-25": 14317
+    "2026-12-25": 14317,
+    "2026-12-26": 14530
   },
   "topics": [
     "ai-notetaker",
@@ -105,6 +106,9 @@
     "2026-12-25": {
       "daily": 373,
       "weekly": 3757
+    },
+    "2026-12-26": {
+      "weekly": 4169
     }
   },
   "url": "https://github.com/fastrepl/anarlog"

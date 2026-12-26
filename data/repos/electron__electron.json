@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 18015,
+  "forks": 18014,
   "full_name": "electron/electron",
   "homepage": "https://electronjs.org",
   "install_hint": true,
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-24": 124579,
-    "2026-12-25": 124623
+    "2026-12-25": 124623,
+    "2026-12-26": 124647
   },
   "topics": [
     "c-plus-plus",

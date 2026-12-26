@@ -20,10 +20,10 @@
   "contributors": 4,
   "created_at": "2026-10-13",
   "description": "Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词 + NSFW LoRA + 136 个 VNCCS 3D 姿势 + 288 组在线姿势参考 + 12 库角色参考（5,703 条，按需下载）",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1032,
+  "forks": 1036,
   "full_name": "Arekejoker/qwen21-nsfw-pose-skill",
   "homepage": "https://ai-pose-gallery.anhao.app/",
   "install_hint": false,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 169,
+    "gain7": 165,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 69.2,
+    "total": 69.1,
     "trending_days_30": 0,
     "velocity": 0.52
   },
@@ -100,7 +100,8 @@
     "2026-12-22": 5928,
     "2026-12-23": 5971,
     "2026-12-24": 6009,
-    "2026-12-25": 6022
+    "2026-12-25": 6022,
+    "2026-12-26": 6034
   },
   "topics": [
     "agent-skill",

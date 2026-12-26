@@ -32,7 +32,7 @@
   "details_at": "2026-12-21",
   "first_seen": "2026-11-30",
   "fork": false,
-  "forks": 427,
+  "forks": 433,
   "full_name": "WhiteBr1ck/agy-powertools",
   "homepage": null,
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-15",
   "latest_release": "v2.21.0-beta.18",
   "license": "MIT",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 26255,
   "readme_hash": "cbf40f7e928f",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 603,
+    "gain7": 521,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 73.6,
+    "total": 73.1,
     "trending_days_30": 0,
-    "velocity": 0.65
+    "velocity": 0.63
   },
   "stars": {
     "2026-11-30": 3138,
@@ -78,7 +78,8 @@
     "2026-12-22": 7106,
     "2026-12-23": 7252,
     "2026-12-24": 7324,
-    "2026-12-25": 7382
+    "2026-12-25": 7382,
+    "2026-12-26": 7427
   },
   "topics": [
     "antigravity",

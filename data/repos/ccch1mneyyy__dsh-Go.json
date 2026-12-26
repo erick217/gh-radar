@@ -23,12 +23,12 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 3136,
+  "forks": 3266,
   "full_name": "ccch1mneyyy/dsh-Go",
   "homepage": "go.chimneys.ai",
   "install_hint": false,
   "language": "Dart",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-12-26",
   "latest_release": "v2.1.2",
   "license": "AGPL-3.0",
   "pushed_at": "2026-12-24",
@@ -37,15 +37,15 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 14675,
+    "gain7": 14336,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.3,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 84.9,
-    "trending_days_30": 0,
+    "total": 86.2,
+    "trending_days_30": 1,
     "velocity": 0.97
   },
   "stars": {
@@ -97,7 +97,8 @@
     "2026-12-22": 69368,
     "2026-12-23": 70882,
     "2026-12-24": 73466,
-    "2026-12-25": 75985
+    "2026-12-25": 75985,
+    "2026-12-26": 78421
   },
   "topics": [
     "ai-agent",
@@ -112,6 +113,10 @@
     "flutter",
     "llm"
   ],
-  "trending": {},
+  "trending": {
+    "2026-12-26": {
+      "daily": 2375
+    }
+  },
   "url": "https://github.com/ccch1mneyyy/dsh-Go"
 }

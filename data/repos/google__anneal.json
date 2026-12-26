@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-10",
   "fork": false,
-  "forks": 165,
+  "forks": 166,
   "full_name": "google/anneal",
   "homepage": "https://anneal.rs",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 168,
+    "gain7": 147,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 61.1,
+    "total": 60.7,
     "trending_days_30": 0,
-    "velocity": 0.52
+    "velocity": 0.5
   },
   "stars": {
     "2026-12-10": 2870,
@@ -71,7 +71,8 @@
     "2026-12-22": 4809,
     "2026-12-23": 4826,
     "2026-12-24": 4850,
-    "2026-12-25": 4863
+    "2026-12-25": 4863,
+    "2026-12-26": 4872
   },
   "topics": [
     "formal-verification",

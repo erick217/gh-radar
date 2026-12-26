@@ -29,7 +29,7 @@
   "contributors": 4,
   "created_at": "2026-11-13",
   "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-12-12",
   "fork": false,
   "forks": 153,
@@ -38,7 +38,7 @@
   "install_hint": false,
   "language": "Kotlin",
   "last_seen": "2026-12-12",
-  "latest_release": "v0.9.3",
+  "latest_release": "v0.9.4",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-21",
   "readme_chars": 9191,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 317,
+    "gain7": 284,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.4,
+    "total": 71.0,
     "trending_days_30": 0,
-    "velocity": 0.58
+    "velocity": 0.57
   },
   "stars": {
     "2026-12-12": 2671,
@@ -70,7 +70,8 @@
     "2026-12-22": 3369,
     "2026-12-23": 3416,
     "2026-12-24": 3453,
-    "2026-12-25": 3485
+    "2026-12-25": 3485,
+    "2026-12-26": 3525
   },
   "topics": [
     "android",

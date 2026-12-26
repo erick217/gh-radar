@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 10,
+  "contributors": 11,
   "created_at": "2026-02-03",
   "description": "Skills for Real Engineers. Straight from my .agents directory.",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 30239,
+  "forks": 30271,
   "full_name": "mattpocock/skills",
   "homepage": "https://aihero.dev/skills",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 6531,
+    "gain7": 5393,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 96.0,
+    "total": 95.4,
     "trending_days_30": 10,
-    "velocity": 0.89
+    "velocity": 0.87
   },
   "stars": {
     "2026-10-31": 307680,
@@ -98,7 +98,8 @@
     "2026-12-22": 354905,
     "2026-12-23": 355672,
     "2026-12-24": 356462,
-    "2026-12-25": 357121
+    "2026-12-25": 357121,
+    "2026-12-26": 357658
   },
   "topics": [],
   "trending": {

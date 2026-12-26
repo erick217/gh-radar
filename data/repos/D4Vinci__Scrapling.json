@@ -20,10 +20,10 @@
   "contributors": 63,
   "created_at": "2024-10-13",
   "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 11673,
+  "forks": 11678,
   "full_name": "D4Vinci/Scrapling",
   "homepage": "https://scrapling.readthedocs.io/en/latest/",
   "install_hint": true,
@@ -32,21 +32,21 @@
   "latest_release": "v0.5.4",
   "license": "BSD-3-Clause",
   "pushed_at": "2026-12-25",
-  "readme_chars": 37002,
-  "readme_hash": "3c7e55e620df",
+  "readme_chars": 36218,
+  "readme_hash": "bb29ed82b818",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 762,
+    "gain7": 703,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 74.5,
+    "total": 74.2,
     "trending_days_30": 0,
-    "velocity": 0.67
+    "velocity": 0.66
   },
   "stars": {
     "2026-11-03": 93440,
@@ -95,7 +95,8 @@
     "2026-12-22": 110210,
     "2026-12-23": 110306,
     "2026-12-24": 110421,
-    "2026-12-25": 110506
+    "2026-12-25": 110506,
+    "2026-12-26": 110595
   },
   "topics": [
     "ai",

@@ -12,30 +12,30 @@
 
 | 日期 | 总 Tokens | 花费 (¥) |
 |---|---|---|
+| 2026-12-26 | 27,450 | ¥0.0652 |
 | 2026-12-25 | 43,104 | ¥0.0949 |
 | 2026-12-24 | 42,844 | ¥0.0894 |
 | 2026-12-23 | 34,964 | ¥0.0751 |
 | 2026-12-22 | 39,158 | ¥0.0945 |
 | 2026-12-21 | 33,497 | ¥0.0713 |
 | 2026-12-20 | 44,358 | ¥0.1058 |
-| 2026-12-19 | 38,580 | ¥0.0871 |
 
-> 累计已记录 291 次 DeepSeek 分类，共消耗 1,216,132 tokens，合计费用 ¥2.7333（另有 221 个早期分类未记录接口 usage）。
+> 累计已记录 297 次 DeepSeek 分类，共消耗 1,243,582 tokens，合计费用 ¥2.7985（另有 221 个早期分类未记录接口 usage）。
 
-**本周增速 Top 10**（2026-12-25 更新，共收录 438 个，[查看全部分类](docs/index.md)）
+**本周增速 Top 10**（2026-12-26 更新，共收录 442 个，[查看全部分类](docs/index.md)）
 
 | 项目 | 简介 | 分类 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| [anthropics/rattle](https://github.com/anthropics/rattle) | 类 Rust 的依赖类型语言及编译器，支持程序端到端形式化验证。 | 其他/其他 | 其他 | Rust | 33.1k | +24.6k | 59 |  |
-| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 211.9k | +20.4k | 100 |  |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | macOS 语音与屏幕代理，支持任意模型，可听懂指令并操作屏幕。 | AI/Agent | 桌面应用 | Python | 43.0k | +18.5k | 86 |  |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 76.0k | +14.7k | 85 |  |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 36.6k | +11.8k | 94 |  |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 一个零 unsafe、带类型化效应与值语义的安全系统编程语言，配套自举编译器。 | 开发工具/CLI工具 | CLI工具 | C | 10.2k | +10.6k | 61 |  |
-| [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | 用 ESP32-S3 的 Wi-Fi 射频软件实现 LTE 协议栈与 SoftSIM，无需基带芯片和 SIM 卡。 | 其他/其他 | 其他 | C | 11.4k | +9.9k | 56 |  |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 面向编码代理的动效设计技能，用代码生成可编辑的发布短片。 | AI/Agent | 其他 | TypeScript | 12.5k | +9.6k | 93 |  |
-| [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | 用 Rust 和 GPUI 构建的 Windows 文件资源管理器，界面流畅不卡顿。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 26.5k | +9.5k | 80 |  |
-| [google/GNM](https://github.com/google/GNM) | 开源3D参数化人头模型与单目图像/视频拟合工具链，支持多框架后端。 | AI/AI应用 | 库 | Python | 9.6k | +8.9k | 89 |  |
+| [the-shop/mitnc](https://github.com/the-shop/mitnc) | MIT 变体许可：授予除 Anthropic 外所有人 MIT 式权限，明禁其抓取与训练。 | 其他/其他 | 其他 |  | 24.9k | +24.5k | 67 |  |
+| [anthropics/rattle](https://github.com/anthropics/rattle) | 类 Rust 的依赖类型语言及编译器，支持程序端到端形式化验证。 | 其他/其他 | 其他 | Rust | 33.3k | +21.3k | 59 |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 214.0k | +19.0k | 100 |  |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 78.4k | +14.3k | 86 |  |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | macOS 语音与屏幕代理，支持任意模型，可听懂指令并操作屏幕。 | AI/Agent | 桌面应用 | Python | 43.9k | +12.5k | 84 |  |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 37.7k | +11.3k | 95 |  |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 一个零 unsafe、带类型化效应与值语义的安全系统编程语言，配套自举编译器。 | 开发工具/CLI工具 | CLI工具 | C | 12.2k | +11.2k | 61 |  |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 为 AI 编程助手提供 UI/UX 设计知识与设计系统生成能力的技能。 | AI/Agent | CLI工具 | Python | 172.1k | +10.2k | 89 |  |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 面向编码代理的动效设计技能，用代码生成可编辑的发布短片。 | AI/Agent | 其他 | TypeScript | 13.2k | +8.9k | 94 |  |
+| [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | 用 ESP32-S3 的 Wi-Fi 射频软件实现 LTE 协议栈与 SoftSIM，无需基带芯片和 SIM 卡。 | 其他/其他 | 其他 | C | 11.7k | +8.8k | 64 |  |
 
 <!-- radar:end -->
 

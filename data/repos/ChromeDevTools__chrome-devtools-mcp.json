@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 192,
+  "contributors": 193,
   "created_at": "2025-09-11",
   "description": "Chrome DevTools for coding agents",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 4586,
+  "forks": 4591,
   "full_name": "ChromeDevTools/chrome-devtools-mcp",
   "homepage": "https://developer.chrome.com/docs/devtools/agents",
   "install_hint": true,
@@ -31,21 +31,21 @@
   "last_seen": "2026-12-09",
   "latest_release": "chrome-devtools-mcp-v1.17.0",
   "license": "BSD-3-Clause",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 10537,
   "readme_hash": "874b8ee41a89",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 800,
+    "gain7": 810,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 88.6,
-    "trending_days_30": 12,
+    "total": 88.7,
+    "trending_days_30": 11,
     "velocity": 0.68
   },
   "stars": {
@@ -84,7 +84,8 @@
     "2026-12-22": 64051,
     "2026-12-23": 64106,
     "2026-12-24": 64389,
-    "2026-12-25": 64661
+    "2026-12-25": 64661,
+    "2026-12-26": 64753
   },
   "topics": [
     "browser",

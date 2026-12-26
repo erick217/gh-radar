@@ -31,7 +31,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 19602,
+  "forks": 19598,
   "full_name": "golang/go",
   "homepage": "https://go.dev",
   "install_hint": false,
@@ -58,7 +58,8 @@
   },
   "stars": {
     "2026-12-24": 138451,
-    "2026-12-25": 138530
+    "2026-12-25": 138530,
+    "2026-12-26": 138571
   },
   "topics": [
     "go",

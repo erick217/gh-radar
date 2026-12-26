@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 16830,
+  "forks": 16876,
   "full_name": "earendil-works/pi",
   "homepage": null,
   "install_hint": true,
@@ -40,27 +40,28 @@
   "last_seen": "2026-12-25",
   "latest_release": "v1.11.0",
   "license": "MIT",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-26",
   "readme_chars": 11199,
   "readme_hash": "010515ab7f9c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1578,
-    "gain7_source": "trending-daily",
+    "gain7": 2464,
+    "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.36,
+    "persistence": 0.51,
     "practical": 1.0,
-    "total": 78.2,
+    "total": 82.8,
     "trending_days_30": 3,
-    "velocity": 0.74
+    "velocity": 0.79
   },
   "stars": {
     "2026-12-23": 128683,
     "2026-12-24": 129097,
-    "2026-12-25": 129548
+    "2026-12-25": 129548,
+    "2026-12-26": 129739
   },
   "topics": [],
   "trending": {

@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 2924,
+  "forks": 2930,
   "full_name": "mksglu/context-mode",
   "homepage": "https://contextmode.ai/engine",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-21",
   "latest_release": "v2.2.24",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-26",
   "readme_chars": 50827,
   "readme_hash": "c0444a48e384",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2318,
+    "gain7": 1939,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 92.4,
+    "total": 91.8,
     "trending_days_30": 11,
-    "velocity": 0.78
+    "velocity": 0.76
   },
   "stars": {
     "2026-12-09": 35224,
@@ -72,7 +72,8 @@
     "2026-12-22": 43775,
     "2026-12-23": 44005,
     "2026-12-24": 44207,
-    "2026-12-25": 44385
+    "2026-12-25": 44385,
+    "2026-12-26": 44536
   },
   "topics": [
     "antigravity",

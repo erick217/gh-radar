@@ -31,12 +31,12 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-17",
   "fork": false,
-  "forks": 800,
+  "forks": 813,
   "full_name": "google-gemini/gemini-skills",
   "homepage": "https://ai.google.dev/gemini-api/docs",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "latest_release": null,
   "license": "Apache-2.0",
   "pushed_at": "2026-12-18",
@@ -45,16 +45,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2275,
+    "gain7": 1574,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
-    "persistence": 0.86,
+    "persistence": 0.93,
     "practical": 1.0,
-    "total": 82.0,
-    "trending_days_30": 8,
-    "velocity": 0.78
+    "total": 82.1,
+    "trending_days_30": 9,
+    "velocity": 0.74
   },
   "stars": {
     "2026-12-17": 5821,
@@ -64,7 +64,8 @@
     "2026-12-22": 7655,
     "2026-12-23": 7811,
     "2026-12-24": 7946,
-    "2026-12-25": 8096
+    "2026-12-25": 8096,
+    "2026-12-26": 8246
   },
   "topics": [
     "gemini",
@@ -96,6 +97,9 @@
     },
     "2026-12-25": {
       "weekly": 2406
+    },
+    "2026-12-26": {
+      "weekly": 1810
     }
   },
   "url": "https://github.com/google-gemini/gemini-skills"

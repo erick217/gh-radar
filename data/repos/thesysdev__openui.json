@@ -29,33 +29,33 @@
   "contributors": 66,
   "created_at": "2024-12-02",
   "description": "The Open Standard for Generative UI",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 1674,
+  "forks": 1722,
   "full_name": "thesysdev/openui",
   "homepage": "https://www.openui.com",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-15",
-  "latest_release": "@openuidev/server@0.9.3",
+  "last_seen": "2026-12-26",
+  "latest_release": "@openuidev/vue-lang@1.3.2",
   "license": "MIT",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "readme_chars": 19944,
   "readme_hash": "c67fef8af05a",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1081,
+    "gain7": 1748,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 89.7,
-    "trending_days_30": 10,
-    "velocity": 0.71
+    "total": 91.4,
+    "trending_days_30": 11,
+    "velocity": 0.75
   },
   "stars": {
     "2026-12-05": 17535,
@@ -76,7 +76,8 @@
     "2026-12-22": 24780,
     "2026-12-23": 24915,
     "2026-12-24": 25095,
-    "2026-12-25": 25378
+    "2026-12-25": 25378,
+    "2026-12-26": 26229
   },
   "topics": [
     "ag-ui",
@@ -122,6 +123,9 @@
     },
     "2026-12-15": {
       "weekly": 3628
+    },
+    "2026-12-26": {
+      "daily": 354
     }
   },
   "url": "https://github.com/thesysdev/openui"

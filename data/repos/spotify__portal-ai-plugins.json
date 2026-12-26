@@ -20,7 +20,7 @@
   "contributors": 3,
   "created_at": "2026-07-23",
   "description": "",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-11-04",
   "fork": false,
   "forks": 286,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 45,
+    "gain7": 27,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 57.0,
+    "total": 55.3,
     "trending_days_30": 0,
-    "velocity": 0.39
+    "velocity": 0.34
   },
   "stars": {
     "2026-11-04": 3102,
@@ -88,7 +88,8 @@
     "2026-12-15": 3561,
     "2026-12-16": 3591,
     "2026-12-17": 3595,
-    "2026-12-19": 3600
+    "2026-12-19": 3600,
+    "2026-12-26": 3627
   },
   "topics": [],
   "trending": {

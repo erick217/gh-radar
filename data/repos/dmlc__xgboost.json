@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 9047,
+  "forks": 9052,
   "full_name": "dmlc/xgboost",
   "homepage": "https://xgboost.readthedocs.io/",
   "install_hint": false,
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-24": 29211,
-    "2026-12-25": 29234
+    "2026-12-25": 29234,
+    "2026-12-26": 29241
   },
   "topics": [
     "distributed-systems",

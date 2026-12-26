@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 246,
+  "forks": 248,
   "full_name": "danielwh2/ply2d",
   "homepage": "https://sprite-stacking.dev",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 540,
+    "gain7": 340,
     "gain7_source": "snapshot",
     "health": 0.85,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 69.5,
+    "total": 67.9,
     "trending_days_30": 0,
-    "velocity": 0.64
+    "velocity": 0.59
   },
   "stars": {
     "2026-12-16": 2512,
@@ -66,7 +66,8 @@
     "2026-12-22": 3004,
     "2026-12-23": 3063,
     "2026-12-24": 3110,
-    "2026-12-25": 3135
+    "2026-12-25": 3135,
+    "2026-12-26": 3163
   },
   "topics": [
     "agent-skills",

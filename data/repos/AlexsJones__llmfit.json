@@ -32,7 +32,7 @@
   "details_at": "2026-12-20",
   "first_seen": "2026-12-13",
   "fork": false,
-  "forks": 2770,
+  "forks": 2774,
   "full_name": "AlexsJones/llmfit",
   "homepage": null,
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 484,
+    "gain7": 391,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 77.1,
+    "total": 76.3,
     "trending_days_30": 3,
-    "velocity": 0.62
+    "velocity": 0.6
   },
   "stars": {
     "2026-12-13": 40032,
@@ -69,7 +69,8 @@
     "2026-12-22": 41811,
     "2026-12-23": 41849,
     "2026-12-24": 41893,
-    "2026-12-25": 41936
+    "2026-12-25": 41936,
+    "2026-12-26": 41969
   },
   "topics": [
     "gguf",

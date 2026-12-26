@@ -1,0 +1,78 @@
+{
+  "ai": {
+    "at": "2026-12-26",
+    "category": "效率与自托管/自托管服务",
+    "form": "其他",
+    "is_practical": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已有 beta 固件和文档，但需解锁引导加载程序、部分型号需焊接，且可能变砖，普通用户无法直接稳定使用。",
+    "summary": "将旧款 Amazon Echo 改造成本地 Home Assistant 语音卫星，替代 Alexa 云端。",
+    "tags": [
+      "Home Assistant",
+      "语音助手",
+      "智能家居",
+      "ESPHome",
+      "自托管"
+    ],
+    "usage": {
+      "completion_tokens": 846,
+      "cost_cny": 0.013498,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3352,
+      "prompt_tokens": 3992,
+      "reasoning_tokens": 746,
+      "total_tokens": 4838
+    }
+  },
+  "archived": false,
+  "contributors": 41,
+  "created_at": "2026-09-21",
+  "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+  "details_at": "2026-12-26",
+  "first_seen": "2026-12-26",
+  "fork": false,
+  "forks": 348,
+  "full_name": "Gamer92000/echo-dot-assist",
+  "homepage": null,
+  "install_hint": false,
+  "language": "C",
+  "last_seen": "2026-12-26",
+  "latest_release": "v2026.12.26.000052-beta",
+  "license": "MIT",
+  "pushed_at": "2026-12-26",
+  "readme_chars": 23458,
+  "readme_hash": "9d858fcf97ca",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 843,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 0.4,
+    "total": 61.2,
+    "trending_days_30": 1,
+    "velocity": 0.68
+  },
+  "stars": {
+    "2026-12-26": 3852
+  },
+  "topics": [
+    "assist",
+    "echo-dot",
+    "esphome-api",
+    "home-assistant",
+    "music-assistant",
+    "sendspin",
+    "voice-assistant"
+  ],
+  "trending": {
+    "2026-12-26": {
+      "daily": 281
+    }
+  },
+  "url": "https://github.com/Gamer92000/echo-dot-assist"
+}

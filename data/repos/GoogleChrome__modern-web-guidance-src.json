@@ -20,7 +20,7 @@
   "contributors": 85,
   "created_at": "2026-01-27",
   "description": "Keep your coding agent up to date with the latest web best practices",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-11-12",
   "fork": false,
   "forks": 710,
@@ -31,22 +31,22 @@
   "last_seen": "2026-12-04",
   "latest_release": "audit-data",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-25",
   "readme_chars": 116207,
   "readme_hash": "2afc06bd43eb",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 101,
+    "gain7": 90,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.79,
+    "persistence": 0.72,
     "practical": 1.0,
-    "total": 77.1,
-    "trending_days_30": 7,
-    "velocity": 0.47
+    "total": 75.3,
+    "trending_days_30": 6,
+    "velocity": 0.46
   },
   "stars": {
     "2026-11-12": 2053,
@@ -86,7 +86,8 @@
     "2026-12-22": 13060,
     "2026-12-23": 13077,
     "2026-12-24": 13091,
-    "2026-12-25": 13100
+    "2026-12-25": 13100,
+    "2026-12-26": 13110
   },
   "topics": [],
   "trending": {

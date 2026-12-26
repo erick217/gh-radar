@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 15803,
+  "forks": 15804,
   "full_name": "apache/kafka",
   "homepage": "https://kafka.apache.org/",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-24",
   "latest_release": null,
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-26",
   "readme_chars": 14713,
   "readme_hash": "5133a48d03d3",
   "score": {
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-24": 34505,
-    "2026-12-25": 34533
+    "2026-12-25": 34533,
+    "2026-12-26": 34541
   },
   "topics": [
     "java",

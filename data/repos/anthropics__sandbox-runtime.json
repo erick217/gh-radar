@@ -32,7 +32,7 @@
   "details_at": "2026-12-25",
   "first_seen": "2026-12-25",
   "fork": false,
-  "forks": 762,
+  "forks": 768,
   "full_name": "anthropics/sandbox-runtime",
   "homepage": null,
   "install_hint": true,
@@ -58,7 +58,8 @@
     "velocity": 0.72
   },
   "stars": {
-    "2026-12-25": 8507
+    "2026-12-25": 8507,
+    "2026-12-26": 8601
   },
   "topics": [],
   "trending": {

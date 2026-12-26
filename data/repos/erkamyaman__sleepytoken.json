@@ -32,12 +32,12 @@
   "details_at": "2026-12-25",
   "first_seen": "2026-12-25",
   "fork": false,
-  "forks": 251,
+  "forks": 254,
   "full_name": "erkamyaman/sleepytoken",
   "homepage": null,
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "latest_release": "v1.1.0",
   "license": "MIT",
   "pushed_at": "2026-12-24",
@@ -46,19 +46,20 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1114,
+    "gain7": 1080,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 1.0,
-    "total": 72.8,
+    "total": 72.7,
     "trending_days_30": 0,
     "velocity": 0.71
   },
   "stars": {
-    "2026-12-25": 2706
+    "2026-12-25": 2706,
+    "2026-12-26": 2777
   },
   "topics": [
     "ai",

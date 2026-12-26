@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 37492,
+  "forks": 37511,
   "full_name": "mrdoob/three.js",
   "homepage": "https://threejs.org/",
   "install_hint": false,
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-24": 122415,
-    "2026-12-25": 122595
+    "2026-12-25": 122595,
+    "2026-12-26": 122719
   },
   "topics": [
     "3d",

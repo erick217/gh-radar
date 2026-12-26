@@ -29,10 +29,10 @@
   "contributors": 9,
   "created_at": "2026-11-14",
   "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 761,
+  "forks": 762,
   "full_name": "CzzzzzzJ/mdldm-maitian",
   "homepage": "https://maitian.mdldm.club",
   "install_hint": false,
@@ -42,20 +42,20 @@
   "license": "MIT",
   "pushed_at": "2026-12-24",
   "readme_chars": 16777,
-  "readme_hash": "4c3bc05e03de",
+  "readme_hash": "06bb319d41d6",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 151,
+    "gain7": 145,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 68.8,
+    "total": 68.6,
     "trending_days_30": 0,
-    "velocity": 0.51
+    "velocity": 0.5
   },
   "stars": {
     "2026-12-04": 2672,
@@ -77,7 +77,8 @@
     "2026-12-22": 3277,
     "2026-12-23": 3297,
     "2026-12-24": 3319,
-    "2026-12-25": 3338
+    "2026-12-25": 3338,
+    "2026-12-26": 3359
   },
   "topics": [
     "automation",

@@ -17,36 +17,36 @@
     ]
   },
   "archived": false,
-  "contributors": 250,
+  "contributors": 257,
   "created_at": "2026-05-18",
   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 4713,
+  "forks": 4750,
   "full_name": "alibaba/open-code-review",
   "homepage": "https://open-codereview.ai",
   "install_hint": true,
   "language": "Go",
-  "last_seen": "2026-12-25",
-  "latest_release": "v1.14.15",
+  "last_seen": "2026-12-26",
+  "latest_release": "v1.15.2",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-25",
-  "readme_chars": 17124,
-  "readme_hash": "8de581ffb92e",
+  "readme_chars": 17703,
+  "readme_hash": "6a0807047041",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1401,
+    "gain7": 1729,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 90.6,
+    "total": 91.3,
     "trending_days_30": 10,
-    "velocity": 0.73
+    "velocity": 0.75
   },
   "stars": {
     "2026-11-14": 51248,
@@ -84,7 +84,8 @@
     "2026-12-22": 59771,
     "2026-12-23": 60129,
     "2026-12-24": 60547,
-    "2026-12-25": 60980
+    "2026-12-25": 60980,
+    "2026-12-26": 61376
   },
   "topics": [
     "agent",
@@ -156,6 +157,9 @@
     },
     "2026-12-25": {
       "daily": 444
+    },
+    "2026-12-26": {
+      "daily": 469
     }
   },
   "url": "https://github.com/alibaba/open-code-review"

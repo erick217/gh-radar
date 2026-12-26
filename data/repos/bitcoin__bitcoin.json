@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 1384,
+  "contributors": 1385,
   "created_at": "2010-12-19",
   "description": "Bitcoin Core integration/staging tree",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 39618,
+  "forks": 39611,
   "full_name": "bitcoin/bitcoin",
   "homepage": "https://bitcoincore.org/en/download",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 60,
+    "gain7": 58,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.79,
     "practical": 1.0,
-    "total": 75.3,
+    "total": 75.2,
     "trending_days_30": 7,
-    "velocity": 0.42
+    "velocity": 0.41
   },
   "stars": {
     "2026-12-05": 91139,
@@ -76,7 +76,8 @@
     "2026-12-22": 92516,
     "2026-12-23": 92521,
     "2026-12-24": 92525,
-    "2026-12-25": 92534
+    "2026-12-25": 92534,
+    "2026-12-26": 92543
   },
   "topics": [
     "bitcoin",

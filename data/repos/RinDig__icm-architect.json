@@ -32,7 +32,7 @@
   "details_at": "2026-12-21",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 1299,
+  "forks": 1314,
   "full_name": "RinDig/icm-architect",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2186,
+    "gain7": 2070,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": true,
     "is_resource": false,
     "persistence": 0.79,
     "practical": 0.8,
-    "total": 64.0,
+    "total": 63.8,
     "trending_days_30": 7,
-    "velocity": 0.78
+    "velocity": 0.77
   },
   "stars": {
     "2026-12-07": 7789,
@@ -74,7 +74,8 @@
     "2026-12-22": 14584,
     "2026-12-23": 14790,
     "2026-12-24": 15130,
-    "2026-12-25": 15389
+    "2026-12-25": 15389,
+    "2026-12-26": 15562
   },
   "topics": [],
   "trending": {

@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-26",
+    "category": "移动与桌面/桌面应用",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供可直接下载的单个 exe，含 --try 安全试用模式与完整安装/卸载说明，虽处早期但可上手运行。",
+    "summary": "用 Rust 编写的 Windows 11 桌面壳，替代任务栏、开始菜单与 Alt+Tab。",
+    "tags": [
+      "Windows 11",
+      "Rust",
+      "任务栏替代",
+      "桌面壳",
+      "启动器"
+    ],
+    "usage": {
+      "completion_tokens": 310,
+      "cost_cny": 0.009112,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3303,
+      "prompt_tokens": 3943,
+      "reasoning_tokens": 209,
+      "total_tokens": 4253
+    }
+  },
+  "archived": false,
+  "contributors": 26,
+  "created_at": "2026-12-24",
+  "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+  "details_at": "2026-12-26",
+  "first_seen": "2026-12-26",
+  "fork": false,
+  "forks": 320,
+  "full_name": "fursonek/smooth",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Rust",
+  "last_seen": "2026-12-26",
+  "latest_release": "v0.5.0",
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-25",
+  "readme_chars": 12643,
+  "readme_hash": "ec54cee4fbc2",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 3647,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.8,
+    "total": 73.0,
+    "trending_days_30": 0,
+    "velocity": 0.83
+  },
+  "stars": {
+    "2026-12-26": 3647
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/fursonek/smooth"
+}

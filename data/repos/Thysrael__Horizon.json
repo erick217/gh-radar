@@ -17,38 +17,36 @@
     ]
   },
   "archived": false,
-  "contributors": 64,
+  "contributors": 77,
   "created_at": "2026-02-20",
   "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 2491,
+  "forks": 2608,
   "full_name": "Thysrael/Horizon",
   "homepage": "https://www.horizon1123.top",
   "install_hint": true,
   "language": "Python",
   "last_seen": "2026-12-25",
-  "latest_release": null,
+  "latest_release": "v2.0.0",
   "license": "MIT",
-  "pushed_at": "2026-12-25",
-  "readme_chars": 25768,
-  "readme_hash": "9f9d1215217c",
+  "pushed_at": "2026-12-26",
+  "readme_chars": 26505,
+  "readme_hash": "0476149d4099",
   "score": {
     "excluded": null,
-    "flags": [
-      "单日暴涨"
-    ],
-    "gain7": 1253,
+    "flags": [],
+    "gain7": 2461,
     "gain7_source": "snapshot",
-    "health": 0.7,
-    "included": false,
+    "health": 1.0,
+    "included": true,
     "is_resource": false,
-    "persistence": 0.07,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 54.1,
+    "total": 80.0,
     "trending_days_30": 1,
-    "velocity": 0.72
+    "velocity": 0.79
   },
   "stars": {
     "2026-11-05": 12736,
@@ -91,7 +89,8 @@
     "2026-12-17": 16023,
     "2026-12-19": 16055,
     "2026-12-20": 16068,
-    "2026-12-25": 17276
+    "2026-12-25": 17276,
+    "2026-12-26": 18516
   },
   "topics": [
     "aggregator",

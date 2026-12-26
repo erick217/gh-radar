@@ -20,10 +20,10 @@
   "contributors": 3,
   "created_at": "2026-11-03",
   "description": "Agent skills",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-26",
   "first_seen": "2026-11-11",
   "fork": false,
-  "forks": 1507,
+  "forks": 1518,
   "full_name": "janestreet/agent_skills",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1475,
+    "gain7": 1133,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 61.3,
+    "total": 60.4,
     "trending_days_30": 0,
-    "velocity": 0.74
+    "velocity": 0.71
   },
   "stars": {
     "2026-11-11": 4295,
@@ -87,7 +87,8 @@
     "2026-12-22": 21182,
     "2026-12-23": 21338,
     "2026-12-24": 21527,
-    "2026-12-25": 21636
+    "2026-12-25": 21636,
+    "2026-12-26": 21705
   },
   "topics": [],
   "trending": {},

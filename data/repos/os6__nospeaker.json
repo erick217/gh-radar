@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 45,
+    "gain7": 28,
     "gain7_source": "snapshot",
     "health": 0.8,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 59.5,
+    "total": 57.9,
     "trending_days_30": 0,
-    "velocity": 0.39
+    "velocity": 0.34
   },
   "stars": {
     "2026-12-16": 2516,
@@ -66,7 +66,8 @@
     "2026-12-22": 2562,
     "2026-12-23": 2568,
     "2026-12-24": 2571,
-    "2026-12-25": 2572
+    "2026-12-25": 2572,
+    "2026-12-26": 2579
   },
   "topics": [
     "haptics",

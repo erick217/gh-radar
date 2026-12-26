@@ -17,10 +17,10 @@
     ]
   },
   "archived": false,
-  "contributors": 616,
+  "contributors": 622,
   "created_at": "2026-10-29",
-  "description": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
-  "details_at": "2026-12-19",
+  "description": "A free and open-source Nintendo Switch 2 emulator derived from Eden, yuzu and Sudachi. Available for Windows, Linux, macOS and Android.",
+  "details_at": "2026-12-26",
   "first_seen": "2026-11-05",
   "fork": false,
   "forks": 738,
@@ -29,15 +29,15 @@
   "install_hint": false,
   "language": "C++",
   "last_seen": "2026-11-27",
-  "latest_release": "daily-20261218",
+  "latest_release": "daily-20261226",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-25",
-  "readme_chars": 3789,
-  "readme_hash": "e9b5dbc61e3d",
+  "pushed_at": "2026-12-26",
+  "readme_chars": 3818,
+  "readme_hash": "23c880c764f7",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 77,
+    "gain7": 78,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -93,10 +93,12 @@
     "2026-12-22": 6909,
     "2026-12-23": 6921,
     "2026-12-24": 6929,
-    "2026-12-25": 6943
+    "2026-12-25": 6943,
+    "2026-12-26": 6953
   },
   "topics": [
     "eden",
+    "emulation",
     "emulator",
     "switch2",
     "switch2-emulator"

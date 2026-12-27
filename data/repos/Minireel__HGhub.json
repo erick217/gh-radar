@@ -23,7 +23,7 @@
   "details_at": "2026-12-21",
   "first_seen": "2026-11-09",
   "fork": false,
-  "forks": 10040,
+  "forks": 10049,
   "full_name": "Minireel/HGhub",
   "homepage": "https://minireel.github.io/HGhub/",
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 518,
+    "gain7": 338,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 73.1,
+    "total": 71.6,
     "trending_days_30": 0,
-    "velocity": 0.63
+    "velocity": 0.59
   },
   "stars": {
     "2026-11-09": 4230,
@@ -90,7 +90,8 @@
     "2026-12-23": 15243,
     "2026-12-24": 15295,
     "2026-12-25": 15333,
-    "2026-12-26": 15371
+    "2026-12-26": 15371,
+    "2026-12-27": 15402
   },
   "topics": [
     "android",

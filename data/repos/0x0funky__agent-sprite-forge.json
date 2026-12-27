@@ -32,12 +32,12 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-26",
   "fork": false,
-  "forks": 745,
+  "forks": 783,
   "full_name": "0x0funky/agent-sprite-forge",
   "homepage": null,
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "latest_release": "v1.0.2",
   "license": "MIT",
   "pushed_at": "2026-12-26",
@@ -46,19 +46,20 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 426,
+    "gain7": 1536,
     "gain7_source": "trending-daily",
     "health": 0.7,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 1.0,
-    "total": 63.3,
-    "trending_days_30": 1,
-    "velocity": 0.61
+    "total": 69.2,
+    "trending_days_30": 2,
+    "velocity": 0.74
   },
   "stars": {
-    "2026-12-26": 7560
+    "2026-12-26": 7560,
+    "2026-12-27": 8247
   },
   "topics": [
     "agent-skills",
@@ -74,6 +75,9 @@
   "trending": {
     "2026-12-26": {
       "daily": 142
+    },
+    "2026-12-27": {
+      "daily": 512
     }
   },
   "url": "https://github.com/0x0funky/agent-sprite-forge"

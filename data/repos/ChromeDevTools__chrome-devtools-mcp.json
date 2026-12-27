@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 4591,
+  "forks": 4601,
   "full_name": "ChromeDevTools/chrome-devtools-mcp",
   "homepage": "https://developer.chrome.com/docs/devtools/agents",
   "install_hint": true,
@@ -37,15 +37,15 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 810,
+    "gain7": 845,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 88.7,
-    "trending_days_30": 11,
+    "total": 88.8,
+    "trending_days_30": 10,
     "velocity": 0.68
   },
   "stars": {
@@ -85,7 +85,8 @@
     "2026-12-23": 64106,
     "2026-12-24": 64389,
     "2026-12-25": 64661,
-    "2026-12-26": 64753
+    "2026-12-26": 64753,
+    "2026-12-27": 64819
   },
   "topics": [
     "browser",

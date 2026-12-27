@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 2291,
+  "forks": 2297,
   "full_name": "google/skills",
   "homepage": null,
   "install_hint": true,
@@ -31,13 +31,13 @@
   "last_seen": "2026-12-25",
   "latest_release": null,
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-27",
   "readme_chars": 26035,
   "readme_hash": "8a6ec194db78",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1425,
+    "gain7": 1454,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
@@ -46,7 +46,7 @@
     "practical": 1.0,
     "total": 72.0,
     "trending_days_30": 2,
-    "velocity": 0.73
+    "velocity": 0.74
   },
   "stars": {
     "2026-11-06": 22534,
@@ -93,7 +93,8 @@
     "2026-12-23": 26858,
     "2026-12-24": 27191,
     "2026-12-25": 27567,
-    "2026-12-26": 27681
+    "2026-12-26": 27681,
+    "2026-12-27": 27750
   },
   "topics": [
     "google",

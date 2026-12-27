@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 1268,
+  "forks": 1273,
   "full_name": "solidjs/solid",
   "homepage": "https://solidjs.com",
   "install_hint": true,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-24",
   "latest_release": "solid-js@2.0.6",
   "license": "MIT",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "readme_chars": 14021,
   "readme_hash": "173d1d0f8469",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 164,
+    "gain7": 165,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 70.4,
+    "total": 70.5,
     "trending_days_30": 1,
     "velocity": 0.52
   },
@@ -89,7 +89,8 @@
     "2026-12-23": 37171,
     "2026-12-24": 37251,
     "2026-12-25": 37281,
-    "2026-12-26": 37290
+    "2026-12-26": 37290,
+    "2026-12-27": 37300
   },
   "topics": [
     "declarative",

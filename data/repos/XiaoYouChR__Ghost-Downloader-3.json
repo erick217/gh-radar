@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 1604,
+  "forks": 1606,
   "full_name": "XiaoYouChR/Ghost-Downloader-3",
   "homepage": "https://gd.xychr.com/",
   "install_hint": false,
@@ -46,15 +46,15 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 409,
+    "gain7": 422,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.72,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 80.7,
-    "trending_days_30": 6,
+    "total": 79.4,
+    "trending_days_30": 5,
     "velocity": 0.61
   },
   "stars": {
@@ -88,7 +88,8 @@
     "2026-12-23": 26204,
     "2026-12-24": 26257,
     "2026-12-25": 26303,
-    "2026-12-26": 26362
+    "2026-12-26": 26362,
+    "2026-12-27": 26423
   },
   "topics": [
     "async",

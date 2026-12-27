@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 3063,
+  "forks": 3091,
   "full_name": "JuneYaooo/rea-video",
   "homepage": "https://www.reavideo.ai/",
   "install_hint": true,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-27",
   "latest_release": "v0.1.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-27",
   "readme_chars": 20250,
   "readme_hash": "5b72f329d299",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1694,
+    "gain7": 1683,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -92,7 +92,8 @@
     "2026-12-23": 21194,
     "2026-12-24": 21490,
     "2026-12-25": 21718,
-    "2026-12-26": 21917
+    "2026-12-26": 21917,
+    "2026-12-27": 22137
   },
   "topics": [
     "agent-skills",

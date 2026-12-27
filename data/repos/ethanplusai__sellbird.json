@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 2511,
+  "forks": 2541,
   "full_name": "ethanplusai/sellbird",
   "homepage": "https://sellbird.ai",
   "install_hint": true,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 911,
+    "gain7": 906,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -73,7 +73,8 @@
     "2026-12-23": 12243,
     "2026-12-24": 12478,
     "2026-12-25": 12637,
-    "2026-12-26": 12752
+    "2026-12-26": 12752,
+    "2026-12-27": 12849
   },
   "topics": [
     "ai-agent",

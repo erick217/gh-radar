@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-10-30",
   "fork": false,
-  "forks": 3268,
+  "forks": 3291,
   "full_name": "Jakeschincariol/day-trader-skill",
   "homepage": null,
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 787,
+    "gain7": 775,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 54.6,
+    "total": 54.5,
     "trending_days_30": 0,
     "velocity": 0.67
   },
@@ -100,7 +100,8 @@
     "2026-12-23": 13066,
     "2026-12-24": 13165,
     "2026-12-25": 13263,
-    "2026-12-26": 13369
+    "2026-12-26": 13369,
+    "2026-12-27": 13476
   },
   "topics": [
     "backtesting",

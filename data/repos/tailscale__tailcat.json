@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 609,
+  "forks": 608,
   "full_name": "tailscale/tailcat",
   "homepage": "https://tailscale.com/tailcat",
   "install_hint": false,
@@ -85,7 +85,8 @@
     "2026-12-23": 12612,
     "2026-12-24": 12618,
     "2026-12-25": 12627,
-    "2026-12-26": 12645
+    "2026-12-26": 12645,
+    "2026-12-27": 12659
   },
   "topics": [],
   "trending": {

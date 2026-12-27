@@ -1,0 +1,91 @@
+{
+  "ai": {
+    "at": "2026-12-27",
+    "category": "AI/Agent",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供插件市场与 npx 安装方式，含 12 个可调用技能、使用说明及正式发布版本。",
+    "summary": "Claude Code/Codex 的 LinkedIn 营销技能包，可写作、评论与审校。",
+    "tags": [
+      "LinkedIn",
+      "Claude Skills",
+      "AI写作",
+      "内容营销",
+      "Agent"
+    ],
+    "usage": {
+      "completion_tokens": 459,
+      "cost_cny": 0.01036,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3331,
+      "prompt_tokens": 3971,
+      "reasoning_tokens": 368,
+      "total_tokens": 4430
+    }
+  },
+  "archived": false,
+  "contributors": 23,
+  "created_at": "2026-04-14",
+  "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+  "details_at": "2026-12-27",
+  "first_seen": "2026-12-27",
+  "fork": false,
+  "forks": 1127,
+  "full_name": "sergebulaev/linkedin-skills",
+  "homepage": "https://cccrafts.ai",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-27",
+  "latest_release": "v1.1.33",
+  "license": "MIT",
+  "pushed_at": "2026-12-23",
+  "readme_chars": 33073,
+  "readme_hash": "bc1ef868fb49",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 213,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 68.4,
+    "trending_days_30": 1,
+    "velocity": 0.54
+  },
+  "stars": {
+    "2026-12-27": 7430
+  },
+  "topics": [
+    "agent-skill",
+    "agent-skills",
+    "ai-agents",
+    "ai-content",
+    "ai-marketing",
+    "anthropic",
+    "awesome-claude",
+    "claude-code",
+    "claude-skills",
+    "content-creation",
+    "content-engineering",
+    "linkedin",
+    "linkedin-automation",
+    "linkedin-engineering",
+    "llm-tools",
+    "openclaw-skill",
+    "personal-branding",
+    "prompt-engineering",
+    "skill-md",
+    "social-media-automation"
+  ],
+  "trending": {
+    "2026-12-27": {
+      "daily": 71
+    }
+  },
+  "url": "https://github.com/sergebulaev/linkedin-skills"
+}

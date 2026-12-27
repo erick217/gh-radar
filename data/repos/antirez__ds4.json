@@ -29,10 +29,10 @@
   "contributors": 79,
   "created_at": "2026-05-06",
   "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-  "details_at": "2026-12-20",
+  "details_at": "2026-12-27",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 2482,
+  "forks": 2484,
   "full_name": "antirez/ds4",
   "homepage": null,
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-21",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-25",
-  "readme_chars": 18004,
-  "readme_hash": "f50d27a05452",
+  "pushed_at": "2026-12-26",
+  "readme_chars": 18224,
+  "readme_hash": "e92ee2164428",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 460,
-    "gain7_source": "snapshot-partial",
+    "gain7": 409,
+    "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 0.8,
-    "total": 64.0,
+    "total": 63.6,
     "trending_days_30": 2,
-    "velocity": 0.62
+    "velocity": 0.61
   },
   "stars": {
     "2026-12-20": 24908,
@@ -64,7 +64,8 @@
     "2026-12-23": 25240,
     "2026-12-24": 25268,
     "2026-12-25": 25284,
-    "2026-12-26": 25302
+    "2026-12-26": 25302,
+    "2026-12-27": 25317
   },
   "topics": [],
   "trending": {

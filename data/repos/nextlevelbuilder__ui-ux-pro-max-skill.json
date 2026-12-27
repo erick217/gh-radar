@@ -32,36 +32,37 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 17893,
+  "forks": 17977,
   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
   "homepage": "https://www.uupm.cc/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "latest_release": "v2.15.0",
   "license": "MIT",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "readme_chars": 45080,
   "readme_hash": "072a5a06dd47",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 10215,
+    "gain7": 9858,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 89.2,
-    "trending_days_30": 4,
+    "total": 90.5,
+    "trending_days_30": 5,
     "velocity": 0.93
   },
   "stars": {
     "2026-12-23": 167684,
     "2026-12-24": 168907,
     "2026-12-25": 170647,
-    "2026-12-26": 172062
+    "2026-12-26": 172062,
+    "2026-12-27": 173317
   },
   "topics": [
     "ai-skills",
@@ -96,6 +97,9 @@
     },
     "2026-12-26": {
       "daily": 1962
+    },
+    "2026-12-27": {
+      "daily": 1299
     }
   },
   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"

@@ -32,7 +32,7 @@
   "details_at": "2026-12-25",
   "first_seen": "2026-12-25",
   "fork": false,
-  "forks": 56,
+  "forks": 60,
   "full_name": "x119/OpenIHU",
   "homepage": null,
   "install_hint": false,
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-25": 267,
-    "2026-12-26": 307
+    "2026-12-26": 307,
+    "2026-12-27": 318
   },
   "topics": [],
   "trending": {

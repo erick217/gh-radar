@@ -17,36 +17,36 @@
     ]
   },
   "archived": false,
-  "contributors": 171,
+  "contributors": 179,
   "created_at": "2026-01-09",
   "description": "An open source design system that's fully customizable and agent ready",
-  "details_at": "2026-12-20",
+  "details_at": "2026-12-27",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 2852,
+  "forks": 2881,
   "full_name": "meta/astryx",
   "homepage": "http://astryx.atmeta.com",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-04",
-  "latest_release": "v0.7.30",
+  "last_seen": "2026-12-27",
+  "latest_release": "v0.7.36",
   "license": "MIT",
-  "pushed_at": "2026-12-26",
-  "readme_chars": 9591,
-  "readme_hash": "5e973cae7a63",
+  "pushed_at": "2026-12-27",
+  "readme_chars": 9667,
+  "readme_hash": "f6e1c27f62ff",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 906,
+    "gain7": 1169,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.72,
     "practical": 1.0,
-    "total": 83.5,
+    "total": 84.4,
     "trending_days_30": 6,
-    "velocity": 0.69
+    "velocity": 0.71
   },
   "stars": {
     "2026-11-08": 14783,
@@ -91,7 +91,8 @@
     "2026-12-23": 37046,
     "2026-12-24": 37140,
     "2026-12-25": 37389,
-    "2026-12-26": 37574
+    "2026-12-26": 37574,
+    "2026-12-27": 37925
   },
   "topics": [],
   "trending": {
@@ -160,6 +161,9 @@
     },
     "2026-12-04": {
       "weekly": 1409
+    },
+    "2026-12-27": {
+      "daily": 183
     }
   },
   "url": "https://github.com/meta/astryx"

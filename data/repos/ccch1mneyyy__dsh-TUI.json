@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-26",
   "fork": false,
-  "forks": 478,
+  "forks": 482,
   "full_name": "ccch1mneyyy/dsh-TUI",
   "homepage": "https://tui.chimneys.ai/",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-26",
   "latest_release": "v0.21.4",
   "license": "MIT",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "readme_chars": 11300,
   "readme_hash": "22e01ab246cb",
   "score": {
@@ -58,7 +58,8 @@
     "velocity": 0.56
   },
   "stars": {
-    "2026-12-26": 9743
+    "2026-12-26": 9743,
+    "2026-12-27": 9804
   },
   "topics": [
     "claude-code",

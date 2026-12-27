@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 14737,
+  "forks": 14741,
   "full_name": "koala73/worldmonitor",
   "homepage": "https://www.worldmonitor.app",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-20",
   "latest_release": "v2.11.11",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "readme_chars": 22894,
   "readme_hash": "7dc98cf5f2dd",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 581,
+    "gain7": 474,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.86,
     "practical": 1.0,
-    "total": 84.7,
+    "total": 84.0,
     "trending_days_30": 8,
-    "velocity": 0.64
+    "velocity": 0.62
   },
   "stars": {
     "2026-12-12": 93302,
@@ -71,7 +71,8 @@
     "2026-12-23": 96058,
     "2026-12-24": 96118,
     "2026-12-25": 96162,
-    "2026-12-26": 96211
+    "2026-12-26": 96211,
+    "2026-12-27": 96254
   },
   "topics": [
     "agent",

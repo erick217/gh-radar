@@ -32,12 +32,12 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 455,
+  "forks": 461,
   "full_name": "Nwflower/Reims-Go",
   "homepage": "reims.dev",
   "install_hint": false,
   "language": "Go",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "latest_release": "dev",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-26",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 815,
+    "gain7": 779,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 74.7,
+    "total": 74.5,
     "trending_days_30": 0,
-    "velocity": 0.68
+    "velocity": 0.67
   },
   "stars": {
     "2026-12-05": 2411,
@@ -77,7 +77,8 @@
     "2026-12-23": 5225,
     "2026-12-24": 5344,
     "2026-12-25": 5466,
-    "2026-12-26": 5567
+    "2026-12-26": 5567,
+    "2026-12-27": 5672
   },
   "topics": [
     "golang",

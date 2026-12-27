@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 13027,
+  "forks": 13064,
   "full_name": "DietrichGebert/ponytail",
   "homepage": "https://ponytail.dev",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3660,
+    "gain7": 3403,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.72,
     "practical": 1.0,
-    "total": 88.4,
+    "total": 88.1,
     "trending_days_30": 6,
-    "velocity": 0.83
+    "velocity": 0.82
   },
   "stars": {
     "2026-12-12": 210147,
@@ -71,7 +71,8 @@
     "2026-12-23": 218476,
     "2026-12-24": 218999,
     "2026-12-25": 219438,
-    "2026-12-26": 219824
+    "2026-12-26": 219824,
+    "2026-12-27": 220181
   },
   "topics": [
     "agent-skills",

@@ -28,34 +28,34 @@
   "archived": false,
   "contributors": 587,
   "created_at": "2026-01-14",
-  "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-  "details_at": "2026-12-20",
+  "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "details_at": "2026-12-27",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 7886,
+  "forks": 7916,
   "full_name": "sickn33/agentic-awesome-skills",
   "homepage": "https://aaskills.tech/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-26",
-  "latest_release": "v22.8.0",
+  "last_seen": "2026-12-27",
+  "latest_release": "v23.5.0",
   "license": "MIT",
-  "pushed_at": "2026-12-25",
-  "readme_chars": 182387,
-  "readme_hash": "03b74506b19c",
+  "pushed_at": "2026-12-27",
+  "readme_chars": 197330,
+  "readme_hash": "a2f76a8e4da7",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3285,
-    "gain7_source": "snapshot-partial",
+    "gain7": 2986,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": true,
-    "persistence": 0.79,
+    "persistence": 0.86,
     "practical": 1.0,
-    "total": 89.4,
-    "trending_days_30": 7,
-    "velocity": 0.82
+    "total": 90.5,
+    "trending_days_30": 8,
+    "velocity": 0.81
   },
   "stars": {
     "2026-12-20": 52283,
@@ -64,7 +64,8 @@
     "2026-12-23": 54362,
     "2026-12-24": 54765,
     "2026-12-25": 54975,
-    "2026-12-26": 55099
+    "2026-12-26": 55099,
+    "2026-12-27": 55269
   },
   "topics": [
     "agent-skills",
@@ -110,6 +111,9 @@
     },
     "2026-12-26": {
       "weekly": 3351
+    },
+    "2026-12-27": {
+      "weekly": 3392
     }
   },
   "url": "https://github.com/sickn33/agentic-awesome-skills"

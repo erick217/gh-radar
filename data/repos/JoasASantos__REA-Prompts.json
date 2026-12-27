@@ -22,7 +22,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 828,
+  "forks": 830,
   "full_name": "JoasASantos/REA-Prompts",
   "homepage": null,
   "install_hint": true,
@@ -98,7 +98,8 @@
     "2026-12-23": 4807,
     "2026-12-24": 4816,
     "2026-12-25": 4829,
-    "2026-12-26": 4837
+    "2026-12-26": 4837,
+    "2026-12-27": 4847
   },
   "topics": [
     "prompt-engineering",

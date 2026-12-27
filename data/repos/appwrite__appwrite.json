@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 5945,
+  "forks": 5948,
   "full_name": "appwrite/appwrite",
   "homepage": "https://appwrite.io",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-24",
   "latest_release": "2.8.2",
   "license": "BSD-3-Clause",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "readme_chars": 17754,
   "readme_hash": "3aceb36503f7",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 341,
+    "gain7": 367,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 73.0,
+    "total": 73.3,
     "trending_days_30": 1,
-    "velocity": 0.59
+    "velocity": 0.6
   },
   "stars": {
     "2026-11-19": 58346,
@@ -89,7 +89,8 @@
     "2026-12-23": 59170,
     "2026-12-24": 59300,
     "2026-12-25": 59372,
-    "2026-12-26": 59406
+    "2026-12-26": 59406,
+    "2026-12-27": 59466
   },
   "topics": [
     "android",

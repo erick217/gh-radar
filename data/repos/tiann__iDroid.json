@@ -32,30 +32,30 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 2372,
+  "forks": 2438,
   "full_name": "tiann/iDroid",
   "homepage": "https://idroid.run/",
   "install_hint": true,
   "language": "C++",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "latest_release": "beta",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "readme_chars": 16962,
   "readme_hash": "8599fa9d102d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4780,
+    "gain7": 4527,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 80.9,
+    "total": 80.8,
     "trending_days_30": 0,
-    "velocity": 0.86
+    "velocity": 0.85
   },
   "stars": {
     "2026-12-12": 9581,
@@ -71,7 +71,8 @@
     "2026-12-23": 19304,
     "2026-12-24": 20179,
     "2026-12-25": 20792,
-    "2026-12-26": 21221
+    "2026-12-26": 21221,
+    "2026-12-27": 21743
   },
   "topics": [
     "android",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 436,
+  "forks": 438,
   "full_name": "Asymptote-Labs/agent-beacon",
   "homepage": "https://beacon.sh",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 49,
+    "gain7": 45,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 67.6,
+    "total": 67.3,
     "trending_days_30": 2,
-    "velocity": 0.4
+    "velocity": 0.39
   },
   "stars": {
     "2026-12-09": 4293,
@@ -73,7 +73,8 @@
     "2026-12-23": 4557,
     "2026-12-24": 4564,
     "2026-12-25": 4570,
-    "2026-12-26": 4575
+    "2026-12-26": 4575,
+    "2026-12-27": 4577
   },
   "topics": [
     "agent-ai-cli",

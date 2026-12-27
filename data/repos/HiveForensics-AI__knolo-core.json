@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 75,
+  "contributors": 79,
   "created_at": "2025-08-24",
   "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-  "details_at": "2026-12-20",
+  "details_at": "2026-12-27",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 425,
+  "forks": 454,
   "full_name": "HiveForensics-AI/knolo-core",
   "homepage": "https://knolo.org",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-22",
   "latest_release": "knolo-python-5.6.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-25",
-  "readme_chars": 28825,
-  "readme_hash": "ce140ab7acc7",
+  "pushed_at": "2026-12-26",
+  "readme_chars": 28837,
+  "readme_hash": "3d51b1eeccef",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1035,
-    "gain7_source": "snapshot-partial",
+    "gain7": 892,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 79.7,
+    "total": 79.2,
     "trending_days_30": 3,
-    "velocity": 0.7
+    "velocity": 0.69
   },
   "stars": {
     "2026-12-20": 529,
@@ -64,7 +64,8 @@
     "2026-12-23": 1356,
     "2026-12-24": 1386,
     "2026-12-25": 1409,
-    "2026-12-26": 1416
+    "2026-12-26": 1416,
+    "2026-12-27": 1421
   },
   "topics": [
     "agent-skills",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-26",
   "fork": false,
-  "forks": 348,
+  "forks": 364,
   "full_name": "Gamer92000/echo-dot-assist",
   "homepage": null,
   "install_hint": false,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-26",
   "latest_release": "v2026.12.26.000052-beta",
   "license": "MIT",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "readme_chars": 23458,
   "readme_hash": "9d858fcf97ca",
   "score": {
@@ -58,7 +58,8 @@
     "velocity": 0.68
   },
   "stars": {
-    "2026-12-26": 3852
+    "2026-12-26": 3852,
+    "2026-12-27": 4100
   },
   "topics": [
     "assist",

@@ -25,19 +25,19 @@
     }
   },
   "archived": false,
-  "contributors": 1079,
+  "contributors": 1081,
   "created_at": "2022-02-03",
   "description": "High performance self-hosted photo and video management solution.",
-  "details_at": "2026-12-20",
+  "details_at": "2026-12-27",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 8095,
+  "forks": 8111,
   "full_name": "immich-app/immich",
   "homepage": "https://immich.app",
   "install_hint": false,
   "language": "TypeScript",
-  "last_seen": "2026-12-26",
-  "latest_release": "v4.0.0",
+  "last_seen": "2026-12-27",
+  "latest_release": "v4.0.1",
   "license": "AGPL-3.0",
   "pushed_at": "2026-12-26",
   "readme_chars": 5534,
@@ -45,16 +45,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1986,
-    "gain7_source": "snapshot-partial",
+    "gain7": 1892,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 83.4,
-    "trending_days_30": 4,
-    "velocity": 0.77
+    "total": 84.7,
+    "trending_days_30": 5,
+    "velocity": 0.76
   },
   "stars": {
     "2026-12-20": 122455,
@@ -63,7 +63,8 @@
     "2026-12-23": 123658,
     "2026-12-24": 123787,
     "2026-12-25": 123949,
-    "2026-12-26": 124157
+    "2026-12-26": 124157,
+    "2026-12-27": 124347
   },
   "topics": [
     "backup-tool",
@@ -95,6 +96,9 @@
     },
     "2026-12-26": {
       "weekly": 2295
+    },
+    "2026-12-27": {
+      "weekly": 2331
     }
   },
   "url": "https://github.com/immich-app/immich"

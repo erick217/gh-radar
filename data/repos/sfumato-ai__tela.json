@@ -29,25 +29,25 @@
   "contributors": 21,
   "created_at": "2026-11-29",
   "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
-  "details_at": "2026-12-20",
+  "details_at": "2026-12-27",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 341,
+  "forks": 350,
   "full_name": "sfumato-ai/tela",
   "homepage": "https://huggingface.co/sfumato-ai/MiniMax-H3-INT4",
   "install_hint": true,
   "language": "C++",
-  "last_seen": "2026-12-26",
-  "latest_release": "v0.5.25",
+  "last_seen": "2026-12-27",
+  "latest_release": "v0.6.1",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-25",
-  "readme_chars": 164964,
-  "readme_hash": "e2d94e329642",
+  "pushed_at": "2026-12-26",
+  "readme_chars": 165150,
+  "readme_hash": "dcfb963e128f",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 539,
-    "gain7_source": "snapshot-partial",
+    "gain7": 529,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
@@ -55,7 +55,7 @@
     "practical": 1.0,
     "total": 73.2,
     "trending_days_30": 0,
-    "velocity": 0.64
+    "velocity": 0.63
   },
   "stars": {
     "2026-12-20": 2601,
@@ -64,7 +64,8 @@
     "2026-12-23": 2820,
     "2026-12-24": 2895,
     "2026-12-25": 3003,
-    "2026-12-26": 3063
+    "2026-12-26": 3063,
+    "2026-12-27": 3130
   },
   "topics": [
     "attention",

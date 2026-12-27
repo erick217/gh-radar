@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-10-30",
   "fork": false,
-  "forks": 1310,
+  "forks": 1311,
   "full_name": "designfuchen/word-atlas",
   "homepage": "https://0xlei.tech/words/",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 171,
+    "gain7": 133,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 69.2,
+    "total": 68.3,
     "trending_days_30": 0,
-    "velocity": 0.52
+    "velocity": 0.49
   },
   "stars": {
     "2026-10-30": 3282,
@@ -100,7 +100,8 @@
     "2026-12-23": 6213,
     "2026-12-24": 6231,
     "2026-12-25": 6257,
-    "2026-12-26": 6270
+    "2026-12-26": 6270,
+    "2026-12-27": 6282
   },
   "topics": [
     "chinese",

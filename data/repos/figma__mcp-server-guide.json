@@ -29,7 +29,7 @@
   "contributors": 25,
   "created_at": "2025-08-05",
   "description": "A guide on how to use the Figma MCP server",
-  "details_at": "2026-12-20",
+  "details_at": "2026-12-27",
   "first_seen": "2026-12-06",
   "fork": false,
   "forks": 253,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 18,
+    "gain7": 20,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 0.8,
-    "total": 54.1,
+    "total": 54.5,
     "trending_days_30": 3,
-    "velocity": 0.3
+    "velocity": 0.31
   },
   "stars": {
     "2026-12-06": 2460,
@@ -76,7 +76,8 @@
     "2026-12-23": 2653,
     "2026-12-24": 2655,
     "2026-12-25": 2661,
-    "2026-12-26": 2662
+    "2026-12-26": 2662,
+    "2026-12-27": 2666
   },
   "topics": [],
   "trending": {

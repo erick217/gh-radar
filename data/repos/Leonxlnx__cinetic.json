@@ -32,30 +32,30 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-19",
   "fork": false,
-  "forks": 818,
+  "forks": 875,
   "full_name": "Leonxlnx/cinetic",
   "homepage": null,
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "latest_release": "v3.0.0",
   "license": "MIT",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-26",
   "readme_chars": 6883,
   "readme_hash": "fcb9c2483fb1",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 8894,
+    "gain7": 8275,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.86,
+    "persistence": 0.93,
     "practical": 1.0,
-    "total": 94.3,
-    "trending_days_30": 8,
-    "velocity": 0.92
+    "total": 95.5,
+    "trending_days_30": 9,
+    "velocity": 0.91
   },
   "stars": {
     "2026-12-19": 4275,
@@ -65,7 +65,8 @@
     "2026-12-23": 10818,
     "2026-12-24": 11876,
     "2026-12-25": 12519,
-    "2026-12-26": 13169
+    "2026-12-26": 13169,
+    "2026-12-27": 13886
   },
   "topics": [
     "agent-skills",
@@ -103,6 +104,9 @@
     },
     "2026-12-26": {
       "weekly": 9306
+    },
+    "2026-12-27": {
+      "weekly": 8807
     }
   },
   "url": "https://github.com/Leonxlnx/cinetic"

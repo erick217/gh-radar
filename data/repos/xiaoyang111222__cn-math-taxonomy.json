@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 3111,
+  "forks": 3116,
   "full_name": "xiaoyang111222/cn-math-taxonomy",
   "homepage": "https://math.pansgo.com/",
   "install_hint": false,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-16",
   "latest_release": "v2026.12.11",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-27",
   "readme_chars": 76579,
   "readme_hash": "7341bda0adcf",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 321,
+    "gain7": 316,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -101,7 +101,8 @@
     "2026-12-23": 11456,
     "2026-12-24": 11481,
     "2026-12-25": 11515,
-    "2026-12-26": 11554
+    "2026-12-26": 11554,
+    "2026-12-27": 11585
   },
   "topics": [
     "china",

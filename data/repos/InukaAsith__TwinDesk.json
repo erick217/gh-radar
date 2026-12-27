@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 679,
+  "forks": 686,
   "full_name": "InukaAsith/TwinDesk",
   "homepage": "https://twindesk.org",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-12",
   "latest_release": "v3.5.1",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "readme_chars": 100584,
   "readme_hash": "f3e620f008ee",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1134,
+    "gain7": 1036,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 75.9,
+    "total": 75.5,
     "trending_days_30": 0,
-    "velocity": 0.71
+    "velocity": 0.7
   },
   "stars": {
     "2026-11-06": 3569,
@@ -93,7 +93,8 @@
     "2026-12-23": 7590,
     "2026-12-24": 7685,
     "2026-12-25": 7794,
-    "2026-12-26": 7883
+    "2026-12-26": 7883,
+    "2026-12-27": 7961
   },
   "topics": [
     "android",

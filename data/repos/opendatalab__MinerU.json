@@ -1,0 +1,87 @@
+{
+  "ai": {
+    "at": "2026-12-27",
+    "category": "AI/RAG与知识库",
+    "form": "库",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布到 PyPI 且迭代到 4.5.6，文档和本地安装、在线 demo 齐备，可直接用于文档解析。",
+    "summary": "将 PDF、Office 文档和扫描件解析为 LLM 可用的 Markdown/JSON 数据。",
+    "tags": [
+      "PDF解析",
+      "文档解析",
+      "OCR",
+      "Markdown",
+      "RAG"
+    ],
+    "usage": {
+      "completion_tokens": 380,
+      "cost_cny": 0.015864,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 6399,
+      "prompt_tokens": 7039,
+      "reasoning_tokens": 280,
+      "total_tokens": 7419
+    }
+  },
+  "archived": false,
+  "contributors": 119,
+  "created_at": "2024-02-29",
+  "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+  "details_at": "2026-12-27",
+  "first_seen": "2026-12-27",
+  "fork": false,
+  "forks": 7074,
+  "full_name": "opendatalab/MinerU",
+  "homepage": "https://opendatalab.github.io/MinerU/",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-27",
+  "latest_release": "mineru-4.5.6-released",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-27",
+  "readme_chars": 29386,
+  "readme_hash": "a6db63717f32",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 213,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 68.4,
+    "trending_days_30": 1,
+    "velocity": 0.54
+  },
+  "stars": {
+    "2026-12-27": 86567
+  },
+  "topics": [
+    "ai4science",
+    "document-analysis",
+    "docx",
+    "extract-data",
+    "layout-analysis",
+    "ocr",
+    "parser",
+    "pdf",
+    "pdf-converter",
+    "pdf-extractor-llm",
+    "pdf-extractor-pretrain",
+    "pdf-extractor-rag",
+    "pdf-parser",
+    "pptx",
+    "python",
+    "xlsx"
+  ],
+  "trending": {
+    "2026-12-27": {
+      "daily": 71
+    }
+  },
+  "url": "https://github.com/opendatalab/MinerU"
+}

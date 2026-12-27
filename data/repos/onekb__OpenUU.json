@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 281,
+  "forks": 288,
   "full_name": "onekb/OpenUU",
   "homepage": "https://openuu.1kb.ren",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 167,
+    "gain7": 202,
     "gain7_source": "snapshot",
     "health": 0.85,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 65.4,
+    "total": 66.0,
     "trending_days_30": 0,
-    "velocity": 0.52
+    "velocity": 0.54
   },
   "stars": {
     "2026-12-16": 2986,
@@ -67,7 +67,8 @@
     "2026-12-23": 3280,
     "2026-12-24": 3293,
     "2026-12-25": 3313,
-    "2026-12-26": 3324
+    "2026-12-26": 3324,
+    "2026-12-27": 3390
   },
   "topics": [],
   "trending": {},

@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 8908,
+  "forks": 8949,
   "full_name": "Gathin23/cleanyourtv",
   "homepage": "https://cleanyour.tv",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1306,
+    "gain7": 1357,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 76.4,
+    "total": 76.5,
     "trending_days_30": 0,
-    "velocity": 0.72
+    "velocity": 0.73
   },
   "stars": {
     "2026-10-29": 44801,
@@ -101,7 +101,8 @@
     "2026-12-23": 66142,
     "2026-12-24": 66366,
     "2026-12-25": 66528,
-    "2026-12-26": 66709
+    "2026-12-26": 66709,
+    "2026-12-27": 66921
   },
   "topics": [
     "adb",

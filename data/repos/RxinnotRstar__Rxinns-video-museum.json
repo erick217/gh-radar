@@ -1,0 +1,74 @@
+{
+  "ai": {
+    "at": "2026-12-27",
+    "category": "多媒体/音视频",
+    "form": "资源列表",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已有可访问的 GitHub Pages 目录页，用户可直接按目录浏览和播放视频，文档也说明了查看与提交方式。",
+    "summary": "收集互联网失传的梗视频，提供静态网页目录在线播放。",
+    "tags": [
+      "视频合集",
+      "网络迷因",
+      "GitHub Pages",
+      "静态站点",
+      "失传视频"
+    ],
+    "usage": {
+      "completion_tokens": 368,
+      "cost_cny": 0.00451,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 770,
+      "prompt_tokens": 1410,
+      "reasoning_tokens": 278,
+      "total_tokens": 1778
+    }
+  },
+  "archived": false,
+  "contributors": 19,
+  "created_at": "2021-05-20",
+  "description": "收录某些奇怪的视频。",
+  "details_at": "2026-12-27",
+  "first_seen": "2026-12-27",
+  "fork": false,
+  "forks": 395,
+  "full_name": "RxinnotRstar/Rxinns-video-museum",
+  "homepage": null,
+  "install_hint": false,
+  "language": "JavaScript",
+  "last_seen": "2026-12-27",
+  "latest_release": null,
+  "license": null,
+  "pushed_at": "2026-12-26",
+  "readme_chars": 1103,
+  "readme_hash": "9d75b088407f",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 2790,
+    "gain7_source": "trending-daily",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 0.4,
+    "total": 57.9,
+    "trending_days_30": 1,
+    "velocity": 0.8
+  },
+  "stars": {
+    "2026-12-27": 6475
+  },
+  "topics": [
+    "bilibili",
+    "collection",
+    "video"
+  ],
+  "trending": {
+    "2026-12-27": {
+      "daily": 930
+    }
+  },
+  "url": "https://github.com/RxinnotRstar/Rxinns-video-museum"
+}

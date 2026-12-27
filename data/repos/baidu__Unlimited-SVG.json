@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 513,
+  "forks": 525,
   "full_name": "baidu/Unlimited-SVG",
   "homepage": null,
   "install_hint": true,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 410,
+    "gain7": 412,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
@@ -78,7 +78,8 @@
     "2026-12-23": 6004,
     "2026-12-24": 6052,
     "2026-12-25": 6102,
-    "2026-12-26": 6139
+    "2026-12-26": 6139,
+    "2026-12-27": 6202
   },
   "topics": [],
   "trending": {},

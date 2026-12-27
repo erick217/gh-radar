@@ -1,0 +1,70 @@
+{
+  "ai": {
+    "at": "2026-12-27",
+    "category": "AI/Agent",
+    "form": "其他",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 v1.0.298 正式版本，提供一键安装命令、完整配置文档与现成自动化示例，可直接在仓库工作流中启用。",
+    "summary": "GitHub Action 集成 Claude Code，在 PR 与 issue 中回答问题并自动实现代码修改。",
+    "tags": [
+      "Claude Code",
+      "GitHub Actions",
+      "代码审查",
+      "AI编程助手",
+      "自动化"
+    ],
+    "usage": {
+      "completion_tokens": 411,
+      "cost_cny": 0.005794,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1240,
+      "prompt_tokens": 1880,
+      "reasoning_tokens": 310,
+      "total_tokens": 2291
+    }
+  },
+  "archived": false,
+  "contributors": 145,
+  "created_at": "2025-05-19",
+  "description": "",
+  "details_at": "2026-12-27",
+  "first_seen": "2026-12-27",
+  "fork": false,
+  "forks": 2423,
+  "full_name": "anthropics/claude-code-action",
+  "homepage": null,
+  "install_hint": false,
+  "language": "TypeScript",
+  "last_seen": "2026-12-27",
+  "latest_release": "v1.0.298",
+  "license": "MIT",
+  "pushed_at": "2026-12-24",
+  "readme_chars": 4815,
+  "readme_hash": "f680b0481c76",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 759,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 0.8,
+    "total": 68.8,
+    "trending_days_30": 1,
+    "velocity": 0.67
+  },
+  "stars": {
+    "2026-12-27": 11094
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-27": {
+      "daily": 253
+    }
+  },
+  "url": "https://github.com/anthropics/claude-code-action"
+}

@@ -37,7 +37,7 @@
   "homepage": "https://quant-trading-math.fullist.dev",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-10",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 83,
+    "gain7": 75,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": false,
     "is_resource": true,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 51.7,
+    "total": 51.3,
     "trending_days_30": 0,
-    "velocity": 0.45
+    "velocity": 0.44
   },
   "stars": {
     "2026-12-12": 3616,
@@ -71,7 +71,8 @@
     "2026-12-23": 4148,
     "2026-12-24": 4161,
     "2026-12-25": 4177,
-    "2026-12-26": 4183
+    "2026-12-26": 4183,
+    "2026-12-27": 4185
   },
   "topics": [
     "algorithmic-trading",

@@ -29,10 +29,10 @@
   "contributors": 20,
   "created_at": "2022-05-06",
   "description": "An OSINT tool to search for accounts by username and email in social networks.",
-  "details_at": "2026-12-20",
+  "details_at": "2026-12-27",
   "first_seen": "2026-12-13",
   "fork": false,
-  "forks": 1613,
+  "forks": 1616,
   "full_name": "antoniaci/blackbird",
   "homepage": "https://p1ngul1n0.gitbook.io/blackbird/",
   "install_hint": true,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 103,
+    "gain7": 108,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": false,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 0.8,
-    "total": 53.7,
+    "total": 53.9,
     "trending_days_30": 2,
     "velocity": 0.47
   },
@@ -70,7 +70,8 @@
     "2026-12-23": 11378,
     "2026-12-24": 11386,
     "2026-12-25": 11404,
-    "2026-12-26": 11415
+    "2026-12-26": 11415,
+    "2026-12-27": 11441
   },
   "topics": [
     "cybersecurity",

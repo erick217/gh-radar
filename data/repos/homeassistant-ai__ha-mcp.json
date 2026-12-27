@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-10",
   "fork": false,
-  "forks": 454,
+  "forks": 453,
   "full_name": "homeassistant-ai/ha-mcp",
   "homepage": "https://homeassistant-ai.github.io/ha-mcp/",
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 90,
+    "gain7": 101,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 66.9,
+    "total": 67.3,
     "trending_days_30": 0,
-    "velocity": 0.46
+    "velocity": 0.47
   },
   "stars": {
     "2026-11-10": 6221,
@@ -89,7 +89,8 @@
     "2026-12-23": 8543,
     "2026-12-24": 8555,
     "2026-12-25": 8562,
-    "2026-12-26": 8580
+    "2026-12-26": 8580,
+    "2026-12-27": 8598
   },
   "topics": [
     "ai",

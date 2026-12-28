@@ -20,10 +20,10 @@
   "contributors": 718,
   "created_at": "2022-03-29",
   "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-28",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 4106,
+  "forks": 4129,
   "full_name": "ghostty-org/ghostty",
   "homepage": "https://ghostty.org",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-06",
   "latest_release": "tip",
   "license": "MIT",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-28",
   "readme_chars": 10678,
   "readme_hash": "69493b0ee866",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 145,
+    "gain7": 158,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 68.6,
+    "total": 68.9,
     "trending_days_30": 0,
-    "velocity": 0.5
+    "velocity": 0.51
   },
   "stars": {
     "2026-11-02": 63234,
@@ -92,7 +92,8 @@
     "2026-12-17": 65255,
     "2026-12-19": 65291,
     "2026-12-20": 65317,
-    "2026-12-21": 65356
+    "2026-12-21": 65356,
+    "2026-12-28": 65514
   },
   "topics": [],
   "trending": {

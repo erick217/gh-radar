@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 1347,
+  "forks": 1355,
   "full_name": "PurpleDoubleD/locally-uncensored",
   "homepage": "https://locallyuncensored.com",
   "install_hint": true,
@@ -40,13 +40,13 @@
   "last_seen": "2026-12-17",
   "latest_release": "v3.1.8",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-28",
   "readme_chars": 29895,
   "readme_hash": "a3b2471e9a82",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 561,
+    "gain7": 559,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -74,7 +74,8 @@
     "2026-12-24": 10176,
     "2026-12-25": 10325,
     "2026-12-26": 10411,
-    "2026-12-27": 10490
+    "2026-12-27": 10490,
+    "2026-12-28": 10574
   },
   "topics": [
     "agent",

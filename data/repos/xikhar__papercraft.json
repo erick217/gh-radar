@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 521,
+  "forks": 527,
   "full_name": "xikhar/papercraft",
   "homepage": null,
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 366,
+    "gain7": 325,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 64.4,
+    "total": 64.0,
     "trending_days_30": 0,
-    "velocity": 0.6
+    "velocity": 0.58
   },
   "stars": {
     "2026-12-04": 2776,
@@ -79,7 +79,8 @@
     "2026-12-24": 5192,
     "2026-12-25": 5245,
     "2026-12-26": 5280,
-    "2026-12-27": 5312
+    "2026-12-27": 5312,
+    "2026-12-28": 5362
   },
   "topics": [],
   "trending": {},

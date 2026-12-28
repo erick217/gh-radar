@@ -1,0 +1,77 @@
+{
+  "ai": {
+    "at": "2026-12-28",
+    "category": "开发工具/CLI工具",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 v0.1.12，可通过 npx、curl 或 Docker 直接安装运行，提供 CLI、HTTP、Playwright/Puppeteer/Selenium 与 MCP 接口及完整文档",
+    "summary": "用 Blood 语言从零实现的单文件无头浏览器，支持网页抓取、截图和自动化脚本",
+    "tags": [
+      "headless浏览器",
+      "网页抓取",
+      "浏览器自动化",
+      "CDP",
+      "MCP"
+    ],
+    "usage": {
+      "completion_tokens": 393,
+      "cost_cny": 0.01158,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 4205,
+      "prompt_tokens": 4845,
+      "reasoning_tokens": 277,
+      "total_tokens": 5238
+    }
+  },
+  "archived": false,
+  "contributors": 29,
+  "created_at": "2026-12-25",
+  "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+  "details_at": "2026-12-28",
+  "first_seen": "2026-12-28",
+  "fork": false,
+  "forks": 252,
+  "full_name": "context-dot-dev/blood-browser",
+  "homepage": "https://bloodbrowser.context.dev",
+  "install_hint": true,
+  "language": "JavaScript",
+  "last_seen": "2026-12-28",
+  "latest_release": "v0.1.12",
+  "license": "MIT",
+  "pushed_at": "2026-12-28",
+  "readme_chars": 12317,
+  "readme_hash": "7f00aaf27e50",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 3607,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 76.9,
+    "trending_days_30": 0,
+    "velocity": 0.83
+  },
+  "stars": {
+    "2026-12-28": 3607
+  },
+  "topics": [
+    "automation",
+    "blood",
+    "browser",
+    "cdp",
+    "headless-browser",
+    "mcp",
+    "playwright",
+    "puppeteer",
+    "selenium",
+    "web-scraping"
+  ],
+  "trending": {},
+  "url": "https://github.com/context-dot-dev/blood-browser"
+}

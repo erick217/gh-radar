@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 612,
+  "forks": 616,
   "full_name": "oosexgang/hakios-xnu-kernel",
   "homepage": "https://hakios-developers.com",
   "install_hint": false,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 99,
+    "gain7": 100,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
@@ -89,7 +89,8 @@
     "2026-12-24": 3221,
     "2026-12-25": 3229,
     "2026-12-26": 3236,
-    "2026-12-27": 3280
+    "2026-12-27": 3280,
+    "2026-12-28": 3295
   },
   "topics": [],
   "trending": {},

@@ -32,29 +32,29 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-19",
   "fork": false,
-  "forks": 1265,
+  "forks": 1316,
   "full_name": "Ray-lea/Argus",
   "homepage": "https://argustask.com",
   "install_hint": false,
   "language": "Rust",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "latest_release": "v0.9.2",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-28",
   "readme_chars": 15961,
   "readme_hash": "5d90634f653d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 11082,
+    "gain7": 10769,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.93,
+    "persistence": 1.0,
     "practical": 1.0,
-    "total": 96.5,
-    "trending_days_30": 9,
+    "total": 97.8,
+    "trending_days_30": 10,
     "velocity": 0.94
   },
   "stars": {
@@ -66,7 +66,8 @@
     "2026-12-24": 35166,
     "2026-12-25": 36553,
     "2026-12-26": 37718,
-    "2026-12-27": 39035
+    "2026-12-27": 39035,
+    "2026-12-28": 40652
   },
   "topics": [
     "gpui",
@@ -104,6 +105,9 @@
     },
     "2026-12-27": {
       "weekly": 11333
+    },
+    "2026-12-28": {
+      "weekly": 11111
     }
   },
   "url": "https://github.com/Ray-lea/Argus"

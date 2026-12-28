@@ -29,10 +29,10 @@
   "contributors": 12,
   "created_at": "2026-03-04",
   "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-28",
   "first_seen": "2026-12-21",
   "fork": false,
-  "forks": 1983,
+  "forks": 2001,
   "full_name": "SnailSploit/Claude-Red",
   "homepage": null,
   "install_hint": false,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 559,
-    "gain7_source": "snapshot-partial",
+    "gain7": 553,
+    "gain7_source": "snapshot",
     "health": 0.8,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.8,
-    "total": 65.8,
+    "total": 65.7,
     "trending_days_30": 1,
     "velocity": 0.64
   },
@@ -64,7 +64,8 @@
     "2026-12-24": 13464,
     "2026-12-25": 13562,
     "2026-12-26": 13582,
-    "2026-12-27": 13601
+    "2026-12-27": 13601,
+    "2026-12-28": 13675
   },
   "topics": [
     "claude-ai",

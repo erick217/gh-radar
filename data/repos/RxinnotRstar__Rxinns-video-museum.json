@@ -32,7 +32,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-27",
   "fork": false,
-  "forks": 395,
+  "forks": 415,
   "full_name": "RxinnotRstar/Rxinns-video-museum",
   "homepage": null,
   "install_hint": false,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-27",
   "latest_release": null,
   "license": null,
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "readme_chars": 1103,
   "readme_hash": "9d75b088407f",
   "score": {
@@ -58,7 +58,8 @@
     "velocity": 0.8
   },
   "stars": {
-    "2026-12-27": 6475
+    "2026-12-27": 6475,
+    "2026-12-28": 7042
   },
   "topics": [
     "bilibili",

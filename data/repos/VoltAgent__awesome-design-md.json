@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 15654,
+  "forks": 15695,
   "full_name": "VoltAgent/awesome-design-md",
   "homepage": "https://getdesign.md/design-md-pro",
   "install_hint": false,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3951,
+    "gain7": 4016,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
@@ -78,7 +78,8 @@
     "2026-12-24": 145324,
     "2026-12-25": 145975,
     "2026-12-26": 146449,
-    "2026-12-27": 146923
+    "2026-12-27": 146923,
+    "2026-12-28": 147457
   },
   "topics": [
     "awesome-list",

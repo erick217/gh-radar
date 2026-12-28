@@ -32,30 +32,30 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-12",
   "fork": false,
-  "forks": 480,
+  "forks": 488,
   "full_name": "Misakago/langcore-live2d-studio",
   "homepage": "https://langcore-live2d-studio.togetherconsider.workers.dev",
   "install_hint": false,
   "language": "TypeScript",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "latest_release": "v2.1.0",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-28",
   "readme_chars": 28674,
   "readme_hash": "be53746c1f1a",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 400,
+    "gain7": 368,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 72.2,
+    "total": 71.9,
     "trending_days_30": 0,
-    "velocity": 0.61
+    "velocity": 0.6
   },
   "stars": {
     "2026-12-12": 2836,
@@ -72,7 +72,8 @@
     "2026-12-24": 4000,
     "2026-12-25": 4044,
     "2026-12-26": 4082,
-    "2026-12-27": 4129
+    "2026-12-27": 4129,
+    "2026-12-28": 4171
   },
   "topics": [
     "2d-animation",

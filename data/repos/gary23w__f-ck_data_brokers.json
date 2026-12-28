@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 880,
+  "forks": 935,
   "full_name": "gary23w/f-ck_data_brokers",
   "homepage": "https://databrokers.dev",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1248,
+    "gain7": 2026,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 68.7,
+    "total": 70.4,
     "trending_days_30": 0,
-    "velocity": 0.72
+    "velocity": 0.77
   },
   "stars": {
     "2026-12-04": 4389,
@@ -79,7 +79,8 @@
     "2026-12-24": 11581,
     "2026-12-25": 11750,
     "2026-12-26": 11905,
-    "2026-12-27": 12145
+    "2026-12-27": 12145,
+    "2026-12-28": 13096
   },
   "topics": [
     "ccpa",

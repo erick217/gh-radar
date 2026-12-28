@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 80,
+    "gain7": 74,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 66.5,
+    "total": 66.3,
     "trending_days_30": 0,
     "velocity": 0.44
   },
@@ -86,7 +86,8 @@
     "2026-12-24": 12618,
     "2026-12-25": 12627,
     "2026-12-26": 12645,
-    "2026-12-27": 12659
+    "2026-12-27": 12659,
+    "2026-12-28": 12671
   },
   "topics": [],
   "trending": {

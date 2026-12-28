@@ -26,10 +26,10 @@
     }
   },
   "archived": false,
-  "contributors": 27,
+  "contributors": 30,
   "created_at": "2026-11-26",
   "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-28",
   "first_seen": "2026-12-07",
   "fork": false,
   "forks": 73,
@@ -38,11 +38,11 @@
   "install_hint": true,
   "language": "Rust",
   "last_seen": "2026-12-25",
-  "latest_release": "v0.2.4",
+  "latest_release": "nightly",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-26",
-  "readme_chars": 8760,
-  "readme_hash": "2449108ab306",
+  "pushed_at": "2026-12-28",
+  "readme_chars": 7658,
+  "readme_hash": "00ef057ced62",
   "score": {
     "excluded": null,
     "flags": [],
@@ -76,7 +76,8 @@
     "2026-12-24": 3080,
     "2026-12-25": 3091,
     "2026-12-26": 3092,
-    "2026-12-27": 3099
+    "2026-12-27": 3099,
+    "2026-12-28": 3104
   },
   "topics": [
     "cli",

@@ -26,36 +26,36 @@
     }
   },
   "archived": false,
-  "contributors": 4,
+  "contributors": 6,
   "created_at": "2026-05-23",
   "description": "The #1 Open Source Pentest Harness",
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-28",
   "first_seen": "2026-12-21",
   "fork": false,
-  "forks": 922,
+  "forks": 951,
   "full_name": "openhackai/OpenHack",
   "homepage": "https://openhack.com",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-28",
   "latest_release": "v2.1.1",
   "license": "AGPL-3.0",
   "pushed_at": "2026-12-27",
-  "readme_chars": 24206,
-  "readme_hash": "1029918e1bb7",
+  "readme_chars": 18813,
+  "readme_hash": "14b5d4bc41c7",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3241,
-    "gain7_source": "snapshot-partial",
+    "gain7": 3060,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.58,
     "practical": 1.0,
-    "total": 83.8,
-    "trending_days_30": 3,
-    "velocity": 0.82
+    "total": 85.0,
+    "trending_days_30": 4,
+    "velocity": 0.81
   },
   "stars": {
     "2026-12-21": 3270,
@@ -64,7 +64,8 @@
     "2026-12-24": 5806,
     "2026-12-25": 5916,
     "2026-12-26": 5971,
-    "2026-12-27": 6048
+    "2026-12-27": 6048,
+    "2026-12-28": 6330
   },
   "topics": [
     "agents",
@@ -85,6 +86,9 @@
     },
     "2026-12-23": {
       "daily": 1089
+    },
+    "2026-12-28": {
+      "weekly": 3707
     }
   },
   "url": "https://github.com/openhackai/OpenHack"

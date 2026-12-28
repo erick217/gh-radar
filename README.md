@@ -12,30 +12,30 @@
 
 | 日期 | 总 Tokens | 花费 (¥) |
 |---|---|---|
+| 2026-12-28 | 35,911 | ¥0.0773 |
 | 2026-12-27 | 36,636 | ¥0.0829 |
 | 2026-12-26 | 27,450 | ¥0.0652 |
 | 2026-12-25 | 43,104 | ¥0.0949 |
 | 2026-12-24 | 42,844 | ¥0.0894 |
 | 2026-12-23 | 34,964 | ¥0.0751 |
 | 2026-12-22 | 39,158 | ¥0.0945 |
-| 2026-12-21 | 33,497 | ¥0.0713 |
 
-> 累计已记录 306 次 DeepSeek 分类，共消耗 1,280,218 tokens，合计费用 ¥2.8814（另有 221 个早期分类未记录接口 usage）。
+> 累计已记录 314 次 DeepSeek 分类，共消耗 1,316,129 tokens，合计费用 ¥2.9587（另有 221 个早期分类未记录接口 usage）。
 
-**本周增速 Top 10**（2026-12-27 更新，共收录 452 个，[查看全部分类](docs/index.md)）
+**本周增速 Top 10**（2026-12-28 更新，共收录 459 个，[查看全部分类](docs/index.md)）
 
 | 项目 | 简介 | 分类 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| [the-shop/mitnc](https://github.com/the-shop/mitnc) | MIT 变体许可：授予除 Anthropic 外所有人 MIT 式权限，明禁其抓取与训练。 | 其他/其他 | 其他 |  | 25.3k | +21.4k | 78 |  |
-| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 215.7k | +18.5k | 100 |  |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 80.6k | +14.6k | 86 |  |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 一个零 unsafe、带类型化效应与值语义的安全系统编程语言，配套自举编译器。 | 开发工具/CLI工具 | CLI工具 | C | 14.3k | +11.7k | 76 |  |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 39.0k | +11.1k | 96 |  |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | macOS 语音与屏幕代理，支持任意模型，可听懂指令并操作屏幕。 | AI/Agent | 桌面应用 | Python | 44.8k | +10.4k | 84 |  |
-| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 抓取网站流量后用 AI 生成类型化 API 客户端 | 开发工具/CLI工具 | CLI工具 | Python | 13.3k | +10.0k | 89 |  |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 为 AI 编程助手提供 UI/UX 设计知识与设计系统生成能力的技能。 | AI/Agent | CLI工具 | Python | 173.3k | +9.9k | 90 |  |
-| [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | 用 Rust 重写 Windows 任务栏、文件管理器与搜索的轻量桌面壳。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 16.7k | +9.8k | 80 |  |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 面向编码代理的动效设计技能，用代码生成可编辑的发布短片。 | AI/Agent | 其他 | TypeScript | 13.9k | +8.3k | 96 |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 218.4k | +18.2k | 100 |  |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 一个零 unsafe、带类型化效应与值语义的安全系统编程语言，配套自举编译器。 | 开发工具/CLI工具 | CLI工具 | C | 17.6k | +14.8k | 77 |  |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 82.4k | +14.6k | 86 |  |
+| [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | 用 Rust 重写 Windows 任务栏、文件管理器与搜索的轻量桌面壳。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 18.3k | +11.0k | 80 |  |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 40.7k | +10.8k | 98 |  |
+| [yetone/alma](https://github.com/yetone/alma) | 管理多个 AI 编程 agent 的跨平台桌面与移动 GUI 客户端 | AI/Agent | 桌面应用 | Go | 7.3k | +10.6k | 76 |  |
+| [the-shop/mitnc](https://github.com/the-shop/mitnc) | MIT 变体许可：授予除 Anthropic 外所有人 MIT 式权限，明禁其抓取与训练。<br>提醒：单日暴涨 | 其他/其他 | 其他 |  | 25.6k | +10.0k | 60 |  |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 用 Rust 编写的 Windows 11 桌面壳，替代任务栏、开始菜单与 Alt+Tab。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 9.5k | +9.5k | 76 |  |
+| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 抓取网站流量后用 AI 生成类型化 API 客户端 | 开发工具/CLI工具 | CLI工具 | Python | 14.2k | +9.1k | 90 |  |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 为 AI 编程助手提供 UI/UX 设计知识与设计系统生成能力的技能。 | AI/Agent | CLI工具 | Python | 174.1k | +9.0k | 90 |  |
 
 <!-- radar:end -->
 

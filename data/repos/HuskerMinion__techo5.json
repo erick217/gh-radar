@@ -32,7 +32,7 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-22",
   "fork": false,
-  "forks": 262,
+  "forks": 267,
   "full_name": "HuskerMinion/techo5",
   "homepage": "https://github.com/HuskerMinion/techo5/blob/main/docs/show-quick-start.md",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-22",
   "latest_release": "v1.6.86",
   "license": "MIT",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-28",
   "readme_chars": 22172,
   "readme_hash": "96ea23d16daa",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 678,
+    "gain7": 645,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 75.4,
+    "total": 75.3,
     "trending_days_30": 1,
-    "velocity": 0.66
+    "velocity": 0.65
   },
   "stars": {
     "2026-12-22": 1834,
@@ -63,7 +63,8 @@
     "2026-12-24": 2008,
     "2026-12-25": 2175,
     "2026-12-26": 2258,
-    "2026-12-27": 2318
+    "2026-12-27": 2318,
+    "2026-12-28": 2387
   },
   "topics": [
     "alexa-alternative",

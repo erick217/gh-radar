@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-25",
   "fork": false,
-  "forks": 308,
+  "forks": 307,
   "full_name": "4lwayz/portwatch-vi",
   "homepage": "portwatch-vi.xyz",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": "已归档",
     "flags": [],
-    "gain7": 8,
+    "gain7": 0,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 47.3,
+    "total": 39.5,
     "trending_days_30": 0,
-    "velocity": 0.22
+    "velocity": 0.0
   },
   "stars": {
     "2026-11-25": 3199,
@@ -85,7 +85,8 @@
     "2026-12-24": 9251,
     "2026-12-25": 9250,
     "2026-12-26": 9249,
-    "2026-12-27": 9249
+    "2026-12-27": 9249,
+    "2026-12-28": 9247
   },
   "topics": [],
   "trending": {},

@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 14083,
+  "forks": 14250,
   "full_name": "stablyai/orca",
   "homepage": "https://orca.dev",
   "install_hint": true,
@@ -40,13 +40,13 @@
   "last_seen": "2026-12-25",
   "latest_release": "v1.4.323",
   "license": "MIT",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-28",
   "readme_chars": 22218,
   "readme_hash": "73240c3c5195",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 18512,
+    "gain7": 18214,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -78,7 +78,8 @@
     "2026-12-24": 208970,
     "2026-12-25": 211909,
     "2026-12-26": 213971,
-    "2026-12-27": 215736
+    "2026-12-27": 215736,
+    "2026-12-28": 218352
   },
   "topics": [
     "ade",

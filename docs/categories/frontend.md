@@ -18,32 +18,32 @@ description: "前端分类下的热门开源项目，共收录 19 个。"
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust 编写的 GPU 加速跨平台 UI 框架，支撑 Zed 编辑器。 | 框架 | Rust | 9.0k | +921 | 79 |  |
-| [mrdoob/three.js](https://github.com/mrdoob/three.js) | 跨浏览器 JavaScript 3D 库，用 WebGL/WebGPU 在网页渲染三维场景。 | 库 | JavaScript | 122.9k | +1.1k | 77 |  |
-| [anomalyco/rune](https://github.com/anomalyco/rune) | Rust 编写的原生 GPU UI 框架，支持多平台与无头渲染。 | 框架 | Rust | 14.9k | +1.8k | 74 |  |
-| [twbs/bootstrap](https://github.com/twbs/bootstrap) | 响应式移动优先的 HTML/CSS/JS 前端框架，提供组件与工具类，加快网页开发。 | 框架 | JavaScript | 175.7k | +350 | 73 |  |
-| [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) | 基于 Rust 的 CPU 渲染原生桌面 UI 框架，即时模式、轻量可交互。 | 框架 | Rust | 2.9k | +464 | 73 |  |
-| [solidjs/solid](https://github.com/solidjs/solid) | 基于细粒度响应式的声明式 JavaScript UI 框架 | 框架 | TypeScript | 37.3k | +165 | 70 |  |
-| [jquery/jquery](https://github.com/jquery/jquery) | 经典 JavaScript DOM 操作与 Ajax 库，简化跨浏览器前端开发 | 库 | JavaScript | 60.3k | +126 | 68 |  |
-| [sveltejs/svelte](https://github.com/sveltejs/svelte) | 将声明式组件编译为高效 JavaScript 的前端框架 | 框架 | JavaScript | 90.5k | +175 | 67 |  |
+| [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust 编写的 GPU 加速跨平台 UI 框架，支撑 Zed 编辑器。 | 框架 | Rust | 9.1k | +848 | 79 |  |
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) | 跨浏览器 JavaScript 3D 库，用 WebGL/WebGPU 在网页渲染三维场景。 | 库 | JavaScript | 123.1k | +1.2k | 78 |  |
+| [anomalyco/rune](https://github.com/anomalyco/rune) | Rust 编写的原生 GPU UI 框架，支持多平台与无头渲染。 | 框架 | Rust | 15.1k | +1.7k | 74 |  |
+| [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) | 基于 Rust 的 CPU 渲染原生桌面 UI 框架，即时模式、轻量可交互。 | 框架 | Rust | 3.0k | +437 | 72 |  |
+| [twbs/bootstrap](https://github.com/twbs/bootstrap) | 响应式移动优先的 HTML/CSS/JS 前端框架，提供组件与工具类，加快网页开发。 | 框架 | JavaScript | 175.7k | +283 | 72 |  |
+| [solidjs/solid](https://github.com/solidjs/solid) | 基于细粒度响应式的声明式 JavaScript UI 框架 | 框架 | TypeScript | 37.3k | +162 | 70 |  |
+| [jquery/jquery](https://github.com/jquery/jquery) | 经典 JavaScript DOM 操作与 Ajax 库，简化跨浏览器前端开发 | 库 | JavaScript | 60.3k | +144 | 69 |  |
+| [sveltejs/svelte](https://github.com/sveltejs/svelte) | 将声明式组件编译为高效 JavaScript 的前端框架 | 框架 | JavaScript | 90.5k | +196 | 67 |  |
 | [angular/angular](https://github.com/angular/angular) | 基于 TypeScript 的 Web 应用开发框架，用于构建移动端和桌面端应用 | 框架 | TypeScript | 101.6k | +62 | 66 |  |
-| [expo/exact](https://github.com/expo/exact) | 跨平台应用运行时，声明式界面可编译到 Web/iOS/macOS/Linux | 框架 | Rust | 6.5k | +142 | 60 |  |
+| [expo/exact](https://github.com/expo/exact) | 跨平台应用运行时，声明式界面可编译到 Web/iOS/macOS/Linux | 框架 | Rust | 6.5k | +157 | 61 |  |
 
 <h2 class="radar-sub-heading">UI组件（5）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [meta/astryx](https://github.com/meta/astryx) | Meta 开源的可定制 React 设计系统，含 150+ 组件与主题 | 库 | TypeScript | 37.9k | +1.2k | 84 |  |
-| [dream-num/univer](https://github.com/dream-num/univer) | 开源 Office SDK，帮助开发者在应用中嵌入表格和文档编辑与计算能力。 | 库 | TypeScript | 32.8k | +86 | 74 |  |
-| [vercel-labs/ui](https://github.com/vercel-labs/ui) | 面向 Agent 构建界面的无头 UI 行为库，支持多框架。 | 库 | TypeScript | 9.3k | +138 | 68 |  |
-| [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | 提供 43+ 可复用 CSS 过渡动效的库，支持 CLI 与 AI 技能接入。 | 库 | HTML | 8.2k | +1.1k | 65 |  |
+| [meta/astryx](https://github.com/meta/astryx) | Meta 开源的可定制 React 设计系统，含 150+ 组件与主题 | 库 | TypeScript | 38.1k | +1.2k | 83 |  |
+| [dream-num/univer](https://github.com/dream-num/univer) | 开源 Office SDK，帮助开发者在应用中嵌入表格和文档编辑与计算能力。 | 库 | TypeScript | 32.8k | +81 | 72 |  |
+| [vercel-labs/ui](https://github.com/vercel-labs/ui) | 面向 Agent 构建界面的无头 UI 行为库，支持多框架。 | 库 | TypeScript | 9.3k | +124 | 68 |  |
+| [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | 提供 43+ 可复用 CSS 过渡动效的库，支持 CLI 与 AI 技能接入。 | 库 | HTML | 8.4k | +1.1k | 66 |  |
 | [obsidianmd/pele](https://github.com/obsidianmd/pele) | 同步将 Mermaid 文本渲染为 SVG 的轻量无依赖库 | 库 | TypeScript | 5.1k | +38 | 59 |  |
 
 <h2 class="radar-sub-heading">构建与工程化（4）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [vitejs/vite](https://github.com/vitejs/vite) | 基于原生 ESM 的新一代前端构建工具，提供极速开发服务器与热更新。 | 库 | TypeScript | 85.1k | +354 | 73 |  |
-| [gohugoio/hugo](https://github.com/gohugoio/hugo) | 用 Go 编写的高速静态站点生成器，支持模板、多语言与资源管道。 | CLI工具 | Go | 91.1k | +196 | 71 |  |
+| [vitejs/vite](https://github.com/vitejs/vite) | 基于原生 ESM 的新一代前端构建工具，提供极速开发服务器与热更新。 | 库 | TypeScript | 85.1k | +312 | 73 |  |
+| [gohugoio/hugo](https://github.com/gohugoio/hugo) | 用 Go 编写的高速静态站点生成器，支持模板、多语言与资源管道。 | CLI工具 | Go | 91.1k | +180 | 71 |  |
 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | 实用类优先的 CSS 框架，用原子类快速构建自定义界面 | 框架 | TypeScript | 99.3k | +97 | 63 |  |
-| [evanw/esbuild](https://github.com/evanw/esbuild) | 极快的 JavaScript/TypeScript/CSS 打包工具，显著提升构建速度。 | CLI工具 | Go | 40.4k | +107 | 59 |  |
+| [evanw/esbuild](https://github.com/evanw/esbuild) | 极快的 JavaScript/TypeScript/CSS 打包工具，显著提升构建速度。 | CLI工具 | Go | 40.4k | +93 | 58 |  |

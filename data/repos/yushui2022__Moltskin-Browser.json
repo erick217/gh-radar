@@ -1,0 +1,79 @@
+{
+  "ai": {
+    "at": "2026-12-28",
+    "category": "安全/安全工具",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 macOS/Windows/Linux 安装包与可下载内核，文档与 CLI/MCP 接入说明完整，可直接安装使用。",
+    "summary": "基于定制 Chromium 的反检测指纹浏览器，提供隔离配置、代理池与 AI Agent/MCP 接入能力。",
+    "tags": [
+      "指纹浏览器",
+      "反检测",
+      "多账号",
+      "MCP",
+      "浏览器自动化"
+    ],
+    "usage": {
+      "completion_tokens": 201,
+      "cost_cny": 0.00992,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 4143,
+      "prompt_tokens": 4783,
+      "reasoning_tokens": 102,
+      "total_tokens": 4984
+    }
+  },
+  "archived": false,
+  "contributors": 16,
+  "created_at": "2026-10-25",
+  "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+  "details_at": "2026-12-28",
+  "first_seen": "2026-12-28",
+  "fork": false,
+  "forks": 260,
+  "full_name": "yushui2022/Moltskin-Browser",
+  "homepage": "https://moltskin.org/zh/",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-28",
+  "latest_release": "v1.0.20",
+  "license": "MIT",
+  "pushed_at": "2026-12-28",
+  "readme_chars": 15424,
+  "readme_hash": "3da710fa0456",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 681,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 72.5,
+    "trending_days_30": 1,
+    "velocity": 0.66
+  },
+  "stars": {
+    "2026-12-28": 1449
+  },
+  "topics": [
+    "ai-agent",
+    "anti-detect-browser",
+    "browser-automation",
+    "claude-code",
+    "fingerprint-browser",
+    "mcp",
+    "mcp-server",
+    "multi-profile"
+  ],
+  "trending": {
+    "2026-12-28": {
+      "daily": 227
+    }
+  },
+  "url": "https://github.com/yushui2022/Moltskin-Browser"
+}

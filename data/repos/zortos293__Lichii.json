@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 1716,
+  "forks": 1719,
   "full_name": "zortos293/Lichii",
   "homepage": "https://lichii.zortos.me",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-29",
   "latest_release": "nightly",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-28",
   "readme_chars": 7522,
   "readme_hash": "5f59e69bac94",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 89,
+    "gain7": 95,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 66.9,
+    "total": 67.1,
     "trending_days_30": 0,
-    "velocity": 0.45
+    "velocity": 0.46
   },
   "stars": {
     "2026-11-07": 4262,
@@ -93,7 +93,8 @@
     "2026-12-24": 11025,
     "2026-12-25": 11035,
     "2026-12-26": 11053,
-    "2026-12-27": 11072
+    "2026-12-27": 11072,
+    "2026-12-28": 11089
   },
   "topics": [],
   "trending": {},

@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 180,
+  "forks": 182,
   "full_name": "Zaneris/passenger",
   "homepage": "https://passenger-ide.net",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-17",
   "latest_release": "v0.5.8",
   "license": "MIT",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-28",
   "readme_chars": 37961,
   "readme_hash": "c49301a370dc",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 221,
+    "gain7": 203,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 72.9,
+    "total": 72.6,
     "trending_days_30": 2,
-    "velocity": 0.55
+    "velocity": 0.54
   },
   "stars": {
     "2026-12-16": 1672,
@@ -68,7 +68,8 @@
     "2026-12-24": 2521,
     "2026-12-25": 2552,
     "2026-12-26": 2564,
-    "2026-12-27": 2583
+    "2026-12-27": 2583,
+    "2026-12-28": 2598
   },
   "topics": [
     "avalonia",

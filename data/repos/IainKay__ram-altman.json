@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 75,
+  "forks": 76,
   "full_name": "IainKay/ram-altman",
   "homepage": "https://ram-altman.lol",
   "install_hint": false,
@@ -79,7 +79,8 @@
     "2026-12-24": 2504,
     "2026-12-25": 2503,
     "2026-12-26": 2504,
-    "2026-12-27": 2503
+    "2026-12-27": 2503,
+    "2026-12-28": 2502
   },
   "topics": [
     "bash",

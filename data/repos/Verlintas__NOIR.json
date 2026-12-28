@@ -23,7 +23,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 348,
+  "forks": 349,
   "full_name": "Verlintas/NOIR",
   "homepage": "https://verlintas.dev/noir/",
   "install_hint": true,
@@ -92,7 +92,8 @@
     "2026-12-24": 3991,
     "2026-12-25": 3994,
     "2026-12-26": 4012,
-    "2026-12-27": 4014
+    "2026-12-27": 4014,
+    "2026-12-28": 4019
   },
   "topics": [
     "adb",

@@ -32,12 +32,12 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 723,
+  "forks": 733,
   "full_name": "the-shop/mitnc",
   "homepage": null,
   "install_hint": false,
   "language": null,
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "latest_release": "v1.1",
   "license": "NOASSERTION",
   "pushed_at": "2026-12-24",
@@ -45,17 +45,19 @@
   "readme_hash": "7322e4b79328",
   "score": {
     "excluded": null,
-    "flags": [],
-    "gain7": 21433,
+    "flags": [
+      "单日暴涨"
+    ],
+    "gain7": 10025,
     "gain7_source": "snapshot",
     "health": 0.85,
     "included": true,
     "is_resource": false,
-    "persistence": 0.3,
+    "persistence": 0.0,
     "practical": 0.8,
-    "total": 78.2,
+    "total": 59.8,
     "trending_days_30": 0,
-    "velocity": 1.0
+    "velocity": 0.93
   },
   "stars": {
     "2026-12-20": 3851,
@@ -65,7 +67,8 @@
     "2026-12-24": 23698,
     "2026-12-25": 24348,
     "2026-12-26": 24854,
-    "2026-12-27": 25284
+    "2026-12-27": 25284,
+    "2026-12-28": 25649
   },
   "topics": [],
   "trending": {},

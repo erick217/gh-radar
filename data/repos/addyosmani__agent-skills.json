@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-11",
   "fork": false,
-  "forks": 13198,
+  "forks": 13226,
   "full_name": "addyosmani/agent-skills",
   "homepage": "https://skills.addy.ie",
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1085,
+    "gain7": 1084,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -89,7 +89,8 @@
     "2026-12-24": 126537,
     "2026-12-25": 126664,
     "2026-12-26": 126786,
-    "2026-12-27": 126914
+    "2026-12-27": 126914,
+    "2026-12-28": 127068
   },
   "topics": [
     "agent-skills",

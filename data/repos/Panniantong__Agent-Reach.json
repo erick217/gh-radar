@@ -1,0 +1,88 @@
+{
+  "ai": {
+    "at": "2026-12-28",
+    "category": "AI/MCP与工具集成",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "项目有 v1.6.3 正式发布版本和安装脚本，支持 Claude Code、Cursor 等 Agent 通过 MCP 或命令直接接入，文档与排错说明完整。",
+    "summary": "给 AI Agent 加上对小红书、B站、YouTube 等多平台内容进行搜索与读取能力的免费 CLI 工具",
+    "tags": [
+      "MCP",
+      "AI Agent",
+      "网页抓取",
+      "CLI",
+      "内容搜索"
+    ],
+    "usage": {
+      "completion_tokens": 302,
+      "cost_cny": 0.013422,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 5490,
+      "prompt_tokens": 6130,
+      "reasoning_tokens": 187,
+      "total_tokens": 6432
+    }
+  },
+  "archived": false,
+  "contributors": 65,
+  "created_at": "2026-02-24",
+  "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+  "details_at": "2026-12-28",
+  "first_seen": "2026-12-28",
+  "fork": false,
+  "forks": 11551,
+  "full_name": "Panniantong/Agent-Reach",
+  "homepage": "https://agent-reach.ai",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-28",
+  "latest_release": "v1.6.3",
+  "license": "MIT",
+  "pushed_at": "2026-12-28",
+  "readme_chars": 12224,
+  "readme_hash": "b1067b013504",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 5739,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 80.0,
+    "trending_days_30": 1,
+    "velocity": 0.87
+  },
+  "stars": {
+    "2026-12-28": 127593
+  },
+  "topics": [
+    "agent-infrastructure",
+    "ai-agent",
+    "ai-search",
+    "automation",
+    "bilibili",
+    "claude-code",
+    "cli",
+    "cursor",
+    "free-api",
+    "llm-tools",
+    "mcp",
+    "python",
+    "reddit-scraper",
+    "twitter-scraper",
+    "web-scraper",
+    "xiaohongshu",
+    "youtube-transcript"
+  ],
+  "trending": {
+    "2026-12-28": {
+      "daily": 1913
+    }
+  },
+  "url": "https://github.com/Panniantong/Agent-Reach"
+}

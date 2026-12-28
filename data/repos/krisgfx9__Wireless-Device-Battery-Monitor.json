@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-18",
   "fork": false,
-  "forks": 690,
+  "forks": 702,
   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
   "homepage": null,
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 753,
+    "gain7": 805,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 74.4,
+    "total": 74.7,
     "trending_days_30": 0,
-    "velocity": 0.67
+    "velocity": 0.68
   },
   "stars": {
     "2026-11-18": 3250,
@@ -84,7 +84,8 @@
     "2026-12-24": 8346,
     "2026-12-25": 8456,
     "2026-12-26": 8589,
-    "2026-12-27": 8717
+    "2026-12-27": 8717,
+    "2026-12-28": 8867
   },
   "topics": [
     "krispy-tools"

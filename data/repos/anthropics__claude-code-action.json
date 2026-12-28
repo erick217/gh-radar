@@ -32,7 +32,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-27",
   "fork": false,
-  "forks": 2423,
+  "forks": 2439,
   "full_name": "anthropics/claude-code-action",
   "homepage": null,
   "install_hint": false,
@@ -58,7 +58,8 @@
     "velocity": 0.67
   },
   "stars": {
-    "2026-12-27": 11094
+    "2026-12-27": 11094,
+    "2026-12-28": 11235
   },
   "topics": [],
   "trending": {

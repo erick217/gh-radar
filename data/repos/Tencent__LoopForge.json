@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 1036,
+  "forks": 1042,
   "full_name": "Tencent/LoopForge",
   "homepage": "https://loopforge.cn",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-11-18",
   "latest_release": "v0.4.6",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-28",
   "readme_chars": 23741,
   "readme_hash": "1e7f6148083e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 203,
+    "gain7": 221,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 69.8,
+    "total": 70.1,
     "trending_days_30": 0,
-    "velocity": 0.54
+    "velocity": 0.55
   },
   "stars": {
     "2026-11-14": 792,
@@ -95,7 +95,8 @@
     "2026-12-24": 7063,
     "2026-12-25": 7112,
     "2026-12-26": 7143,
-    "2026-12-27": 7164
+    "2026-12-27": 7164,
+    "2026-12-28": 7207
   },
   "topics": [
     "agent-orchestration",

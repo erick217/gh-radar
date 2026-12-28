@@ -32,7 +32,7 @@
   "details_at": "2026-12-22",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 15259,
+  "forks": 15276,
   "full_name": "rohitg00/ai-engineering-from-scratch",
   "homepage": "https://aiengineeringfromscratch.com",
   "install_hint": true,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 652,
+    "gain7": 653,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -75,7 +75,8 @@
     "2026-12-24": 84025,
     "2026-12-25": 84089,
     "2026-12-26": 84248,
-    "2026-12-27": 84347
+    "2026-12-27": 84347,
+    "2026-12-28": 84426
   },
   "topics": [
     "agent-swarm",

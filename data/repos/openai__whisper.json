@@ -1,0 +1,70 @@
+{
+  "ai": {
+    "at": "2026-12-28",
+    "category": "AI/模型推理与部署",
+    "form": "库",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 pip 安装包、预训练模型、命令行与 Python API，文档完整，可直接用于音频转写。",
+    "summary": "OpenAI 开源的多语言语音识别模型，可转写音频、翻译语音并识别语言。",
+    "tags": [
+      "语音识别",
+      "语音翻译",
+      "多语言",
+      "Whisper",
+      "PyTorch"
+    ],
+    "usage": {
+      "completion_tokens": 282,
+      "cost_cny": 0.00672,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2219,
+      "prompt_tokens": 2859,
+      "reasoning_tokens": 189,
+      "total_tokens": 3141
+    }
+  },
+  "archived": false,
+  "contributors": 84,
+  "created_at": "2022-09-16",
+  "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+  "details_at": "2026-12-28",
+  "first_seen": "2026-12-28",
+  "fork": false,
+  "forks": 14132,
+  "full_name": "openai/whisper",
+  "homepage": null,
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-28",
+  "latest_release": "v20250625",
+  "license": "MIT",
+  "pushed_at": "2026-08-31",
+  "readme_chars": 8243,
+  "readme_hash": "6ba1a9901bc5",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 612,
+    "gain7_source": "trending-daily",
+    "health": 0.6,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 62.1,
+    "trending_days_30": 1,
+    "velocity": 0.65
+  },
+  "stars": {
+    "2026-12-28": 116543
+  },
+  "topics": [],
+  "trending": {
+    "2026-12-28": {
+      "daily": 204
+    }
+  },
+  "url": "https://github.com/openai/whisper"
+}

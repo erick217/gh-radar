@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 18020,
+  "forks": 18025,
   "full_name": "electron/electron",
   "homepage": "https://electronjs.org",
   "install_hint": true,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 219,
+    "gain7": 203,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 71.5,
+    "total": 71.2,
     "trending_days_30": 1,
     "velocity": 0.54
   },
@@ -61,7 +61,8 @@
     "2026-12-24": 124579,
     "2026-12-25": 124623,
     "2026-12-26": 124647,
-    "2026-12-27": 124673
+    "2026-12-27": 124673,
+    "2026-12-28": 124695
   },
   "topics": [
     "c-plus-plus",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-10",
   "fork": false,
-  "forks": 2248,
+  "forks": 2260,
   "full_name": "anefzaoui/misterdownloadmanager",
   "homepage": "https://misterdownloadmanager.com",
   "install_hint": true,
@@ -31,13 +31,13 @@
   "last_seen": "2026-11-27",
   "latest_release": "v0.6.1",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-28",
   "readme_chars": 55739,
   "readme_hash": "0bd0fa79f87f",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1448,
+    "gain7": 1443,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -90,7 +90,8 @@
     "2026-12-24": 26856,
     "2026-12-25": 27063,
     "2026-12-26": 27246,
-    "2026-12-27": 27412
+    "2026-12-27": 27412,
+    "2026-12-28": 27642
   },
   "topics": [
     "bittorrent-client",

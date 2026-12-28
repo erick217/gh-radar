@@ -22,7 +22,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-07",
   "fork": false,
-  "forks": 12255,
+  "forks": 12266,
   "full_name": "zed-industries/zed",
   "homepage": "https://zed.dev",
   "install_hint": false,
@@ -30,22 +30,22 @@
   "last_seen": "2026-11-14",
   "latest_release": "v1.34.0-pre",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "readme_chars": 2903,
   "readme_hash": "94f722c6d3f2",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 411,
+    "gain7": 395,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 72.3,
+    "total": 72.1,
     "trending_days_30": 0,
-    "velocity": 0.61
+    "velocity": 0.6
   },
   "stars": {
     "2026-11-07": 93850,
@@ -92,7 +92,8 @@
     "2026-12-24": 97519,
     "2026-12-25": 97598,
     "2026-12-26": 97639,
-    "2026-12-27": 97683
+    "2026-12-27": 97683,
+    "2026-12-28": 97731
   },
   "topics": [
     "gpui",

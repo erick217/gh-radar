@@ -32,7 +32,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-11-29",
   "fork": false,
-  "forks": 636,
+  "forks": 641,
   "full_name": "pithings/unkernel",
   "homepage": "https://unkernel.dev",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-10",
   "latest_release": "v0.3.0-261211-8c60aa6",
   "license": "GPL-2.0",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-28",
   "readme_chars": 59911,
   "readme_hash": "1f9a30982e9a",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 227,
+    "gain7": 272,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 70.2,
+    "total": 70.8,
     "trending_days_30": 0,
-    "velocity": 0.55
+    "velocity": 0.57
   },
   "stars": {
     "2026-11-29": 3737,
@@ -81,7 +81,8 @@
     "2026-12-24": 7731,
     "2026-12-25": 7762,
     "2026-12-26": 7789,
-    "2026-12-27": 7810
+    "2026-12-27": 7810,
+    "2026-12-28": 7883
   },
   "topics": [],
   "trending": {},

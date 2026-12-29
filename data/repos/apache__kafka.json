@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 15811,
+  "forks": 15826,
   "full_name": "apache/kafka",
   "homepage": "https://kafka.apache.org/",
   "install_hint": true,
@@ -46,23 +46,24 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 102,
+    "gain7": 98,
     "gain7_source": "snapshot-partial",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 61.3,
+    "total": 61.1,
     "trending_days_30": 1,
-    "velocity": 0.47
+    "velocity": 0.46
   },
   "stars": {
     "2026-12-24": 34505,
     "2026-12-25": 34533,
     "2026-12-26": 34541,
     "2026-12-27": 34551,
-    "2026-12-28": 34563
+    "2026-12-28": 34563,
+    "2026-12-29": 34575
   },
   "topics": [
     "java",

@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 1477,
+  "forks": 1484,
   "full_name": "Lee-xeo/Claude-Cage",
   "homepage": "https://lee-xeo.github.io/Claude-Cage/",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-29",
   "latest_release": "v0.2.9",
   "license": "MIT",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-28",
   "readme_chars": 11472,
   "readme_hash": "d331ea21b10d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 656,
+    "gain7": 634,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 73.9,
+    "total": 73.8,
     "trending_days_30": 0,
-    "velocity": 0.66
+    "velocity": 0.65
   },
   "stars": {
     "2026-11-12": 4083,
@@ -89,7 +89,8 @@
     "2026-12-25": 12597,
     "2026-12-26": 12677,
     "2026-12-27": 12752,
-    "2026-12-28": 12825
+    "2026-12-28": 12825,
+    "2026-12-29": 12907
   },
   "topics": [],
   "trending": {},

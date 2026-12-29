@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 24121,
+  "forks": 24240,
   "full_name": "punkpeye/awesome-mcp-servers",
   "homepage": "https://glama.ai/mcp/servers",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 245,
+    "gain7": 239,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": true,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 63.0,
+    "total": 62.9,
     "trending_days_30": 0,
-    "velocity": 0.56
+    "velocity": 0.55
   },
   "stars": {
     "2026-11-19": 98166,
@@ -91,7 +91,8 @@
     "2026-12-25": 99573,
     "2026-12-26": 99593,
     "2026-12-27": 99630,
-    "2026-12-28": 99669
+    "2026-12-28": 99669,
+    "2026-12-29": 99706
   },
   "topics": [
     "ai",

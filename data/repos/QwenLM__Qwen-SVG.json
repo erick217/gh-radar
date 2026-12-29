@@ -37,7 +37,7 @@
   "homepage": null,
   "install_hint": false,
   "language": null,
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "latest_release": null,
   "license": null,
   "pushed_at": "2026-12-11",
@@ -45,19 +45,17 @@
   "readme_hash": "21a9f1ecc1f7",
   "score": {
     "excluded": null,
-    "flags": [
-      "单日暴涨"
-    ],
-    "gain7": 215,
+    "flags": [],
+    "gain7": 138,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
-    "persistence": 0.0,
+    "persistence": 0.3,
     "practical": 0.2,
-    "total": 30.5,
+    "total": 44.9,
     "trending_days_30": 0,
-    "velocity": 0.54
+    "velocity": 0.5
   },
   "stars": {
     "2026-12-12": 2830,
@@ -75,7 +73,8 @@
     "2026-12-25": 3913,
     "2026-12-26": 3933,
     "2026-12-27": 3942,
-    "2026-12-28": 3951
+    "2026-12-28": 3951,
+    "2026-12-29": 3957
   },
   "topics": [],
   "trending": {},

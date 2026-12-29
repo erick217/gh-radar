@@ -26,18 +26,18 @@
     }
   },
   "archived": false,
-  "contributors": 4,
+  "contributors": 8,
   "created_at": "2025-02-27",
   "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-  "details_at": "2026-12-22",
+  "details_at": "2026-12-29",
   "first_seen": "2026-12-22",
   "fork": false,
-  "forks": 1361,
+  "forks": 1370,
   "full_name": "deepseek-ai/3FS",
   "homepage": null,
   "install_hint": true,
   "language": "C++",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-25",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1391,
-    "gain7_source": "snapshot-partial",
+    "gain7": 1259,
+    "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
-    "persistence": 0.79,
+    "persistence": 0.86,
     "practical": 1.0,
-    "total": 78.9,
-    "trending_days_30": 7,
-    "velocity": 0.73
+    "total": 79.9,
+    "trending_days_30": 8,
+    "velocity": 0.72
   },
   "stars": {
     "2026-12-22": 11811,
@@ -64,7 +64,8 @@
     "2026-12-25": 12736,
     "2026-12-26": 12829,
     "2026-12-27": 12910,
-    "2026-12-28": 13003
+    "2026-12-28": 13003,
+    "2026-12-29": 13070
   },
   "topics": [
     "ai-infra",
@@ -96,6 +97,9 @@
     },
     "2026-12-28": {
       "weekly": 2004
+    },
+    "2026-12-29": {
+      "weekly": 1672
     }
   },
   "url": "https://github.com/deepseek-ai/3FS"

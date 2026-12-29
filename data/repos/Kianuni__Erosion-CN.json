@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-28",
   "fork": false,
-  "forks": 561,
+  "forks": 571,
   "full_name": "Kianuni/Erosion-CN",
   "homepage": null,
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-09",
   "latest_release": "v1.0.19",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-28",
   "readme_chars": 25353,
   "readme_hash": "edaed61bb333",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 211,
+    "gain7": 250,
     "gain7_source": "snapshot",
     "health": 0.85,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 62.2,
+    "total": 62.8,
     "trending_days_30": 0,
-    "velocity": 0.54
+    "velocity": 0.56
   },
   "stars": {
     "2026-11-28": 2951,
@@ -83,7 +83,8 @@
     "2026-12-25": 3841,
     "2026-12-26": 3861,
     "2026-12-27": 3913,
-    "2026-12-28": 3944
+    "2026-12-28": 3944,
+    "2026-12-29": 3996
   },
   "topics": [
     "apple-intelligence",

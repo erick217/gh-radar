@@ -32,33 +32,34 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-28",
   "fork": false,
-  "forks": 260,
+  "forks": 297,
   "full_name": "yushui2022/Moltskin-Browser",
   "homepage": "https://moltskin.org/zh/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "latest_release": "v1.0.20",
   "license": "MIT",
-  "pushed_at": "2026-12-28",
+  "pushed_at": "2026-12-29",
   "readme_chars": 15424,
   "readme_hash": "3da710fa0456",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 681,
+    "gain7": 1596,
     "gain7_source": "trending-daily",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 1.0,
-    "total": 72.5,
-    "trending_days_30": 1,
-    "velocity": 0.66
+    "total": 76.9,
+    "trending_days_30": 2,
+    "velocity": 0.74
   },
   "stars": {
-    "2026-12-28": 1449
+    "2026-12-28": 1449,
+    "2026-12-29": 1916
   },
   "topics": [
     "ai-agent",
@@ -73,6 +74,9 @@
   "trending": {
     "2026-12-28": {
       "daily": 227
+    },
+    "2026-12-29": {
+      "daily": 532
     }
   },
   "url": "https://github.com/yushui2022/Moltskin-Browser"

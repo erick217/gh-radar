@@ -31,7 +31,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-27",
   "fork": false,
-  "forks": 1455,
+  "forks": 1473,
   "full_name": "agegr/pi-web",
   "homepage": "https://agegr.github.io/pi-web/",
   "install_hint": true,
@@ -39,7 +39,7 @@
   "last_seen": "2026-12-28",
   "latest_release": "v0.25.0",
   "license": "MIT",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-29",
   "readme_chars": 8969,
   "readme_hash": "4b6a2636ba71",
   "score": {
@@ -58,7 +58,8 @@
   },
   "stars": {
     "2026-12-27": 9385,
-    "2026-12-28": 9660
+    "2026-12-28": 9660,
+    "2026-12-29": 9758
   },
   "topics": [],
   "trending": {

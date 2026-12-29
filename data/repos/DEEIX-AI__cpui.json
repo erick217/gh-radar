@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 178,
+  "forks": 182,
   "full_name": "DEEIX-AI/cpui",
   "homepage": "https://cpui.io",
   "install_hint": false,
@@ -40,13 +40,13 @@
   "last_seen": "2026-12-27",
   "latest_release": "v0.4.3",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-29",
   "readme_chars": 7493,
   "readme_hash": "ea3f7467b719",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 437,
+    "gain7": 443,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
@@ -55,7 +55,7 @@
     "practical": 1.0,
     "total": 72.5,
     "trending_days_30": 0,
-    "velocity": 0.61
+    "velocity": 0.62
   },
   "stars": {
     "2026-12-23": 2666,
@@ -63,7 +63,8 @@
     "2026-12-25": 2834,
     "2026-12-26": 2885,
     "2026-12-27": 2931,
-    "2026-12-28": 2978
+    "2026-12-28": 2978,
+    "2026-12-29": 3046
   },
   "topics": [
     "cpui",

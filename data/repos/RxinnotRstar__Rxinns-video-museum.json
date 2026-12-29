@@ -32,7 +32,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-27",
   "fork": false,
-  "forks": 415,
+  "forks": 429,
   "full_name": "RxinnotRstar/Rxinns-video-museum",
   "homepage": null,
   "install_hint": false,
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-27": 6475,
-    "2026-12-28": 7042
+    "2026-12-28": 7042,
+    "2026-12-29": 7548
   },
   "topics": [
     "bilibili",

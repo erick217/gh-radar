@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 4894,
+  "forks": 4912,
   "full_name": "jiwoochris/artex-global",
   "homepage": null,
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 186,
+    "gain7": 180,
     "gain7_source": "snapshot",
     "health": 0.8,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 65.9,
+    "total": 65.8,
     "trending_days_30": 1,
-    "velocity": 0.53
+    "velocity": 0.52
   },
   "stars": {
     "2026-12-04": 5824,
@@ -80,7 +80,8 @@
     "2026-12-25": 6867,
     "2026-12-26": 6880,
     "2026-12-27": 6893,
-    "2026-12-28": 6918
+    "2026-12-28": 6918,
+    "2026-12-29": 6946
   },
   "topics": [
     "ai-agent",

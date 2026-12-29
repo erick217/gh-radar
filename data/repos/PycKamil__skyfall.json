@@ -32,12 +32,12 @@
   "details_at": "2026-12-25",
   "first_seen": "2026-12-25",
   "fork": false,
-  "forks": 253,
+  "forks": 262,
   "full_name": "PycKamil/skyfall",
   "homepage": "https://skyfallmac.github.io/",
   "install_hint": false,
   "language": "Swift",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "latest_release": "v0.3.3",
   "license": "MIT",
   "pushed_at": "2026-12-28",
@@ -46,22 +46,23 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 978,
+    "gain7": 910,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 67.3,
+    "total": 67.1,
     "trending_days_30": 0,
-    "velocity": 0.7
+    "velocity": 0.69
   },
   "stars": {
     "2026-12-25": 2766,
     "2026-12-26": 2970,
     "2026-12-27": 3096,
-    "2026-12-28": 3185
+    "2026-12-28": 3185,
+    "2026-12-29": 3286
   },
   "topics": [
     "ai",

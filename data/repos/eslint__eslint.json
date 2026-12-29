@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 5250,
+  "forks": 5251,
   "full_name": "eslint/eslint",
   "homepage": "https://eslint.org",
   "install_hint": true,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-24",
   "latest_release": "v10.17.0",
   "license": "MIT",
-  "pushed_at": "2026-12-28",
+  "pushed_at": "2026-12-29",
   "readme_chars": 20393,
   "readme_hash": "026fe8ad7b96",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 65,
+    "gain7": 60,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 67.2,
+    "total": 66.9,
     "trending_days_30": 1,
     "velocity": 0.42
   },
@@ -62,7 +62,8 @@
     "2026-12-25": 27815,
     "2026-12-26": 27816,
     "2026-12-27": 27826,
-    "2026-12-28": 27834
+    "2026-12-28": 27834,
+    "2026-12-29": 27840
   },
   "topics": [
     "ecmascript",

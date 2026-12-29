@@ -34,6 +34,7 @@
   "fork": false,
   "forks": 5,
   "full_name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+  "gone": true,
   "homepage": "https://aicompanionexplorer.com/",
   "install_hint": false,
   "language": null,
@@ -44,7 +45,7 @@
   "readme_chars": 2636,
   "readme_hash": "47da3ffd41fe",
   "score": {
-    "excluded": null,
+    "excluded": "仓库已不可访问",
     "flags": [
       "新建且仅 1 名贡献者"
     ],

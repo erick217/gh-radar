@@ -32,12 +32,12 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-19",
   "fork": false,
-  "forks": 2903,
+  "forks": 2943,
   "full_name": "anthropics/rattle",
   "homepage": null,
   "install_hint": false,
   "language": "Rust",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "latest_release": null,
   "license": "Apache-2.0",
   "pushed_at": "2026-12-17",
@@ -45,17 +45,19 @@
   "readme_hash": "559997c2af86",
   "score": {
     "excluded": null,
-    "flags": [],
-    "gain7": 6897,
+    "flags": [
+      "单日暴涨"
+    ],
+    "gain7": 3778,
     "gain7_source": "snapshot",
     "health": 0.4,
-    "included": true,
+    "included": false,
     "is_resource": false,
-    "persistence": 0.3,
+    "persistence": 0.0,
     "practical": 0.4,
-    "total": 55.2,
+    "total": 37.1,
     "trending_days_30": 0,
-    "velocity": 0.89
+    "velocity": 0.83
   },
   "stars": {
     "2026-12-19": 11979,
@@ -67,7 +69,8 @@
     "2026-12-25": 33073,
     "2026-12-26": 33326,
     "2026-12-27": 33621,
-    "2026-12-28": 33927
+    "2026-12-28": 33927,
+    "2026-12-29": 34185
   },
   "topics": [],
   "trending": {},

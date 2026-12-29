@@ -32,30 +32,30 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 6961,
+  "forks": 6985,
   "full_name": "HKUDS/Vibe-Trading",
   "homepage": "https://vibetrading.wiki/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "latest_release": "v0.1.21",
   "license": "MIT",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-29",
   "readme_chars": 136591,
   "readme_hash": "72397de8ed25",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3263,
+    "gain7": 2770,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.86,
+    "persistence": 0.93,
     "practical": 1.0,
-    "total": 90.8,
-    "trending_days_30": 8,
-    "velocity": 0.82
+    "total": 91.6,
+    "trending_days_30": 9,
+    "velocity": 0.8
   },
   "stars": {
     "2026-12-20": 40828,
@@ -66,7 +66,8 @@
     "2026-12-25": 43557,
     "2026-12-26": 43783,
     "2026-12-27": 44045,
-    "2026-12-28": 44415
+    "2026-12-28": 44415,
+    "2026-12-29": 44716
   },
   "topics": [
     "ai-agent",
@@ -105,6 +106,9 @@
     },
     "2026-12-28": {
       "weekly": 3217
+    },
+    "2026-12-29": {
+      "weekly": 3228
     }
   },
   "url": "https://github.com/HKUDS/Vibe-Trading"

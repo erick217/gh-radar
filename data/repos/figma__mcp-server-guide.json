@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 23,
+    "gain7": 28,
     "gain7_source": "snapshot",
     "health": 0.7,
-    "included": false,
+    "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 0.8,
-    "total": 54.9,
+    "total": 55.6,
     "trending_days_30": 3,
-    "velocity": 0.32
+    "velocity": 0.34
   },
   "stars": {
     "2026-12-06": 2460,
@@ -78,7 +78,8 @@
     "2026-12-25": 2661,
     "2026-12-26": 2662,
     "2026-12-27": 2666,
-    "2026-12-28": 2672
+    "2026-12-28": 2672,
+    "2026-12-29": 2679
   },
   "topics": [],
   "trending": {

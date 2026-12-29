@@ -32,7 +32,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-27",
   "fork": false,
-  "forks": 2439,
+  "forks": 2444,
   "full_name": "anthropics/claude-code-action",
   "homepage": null,
   "install_hint": false,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-27",
   "latest_release": "v1.0.298",
   "license": "MIT",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-29",
   "readme_chars": 4815,
   "readme_hash": "f680b0481c76",
   "score": {
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-27": 11094,
-    "2026-12-28": 11235
+    "2026-12-28": 11235,
+    "2026-12-29": 11302
   },
   "topics": [],
   "trending": {

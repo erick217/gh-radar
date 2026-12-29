@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 475,
+  "forks": 484,
   "full_name": "MiniMax-AI/minimax-code",
   "homepage": "https://code.minimax.cn/about",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 243,
+    "gain7": 483,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 73.2,
+    "total": 75.6,
     "trending_days_30": 2,
-    "velocity": 0.56
+    "velocity": 0.62
   },
   "stars": {
     "2026-12-16": 3650,
@@ -69,7 +69,8 @@
     "2026-12-25": 4070,
     "2026-12-26": 4157,
     "2026-12-27": 4176,
-    "2026-12-28": 4197
+    "2026-12-28": 4197,
+    "2026-12-29": 4461
   },
   "topics": [
     "coding-agents",

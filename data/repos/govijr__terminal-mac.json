@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 224,
+  "forks": 225,
   "full_name": "govijr/terminal-mac",
   "homepage": null,
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 20,
+    "gain7": 17,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 61.8,
+    "total": 61.2,
     "trending_days_30": 0,
-    "velocity": 0.31
+    "velocity": 0.29
   },
   "stars": {
     "2026-11-19": 2870,
@@ -91,7 +91,8 @@
     "2026-12-25": 3176,
     "2026-12-26": 3178,
     "2026-12-27": 3181,
-    "2026-12-28": 3185
+    "2026-12-28": 3185,
+    "2026-12-29": 3186
   },
   "topics": [
     "cli",

@@ -29,10 +29,10 @@
   "contributors": 3,
   "created_at": "2026-02-03",
   "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-  "details_at": "2026-12-22",
+  "details_at": "2026-12-29",
   "first_seen": "2026-12-22",
   "fork": false,
-  "forks": 1480,
+  "forks": 1487,
   "full_name": "MengTo/Skills",
   "homepage": "https://designcode.io",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1980,
-    "gain7_source": "snapshot-partial",
+    "gain7": 1829,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 80.6,
+    "total": 80.3,
     "trending_days_30": 2,
-    "velocity": 0.77
+    "velocity": 0.76
   },
   "stars": {
     "2026-12-22": 12710,
@@ -64,7 +64,8 @@
     "2026-12-25": 13947,
     "2026-12-26": 14085,
     "2026-12-27": 14247,
-    "2026-12-28": 14407
+    "2026-12-28": 14407,
+    "2026-12-29": 14539
   },
   "topics": [],
   "trending": {

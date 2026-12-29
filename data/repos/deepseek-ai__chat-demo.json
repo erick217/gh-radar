@@ -31,7 +31,7 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 1468,
+  "forks": 1467,
   "full_name": "deepseek-ai/chat-demo",
   "homepage": "https://deepseek-ai.github.io/chat-demo/",
   "install_hint": false,
@@ -45,16 +45,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 17,
+    "gain7": 15,
     "gain7_source": "snapshot",
     "health": 0.65,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 52.5,
+    "total": 52.0,
     "trending_days_30": 0,
-    "velocity": 0.29
+    "velocity": 0.28
   },
   "stars": {
     "2026-11-16": 3625,
@@ -93,7 +93,8 @@
     "2026-12-25": 5871,
     "2026-12-26": 5873,
     "2026-12-27": 5874,
-    "2026-12-28": 5874
+    "2026-12-28": 5874,
+    "2026-12-29": 5875
   },
   "topics": [],
   "trending": {},

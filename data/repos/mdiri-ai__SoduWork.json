@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 1052,
+  "forks": 1054,
   "full_name": "mdiri-ai/SoduWork",
   "homepage": "https://www.soduwork.ai",
   "install_hint": false,
@@ -40,7 +40,7 @@
   "last_seen": "2026-11-27",
   "latest_release": "v1.14.2",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-28",
+  "pushed_at": "2026-12-29",
   "readme_chars": 25984,
   "readme_hash": "3f2807d8dbc7",
   "score": {
@@ -91,7 +91,8 @@
     "2026-12-25": 10360,
     "2026-12-26": 10359,
     "2026-12-27": 10360,
-    "2026-12-28": 10360
+    "2026-12-28": 10360,
+    "2026-12-29": 10364
   },
   "topics": [
     "agent-harness",

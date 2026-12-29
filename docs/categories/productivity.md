@@ -18,39 +18,39 @@ description: "效率与自托管分类下的热门开源项目，共收录 26 �
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [immich-app/immich](https://github.com/immich-app/immich) | 高性能自托管照片与视频管理方案，可替代 Google Photos。 | 自托管服务 | TypeScript | 124.5k | +1.4k | 85 |  |
-| [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | 可自托管的 WhatsApp CRM 模板，含共享收件箱、销售管道与自动化 | Web应用 | TypeScript | 5.3k | +195 | 80 |  |
-| [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | 轻量级跨平台远程桌面软件，支持浏览器、移动端和命令行访问。 | 桌面应用 | C++ | 15.0k | +471 | 78 |  |
-| [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | 开源自托管客服工单系统，集成邮件、在线聊天与 WhatsApp。 | 自托管服务 | Go | 5.8k | +180 | 75 |  |
-| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | 基于 Tailscale/LAN 的超低延迟远程桌面主机，浏览器即可连接。 | 桌面应用 | C | 18.9k | +6.3k | 74 |  |
-| [we-promise/sure](https://github.com/we-promise/sure) | 开源个人财务管理应用，可自托管并支持 AI 助手 | 自托管服务 | Ruby | 19.8k | +151 | 74 |  |
-| [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) | 利用 Firefox 账号的免费不限量 VPN 客户端，通过 Mozilla/Fastly 服务器转发流量 | 桌面应用 | Go | 3.0k | +1.0k | 74 |  |
-| [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | 自托管福利资讯聚合雷达，多源采集并AI过滤后推送Telegram | 自托管服务 | TypeScript | 6.5k | +592 | 74 |  |
-| [appwrite/appwrite](https://github.com/appwrite/appwrite) | 开源 BaaS 平台，集成认证、数据库、存储、函数与 MCP，支持自托管 | 自托管服务 | TypeScript | 59.5k | +407 | 74 |  |
-| [HolyArrs/HolyArrs](https://github.com/HolyArrs/HolyArrs) | 一体化自托管媒体管理应用，整合剧集、电影和音乐下载与整理。 | 自托管服务 | Go | 4.4k | +577 | 74 |  |
+| [immich-app/immich](https://github.com/immich-app/immich) | 高性能自托管照片与视频管理方案，可替代 Google Photos。 | 自托管服务 | TypeScript | 124.7k | +1.2k | 84 |  |
+| [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | 可自托管的 WhatsApp CRM 模板，含共享收件箱、销售管道与自动化 | Web应用 | TypeScript | 5.3k | +179 | 79 |  |
+| [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | 轻量级跨平台远程桌面软件，支持浏览器、移动端和命令行访问。 | 桌面应用 | C++ | 15.1k | +444 | 78 |  |
+| [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) | 利用 Firefox 账号的免费不限量 VPN 客户端，通过 Mozilla/Fastly 服务器转发流量 | 桌面应用 | Go | 3.1k | +1.1k | 77 |  |
+| [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | 开源自托管客服工单系统，集成邮件、在线聊天与 WhatsApp。 | 自托管服务 | Go | 5.9k | +179 | 75 |  |
+| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | 基于 Tailscale/LAN 的超低延迟远程桌面主机，浏览器即可连接。 | 桌面应用 | C | 19.7k | +6.5k | 74 |  |
+| [appwrite/appwrite](https://github.com/appwrite/appwrite) | 开源 BaaS 平台，集成认证、数据库、存储、函数与 MCP，支持自托管 | 自托管服务 | TypeScript | 59.5k | +411 | 74 |  |
+| [HolyArrs/HolyArrs](https://github.com/HolyArrs/HolyArrs) | 一体化自托管媒体管理应用，整合剧集、电影和音乐下载与整理。 | 自托管服务 | Go | 4.4k | +604 | 74 |  |
+| [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | 自托管福利资讯聚合雷达，多源采集并AI过滤后推送Telegram | 自托管服务 | TypeScript | 6.5k | +523 | 73 |  |
+| [we-promise/sure](https://github.com/we-promise/sure) | 开源个人财务管理应用，可自托管并支持 AI 助手 | 自托管服务 | Ruby | 19.8k | +139 | 73 |  |
+| [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | 将旧款 Amazon Echo 改造成本地 Home Assistant 语音卫星，替代 Alexa 云端。 | 其他 | C | 4.4k | +1.4k | 67 |  |
 | [mbillow/localthings](https://github.com/mbillow/localthings) | 通过局域网在 Home Assistant 中本地控制三星家电，无需云端账号。 | 其他 | Python | 2.0k | +229 | 66 |  |
-| [onekb/OpenUU](https://github.com/onekb/OpenUU) | 开源远程桌面工具，可把远端单个应用窗口当作本地窗口使用。 | 桌面应用 | Swift | 3.4k | +202 | 66 |  |
-| [emberian/swarmholler](https://github.com/emberian/swarmholler) | 为图书与论文构建本地 SQLite 索引，支持离线检索并按需抓取文件。 | CLI工具 | Python | 3.0k | +520 | 62 |  |
-| [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | 将旧款 Amazon Echo 改造成本地 Home Assistant 语音卫星，替代 Alexa 云端。 | 其他 | C | 4.3k | +843 | 61 |  |
+| [onekb/OpenUU](https://github.com/onekb/OpenUU) | 开源远程桌面工具，可把远端单个应用窗口当作本地窗口使用。 | 桌面应用 | Swift | 3.5k | +204 | 66 |  |
+| [emberian/swarmholler](https://github.com/emberian/swarmholler) | 为图书与论文构建本地 SQLite 索引，支持离线检索并按需抓取文件。 | CLI工具 | Python | 3.0k | +474 | 61 |  |
 
 <h2 class="radar-sub-heading">自动化（8）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 用 AI 聚合多源新闻并生成中英文每日简报的新闻雷达。 | CLI工具 | Python | 21.8k | +5.7k | 86 |  |
-| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 把旧安卓手机变成电脑桌面控制面板，集成系统监控、AI编码、媒体与自动化。 | 自托管服务 | JavaScript | 20.4k | +1.7k | 77 |  |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 开源可视化工作流自动化平台，内置 AI 能力，支持自托管。 | 自托管服务 | TypeScript | 215.8k | +978 | 77 |  |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 用 AI 聚合多源新闻并生成中英文每日简报的新闻雷达。 | CLI工具 | Python | 23.1k | +7.0k | 88 |  |
+| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 把旧安卓手机变成电脑桌面控制面板，集成系统监控、AI编码、媒体与自动化。 | 自托管服务 | JavaScript | 20.7k | +1.7k | 77 |  |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 开源可视化工作流自动化平台，内置 AI 能力，支持自托管。 | 自托管服务 | TypeScript | 215.9k | +979 | 77 |  |
 | [anomalyco/hex](https://github.com/anomalyco/hex) | 本地离线语音听写工具，按住快捷键说话即可转写并粘贴。 | 桌面应用 | Rust | 11.9k | +787 | 75 |  |
 | [cjpais/Handy](https://github.com/cjpais/Handy) | 离线运行的跨平台语音转文字桌面应用，按快捷键说话即可输入文字。 | 桌面应用 | Rust | 43.7k | +752 | 74 |  |
 | [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) | 基于 Playwright 和 AI 的闲鱼商品多任务监控与通知系统。 | Web应用 | Python | 23.0k | +409 | 72 |  |
-| [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) | 面向自媒体多平台发布与数据监控的自托管工作台 | 自托管服务 | C | 3.4k | +162 | 69 |  |
-| [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) | 通过 adb 关闭国产安卓系统广告和营销推送，无需 root。 | 桌面应用 | Python | 10.0k | +105 | 64 |  |
+| [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) | 面向自媒体多平台发布与数据监控的自托管工作台 | 自托管服务 | C | 3.5k | +174 | 69 |  |
+| [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) | 通过 adb 关闭国产安卓系统广告和营销推送，无需 root。 | 桌面应用 | Python | 10.0k | +107 | 64 |  |
 
 <h2 class="radar-sub-heading">笔记与知识管理（4）</h2>
 
 | 项目 | 简介 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|
-| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 融合文档、白板与数据库的本地优先开源知识库，可替代 Notion/Miro。 | 桌面应用 | TypeScript | 83.4k | +242 | 77 |  |
-| [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) | 基于 Rust 的本地优先笔记应用，支持 Markdown 富文本与白板。 | 桌面应用 | Rust | 4.8k | +351 | 72 |  |
-| [macro-inc/macro](https://github.com/macro-inc/macro) | 集成邮件、聊天、文档、任务、CRM 与 AI 代理的团队统一工作空间。 | Web应用 | Rust | 7.2k | +133 | 68 |  |
-| [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | 集笔记、白板、数据库与Office编辑于一体的AI协作工作区 | Web应用 | TypeScript | 4.7k | +761 | 60 |  |
+| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 融合文档、白板与数据库的本地优先开源知识库，可替代 Notion/Miro。 | 桌面应用 | TypeScript | 83.4k | +251 | 76 |  |
+| [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) | 基于 Rust 的本地优先笔记应用，支持 Markdown 富文本与白板。 | 桌面应用 | Rust | 4.8k | +388 | 72 |  |
+| [macro-inc/macro](https://github.com/macro-inc/macro) | 集成邮件、聊天、文档、任务、CRM 与 AI 代理的团队统一工作空间。 | Web应用 | Rust | 7.3k | +111 | 68 |  |
+| [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | 集笔记、白板、数据库与Office编辑于一体的AI协作工作区 | Web应用 | TypeScript | 4.8k | +789 | 60 |  |

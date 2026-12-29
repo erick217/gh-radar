@@ -32,7 +32,7 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 159,
+  "forks": 158,
   "full_name": "os6/nospeaker",
   "homepage": "https://x.com/codycollier",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 22,
+    "gain7": 24,
     "gain7_source": "snapshot",
     "health": 0.8,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 57.1,
+    "total": 57.4,
     "trending_days_30": 0,
-    "velocity": 0.32
+    "velocity": 0.33
   },
   "stars": {
     "2026-12-16": 2516,
@@ -69,7 +69,8 @@
     "2026-12-25": 2572,
     "2026-12-26": 2579,
     "2026-12-27": 2579,
-    "2026-12-28": 2581
+    "2026-12-28": 2581,
+    "2026-12-29": 2586
   },
   "topics": [
     "haptics",

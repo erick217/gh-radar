@@ -32,12 +32,12 @@
   "details_at": "2026-12-23",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 397,
+  "forks": 401,
   "full_name": "Jakubantalik/transitions.dev",
   "homepage": "https://transitions.dev/",
   "install_hint": true,
   "language": "HTML",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "latest_release": null,
   "license": "NOASSERTION",
   "pushed_at": "2026-12-27",
@@ -46,15 +46,15 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1148,
+    "gain7": 1177,
     "gain7_source": "snapshot-partial",
     "health": 0.4,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 66.5,
-    "trending_days_30": 4,
+    "total": 68.0,
+    "trending_days_30": 5,
     "velocity": 0.71
   },
   "stars": {
@@ -63,7 +63,8 @@
     "2026-12-25": 7962,
     "2026-12-26": 8088,
     "2026-12-27": 8230,
-    "2026-12-28": 8437
+    "2026-12-28": 8437,
+    "2026-12-29": 8626
   },
   "topics": [
     "design",
@@ -87,6 +88,9 @@
     },
     "2026-12-28": {
       "weekly": 1326
+    },
+    "2026-12-29": {
+      "weekly": 1405
     }
   },
   "url": "https://github.com/Jakubantalik/transitions.dev"

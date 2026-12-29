@@ -28,19 +28,19 @@
   "archived": false,
   "contributors": 2,
   "created_at": "2026-12-19",
-  "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+  "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
   "details_at": "2026-12-27",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 733,
+  "forks": 742,
   "full_name": "the-shop/mitnc",
   "homepage": null,
   "install_hint": false,
   "language": null,
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "latest_release": "v1.1",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-28",
   "readme_chars": 9771,
   "readme_hash": "7322e4b79328",
   "score": {
@@ -48,16 +48,16 @@
     "flags": [
       "单日暴涨"
     ],
-    "gain7": 10025,
+    "gain7": 5477,
     "gain7_source": "snapshot",
     "health": 0.85,
     "included": true,
     "is_resource": false,
     "persistence": 0.0,
     "practical": 0.8,
-    "total": 59.8,
+    "total": 57.7,
     "trending_days_30": 0,
-    "velocity": 0.93
+    "velocity": 0.87
   },
   "stars": {
     "2026-12-20": 3851,
@@ -68,7 +68,8 @@
     "2026-12-25": 24348,
     "2026-12-26": 24854,
     "2026-12-27": 25284,
-    "2026-12-28": 25649
+    "2026-12-28": 25649,
+    "2026-12-29": 25926
   },
   "topics": [],
   "trending": {},

@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-17",
   "fork": false,
-  "forks": 344,
+  "forks": 350,
   "full_name": "nihui/h3-ncnn-vulkan",
   "homepage": null,
   "install_hint": false,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 350,
+    "gain7": 331,
     "gain7_source": "snapshot",
     "health": 0.85,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 64.0,
+    "total": 63.8,
     "trending_days_30": 0,
     "velocity": 0.59
   },
@@ -68,7 +68,8 @@
     "2026-12-25": 2985,
     "2026-12-26": 3005,
     "2026-12-27": 3016,
-    "2026-12-28": 3047
+    "2026-12-28": 3047,
+    "2026-12-29": 3078
   },
   "topics": [
     "amd",

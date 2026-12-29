@@ -23,7 +23,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 2335,
+  "forks": 2365,
   "full_name": "heydamir/unslop",
   "homepage": null,
   "install_hint": true,
@@ -100,7 +100,8 @@
     "2026-12-25": 33649,
     "2026-12-26": 33896,
     "2026-12-27": 34159,
-    "2026-12-28": 34602
+    "2026-12-28": 34602,
+    "2026-12-29": 34968
   },
   "topics": [],
   "trending": {},

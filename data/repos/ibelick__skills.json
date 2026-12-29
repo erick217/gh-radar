@@ -26,10 +26,10 @@
     }
   },
   "archived": false,
-  "contributors": 1,
+  "contributors": 2,
   "created_at": "2026-11-30",
   "description": "Making things with agents.",
-  "details_at": "2026-12-22",
+  "details_at": "2026-12-29",
   "first_seen": "2026-12-08",
   "fork": false,
   "forks": 178,
@@ -37,25 +37,25 @@
   "homepage": "https://ibelick.com/skills",
   "install_hint": true,
   "language": "JavaScript",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-22",
-  "readme_chars": 2321,
-  "readme_hash": "434ae60b07fb",
+  "readme_chars": 2361,
+  "readme_hash": "eac400a56a2c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 323,
+    "gain7": 175,
     "gain7_source": "snapshot",
-    "health": 0.4,
+    "health": 0.55,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 56.4,
+    "total": 58.0,
     "trending_days_30": 0,
-    "velocity": 0.58
+    "velocity": 0.52
   },
   "stars": {
     "2026-12-08": 2678,
@@ -76,7 +76,8 @@
     "2026-12-25": 3806,
     "2026-12-26": 3822,
     "2026-12-27": 3839,
-    "2026-12-28": 3862
+    "2026-12-28": 3862,
+    "2026-12-29": 3882
   },
   "topics": [
     "skills"

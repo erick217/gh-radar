@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 478,
+  "forks": 480,
   "full_name": "qianyiai/KuroCat",
   "homepage": "https://kurocat.org/",
   "install_hint": true,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 266,
+    "gain7": 262,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -80,7 +80,8 @@
     "2026-12-25": 3752,
     "2026-12-26": 3775,
     "2026-12-27": 3799,
-    "2026-12-28": 3839
+    "2026-12-28": 3839,
+    "2026-12-29": 3885
   },
   "topics": [
     "3d",

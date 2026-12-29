@@ -23,30 +23,30 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-05",
   "fork": false,
-  "forks": 2895,
+  "forks": 2994,
   "full_name": "Thysrael/Horizon",
   "homepage": "https://www.horizon1123.top",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "latest_release": "v2.0.0",
   "license": "MIT",
-  "pushed_at": "2026-12-28",
+  "pushed_at": "2026-12-29",
   "readme_chars": 26505,
   "readme_hash": "0476149d4099",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5714,
+    "gain7": 7008,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.58,
     "practical": 1.0,
-    "total": 85.8,
-    "trending_days_30": 3,
-    "velocity": 0.87
+    "total": 87.9,
+    "trending_days_30": 4,
+    "velocity": 0.89
   },
   "stars": {
     "2026-11-05": 12736,
@@ -92,7 +92,8 @@
     "2026-12-25": 17276,
     "2026-12-26": 18516,
     "2026-12-27": 19985,
-    "2026-12-28": 21782
+    "2026-12-28": 21782,
+    "2026-12-29": 23076
   },
   "topics": [
     "aggregator",
@@ -119,6 +120,10 @@
     "2026-12-28": {
       "daily": 1579,
       "weekly": 4365
+    },
+    "2026-12-29": {
+      "daily": 1853,
+      "weekly": 6163
     }
   },
   "url": "https://github.com/Thysrael/Horizon"

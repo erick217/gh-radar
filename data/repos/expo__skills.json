@@ -20,10 +20,10 @@
   "contributors": 33,
   "created_at": "2025-11-30",
   "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services",
-  "details_at": "2026-12-22",
+  "details_at": "2026-12-29",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 304,
+  "forks": 307,
   "full_name": "expo/skills",
   "homepage": null,
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 27,
+    "gain7": 44,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 55.3,
+    "total": 57.0,
     "trending_days_30": 0,
-    "velocity": 0.34
+    "velocity": 0.38
   },
   "stars": {
     "2026-10-31": 3940,
@@ -90,7 +90,8 @@
     "2026-12-13": 4404,
     "2026-12-14": 4407,
     "2026-12-15": 4409,
-    "2026-12-22": 4436
+    "2026-12-22": 4436,
+    "2026-12-29": 4480
   },
   "topics": [],
   "trending": {

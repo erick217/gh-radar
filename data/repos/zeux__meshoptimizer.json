@@ -29,10 +29,10 @@
   "contributors": 46,
   "created_at": "2016-09-09",
   "description": "Mesh optimization library that makes meshes smaller and faster to render",
-  "details_at": "2026-12-22",
+  "details_at": "2026-12-29",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 827,
+  "forks": 832,
   "full_name": "zeux/meshoptimizer",
   "homepage": "https://meshoptimizer.org/",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-08",
   "latest_release": "v1.3",
   "license": "MIT",
-  "pushed_at": "2026-12-28",
+  "pushed_at": "2026-12-29",
   "readme_chars": 107483,
   "readme_hash": "0b0ba24bb621",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 144,
+    "gain7": 158,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 70.0,
+    "total": 70.3,
     "trending_days_30": 1,
-    "velocity": 0.5
+    "velocity": 0.51
   },
   "stars": {
     "2026-12-08": 9225,
@@ -76,7 +76,8 @@
     "2026-12-25": 9662,
     "2026-12-26": 9680,
     "2026-12-27": 9709,
-    "2026-12-28": 9733
+    "2026-12-28": 9733,
+    "2026-12-29": 9758
   },
   "topics": [
     "compression",

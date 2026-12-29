@@ -32,30 +32,30 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-21",
   "fork": false,
-  "forks": 951,
+  "forks": 980,
   "full_name": "openhackai/OpenHack",
   "homepage": "https://openhack.com",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "latest_release": "v2.1.1",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-28",
   "readme_chars": 18813,
   "readme_hash": "14b5d4bc41c7",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3060,
+    "gain7": 2150,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 85.0,
-    "trending_days_30": 4,
-    "velocity": 0.81
+    "total": 85.1,
+    "trending_days_30": 5,
+    "velocity": 0.77
   },
   "stars": {
     "2026-12-21": 3270,
@@ -65,7 +65,8 @@
     "2026-12-25": 5916,
     "2026-12-26": 5971,
     "2026-12-27": 6048,
-    "2026-12-28": 6330
+    "2026-12-28": 6330,
+    "2026-12-29": 6548
   },
   "topics": [
     "agents",
@@ -89,6 +90,9 @@
     },
     "2026-12-28": {
       "weekly": 3707
+    },
+    "2026-12-29": {
+      "weekly": 2828
     }
   },
   "url": "https://github.com/openhackai/OpenHack"

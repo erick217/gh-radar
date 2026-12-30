@@ -32,30 +32,30 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-21",
   "fork": false,
-  "forks": 166,
+  "forks": 174,
   "full_name": "future-agi/omega",
   "homepage": "https://futureagi.com",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "latest_release": "v1.15.3",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "readme_chars": 79420,
   "readme_hash": "a783f9813b5e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4670,
+    "gain7": 4987,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 80.9,
+    "total": 81.1,
     "trending_days_30": 0,
-    "velocity": 0.85
+    "velocity": 0.86
   },
   "stars": {
     "2026-12-21": 2523,
@@ -66,7 +66,8 @@
     "2026-12-26": 5970,
     "2026-12-27": 6362,
     "2026-12-28": 6887,
-    "2026-12-29": 7359
+    "2026-12-29": 7359,
+    "2026-12-30": 7855
   },
   "topics": [
     "agent-framework",

@@ -20,10 +20,10 @@
   "contributors": 4,
   "created_at": "2026-07-10",
   "description": "A collection of agent skills that help you build great interfaces.",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-30",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 582,
+  "forks": 596,
   "full_name": "jakubkrehel/skills",
   "homepage": "https://interfaces.dev/magazine/skills",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-08",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-19",
-  "readme_chars": 4318,
-  "readme_hash": "fb4c3129ded8",
+  "pushed_at": "2026-12-29",
+  "readme_chars": 4353,
+  "readme_hash": "9c08e4047a4b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 307,
+    "gain7": 229,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 63.8,
+    "total": 62.7,
     "trending_days_30": 0,
-    "velocity": 0.58
+    "velocity": 0.55
   },
   "stars": {
     "2026-10-29": 9114,
@@ -98,7 +98,8 @@
     "2026-12-20": 14331,
     "2026-12-21": 14358,
     "2026-12-22": 14434,
-    "2026-12-23": 14524
+    "2026-12-23": 14524,
+    "2026-12-30": 14753
   },
   "topics": [],
   "trending": {

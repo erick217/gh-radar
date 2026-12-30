@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 2843,
+  "forks": 2848,
   "full_name": "dream-num/univer",
   "homepage": "https://univer.ai",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-04",
   "latest_release": "v1.7.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "readme_chars": 51309,
   "readme_hash": "56e9e50f11d4",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 63,
+    "gain7": 69,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 69.9,
-    "trending_days_30": 3,
-    "velocity": 0.42
+    "total": 68.8,
+    "trending_days_30": 2,
+    "velocity": 0.43
   },
   "stars": {
     "2026-11-14": 24350,
@@ -97,7 +97,8 @@
     "2026-12-26": 32771,
     "2026-12-27": 32781,
     "2026-12-28": 32786,
-    "2026-12-29": 32788
+    "2026-12-29": 32788,
+    "2026-12-30": 32807
   },
   "topics": [
     "board",

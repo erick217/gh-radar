@@ -23,12 +23,12 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1614,
+  "forks": 1732,
   "full_name": "HeyPuter/everything",
   "homepage": null,
   "install_hint": true,
   "language": "JavaScript",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-30",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-18",
@@ -36,19 +36,17 @@
   "readme_hash": "bbac40204274",
   "score": {
     "excluded": null,
-    "flags": [
-      "单日暴涨"
-    ],
-    "gain7": 4946,
+    "flags": [],
+    "gain7": 6865,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
-    "persistence": 0.07,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 59.0,
-    "trending_days_30": 1,
-    "velocity": 0.86
+    "total": 77.5,
+    "trending_days_30": 2,
+    "velocity": 0.89
   },
   "stars": {
     "2026-10-29": 5159,
@@ -105,7 +103,8 @@
     "2026-12-25": 11376,
     "2026-12-26": 11428,
     "2026-12-28": 15415,
-    "2026-12-29": 16240
+    "2026-12-29": 16240,
+    "2026-12-30": 18188
   },
   "topics": [
     "adobe",
@@ -119,6 +118,9 @@
   "trending": {
     "2026-12-28": {
       "daily": 1529
+    },
+    "2026-12-30": {
+      "daily": 692
     }
   },
   "url": "https://github.com/HeyPuter/everything"

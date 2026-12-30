@@ -26,36 +26,36 @@
     }
   },
   "archived": false,
-  "contributors": 159,
+  "contributors": 161,
   "created_at": "2025-11-30",
   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-  "details_at": "2026-12-23",
+  "details_at": "2026-12-30",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 18130,
+  "forks": 18207,
   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
   "homepage": "https://www.uupm.cc/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "latest_release": "v2.15.0",
   "license": "MIT",
   "pushed_at": "2026-12-29",
-  "readme_chars": 45080,
-  "readme_hash": "072a5a06dd47",
+  "readme_chars": 45229,
+  "readme_hash": "06fc88ae64fe",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 8717,
-    "gain7_source": "snapshot-partial",
+    "gain7": 8385,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.72,
+    "persistence": 0.79,
     "practical": 1.0,
-    "total": 91.5,
-    "trending_days_30": 6,
-    "velocity": 0.92
+    "total": 92.7,
+    "trending_days_30": 7,
+    "velocity": 0.91
   },
   "stars": {
     "2026-12-23": 167684,
@@ -64,7 +64,8 @@
     "2026-12-26": 172062,
     "2026-12-27": 173317,
     "2026-12-28": 174127,
-    "2026-12-29": 175156
+    "2026-12-29": 175156,
+    "2026-12-30": 176069
   },
   "topics": [
     "ai-skills",
@@ -105,6 +106,9 @@
     },
     "2026-12-29": {
       "weekly": 8272
+    },
+    "2026-12-30": {
+      "weekly": 8920
     }
   },
   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"

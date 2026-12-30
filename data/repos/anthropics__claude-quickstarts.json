@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-10",
   "fork": false,
-  "forks": 3679,
+  "forks": 3681,
   "full_name": "anthropics/claude-quickstarts",
   "homepage": null,
   "install_hint": false,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 68,
+    "gain7": 73,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 54.5,
+    "total": 54.7,
     "trending_days_30": 0,
     "velocity": 0.43
   },
@@ -92,7 +92,8 @@
     "2026-12-26": 22843,
     "2026-12-27": 22853,
     "2026-12-28": 22869,
-    "2026-12-29": 22880
+    "2026-12-29": 22880,
+    "2026-12-30": 22893
   },
   "topics": [],
   "trending": {

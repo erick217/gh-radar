@@ -32,12 +32,12 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-14",
   "fork": false,
-  "forks": 277,
+  "forks": 280,
   "full_name": "mrnote-ai/MRNote",
   "homepage": "https://mr-note.com",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "latest_release": null,
   "license": "AGPL-3.0",
   "pushed_at": "2026-12-20",
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 789,
+    "gain7": 747,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 59.6,
+    "total": 59.4,
     "trending_days_30": 0,
     "velocity": 0.67
   },
@@ -72,7 +72,8 @@
     "2026-12-26": 4361,
     "2026-12-27": 4506,
     "2026-12-28": 4657,
-    "2026-12-29": 4759
+    "2026-12-29": 4759,
+    "2026-12-30": 4860
   },
   "topics": [
     "ai",

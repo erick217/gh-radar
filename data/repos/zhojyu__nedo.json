@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-26",
   "fork": false,
-  "forks": 303,
+  "forks": 312,
   "full_name": "zhojyu/nedo",
   "homepage": "https://zhoujingyu.com/nedo/",
   "install_hint": true,
@@ -40,28 +40,29 @@
   "last_seen": "2026-12-26",
   "latest_release": null,
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-28",
+  "pushed_at": "2026-12-30",
   "readme_chars": 9597,
   "readme_hash": "3ab50d3f6ac8",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 145,
+    "gain7": 214,
     "gain7_source": "snapshot-partial",
     "health": 0.7,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 53.1,
+    "total": 54.5,
     "trending_days_30": 0,
-    "velocity": 0.5
+    "velocity": 0.54
   },
   "stars": {
     "2026-12-26": 2660,
     "2026-12-27": 2675,
     "2026-12-28": 2697,
-    "2026-12-29": 2722
+    "2026-12-29": 2722,
+    "2026-12-30": 2782
   },
   "topics": [
     "neural-network",

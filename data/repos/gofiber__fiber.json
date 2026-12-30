@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 561,
+  "contributors": 595,
   "created_at": "2020-01-16",
   "description": "⚡️ Express inspired web framework written in Go",
-  "details_at": "2026-12-23",
+  "details_at": "2026-12-30",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 2231,
+  "forks": 2229,
   "full_name": "gofiber/fiber",
   "homepage": "https://gofiber.io",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-17",
   "latest_release": "v3.8.0",
   "license": "MIT",
-  "pushed_at": "2026-12-29",
-  "readme_chars": 38732,
-  "readme_hash": "17691555375e",
+  "pushed_at": "2026-12-30",
+  "readme_chars": 39069,
+  "readme_hash": "cb057f64fedc",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 79,
+    "gain7": 67,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 69.3,
+    "total": 68.7,
     "trending_days_30": 2,
-    "velocity": 0.44
+    "velocity": 0.43
   },
   "stars": {
     "2026-12-16": 40474,
@@ -70,7 +70,8 @@
     "2026-12-26": 41197,
     "2026-12-27": 41212,
     "2026-12-28": 41225,
-    "2026-12-29": 41231
+    "2026-12-29": 41231,
+    "2026-12-30": 41242
   },
   "topics": [
     "express",

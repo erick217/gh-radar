@@ -1,0 +1,90 @@
+{
+  "ai": {
+    "at": "2026-12-30",
+    "category": "多媒体/音视频",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布 v0.3.0，提供 macOS/Linux/Windows 安装脚本及 raea render/page/play 命令和 MCP 接入，文档示例完整，可直接使用。",
+    "summary": "面向 AI Agent 的本地 GPU 视频、3D 动效与游戏渲染引擎",
+    "tags": [
+      "AI Agent",
+      "视频渲染",
+      "3D 动效",
+      "TypeScript",
+      "GPU"
+    ],
+    "usage": {
+      "completion_tokens": 693,
+      "cost_cny": 0.010356,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2393,
+      "prompt_tokens": 3033,
+      "reasoning_tokens": 586,
+      "total_tokens": 3726
+    }
+  },
+  "archived": false,
+  "contributors": 13,
+  "created_at": "2026-10-18",
+  "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+  "details_at": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "fork": false,
+  "forks": 623,
+  "full_name": "shinyobjectz/raea",
+  "homepage": "https://renderanything.ai",
+  "install_hint": true,
+  "language": "TypeScript",
+  "last_seen": "2026-12-30",
+  "latest_release": "v0.3.0",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-30",
+  "readme_chars": 7489,
+  "readme_hash": "e505639ba3e5",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 885,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 73.4,
+    "trending_days_30": 1,
+    "velocity": 0.69
+  },
+  "stars": {
+    "2026-12-30": 8382
+  },
+  "topics": [
+    "3d",
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "bevy",
+    "claude-code",
+    "game-engine",
+    "gpu",
+    "linux",
+    "macos",
+    "motion-design",
+    "motion-graphics",
+    "react",
+    "rust",
+    "typescript",
+    "video-editing",
+    "video-rendering",
+    "wgpu",
+    "windows"
+  ],
+  "trending": {
+    "2026-12-30": {
+      "daily": 295
+    }
+  },
+  "url": "https://github.com/shinyobjectz/raea"
+}

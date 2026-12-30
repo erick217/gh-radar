@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 991,
+  "contributors": 1031,
   "created_at": "2025-01-29",
   "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-  "details_at": "2026-12-23",
+  "details_at": "2026-12-30",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 3224,
+  "forks": 3236,
   "full_name": "vllm-project/vllm-ascend",
   "homepage": "https://docs.vllm.ai/projects/ascend",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-19",
   "latest_release": "v0.35.0rc1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-29",
-  "readme_chars": 12186,
-  "readme_hash": "51c8a8e9ca63",
+  "pushed_at": "2026-12-30",
+  "readme_chars": 12183,
+  "readme_hash": "140abacb86da",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 50,
+    "gain7": 45,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 69.1,
+    "total": 68.7,
     "trending_days_30": 3,
-    "velocity": 0.4
+    "velocity": 0.39
   },
   "stars": {
     "2026-12-16": 3298,
@@ -70,7 +70,8 @@
     "2026-12-26": 3593,
     "2026-12-27": 3597,
     "2026-12-28": 3601,
-    "2026-12-29": 3608
+    "2026-12-29": 3608,
+    "2026-12-30": 3611
   },
   "topics": [
     "inference",

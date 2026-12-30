@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 370,
+  "forks": 376,
   "full_name": "ravindu644/Droidspaces-OSS",
   "homepage": "https://www.droidspaces.org",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 70,
+    "gain7": 74,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 67.5,
+    "total": 67.7,
     "trending_days_30": 1,
-    "velocity": 0.43
+    "velocity": 0.44
   },
   "stars": {
     "2026-12-05": 3222,
@@ -80,7 +80,8 @@
     "2026-12-26": 3822,
     "2026-12-27": 3833,
     "2026-12-28": 3845,
-    "2026-12-29": 3854
+    "2026-12-29": 3854,
+    "2026-12-30": 3867
   },
   "topics": [
     "android",

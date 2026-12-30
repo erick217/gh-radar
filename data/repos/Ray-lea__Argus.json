@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-19",
   "fork": false,
-  "forks": 1368,
+  "forks": 1411,
   "full_name": "Ray-lea/Argus",
   "homepage": "https://argustask.com",
   "install_hint": false,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 10842,
+    "gain7": 10893,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 97.8,
+    "total": 97.9,
     "trending_days_30": 11,
     "velocity": 0.94
   },
@@ -68,7 +68,8 @@
     "2026-12-26": 37718,
     "2026-12-27": 39035,
     "2026-12-28": 40652,
-    "2026-12-29": 42590
+    "2026-12-29": 42590,
+    "2026-12-30": 44316
   },
   "topics": [
     "gpui",

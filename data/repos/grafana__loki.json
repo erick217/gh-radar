@@ -32,7 +32,7 @@
   "details_at": "2026-12-29",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 4274,
+  "forks": 4271,
   "full_name": "grafana/loki",
   "homepage": "https://grafana.com/oss/loki",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-08",
   "latest_release": "v4.0.0-rc.7",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "readme_chars": 8813,
   "readme_hash": "374e8f3b6f31",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 53,
+    "gain7": 20,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 66.5,
+    "total": 63.2,
     "trending_days_30": 1,
-    "velocity": 0.4
+    "velocity": 0.31
   },
   "stars": {
     "2026-12-08": 29417,
@@ -77,7 +77,8 @@
     "2026-12-26": 29685,
     "2026-12-27": 29693,
     "2026-12-28": 29694,
-    "2026-12-29": 29697
+    "2026-12-29": 29697,
+    "2026-12-30": 29689
   },
   "topics": [
     "cloudnative",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 8495,
+  "forks": 8498,
   "full_name": "gohugoio/hugo",
   "homepage": "https://gohugo.io",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-24",
   "latest_release": "v0.173.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-28",
+  "pushed_at": "2026-12-29",
   "readme_chars": 7652,
   "readme_hash": "beb59bbd3e04",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 158,
+    "gain7": 135,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 70.3,
+    "total": 69.8,
     "trending_days_30": 1,
-    "velocity": 0.51
+    "velocity": 0.5
   },
   "stars": {
     "2026-12-24": 90993,
@@ -63,7 +63,8 @@
     "2026-12-26": 91054,
     "2026-12-27": 91077,
     "2026-12-28": 91096,
-    "2026-12-29": 91106
+    "2026-12-29": 91106,
+    "2026-12-30": 91109
   },
   "topics": [
     "blog-engine",

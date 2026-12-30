@@ -12,30 +12,30 @@
 
 | 日期 | 总 Tokens | 花费 (¥) |
 |---|---|---|
+| 2026-12-30 | 24,937 | ¥0.0580 |
 | 2026-12-29 | 9,040 | ¥0.0194 |
 | 2026-12-28 | 35,911 | ¥0.0773 |
 | 2026-12-27 | 36,636 | ¥0.0829 |
 | 2026-12-26 | 27,450 | ¥0.0652 |
 | 2026-12-25 | 43,104 | ¥0.0949 |
 | 2026-12-24 | 42,844 | ¥0.0894 |
-| 2026-12-23 | 34,964 | ¥0.0751 |
 
-> 累计已记录 317 次 DeepSeek 分类，共消耗 1,325,169 tokens，合计费用 ¥2.9781（另有 221 个早期分类未记录接口 usage）。
+> 累计已记录 323 次 DeepSeek 分类，共消耗 1,350,106 tokens，合计费用 ¥3.0361（另有 221 个早期分类未记录接口 usage）。
 
-**本周增速 Top 10**（2026-12-29 更新，共收录 462 个，[查看全部分类](docs/index.md)）
+**本周增速 Top 10**（2026-12-30 更新，共收录 466 个，[查看全部分类](docs/index.md)）
 
 | 项目 | 简介 | 分类 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 221.3k | +18.1k | 100 |  |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 一个零 unsafe、带类型化效应与值语义的安全系统编程语言，配套自举编译器。 | 开发工具/CLI工具 | CLI工具 | C | 20.9k | +18.1k | 78 |  |
-| [fursonek/smooth](https://github.com/fursonek/smooth) | 用 Rust 编写的 Windows 11 桌面壳，替代任务栏、开始菜单与 Alt+Tab。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 11.2k | +17.6k | 82 |  |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 83.9k | +14.6k | 86 |  |
-| [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | 用 Rust 重写 Windows 任务栏、文件管理器与搜索的轻量桌面壳。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 19.6k | +11.6k | 80 |  |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 42.6k | +10.8k | 98 |  |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 把文字需求变成2D游戏角色、动作、地图乃至可玩浏览器游戏的 Agent 技能集。 | AI/Agent | 其他 | Python | 11.7k | +9.6k | 82 |  |
-| [yetone/alma](https://github.com/yetone/alma) | 管理多个 AI 编程 agent 的跨平台桌面与移动 GUI 客户端 | AI/Agent | 桌面应用 | Go | 7.9k | +8.9k | 76 |  |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 为 AI 编程助手提供 UI/UX 设计知识与设计系统生成能力的技能。 | AI/Agent | CLI工具 | Python | 175.2k | +8.7k | 92 |  |
-| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 抓取网站流量后用 AI 生成类型化 API 客户端 | 开发工具/CLI工具 | CLI工具 | Python | 14.9k | +8.3k | 91 |  |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 一个零 unsafe、带类型化效应与值语义的安全系统编程语言，配套自举编译器。 | 开发工具/CLI工具 | CLI工具 | C | 24.9k | +20.2k | 78 |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 224.2k | +18.2k | 100 |  |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 用 Rust 编写的 Windows 11 桌面壳，替代任务栏、开始菜单与 Alt+Tab。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 12.5k | +15.5k | 81 |  |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 85.2k | +14.3k | 86 |  |
+| [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | 用 Rust 重写 Windows 任务栏、文件管理器与搜索的轻量桌面壳。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 20.4k | +11.0k | 80 |  |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 把文字需求变成2D游戏角色、动作、地图乃至可玩浏览器游戏的 Agent 技能集。 | AI/Agent | 其他 | Python | 13.8k | +11.0k | 83 |  |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 44.3k | +10.9k | 98 |  |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 用代码而非界面制作影片的工具，将建模、路径追踪、合成、剪辑与混音整合在一个 CLI 中。 | 多媒体/音视频 | CLI工具 | C | 7.1k | +8.8k | 83 |  |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 自托管 AI 多智能体渗透测试平台，用真实工具执行并保留证据。 | 安全/安全工具 | 自托管服务 | Go | 58.7k | +8.6k | 84 |  |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | AI/Agent | 桌面应用 | TypeScript | 117.5k | +8.4k | 86 |  |
 
 <!-- radar:end -->
 

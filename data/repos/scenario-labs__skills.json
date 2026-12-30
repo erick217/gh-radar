@@ -19,7 +19,7 @@
   "archived": false,
   "contributors": 17,
   "created_at": "2026-08-12",
-  "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+  "description": "Skills that teach AI agents to make production-ready images, video, audio, and 3D through the Scenario MCP: pick the right model, price before spending, keep characters and brands consistent. Plus expert tools that drive Blender, Maya, ZBrush, 3ds Max, Photoshop, After Effects, Unreal, Unity, Godot, and Roblox Studio.",
   "details_at": "2026-12-26",
   "first_seen": "2026-11-05",
   "fork": false,
@@ -36,19 +36,17 @@
   "readme_hash": "0740d1c2c282",
   "score": {
     "excluded": null,
-    "flags": [
-      "单日暴涨"
-    ],
-    "gain7": 325,
+    "flags": [],
+    "gain7": 231,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.07,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 56.9,
+    "total": 71.6,
     "trending_days_30": 1,
-    "velocity": 0.58
+    "velocity": 0.55
   },
   "stars": {
     "2026-11-05": 2635,
@@ -99,13 +97,12 @@
     "2026-12-26": 6107,
     "2026-12-27": 6127,
     "2026-12-28": 6151,
-    "2026-12-29": 6186
+    "2026-12-29": 6186,
+    "2026-12-30": 6211
   },
   "topics": [
-    "3d-models",
     "agent-skills",
     "ai-agents",
-    "ai-art",
     "blender",
     "claude-code",
     "claude-skills",
@@ -113,11 +110,13 @@
     "game-assets",
     "game-development",
     "generative-ai",
+    "godot",
     "image-generation",
     "maya",
     "mcp",
-    "model-context-protocol",
-    "skills-sh",
+    "photoshop",
+    "roblox",
+    "text-to-speech",
     "unity",
     "unreal-engine",
     "video-generation",

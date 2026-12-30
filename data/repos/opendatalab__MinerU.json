@@ -32,41 +32,43 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-27",
   "fork": false,
-  "forks": 7181,
+  "forks": 7205,
   "full_name": "opendatalab/MinerU",
   "homepage": "https://opendatalab.github.io/MinerU/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "latest_release": "mineru-4.5.6-released",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "readme_chars": 29386,
   "readme_hash": "a6db63717f32",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3213,
-    "gain7_source": "trending-daily",
+    "gain7": 6111,
+    "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.36,
+    "persistence": 0.58,
     "practical": 1.0,
-    "total": 80.7,
-    "trending_days_30": 3,
-    "velocity": 0.82
+    "total": 87.4,
+    "trending_days_30": 4,
+    "velocity": 0.88
   },
   "stars": {
     "2026-12-27": 86567,
     "2026-12-28": 87601,
-    "2026-12-29": 88725
+    "2026-12-29": 88725,
+    "2026-12-30": 89186
   },
   "topics": [
     "ai4science",
     "document-analysis",
     "docx",
     "extract-data",
+    "iwork",
     "layout-analysis",
     "ocr",
     "parser",
@@ -78,6 +80,7 @@
     "pdf-parser",
     "pptx",
     "python",
+    "wps",
     "xlsx"
   ],
   "trending": {
@@ -89,6 +92,9 @@
     },
     "2026-12-29": {
       "daily": 1071
+    },
+    "2026-12-30": {
+      "weekly": 3455
     }
   },
   "url": "https://github.com/opendatalab/MinerU"

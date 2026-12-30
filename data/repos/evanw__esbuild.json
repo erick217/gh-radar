@@ -32,7 +32,7 @@
   "details_at": "2026-12-24",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 1451,
+  "forks": 1448,
   "full_name": "evanw/esbuild",
   "homepage": "https://esbuild.github.io/",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 76,
+    "gain7": 58,
     "gain7_source": "snapshot-partial",
     "health": 0.6,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 57.8,
+    "total": 56.8,
     "trending_days_30": 1,
-    "velocity": 0.44
+    "velocity": 0.41
   },
   "stars": {
     "2026-12-24": 40360,
@@ -63,7 +63,8 @@
     "2026-12-26": 40398,
     "2026-12-27": 40406,
     "2026-12-28": 40413,
-    "2026-12-29": 40414
+    "2026-12-29": 40414,
+    "2026-12-30": 40410
   },
   "topics": [
     "bundler",

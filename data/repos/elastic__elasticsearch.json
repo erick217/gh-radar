@@ -32,7 +32,7 @@
   "details_at": "2026-12-29",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 26102,
+  "forks": 26103,
   "full_name": "elastic/elasticsearch",
   "homepage": "https://www.elastic.co/products/elasticsearch",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-10",
   "latest_release": "v9.5.9",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "readme_chars": 10268,
   "readme_hash": "c6a71154d964",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 48,
+    "gain7": 24,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 69.0,
+    "total": 66.6,
     "trending_days_30": 3,
-    "velocity": 0.39
+    "velocity": 0.33
   },
   "stars": {
     "2026-12-08": 79003,
@@ -77,7 +77,8 @@
     "2026-12-26": 79609,
     "2026-12-27": 79661,
     "2026-12-28": 79678,
-    "2026-12-29": 79688
+    "2026-12-29": 79688,
+    "2026-12-30": 79683
   },
   "topics": [
     "elasticsearch",

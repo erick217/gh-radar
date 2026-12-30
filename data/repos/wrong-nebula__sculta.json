@@ -32,12 +32,12 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 3170,
+  "forks": 3223,
   "full_name": "wrong-nebula/sculta",
   "homepage": null,
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "latest_release": "v0.5.1",
   "license": "MIT",
   "pushed_at": "2026-12-29",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5973,
+    "gain7": 5775,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 81.7,
+    "total": 81.6,
     "trending_days_30": 0,
-    "velocity": 0.88
+    "velocity": 0.87
   },
   "stars": {
     "2026-12-04": 5270,
@@ -81,7 +81,8 @@
     "2026-12-26": 38760,
     "2026-12-27": 39760,
     "2026-12-28": 40757,
-    "2026-12-29": 41470
+    "2026-12-29": 41470,
+    "2026-12-30": 42122
   },
   "topics": [
     "3d",

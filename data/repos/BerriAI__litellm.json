@@ -32,7 +32,7 @@
   "details_at": "2026-12-25",
   "first_seen": "2026-12-25",
   "fork": false,
-  "forks": 14514,
+  "forks": 14551,
   "full_name": "BerriAI/litellm",
   "homepage": "https://docs.litellm.ai/docs/",
   "install_hint": true,
@@ -40,29 +40,30 @@
   "last_seen": "2026-12-26",
   "latest_release": "v1.115.1",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "readme_chars": 41205,
   "readme_hash": "1816dd881404",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 828,
+    "gain7": 734,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 77.5,
+    "total": 77.1,
     "trending_days_30": 2,
-    "velocity": 0.68
+    "velocity": 0.67
   },
   "stars": {
     "2026-12-25": 65863,
     "2026-12-26": 66113,
     "2026-12-27": 66201,
     "2026-12-28": 66268,
-    "2026-12-29": 66336
+    "2026-12-29": 66336,
+    "2026-12-30": 66387
   },
   "topics": [
     "ai-gateway",

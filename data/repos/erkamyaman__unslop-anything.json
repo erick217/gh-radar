@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 459,
+  "forks": 460,
   "full_name": "erkamyaman/unslop-anything",
   "homepage": "https://unslop-anything.dev",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-08",
   "latest_release": "v4.0.0",
   "license": "MIT",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "readme_chars": 19158,
   "readme_hash": "ea197ad2fa0b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 364,
+    "gain7": 296,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.9,
+    "total": 71.1,
     "trending_days_30": 0,
-    "velocity": 0.6
+    "velocity": 0.57
   },
   "stars": {
     "2026-12-04": 2660,
@@ -81,7 +81,8 @@
     "2026-12-26": 5253,
     "2026-12-27": 5292,
     "2026-12-28": 5345,
-    "2026-12-29": 5382
+    "2026-12-29": 5382,
+    "2026-12-30": 5404
   },
   "topics": [
     "accessibility",

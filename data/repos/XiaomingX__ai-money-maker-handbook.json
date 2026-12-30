@@ -28,10 +28,10 @@
   "contributors": 2,
   "created_at": "2024-11-12",
   "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-  "details_at": "2026-12-23",
+  "details_at": "2026-12-30",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 1256,
+  "forks": 1264,
   "full_name": "XiaomingX/ai-money-maker-handbook",
   "homepage": "https://mp.jobleap4u.com/",
   "install_hint": false,
@@ -39,22 +39,22 @@
   "last_seen": "2026-12-10",
   "latest_release": null,
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "readme_chars": 5325,
   "readme_hash": "a269515d4106",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 384,
+    "gain7": 357,
     "gain7_source": "snapshot",
     "health": 0.55,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 0.6,
-    "total": 55.6,
+    "total": 55.3,
     "trending_days_30": 2,
-    "velocity": 0.6
+    "velocity": 0.59
   },
   "stars": {
     "2026-12-09": 9348,
@@ -75,7 +75,8 @@
     "2026-12-26": 14002,
     "2026-12-27": 14049,
     "2026-12-28": 14095,
-    "2026-12-29": 14146
+    "2026-12-29": 14146,
+    "2026-12-30": 14180
   },
   "topics": [
     "awesome",

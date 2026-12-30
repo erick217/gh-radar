@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 331,
+    "gain7": 228,
     "gain7_source": "snapshot",
     "health": 0.85,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 63.8,
+    "total": 62.5,
     "trending_days_30": 0,
-    "velocity": 0.59
+    "velocity": 0.55
   },
   "stars": {
     "2026-12-17": 2562,
@@ -69,7 +69,8 @@
     "2026-12-26": 3005,
     "2026-12-27": 3016,
     "2026-12-28": 3047,
-    "2026-12-29": 3078
+    "2026-12-29": 3078,
+    "2026-12-30": 3090
   },
   "topics": [
     "amd",

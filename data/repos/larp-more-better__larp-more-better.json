@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-30",
+    "category": "其他/其他",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 v0.9.1 可下载压缩包、启动器和分步安装说明，用户可自备合法游戏文件后直接运行。",
+    "summary": "让 Xbox Series (GDK) 游戏在 Windows x64 上运行的兼容翻译运行时",
+    "tags": [
+      "游戏兼容",
+      "Xbox",
+      "Windows",
+      "运行时",
+      "Rust"
+    ],
+    "usage": {
+      "completion_tokens": 441,
+      "cost_cny": 0.00525,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 848,
+      "prompt_tokens": 1488,
+      "reasoning_tokens": 349,
+      "total_tokens": 1929
+    }
+  },
+  "archived": false,
+  "contributors": 2,
+  "created_at": "2026-12-10",
+  "description": "",
+  "details_at": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "fork": false,
+  "forks": 272,
+  "full_name": "larp-more-better/larp-more-better",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Rust",
+  "last_seen": "2026-12-30",
+  "latest_release": "v0.9.1",
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-26",
+  "readme_chars": 2250,
+  "readme_hash": "c7d934331942",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1006,
+    "gain7_source": "age",
+    "health": 0.85,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.8,
+    "total": 64.7,
+    "trending_days_30": 0,
+    "velocity": 0.7
+  },
+  "stars": {
+    "2026-12-30": 2874
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/larp-more-better/larp-more-better"
+}

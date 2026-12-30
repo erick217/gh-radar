@@ -32,7 +32,7 @@
   "details_at": "2026-12-29",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 178,
+  "forks": 183,
   "full_name": "ibelick/skills",
   "homepage": "https://ibelick.com/skills",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 175,
+    "gain7": 131,
     "gain7_source": "snapshot",
     "health": 0.55,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 58.0,
+    "total": 57.0,
     "trending_days_30": 0,
-    "velocity": 0.52
+    "velocity": 0.49
   },
   "stars": {
     "2026-12-08": 2678,
@@ -77,7 +77,8 @@
     "2026-12-26": 3822,
     "2026-12-27": 3839,
     "2026-12-28": 3862,
-    "2026-12-29": 3882
+    "2026-12-29": 3882,
+    "2026-12-30": 3897
   },
   "topics": [
     "skills"

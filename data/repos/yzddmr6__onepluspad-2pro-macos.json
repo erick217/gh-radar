@@ -32,7 +32,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-27",
   "fork": false,
-  "forks": 422,
+  "forks": 466,
   "full_name": "yzddmr6/onepluspad-2pro-macos",
   "homepage": null,
   "install_hint": false,
@@ -46,21 +46,22 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 816,
-    "gain7_source": "age",
+    "gain7": 2259,
+    "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.15,
+    "persistence": 0.3,
     "practical": 0.8,
-    "total": 67.7,
+    "total": 74.3,
     "trending_days_30": 0,
-    "velocity": 0.68
+    "velocity": 0.78
   },
   "stars": {
     "2026-12-27": 2786,
     "2026-12-28": 3182,
-    "2026-12-29": 3496
+    "2026-12-29": 3496,
+    "2026-12-30": 3754
   },
   "topics": [
     "macos",

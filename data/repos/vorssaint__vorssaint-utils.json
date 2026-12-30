@@ -20,10 +20,10 @@
   "contributors": 315,
   "created_at": "2026-06-12",
   "description": "Free and open-source macOS menu bar toolkit.",
-  "details_at": "2026-12-23",
+  "details_at": "2026-12-30",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 2226,
+  "forks": 2311,
   "full_name": "vorssaint/vorssaint-utils",
   "homepage": "https://vorssaint.com",
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 779,
+    "gain7": 788,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 74.5,
+    "total": 74.6,
     "trending_days_30": 0,
     "velocity": 0.67
   },
@@ -90,7 +90,8 @@
     "2026-12-14": 38727,
     "2026-12-15": 38803,
     "2026-12-16": 38961,
-    "2026-12-23": 39740
+    "2026-12-23": 39740,
+    "2026-12-30": 40528
   },
   "topics": [
     "alt-tab",

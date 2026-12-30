@@ -17,36 +17,36 @@
     ]
   },
   "archived": false,
-  "contributors": 76,
+  "contributors": 82,
   "created_at": "2025-11-16",
   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-  "details_at": "2026-12-19",
+  "details_at": "2026-12-30",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 7944,
+  "forks": 8166,
   "full_name": "pbakaus/impeccable",
   "homepage": "https://impeccable.style",
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-11-08",
-  "latest_release": "ext-v1.5.6",
+  "last_seen": "2026-12-30",
+  "latest_release": "engine-v0.1.58",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-23",
-  "readme_chars": 20494,
-  "readme_hash": "a07340665244",
+  "pushed_at": "2026-12-29",
+  "readme_chars": 20781,
+  "readme_hash": "576784eec267",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2724,
+    "gain7": 3454,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.3,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 79.0,
-    "trending_days_30": 0,
-    "velocity": 0.8
+    "total": 81.2,
+    "trending_days_30": 1,
+    "velocity": 0.82
   },
   "stars": {
     "2026-10-29": 94463,
@@ -98,7 +98,8 @@
     "2026-12-20": 128613,
     "2026-12-21": 128993,
     "2026-12-22": 129412,
-    "2026-12-23": 129865
+    "2026-12-23": 129865,
+    "2026-12-30": 133319
   },
   "topics": [
     "agent-skills",
@@ -144,6 +145,9 @@
     },
     "2026-11-08": {
       "weekly": 7623
+    },
+    "2026-12-30": {
+      "daily": 561
     }
   },
   "url": "https://github.com/pbakaus/impeccable"

@@ -32,12 +32,12 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-26",
   "fork": false,
-  "forks": 1217,
+  "forks": 1370,
   "full_name": "fursonek/smooth",
   "homepage": null,
   "install_hint": false,
   "language": "Rust",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "latest_release": "v0.5.0",
   "license": "GPL-3.0",
   "pushed_at": "2026-12-29",
@@ -46,22 +46,23 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 17579,
+    "gain7": 15458,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 81.5,
+    "total": 81.1,
     "trending_days_30": 0,
-    "velocity": 0.99
+    "velocity": 0.97
   },
   "stars": {
     "2026-12-26": 3647,
     "2026-12-27": 6877,
     "2026-12-28": 9525,
-    "2026-12-29": 11181
+    "2026-12-29": 11181,
+    "2026-12-30": 12480
   },
   "topics": [],
   "trending": {},

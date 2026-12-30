@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2026-12-30",
+    "category": "AI/模型训练与微调",
+    "form": "模型或数据集",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已开源4B模型权重、训练数据与PyRUA执行框架，并提供快速开始及仿真/真机部署脚本。",
+    "summary": "开源4B多模态具身基础模型，理解物理世界并执行长程机器人操作。",
+    "tags": [
+      "多模态",
+      "具身智能",
+      "机器人控制",
+      "基础模型",
+      "开源权重"
+    ],
+    "usage": {
+      "completion_tokens": 622,
+      "cost_cny": 0.013394,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 4196,
+      "prompt_tokens": 4836,
+      "reasoning_tokens": 525,
+      "total_tokens": 5458
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-12-18",
+  "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+  "details_at": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "fork": false,
+  "forks": 4,
+  "full_name": "Taichu-AI/ZDTaichu5.1-4B",
+  "homepage": "https://taichu-ai.github.io/ZDTaichu5.1-4B/",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-30",
+  "latest_release": null,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-25",
+  "readme_chars": 25360,
+  "readme_hash": "ab1e10d9e9ea",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1697,
+    "gain7_source": "age",
+    "health": 0.4,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 59.3,
+    "trending_days_30": 0,
+    "velocity": 0.75
+  },
+  "stars": {
+    "2026-12-30": 2909
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+}

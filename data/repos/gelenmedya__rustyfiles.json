@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 1570,
+  "forks": 1631,
   "full_name": "gelenmedya/rustyfiles",
   "homepage": "https://rustyfiles.com",
   "install_hint": true,
@@ -40,13 +40,13 @@
   "last_seen": "2026-12-06",
   "latest_release": "v1.3.5-beta.1",
   "license": "MIT",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "readme_chars": 47023,
   "readme_hash": "1e8e7a4defb4",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 7692,
+    "gain7": 7576,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -81,7 +81,8 @@
     "2026-12-26": 22305,
     "2026-12-27": 23576,
     "2026-12-28": 24756,
-    "2026-12-29": 25839
+    "2026-12-29": 25839,
+    "2026-12-30": 26847
   },
   "topics": [
     "archive-manager",

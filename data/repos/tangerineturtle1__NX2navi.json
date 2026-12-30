@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 354,
+  "forks": 353,
   "full_name": "tangerineturtle1/NX2navi",
   "homepage": null,
   "install_hint": false,
@@ -90,7 +90,8 @@
     "2026-12-26": 4326,
     "2026-12-27": 4324,
     "2026-12-28": 4323,
-    "2026-12-29": 4320
+    "2026-12-29": 4320,
+    "2026-12-30": 4319
   },
   "topics": [],
   "trending": {},

@@ -34,6 +34,7 @@
   "fork": false,
   "forks": 4,
   "full_name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+  "gone": true,
   "homepage": null,
   "install_hint": false,
   "language": null,
@@ -44,7 +45,7 @@
   "readme_chars": 285,
   "readme_hash": "e490cf254ce4",
   "score": {
-    "excluded": null,
+    "excluded": "仓库已不可访问",
     "flags": [
       "新建且仅 1 名贡献者"
     ],

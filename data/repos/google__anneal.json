@@ -29,7 +29,7 @@
   "contributors": 4,
   "created_at": "2026-11-24",
   "description": "Formal verification for Rust programs in Lean 4",
-  "details_at": "2026-12-24",
+  "details_at": "2026-12-31",
   "first_seen": "2026-12-10",
   "fork": false,
   "forks": 167,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 96,
+    "gain7": 84,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.6,
-    "total": 59.2,
+    "total": 58.7,
     "trending_days_30": 0,
-    "velocity": 0.46
+    "velocity": 0.45
   },
   "stars": {
     "2026-12-10": 2870,
@@ -76,7 +76,8 @@
     "2026-12-27": 4884,
     "2026-12-28": 4897,
     "2026-12-29": 4913,
-    "2026-12-30": 4922
+    "2026-12-30": 4922,
+    "2026-12-31": 4934
   },
   "topics": [
     "formal-verification",

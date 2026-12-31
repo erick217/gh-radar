@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 605,
+  "forks": 610,
   "full_name": "sarpstar/cinecode",
   "homepage": "https://x.com/sarpstar",
   "install_hint": true,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 101,
+    "gain7": 106,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 59.8,
+    "total": 60.0,
     "trending_days_30": 0,
     "velocity": 0.47
   },
@@ -92,7 +92,8 @@
     "2026-12-27": 3654,
     "2026-12-28": 3667,
     "2026-12-29": 3678,
-    "2026-12-30": 3698
+    "2026-12-30": 3698,
+    "2026-12-31": 3735
   },
   "topics": [],
   "trending": {},

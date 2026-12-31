@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-19",
   "fork": false,
-  "forks": 1117,
+  "forks": 1124,
   "full_name": "fastrepl/anarlog",
   "homepage": "https://anarlog.so",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-30",
   "latest_release": "desktop_v2.0.22",
   "license": "MIT",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 21812,
   "readme_hash": "9fb53cbd6cba",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1966,
+    "gain7": 1609,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 91.8,
+    "total": 91.1,
     "trending_days_30": 12,
-    "velocity": 0.77
+    "velocity": 0.75
   },
   "stars": {
     "2026-12-19": 10682,
@@ -69,7 +69,8 @@
     "2026-12-27": 14725,
     "2026-12-28": 15011,
     "2026-12-29": 15232,
-    "2026-12-30": 15397
+    "2026-12-30": 15397,
+    "2026-12-31": 15474
   },
   "topics": [
     "ai-notetaker",

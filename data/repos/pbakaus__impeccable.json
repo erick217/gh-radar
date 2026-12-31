@@ -23,30 +23,30 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 8166,
+  "forks": 8217,
   "full_name": "pbakaus/impeccable",
   "homepage": "https://impeccable.style",
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "latest_release": "engine-v0.1.58",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-31",
   "readme_chars": 20781,
   "readme_hash": "576784eec267",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3454,
+    "gain7": 4447,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.37,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 81.2,
-    "trending_days_30": 1,
-    "velocity": 0.82
+    "total": 83.5,
+    "trending_days_30": 2,
+    "velocity": 0.85
   },
   "stars": {
     "2026-10-29": 94463,
@@ -99,7 +99,8 @@
     "2026-12-21": 128993,
     "2026-12-22": 129412,
     "2026-12-23": 129865,
-    "2026-12-30": 133319
+    "2026-12-30": 133319,
+    "2026-12-31": 134312
   },
   "topics": [
     "agent-skills",
@@ -148,6 +149,9 @@
     },
     "2026-12-30": {
       "daily": 561
+    },
+    "2026-12-31": {
+      "daily": 1065
     }
   },
   "url": "https://github.com/pbakaus/impeccable"

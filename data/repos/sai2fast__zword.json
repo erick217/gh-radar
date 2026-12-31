@@ -32,12 +32,12 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-13",
   "fork": false,
-  "forks": 929,
+  "forks": 944,
   "full_name": "sai2fast/zword",
   "homepage": "https://zword.to/",
   "install_hint": true,
   "language": "Rust",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "latest_release": "v0.2.6",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-28",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1687,
+    "gain7": 1188,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 69.8,
+    "total": 68.5,
     "trending_days_30": 0,
-    "velocity": 0.75
+    "velocity": 0.71
   },
   "stars": {
     "2026-12-13": 2737,
@@ -74,7 +74,8 @@
     "2026-12-27": 6759,
     "2026-12-28": 6977,
     "2026-12-29": 7172,
-    "2026-12-30": 7291
+    "2026-12-30": 7291,
+    "2026-12-31": 7406
   },
   "topics": [],
   "trending": {},

@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-28",
   "fork": false,
-  "forks": 574,
+  "forks": 575,
   "full_name": "Kianuni/Erosion-CN",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 254,
+    "gain7": 233,
     "gain7_source": "snapshot",
     "health": 0.85,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 62.8,
+    "total": 62.5,
     "trending_days_30": 0,
-    "velocity": 0.56
+    "velocity": 0.55
   },
   "stars": {
     "2026-11-28": 2951,
@@ -85,7 +85,8 @@
     "2026-12-27": 3913,
     "2026-12-28": 3944,
     "2026-12-29": 3996,
-    "2026-12-30": 4019
+    "2026-12-30": 4019,
+    "2026-12-31": 4045
   },
   "topics": [
     "apple-intelligence",

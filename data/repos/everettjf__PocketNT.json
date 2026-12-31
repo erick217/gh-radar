@@ -1,0 +1,80 @@
+{
+  "ai": {
+    "at": "2026-12-31",
+    "category": "其他/其他",
+    "form": "移动应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布可下载的 APK 与安装文档；在 Android 上无需 root 即可安装使用，属于可直接获取的完整使用方式",
+    "summary": "在 Android 上用用户态 NT 内核直接运行 Windows 程序，无需虚拟机",
+    "tags": [
+      "Android",
+      "Windows兼容",
+      "NT内核",
+      "ARM64",
+      "x86转译"
+    ],
+    "usage": {
+      "completion_tokens": 624,
+      "cost_cny": 0.011972,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3477,
+      "prompt_tokens": 4117,
+      "reasoning_tokens": 532,
+      "total_tokens": 4741
+    }
+  },
+  "archived": false,
+  "contributors": 32,
+  "created_at": "2026-12-26",
+  "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+  "details_at": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "fork": false,
+  "forks": 233,
+  "full_name": "everettjf/PocketNT",
+  "homepage": "https://pocketnt.com",
+  "install_hint": false,
+  "language": "C++",
+  "last_seen": "2026-12-31",
+  "latest_release": "v0.5.2",
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-31",
+  "readme_chars": 12843,
+  "readme_hash": "233ad8b6e68b",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 3654,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 77.0,
+    "trending_days_30": 0,
+    "velocity": 0.83
+  },
+  "stars": {
+    "2026-12-31": 3654
+  },
+  "topics": [
+    "android",
+    "arm64",
+    "compatibility-layer",
+    "direct3d",
+    "emulation",
+    "kernel",
+    "nt-kernel",
+    "vulkan",
+    "windows",
+    "windows-11",
+    "windows-on-arm",
+    "x64",
+    "x86"
+  ],
+  "trending": {},
+  "url": "https://github.com/everettjf/PocketNT"
+}

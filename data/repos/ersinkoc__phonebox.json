@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-18",
   "fork": false,
-  "forks": 1986,
+  "forks": 2004,
   "full_name": "ersinkoc/phonebox",
   "homepage": "https://ersinkoc.github.io/phonebox/",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1736,
+    "gain7": 1863,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 77.4,
+    "total": 77.6,
     "trending_days_30": 0,
-    "velocity": 0.75
+    "velocity": 0.76
   },
   "stars": {
     "2026-11-18": 2853,
@@ -94,7 +94,8 @@
     "2026-12-27": 20075,
     "2026-12-28": 20428,
     "2026-12-29": 20741,
-    "2026-12-30": 21034
+    "2026-12-30": 21034,
+    "2026-12-31": 21339
   },
   "topics": [
     "ai-coding",

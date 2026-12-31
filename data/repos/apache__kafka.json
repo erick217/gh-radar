@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 1843,
+  "contributors": 1848,
   "created_at": "2011-08-15",
   "description": "Apache Kafka - A distributed event streaming platform",
-  "details_at": "2026-12-24",
+  "details_at": "2026-12-31",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 15828,
+  "forks": 15833,
   "full_name": "apache/kafka",
   "homepage": "https://kafka.apache.org/",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-24",
   "latest_release": null,
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-30",
-  "readme_chars": 14713,
-  "readme_hash": "5133a48d03d3",
+  "pushed_at": "2026-12-31",
+  "readme_chars": 14728,
+  "readme_hash": "f41fe6dea8d4",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 76,
-    "gain7_source": "snapshot-partial",
+    "gain7": 69,
+    "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 60.3,
+    "total": 59.9,
     "trending_days_30": 1,
-    "velocity": 0.44
+    "velocity": 0.43
   },
   "stars": {
     "2026-12-24": 34505,
@@ -64,7 +64,8 @@
     "2026-12-27": 34551,
     "2026-12-28": 34563,
     "2026-12-29": 34575,
-    "2026-12-30": 34570
+    "2026-12-30": 34570,
+    "2026-12-31": 34574
   },
   "topics": [
     "java",

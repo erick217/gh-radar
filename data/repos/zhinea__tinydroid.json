@@ -1,0 +1,77 @@
+{
+  "ai": {
+    "at": "2026-12-31",
+    "category": "移动与桌面/移动开发",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供Windows/Linux可执行文件和浏览器版本，支持adb调试，文档完整且可运行多数开源应用。",
+    "summary": "用50MB内存运行Android 11应用的轻量兼容层，无需虚拟机。",
+    "tags": [
+      "Android",
+      "模拟器",
+      "轻量",
+      "Rust",
+      "adb"
+    ],
+    "usage": {
+      "completion_tokens": 541,
+      "cost_cny": 0.00865,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2148,
+      "prompt_tokens": 2788,
+      "reasoning_tokens": 456,
+      "total_tokens": 3329
+    }
+  },
+  "archived": false,
+  "contributors": 22,
+  "created_at": "2026-12-28",
+  "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+  "details_at": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "fork": false,
+  "forks": 436,
+  "full_name": "zhinea/tinydroid",
+  "homepage": "https://tinydroid.biome.id",
+  "install_hint": false,
+  "language": "Rust",
+  "last_seen": "2026-12-31",
+  "latest_release": "v0.11.5",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-31",
+  "readme_chars": 7220,
+  "readme_hash": "edcc1985e5c5",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 3966,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 1.0,
+    "total": 77.3,
+    "trending_days_30": 0,
+    "velocity": 0.84
+  },
+  "stars": {
+    "2026-12-31": 3966
+  },
+  "topics": [
+    "adb",
+    "android",
+    "android-emulator",
+    "arm64",
+    "emulator",
+    "jit",
+    "lightweight",
+    "low-memory",
+    "rust",
+    "webassembly"
+  ],
+  "trending": {},
+  "url": "https://github.com/zhinea/tinydroid"
+}

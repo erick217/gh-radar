@@ -31,7 +31,7 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 1264,
+  "forks": 1267,
   "full_name": "XiaomingX/ai-money-maker-handbook",
   "homepage": "https://mp.jobleap4u.com/",
   "install_hint": false,
@@ -39,22 +39,22 @@
   "last_seen": "2026-12-10",
   "latest_release": null,
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 5325,
   "readme_hash": "a269515d4106",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 357,
+    "gain7": 314,
     "gain7_source": "snapshot",
     "health": 0.55,
-    "included": true,
+    "included": false,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 0.6,
-    "total": 55.3,
+    "total": 54.9,
     "trending_days_30": 2,
-    "velocity": 0.59
+    "velocity": 0.58
   },
   "stars": {
     "2026-12-09": 9348,
@@ -76,7 +76,8 @@
     "2026-12-27": 14049,
     "2026-12-28": 14095,
     "2026-12-29": 14146,
-    "2026-12-30": 14180
+    "2026-12-30": 14180,
+    "2026-12-31": 14206
   },
   "topics": [
     "awesome",

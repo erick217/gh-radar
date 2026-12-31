@@ -32,7 +32,7 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 2633,
+  "forks": 2651,
   "full_name": "langbot-app/LangBot",
   "homepage": "https://space.langbot.app/cloud",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1284,
+    "gain7": 1382,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 90.3,
+    "total": 90.6,
     "trending_days_30": 11,
-    "velocity": 0.72
+    "velocity": 0.73
   },
   "stars": {
     "2026-12-09": 20299,
@@ -77,7 +77,8 @@
     "2026-12-27": 27342,
     "2026-12-28": 27561,
     "2026-12-29": 27782,
-    "2026-12-30": 27980
+    "2026-12-30": 27980,
+    "2026-12-31": 28185
   },
   "topics": [
     "agent",

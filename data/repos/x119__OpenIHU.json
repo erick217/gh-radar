@@ -32,7 +32,7 @@
   "details_at": "2026-12-25",
   "first_seen": "2026-12-25",
   "fork": false,
-  "forks": 72,
+  "forks": 73,
   "full_name": "x119/OpenIHU",
   "homepage": null,
   "install_hint": false,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 216,
+    "gain7": 206,
     "gain7_source": "snapshot-partial",
     "health": 0.4,
     "included": false,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.2,
-    "total": 40.4,
+    "total": 40.2,
     "trending_days_30": 1,
     "velocity": 0.54
   },
@@ -63,7 +63,8 @@
     "2026-12-27": 318,
     "2026-12-28": 355,
     "2026-12-29": 391,
-    "2026-12-30": 421
+    "2026-12-30": 421,
+    "2026-12-31": 444
   },
   "topics": [],
   "trending": {

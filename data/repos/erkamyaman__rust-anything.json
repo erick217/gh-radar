@@ -28,11 +28,11 @@
   "archived": false,
   "contributors": 153,
   "created_at": "2026-11-16",
-  "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+  "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "details_at": "2026-12-26",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 1588,
+  "forks": 1597,
   "full_name": "erkamyaman/rust-anything",
   "homepage": "https://rustanything.ai",
   "install_hint": true,
@@ -40,13 +40,13 @@
   "last_seen": "2026-12-15",
   "latest_release": "v6.4.0",
   "license": "MIT",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 27973,
   "readme_hash": "a7c6c51fcc75",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 723,
+    "gain7": 726,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -55,7 +55,7 @@
     "practical": 1.0,
     "total": 74.3,
     "trending_days_30": 0,
-    "velocity": 0.66
+    "velocity": 0.67
   },
   "stars": {
     "2026-11-19": 3958,
@@ -93,7 +93,8 @@
     "2026-12-27": 18501,
     "2026-12-28": 18593,
     "2026-12-29": 18689,
-    "2026-12-30": 18819
+    "2026-12-30": 18819,
+    "2026-12-31": 18931
   },
   "topics": [
     "agent-skills",

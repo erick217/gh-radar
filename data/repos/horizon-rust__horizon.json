@@ -23,7 +23,7 @@
   "details_at": "2026-12-29",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 2760,
+  "forks": 2786,
   "full_name": "horizon-rust/horizon",
   "homepage": "https://playhorizon.dev",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-12-23",
   "latest_release": "launcher@0.2.153",
   "license": "LGPL-3.0",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 7050,
   "readme_hash": "c96bf6c7bd64",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 503,
+    "gain7": 427,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.65,
     "practical": 1.0,
-    "total": 80.0,
+    "total": 79.4,
     "trending_days_30": 5,
-    "velocity": 0.63
+    "velocity": 0.61
   },
   "stars": {
     "2026-10-29": 4068,
@@ -89,7 +89,8 @@
     "2026-12-27": 16169,
     "2026-12-28": 16224,
     "2026-12-29": 16280,
-    "2026-12-30": 16335
+    "2026-12-30": 16335,
+    "2026-12-31": 16415
   },
   "topics": [
     "game-engine",

@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 2848,
+  "forks": 2849,
   "full_name": "dream-num/univer",
   "homepage": "https://univer.ai",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 69,
+    "gain7": 54,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.44,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 68.8,
-    "trending_days_30": 2,
-    "velocity": 0.43
+    "total": 66.6,
+    "trending_days_30": 1,
+    "velocity": 0.4
   },
   "stars": {
     "2026-11-14": 24350,
@@ -98,7 +98,8 @@
     "2026-12-27": 32781,
     "2026-12-28": 32786,
     "2026-12-29": 32788,
-    "2026-12-30": 32807
+    "2026-12-30": 32807,
+    "2026-12-31": 32810
   },
   "topics": [
     "board",

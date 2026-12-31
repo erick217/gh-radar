@@ -32,7 +32,7 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-30",
   "fork": false,
-  "forks": 623,
+  "forks": 652,
   "full_name": "shinyobjectz/raea",
   "homepage": "https://renderanything.ai",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-30",
   "latest_release": "v0.3.0",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 7489,
   "readme_hash": "e505639ba3e5",
   "score": {
@@ -58,7 +58,8 @@
     "velocity": 0.69
   },
   "stars": {
-    "2026-12-30": 8382
+    "2026-12-30": 8382,
+    "2026-12-31": 8852
   },
   "topics": [
     "3d",

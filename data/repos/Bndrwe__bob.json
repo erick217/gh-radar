@@ -32,12 +32,12 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-21",
   "fork": false,
-  "forks": 481,
+  "forks": 508,
   "full_name": "Bndrwe/bob",
   "homepage": "https://github.com/bndrwe/bob/releases/latest",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "latest_release": "v1.3.3",
   "license": "MIT",
   "pushed_at": "2026-12-30",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1847,
+    "gain7": 1726,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 77.6,
+    "total": 77.3,
     "trending_days_30": 0,
-    "velocity": 0.76
+    "velocity": 0.75
   },
   "stars": {
     "2026-12-21": 2544,
@@ -67,7 +67,8 @@
     "2026-12-27": 4297,
     "2026-12-28": 4455,
     "2026-12-29": 4678,
-    "2026-12-30": 5056
+    "2026-12-30": 5056,
+    "2026-12-31": 5328
   },
   "topics": [
     "3d",

@@ -1,0 +1,85 @@
+{
+  "ai": {
+    "at": "2026-12-31",
+    "category": "多媒体/音视频",
+    "form": "模型或数据集",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布可下载权重与 pip 包，提供 Python API、CLI、Web Demo 及 vLLM 部署方案，文档完整。",
+    "summary": "开源多语言 TTS 模型，支持语音设计、声音克隆与 48kHz 实时流式合成。",
+    "tags": [
+      "TTS",
+      "语音合成",
+      "声音克隆",
+      "多语言",
+      "开源模型"
+    ],
+    "usage": {
+      "completion_tokens": 356,
+      "cost_cny": 0.010536,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3831,
+      "prompt_tokens": 4471,
+      "reasoning_tokens": 255,
+      "total_tokens": 4827
+    }
+  },
+  "archived": false,
+  "contributors": 31,
+  "created_at": "2025-09-16",
+  "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+  "details_at": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "fork": false,
+  "forks": 5305,
+  "full_name": "OpenBMB/VoxCPM",
+  "homepage": "https://voxcpm.com",
+  "install_hint": true,
+  "language": "Python",
+  "last_seen": "2026-12-31",
+  "latest_release": "2.0.3",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-11-09",
+  "readme_chars": 41867,
+  "readme_hash": "ced2beba0c96",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1485,
+    "gain7_source": "trending-daily",
+    "health": 0.8,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 70.2,
+    "trending_days_30": 1,
+    "velocity": 0.74
+  },
+  "stars": {
+    "2026-12-31": 46967
+  },
+  "topics": [
+    "audio",
+    "deeplearning",
+    "minicpm",
+    "multilingual",
+    "python",
+    "pytorch",
+    "speech",
+    "speech-synthesis",
+    "text-to-speech",
+    "tts",
+    "tts-model",
+    "voice-cloning",
+    "voice-design",
+    "voxcpm"
+  ],
+  "trending": {
+    "2026-12-31": {
+      "daily": 495
+    }
+  },
+  "url": "https://github.com/OpenBMB/VoxCPM"
+}

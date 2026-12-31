@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 367,
+  "contributors": 370,
   "created_at": "2026-03-02",
   "description": "The open-source app everyone uses to manage agents at work",
-  "details_at": "2026-12-24",
+  "details_at": "2026-12-31",
   "first_seen": "2026-11-03",
   "fork": false,
-  "forks": 20711,
+  "forks": 20930,
   "full_name": "paperclipai/paperclip",
   "homepage": "https://paperclip.ing",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-03",
   "latest_release": "v2026.1221.0",
   "license": "MIT",
-  "pushed_at": "2026-12-24",
-  "readme_chars": 35676,
-  "readme_hash": "5d13f10ecbc4",
+  "pushed_at": "2026-12-31",
+  "readme_chars": 35644,
+  "readme_hash": "962997af6e38",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1393,
+    "gain7": 1777,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 76.6,
+    "total": 77.4,
     "trending_days_30": 0,
-    "velocity": 0.73
+    "velocity": 0.76
   },
   "stars": {
     "2026-11-03": 110594,
@@ -89,7 +89,8 @@
     "2026-12-15": 121937,
     "2026-12-16": 122307,
     "2026-12-17": 122634,
-    "2026-12-24": 124027
+    "2026-12-24": 124027,
+    "2026-12-31": 125804
   },
   "topics": [
     "acpx",

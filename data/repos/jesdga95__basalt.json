@@ -32,7 +32,7 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 1934,
+  "forks": 1981,
   "full_name": "jesdga95/basalt",
   "homepage": "https://basaltllm.com",
   "install_hint": true,
@@ -40,13 +40,13 @@
   "last_seen": "2026-12-20",
   "latest_release": "v0.11.0",
   "license": "MIT",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 16350,
   "readme_hash": "4e14deda4285",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1612,
+    "gain7": 1608,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -79,7 +79,8 @@
     "2026-12-27": 10306,
     "2026-12-28": 10588,
     "2026-12-29": 10858,
-    "2026-12-30": 11078
+    "2026-12-30": 11078,
+    "2026-12-31": 11296
   },
   "topics": [
     "blackwell",

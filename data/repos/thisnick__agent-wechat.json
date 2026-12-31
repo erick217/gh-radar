@@ -28,19 +28,19 @@
   "archived": false,
   "contributors": 21,
   "created_at": "2026-02-01",
-  "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+  "description": "Paused. Updates: thisnick.me/updates",
   "details_at": "2026-12-29",
   "first_seen": "2026-12-29",
   "fork": false,
-  "forks": 2232,
+  "forks": 2351,
   "full_name": "thisnick/agent-wechat",
-  "homepage": "https://thisnick.github.io/agent-wechat/",
+  "homepage": "https://thisnick.me/updates/?from=github",
   "install_hint": true,
-  "language": "Rust",
-  "last_seen": "2026-12-30",
+  "language": "HTML",
+  "last_seen": "2026-12-31",
   "latest_release": "v4.18.0",
   "license": "MIT",
-  "pushed_at": "2026-12-28",
+  "pushed_at": "2026-12-30",
   "readme_chars": 9337,
   "readme_hash": "c946b4ef47d1",
   "score": {
@@ -51,15 +51,16 @@
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.29,
+    "persistence": 0.36,
     "practical": 1.0,
-    "total": 81.3,
-    "trending_days_30": 2,
+    "total": 82.7,
+    "trending_days_30": 3,
     "velocity": 0.87
   },
   "stars": {
     "2026-12-29": 4432,
-    "2026-12-30": 5545
+    "2026-12-30": 5545,
+    "2026-12-31": 5820
   },
   "topics": [],
   "trending": {
@@ -68,6 +69,9 @@
     },
     "2026-12-30": {
       "daily": 1877
+    },
+    "2026-12-31": {
+      "daily": 1024
     }
   },
   "url": "https://github.com/thisnick/agent-wechat"

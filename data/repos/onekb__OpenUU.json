@@ -32,7 +32,7 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 294,
+  "forks": 295,
   "full_name": "onekb/OpenUU",
   "homepage": "https://openuu.1kb.ren",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-19",
   "latest_release": "v0.13.1",
   "license": "MIT",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 39540,
   "readme_hash": "057e31651d9b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 205,
+    "gain7": 223,
     "gain7_source": "snapshot",
     "health": 0.85,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 66.1,
+    "total": 66.4,
     "trending_days_30": 0,
-    "velocity": 0.54
+    "velocity": 0.55
   },
   "stars": {
     "2026-12-16": 2986,
@@ -71,7 +71,8 @@
     "2026-12-27": 3390,
     "2026-12-28": 3426,
     "2026-12-29": 3461,
-    "2026-12-30": 3485
+    "2026-12-30": 3485,
+    "2026-12-31": 3516
   },
   "topics": [],
   "trending": {},

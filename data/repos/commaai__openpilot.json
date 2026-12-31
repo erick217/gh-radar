@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 762,
+  "contributors": 764,
   "created_at": "2016-11-24",
   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-  "details_at": "2026-12-24",
+  "details_at": "2026-12-31",
   "first_seen": "2026-12-17",
   "fork": false,
-  "forks": 11747,
+  "forks": 11757,
   "full_name": "commaai/openpilot",
   "homepage": "https://comma.ai/openpilot",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-25",
   "latest_release": "v1.0",
   "license": "MIT",
-  "pushed_at": "2026-12-30",
-  "readme_chars": 8018,
-  "readme_hash": "00b020011fb1",
+  "pushed_at": "2026-12-31",
+  "readme_chars": 7671,
+  "readme_hash": "9e6081d881f2",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 352,
+    "gain7": 292,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.72,
     "practical": 1.0,
-    "total": 80.1,
+    "total": 79.5,
     "trending_days_30": 6,
-    "velocity": 0.59
+    "velocity": 0.57
   },
   "stars": {
     "2026-12-17": 65146,
@@ -70,7 +70,8 @@
     "2026-12-27": 66844,
     "2026-12-28": 66887,
     "2026-12-29": 66918,
-    "2026-12-30": 66949
+    "2026-12-30": 66949,
+    "2026-12-31": 66979
   },
   "topics": [
     "advanced-driver-assistance-systems",

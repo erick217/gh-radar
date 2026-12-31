@@ -32,7 +32,7 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-21",
   "fork": false,
-  "forks": 15478,
+  "forks": 15541,
   "full_name": "debpalash/VoiceStudio",
   "homepage": "https://voicestudio.sh",
   "install_hint": true,
@@ -40,13 +40,13 @@
   "last_seen": "2026-12-22",
   "latest_release": "v0.6.4-beta.3",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 32583,
   "readme_hash": "a055d18e22e9",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3645,
+    "gain7": 3649,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -67,7 +67,8 @@
     "2026-12-27": 136190,
     "2026-12-28": 136752,
     "2026-12-29": 137420,
-    "2026-12-30": 137986
+    "2026-12-30": 137986,
+    "2026-12-31": 138512
   },
   "topics": [
     "ai",

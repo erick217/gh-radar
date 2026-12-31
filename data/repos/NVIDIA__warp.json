@@ -32,7 +32,7 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-28",
   "fork": false,
-  "forks": 884,
+  "forks": 890,
   "full_name": "NVIDIA/warp",
   "homepage": "https://nvidia.github.io/warp/stable/",
   "install_hint": true,
@@ -40,27 +40,28 @@
   "last_seen": "2026-12-29",
   "latest_release": "v1.20.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 25247,
   "readme_hash": "b6d8af7f4590",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2040,
-    "gain7_source": "trending-daily",
+    "gain7": 1531,
+    "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.29,
+    "persistence": 0.44,
     "practical": 1.0,
-    "total": 77.7,
+    "total": 79.7,
     "trending_days_30": 2,
-    "velocity": 0.77
+    "velocity": 0.74
   },
   "stars": {
     "2026-12-28": 8347,
     "2026-12-29": 8864,
-    "2026-12-30": 8964
+    "2026-12-30": 8964,
+    "2026-12-31": 9003
   },
   "topics": [
     "cuda",

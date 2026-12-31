@@ -32,7 +32,7 @@
   "details_at": "2026-12-29",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 3322,
+  "forks": 3328,
   "full_name": "jackwener/OpenCLI",
   "homepage": "https://opencli.build/",
   "install_hint": true,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-14",
   "latest_release": "v2.2.0",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "readme_chars": 26368,
   "readme_hash": "6d1e30d6932f",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 232,
+    "gain7": 226,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 74.5,
+    "total": 74.4,
     "trending_days_30": 3,
     "velocity": 0.55
   },
@@ -78,7 +78,8 @@
     "2026-12-27": 33844,
     "2026-12-28": 33886,
     "2026-12-29": 33915,
-    "2026-12-30": 33963
+    "2026-12-30": 33963,
+    "2026-12-31": 33989
   },
   "topics": [
     "agent-browser",

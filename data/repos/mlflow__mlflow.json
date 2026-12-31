@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 1321,
+  "contributors": 1325,
   "created_at": "2018-06-05",
   "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-  "details_at": "2026-12-24",
+  "details_at": "2026-12-31",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 6870,
+  "forks": 6877,
   "full_name": "mlflow/mlflow",
   "homepage": "https://mlflow.org",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-30",
   "latest_release": "model-catalog/latest",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 33513,
   "readme_hash": "3010ef089884",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1252,
-    "gain7_source": "snapshot-partial",
+    "gain7": 1094,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.72,
     "practical": 1.0,
-    "total": 84.6,
+    "total": 84.1,
     "trending_days_30": 6,
-    "velocity": 0.72
+    "velocity": 0.71
   },
   "stars": {
     "2026-12-24": 29821,
@@ -64,7 +64,8 @@
     "2026-12-27": 30562,
     "2026-12-28": 30676,
     "2026-12-29": 30818,
-    "2026-12-30": 30894
+    "2026-12-30": 30894,
+    "2026-12-31": 30915
   },
   "topics": [
     "agentops",

@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 853,
+  "contributors": 856,
   "created_at": "2017-05-03",
   "description": "Data validation using Python type hints",
-  "details_at": "2026-12-24",
+  "details_at": "2026-12-31",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 3447,
+  "forks": 3446,
   "full_name": "pydantic/pydantic",
   "homepage": "https://pydantic.dev/docs/validation",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 286,
-    "gain7_source": "snapshot-partial",
+    "gain7": 263,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 72.4,
+    "total": 72.1,
     "trending_days_30": 1,
-    "velocity": 0.57
+    "velocity": 0.56
   },
   "stars": {
     "2026-12-24": 30312,
@@ -64,7 +64,8 @@
     "2026-12-27": 30499,
     "2026-12-28": 30522,
     "2026-12-29": 30538,
-    "2026-12-30": 30557
+    "2026-12-30": 30557,
+    "2026-12-31": 30575
   },
   "topics": [
     "hints",

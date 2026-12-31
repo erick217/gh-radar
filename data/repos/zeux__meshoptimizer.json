@@ -32,7 +32,7 @@
   "details_at": "2026-12-29",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 837,
+  "forks": 845,
   "full_name": "zeux/meshoptimizer",
   "homepage": "https://meshoptimizer.org/",
   "install_hint": false,
@@ -40,13 +40,13 @@
   "last_seen": "2026-12-08",
   "latest_release": "v1.3",
   "license": "MIT",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "readme_chars": 107483,
   "readme_hash": "0b0ba24bb621",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 158,
+    "gain7": 159,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -78,7 +78,8 @@
     "2026-12-27": 9709,
     "2026-12-28": 9733,
     "2026-12-29": 9758,
-    "2026-12-30": 9771
+    "2026-12-30": 9771,
+    "2026-12-31": 9795
   },
   "topics": [
     "compression",

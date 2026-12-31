@@ -33,6 +33,7 @@
   "fork": false,
   "forks": 11,
   "full_name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+  "gone": true,
   "homepage": "https://dchai.in/g/github.com/sn",
   "install_hint": false,
   "language": null,
@@ -43,7 +44,7 @@
   "readme_chars": 16960,
   "readme_hash": "adca5a5145e5",
   "score": {
-    "excluded": null,
+    "excluded": "仓库已不可访问",
     "flags": [],
     "gain7": 1915,
     "gain7_source": "age",

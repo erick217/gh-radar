@@ -1,0 +1,91 @@
+{
+  "ai": {
+    "at": "2026-12-31",
+    "category": "AI/Agent",
+    "form": "资源列表",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "技能以 Markdown 组织并可通过插件安装到 Claude Code/Cursor 等代理，已有持续发布版本，MIT 许可，附使用说明与工具接入文档。",
+    "summary": "为 Claude Code 等 AI 编程代理提供营销技能库，覆盖 SEO、文案、转化优化与增长。",
+    "tags": [
+      "Claude Code",
+      "Agent Skills",
+      "营销",
+      "SEO",
+      "增长"
+    ],
+    "usage": {
+      "completion_tokens": 274,
+      "cost_cny": 0.00885,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3316,
+      "prompt_tokens": 3956,
+      "reasoning_tokens": 172,
+      "total_tokens": 4230
+    }
+  },
+  "archived": false,
+  "contributors": 147,
+  "created_at": "2026-01-15",
+  "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+  "details_at": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "fork": false,
+  "forks": 10505,
+  "full_name": "coreyhaines31/marketingskills",
+  "homepage": "https://marketing-skills.com",
+  "install_hint": true,
+  "language": "JavaScript",
+  "last_seen": "2026-12-31",
+  "latest_release": "v2.14.66",
+  "license": "MIT",
+  "pushed_at": "2026-12-29",
+  "readme_chars": 27818,
+  "readme_hash": "4c1be3ff3b81",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 939,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 73.6,
+    "trending_days_30": 1,
+    "velocity": 0.69
+  },
+  "stars": {
+    "2026-12-31": 70182
+  },
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-seo",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "codex",
+    "content-marketing",
+    "conversion-rate-optimization",
+    "copywriting",
+    "cursor",
+    "email-marketing",
+    "generative-engine-optimization",
+    "growth-marketing",
+    "marketing",
+    "marketing-automation",
+    "saas-marketing",
+    "seo",
+    "skill-md"
+  ],
+  "trending": {
+    "2026-12-31": {
+      "daily": 313
+    }
+  },
+  "url": "https://github.com/coreyhaines31/marketingskills"
+}

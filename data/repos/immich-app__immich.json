@@ -31,7 +31,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-20",
   "fork": false,
-  "forks": 8141,
+  "forks": 8154,
   "full_name": "immich-app/immich",
   "homepage": "https://immich.app",
   "install_hint": false,
@@ -39,13 +39,13 @@
   "last_seen": "2026-12-28",
   "latest_release": "v4.0.1",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 5534,
   "readme_hash": "dc54449ebfcf",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1127,
+    "gain7": 1115,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -67,7 +67,8 @@
     "2026-12-27": 124347,
     "2026-12-28": 124549,
     "2026-12-29": 124691,
-    "2026-12-30": 124785
+    "2026-12-30": 124785,
+    "2026-12-31": 124902
   },
   "topics": [
     "backup-tool",

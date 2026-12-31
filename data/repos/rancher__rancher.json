@@ -40,22 +40,22 @@
   "last_seen": "2026-12-10",
   "latest_release": "v2.15.5",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 3863,
   "readme_hash": "402c6df1c82a",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 14,
+    "gain7": 10,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 64.8,
+    "total": 63.7,
     "trending_days_30": 3,
-    "velocity": 0.27
+    "velocity": 0.24
   },
   "stars": {
     "2026-12-08": 26137,
@@ -78,7 +78,8 @@
     "2026-12-27": 26498,
     "2026-12-28": 26504,
     "2026-12-29": 26507,
-    "2026-12-30": 26504
+    "2026-12-30": 26504,
+    "2026-12-31": 26499
   },
   "topics": [
     "cattle",

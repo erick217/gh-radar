@@ -32,7 +32,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-13",
   "fork": false,
-  "forks": 2784,
+  "forks": 2797,
   "full_name": "AlexsJones/llmfit",
   "homepage": null,
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-15",
   "latest_release": "v1.1.27",
   "license": "MIT",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 15053,
   "readme_hash": "9228397abd37",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 287,
+    "gain7": 318,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 75.2,
+    "total": 75.6,
     "trending_days_30": 3,
-    "velocity": 0.57
+    "velocity": 0.58
   },
   "stars": {
     "2026-12-13": 40032,
@@ -74,7 +74,8 @@
     "2026-12-27": 42010,
     "2026-12-28": 42048,
     "2026-12-29": 42087,
-    "2026-12-30": 42136
+    "2026-12-30": 42136,
+    "2026-12-31": 42211
   },
   "topics": [
     "gguf",

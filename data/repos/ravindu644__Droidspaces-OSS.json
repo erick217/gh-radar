@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 376,
+  "forks": 378,
   "full_name": "ravindu644/Droidspaces-OSS",
   "homepage": "https://www.droidspaces.org",
   "install_hint": false,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-05",
   "latest_release": "v7.6.0",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "readme_chars": 8743,
   "readme_hash": "17cf05a561d5",
   "score": {
@@ -81,7 +81,8 @@
     "2026-12-27": 3833,
     "2026-12-28": 3845,
     "2026-12-29": 3854,
-    "2026-12-30": 3867
+    "2026-12-30": 3867,
+    "2026-12-31": 3877
   },
   "topics": [
     "android",

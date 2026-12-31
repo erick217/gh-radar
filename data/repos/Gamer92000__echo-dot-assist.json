@@ -32,29 +32,29 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-26",
   "fork": false,
-  "forks": 413,
+  "forks": 425,
   "full_name": "Gamer92000/echo-dot-assist",
   "homepage": null,
   "install_hint": false,
   "language": "C",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "latest_release": "v2026.12.26.000052-beta",
   "license": "MIT",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 23458,
   "readme_hash": "9d858fcf97ca",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1293,
+    "gain7": 1235,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.58,
     "practical": 0.4,
-    "total": 68.5,
-    "trending_days_30": 3,
+    "total": 69.8,
+    "trending_days_30": 4,
     "velocity": 0.72
   },
   "stars": {
@@ -62,7 +62,8 @@
     "2026-12-27": 4100,
     "2026-12-28": 4256,
     "2026-12-29": 4438,
-    "2026-12-30": 4591
+    "2026-12-30": 4591,
+    "2026-12-31": 4734
   },
   "topics": [
     "assist",
@@ -82,6 +83,9 @@
     },
     "2026-12-30": {
       "weekly": 1641
+    },
+    "2026-12-31": {
+      "weekly": 1662
     }
   },
   "url": "https://github.com/Gamer92000/echo-dot-assist"

@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-28",
   "fork": false,
-  "forks": 302,
+  "forks": 307,
   "full_name": "RMvdesi/obsidian-prism",
   "homepage": "https://github.com/RMvdesi/obsidian-prism#readme",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 277,
+    "gain7": 255,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 70.9,
+    "total": 70.6,
     "trending_days_30": 0,
-    "velocity": 0.57
+    "velocity": 0.56
   },
   "stars": {
     "2026-11-28": 3044,
@@ -85,7 +85,8 @@
     "2026-12-27": 6331,
     "2026-12-28": 6352,
     "2026-12-29": 6392,
-    "2026-12-30": 6431
+    "2026-12-30": 6431,
+    "2026-12-31": 6457
   },
   "topics": [
     "antigravity",

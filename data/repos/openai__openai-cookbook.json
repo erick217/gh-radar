@@ -32,7 +32,7 @@
   "details_at": "2026-12-29",
   "first_seen": "2026-12-15",
   "fork": false,
-  "forks": 13258,
+  "forks": 13260,
   "full_name": "openai/openai-cookbook",
   "homepage": "https://cookbook.openai.com",
   "install_hint": false,
@@ -40,13 +40,13 @@
   "last_seen": "2026-12-15",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-31",
   "readme_chars": 3255,
   "readme_hash": "057c1ab297b3",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 186,
+    "gain7": 189,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
@@ -72,7 +72,8 @@
     "2026-12-27": 78762,
     "2026-12-28": 78792,
     "2026-12-29": 78813,
-    "2026-12-30": 78838
+    "2026-12-30": 78838,
+    "2026-12-31": 78867
   },
   "topics": [
     "chatgpt",

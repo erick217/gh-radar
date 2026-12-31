@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-18",
   "fork": false,
-  "forks": 10039,
+  "forks": 10051,
   "full_name": "jingyaogong/minimind",
   "homepage": "https://jingyaogong.github.io/minimind",
   "install_hint": true,
@@ -46,15 +46,15 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 334,
+    "gain7": 347,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.44,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 74.3,
-    "trending_days_30": 2,
+    "total": 73.1,
+    "trending_days_30": 1,
     "velocity": 0.59
   },
   "stars": {
@@ -94,7 +94,8 @@
     "2026-12-27": 77915,
     "2026-12-28": 77971,
     "2026-12-29": 78031,
-    "2026-12-30": 78070
+    "2026-12-30": 78070,
+    "2026-12-31": 78125
   },
   "topics": [
     "artificial-intelligence",

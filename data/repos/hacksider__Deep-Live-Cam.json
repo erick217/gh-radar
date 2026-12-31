@@ -32,30 +32,30 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 14978,
+  "forks": 14994,
   "full_name": "hacksider/Deep-Live-Cam",
   "homepage": "https://deeplivecam.net/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "latest_release": "2.9",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-31",
   "readme_chars": 18354,
   "readme_hash": "f2fe2eaa66c1",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2416,
+    "gain7": 2092,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.72,
+    "persistence": 0.79,
     "practical": 1.0,
-    "total": 86.9,
-    "trending_days_30": 6,
-    "velocity": 0.79
+    "total": 87.8,
+    "trending_days_30": 7,
+    "velocity": 0.77
   },
   "stars": {
     "2026-12-23": 100940,
@@ -65,7 +65,8 @@
     "2026-12-27": 102515,
     "2026-12-28": 102768,
     "2026-12-29": 103068,
-    "2026-12-30": 103356
+    "2026-12-30": 103356,
+    "2026-12-31": 103635
   },
   "topics": [
     "ai",
@@ -105,6 +106,9 @@
     },
     "2026-12-30": {
       "weekly": 2906
+    },
+    "2026-12-31": {
+      "weekly": 2399
     }
   },
   "url": "https://github.com/hacksider/Deep-Live-Cam"

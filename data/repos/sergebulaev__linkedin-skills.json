@@ -32,12 +32,12 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-27",
   "fork": false,
-  "forks": 1219,
+  "forks": 1233,
   "full_name": "sergebulaev/linkedin-skills",
   "homepage": "https://cccrafts.ai",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "latest_release": "v1.1.33",
   "license": "MIT",
   "pushed_at": "2026-12-29",
@@ -46,22 +46,23 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4769,
+    "gain7": 3916,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 86.5,
-    "trending_days_30": 4,
-    "velocity": 0.86
+    "total": 87.2,
+    "trending_days_30": 5,
+    "velocity": 0.84
   },
   "stars": {
     "2026-12-27": 7430,
     "2026-12-28": 8358,
     "2026-12-29": 9200,
-    "2026-12-30": 9474
+    "2026-12-30": 9474,
+    "2026-12-31": 9668
   },
   "topics": [
     "agent-skill",
@@ -97,6 +98,9 @@
     },
     "2026-12-30": {
       "weekly": 2594
+    },
+    "2026-12-31": {
+      "weekly": 2790
     }
   },
   "url": "https://github.com/sergebulaev/linkedin-skills"

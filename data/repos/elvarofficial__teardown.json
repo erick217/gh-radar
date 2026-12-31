@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-12",
   "fork": false,
-  "forks": 807,
+  "forks": 810,
   "full_name": "elvarofficial/teardown",
   "homepage": null,
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 208,
+    "gain7": 229,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 49.9,
+    "total": 50.2,
     "trending_days_30": 0,
-    "velocity": 0.54
+    "velocity": 0.55
   },
   "stars": {
     "2026-11-12": 3228,
@@ -91,7 +91,8 @@
     "2026-12-27": 5503,
     "2026-12-28": 5531,
     "2026-12-29": 5582,
-    "2026-12-30": 5607
+    "2026-12-30": 5607,
+    "2026-12-31": 5646
   },
   "topics": [],
   "trending": {},

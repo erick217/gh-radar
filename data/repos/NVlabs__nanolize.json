@@ -32,12 +32,12 @@
   "details_at": "2026-12-25",
   "first_seen": "2026-12-25",
   "fork": false,
-  "forks": 373,
+  "forks": 382,
   "full_name": "NVlabs/nanolize",
   "homepage": "https://nvlabs.github.io/nanolize/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "latest_release": null,
   "license": "Apache-2.0",
   "pushed_at": "2026-12-30",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2549,
+    "gain7": 2303,
     "gain7_source": "snapshot-partial",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.2,
+    "total": 70.9,
     "trending_days_30": 0,
-    "velocity": 0.79
+    "velocity": 0.78
   },
   "stars": {
     "2026-12-25": 2712,
@@ -63,7 +63,8 @@
     "2026-12-27": 3835,
     "2026-12-28": 4194,
     "2026-12-29": 4415,
-    "2026-12-30": 4533
+    "2026-12-30": 4533,
+    "2026-12-31": 4686
   },
   "topics": [
     "ai-agents",

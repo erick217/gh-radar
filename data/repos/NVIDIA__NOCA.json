@@ -32,30 +32,30 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 1318,
+  "forks": 1372,
   "full_name": "NVIDIA/NOCA",
   "homepage": "https://docs.nvidia.com/noca/docs/overview",
   "install_hint": false,
   "language": "Python",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "latest_release": "v0.0.2",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-31",
   "readme_chars": 18181,
   "readme_hash": "bcc8ecab2ff2",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5114,
+    "gain7": 3602,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 86.8,
-    "trending_days_30": 4,
-    "velocity": 0.86
+    "total": 86.9,
+    "trending_days_30": 5,
+    "velocity": 0.83
   },
   "stars": {
     "2026-12-23": 9566,
@@ -65,7 +65,8 @@
     "2026-12-27": 13442,
     "2026-12-28": 13781,
     "2026-12-29": 14156,
-    "2026-12-30": 14680
+    "2026-12-30": 14680,
+    "2026-12-31": 15081
   },
   "topics": [],
   "trending": {
@@ -80,6 +81,9 @@
     },
     "2026-12-30": {
       "weekly": 7007
+    },
+    "2026-12-31": {
+      "weekly": 4788
     }
   },
   "url": "https://github.com/NVIDIA/NOCA"

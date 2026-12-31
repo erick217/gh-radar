@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 2729,
+  "contributors": 2792,
   "created_at": "2016-03-20",
   "description": "A collective list of free APIs",
-  "details_at": "2026-12-24",
+  "details_at": "2026-12-31",
   "first_seen": "2026-11-02",
   "fork": false,
-  "forks": 57687,
+  "forks": 58096,
   "full_name": "public-apis/public-apis",
   "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2026-11-02",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2026-12-21",
-  "readme_chars": 447830,
-  "readme_hash": "0c8ff2d54d83",
+  "pushed_at": "2026-12-27",
+  "readme_chars": 462984,
+  "readme_hash": "a2378c103d42",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 841,
+    "gain7": 1344,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 67.3,
+    "total": 69.0,
     "trending_days_30": 0,
-    "velocity": 0.68
+    "velocity": 0.73
   },
   "stars": {
     "2026-11-02": 495052,
@@ -90,7 +90,8 @@
     "2026-12-15": 504863,
     "2026-12-16": 505086,
     "2026-12-17": 505282,
-    "2026-12-24": 506123
+    "2026-12-24": 506123,
+    "2026-12-31": 507467
   },
   "topics": [
     "api",

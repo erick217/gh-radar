@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 2789,
+  "forks": 2795,
   "full_name": "Infisical/infisical",
   "homepage": "https://infisical.com",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-14",
   "latest_release": "v0.167.31",
   "license": "NOASSERTION",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 20190,
   "readme_hash": "03a480b524d9",
   "score": {
@@ -82,7 +82,8 @@
     "2026-12-28": 34534,
     "2026-12-29": 34559,
     "2026-12-30": 34577,
-    "2026-12-31": 34603
+    "2026-12-31": 34603,
+    "2027-01-01": 34624
   },
   "topics": [
     "acme",

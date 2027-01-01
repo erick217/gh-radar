@@ -32,7 +32,7 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 1372,
+  "forks": 1403,
   "full_name": "NVIDIA/NOCA",
   "homepage": "https://docs.nvidia.com/noca/docs/overview",
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3602,
+    "gain7": 2713,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.65,
     "practical": 1.0,
-    "total": 86.9,
+    "total": 85.9,
     "trending_days_30": 5,
-    "velocity": 0.83
+    "velocity": 0.8
   },
   "stars": {
     "2026-12-23": 9566,
@@ -66,7 +66,8 @@
     "2026-12-28": 13781,
     "2026-12-29": 14156,
     "2026-12-30": 14680,
-    "2026-12-31": 15081
+    "2026-12-31": 15081,
+    "2027-01-01": 15305
   },
   "topics": [],
   "trending": {

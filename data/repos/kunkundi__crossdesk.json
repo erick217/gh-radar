@@ -32,7 +32,7 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 1653,
+  "forks": 1654,
   "full_name": "kunkundi/crossdesk",
   "homepage": "https://www.crossdesk.cn",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 356,
+    "gain7": 321,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.58,
     "practical": 1.0,
-    "total": 77.4,
+    "total": 77.0,
     "trending_days_30": 4,
-    "velocity": 0.59
+    "velocity": 0.58
   },
   "stars": {
     "2026-12-07": 12237,
@@ -80,7 +80,8 @@
     "2026-12-28": 15023,
     "2026-12-29": 15074,
     "2026-12-30": 15105,
-    "2026-12-31": 15152
+    "2026-12-31": 15152,
+    "2027-01-01": 15183
   },
   "topics": [
     "cli",

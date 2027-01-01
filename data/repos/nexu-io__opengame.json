@@ -32,7 +32,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-11-29",
   "fork": false,
-  "forks": 1212,
+  "forks": 1226,
   "full_name": "nexu-io/opengame",
   "homepage": "https://open-design.ai/studio/game",
   "install_hint": true,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-24",
   "latest_release": null,
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-31",
+  "pushed_at": "2027-01-01",
   "readme_chars": 50177,
   "readme_hash": "7f5f9322217c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 645,
+    "gain7": 596,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 66.4,
+    "total": 66.1,
     "trending_days_30": 0,
     "velocity": 0.65
   },
@@ -85,7 +85,8 @@
     "2026-12-28": 7905,
     "2026-12-29": 8000,
     "2026-12-30": 8110,
-    "2026-12-31": 8215
+    "2026-12-31": 8215,
+    "2027-01-01": 8291
   },
   "topics": [
     "agent-skills",

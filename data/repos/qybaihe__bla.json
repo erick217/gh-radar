@@ -23,7 +23,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 1133,
+  "forks": 1132,
   "full_name": "qybaihe/bla",
   "homepage": "https://bla.tools",
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 251,
+    "gain7": 244,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 70.5,
+    "total": 70.4,
     "trending_days_30": 0,
     "velocity": 0.56
   },
@@ -96,7 +96,8 @@
     "2026-12-28": 9370,
     "2026-12-29": 9395,
     "2026-12-30": 9423,
-    "2026-12-31": 9455
+    "2026-12-31": 9455,
+    "2027-01-01": 9481
   },
   "topics": [
     "adversarial-ai",

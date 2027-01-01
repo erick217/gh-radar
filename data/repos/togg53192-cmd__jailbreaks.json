@@ -22,7 +22,7 @@
   "details_at": "2026-12-31",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 6870,
+  "forks": 6935,
   "full_name": "togg53192-cmd/jailbreaks",
   "homepage": null,
   "install_hint": false,
@@ -36,16 +36,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3657,
+    "gain7": 3972,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.6,
-    "total": 65.9,
+    "total": 66.2,
     "trending_days_30": 1,
-    "velocity": 0.83
+    "velocity": 0.84
   },
   "stars": {
     "2026-10-29": 8141,
@@ -94,7 +94,8 @@
     "2026-12-16": 28341,
     "2026-12-17": 28569,
     "2026-12-24": 29724,
-    "2026-12-31": 33381
+    "2026-12-31": 33381,
+    "2027-01-01": 33696
   },
   "topics": [],
   "trending": {

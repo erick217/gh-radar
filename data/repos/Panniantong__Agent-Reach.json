@@ -32,12 +32,12 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-28",
   "fork": false,
-  "forks": 11789,
+  "forks": 11840,
   "full_name": "Panniantong/Agent-Reach",
   "homepage": "https://agent-reach.ai",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "latest_release": "v1.6.3",
   "license": "MIT",
   "pushed_at": "2026-12-28",
@@ -46,22 +46,23 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 9044,
+    "gain7": 7513,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.58,
+    "persistence": 0.65,
     "practical": 1.0,
-    "total": 88.8,
-    "trending_days_30": 4,
-    "velocity": 0.92
+    "total": 89.5,
+    "trending_days_30": 5,
+    "velocity": 0.9
   },
   "stars": {
     "2026-12-28": 127593,
     "2026-12-29": 129293,
     "2026-12-30": 130759,
-    "2026-12-31": 131469
+    "2026-12-31": 131469,
+    "2027-01-01": 131886
   },
   "topics": [
     "agent-infrastructure",
@@ -95,6 +96,9 @@
     },
     "2026-12-31": {
       "weekly": 8092
+    },
+    "2027-01-01": {
+      "weekly": 8475
     }
   },
   "url": "https://github.com/Panniantong/Agent-Reach"

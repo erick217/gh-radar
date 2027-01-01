@@ -32,7 +32,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-06",
   "fork": false,
-  "forks": 8088,
+  "forks": 8109,
   "full_name": "unslothai/unsloth",
   "homepage": "https://unsloth.ai",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-15",
   "latest_release": "v0.1.942-beta",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-31",
+  "pushed_at": "2027-01-01",
   "readme_chars": 26285,
   "readme_hash": "4b809b5663e9",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1032,
+    "gain7": 1159,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.93,
     "practical": 1.0,
-    "total": 88.1,
+    "total": 88.5,
     "trending_days_30": 9,
-    "velocity": 0.7
+    "velocity": 0.71
   },
   "stars": {
     "2026-12-06": 81366,
@@ -81,7 +81,8 @@
     "2026-12-28": 85496,
     "2026-12-29": 85655,
     "2026-12-30": 85799,
-    "2026-12-31": 86105
+    "2026-12-31": 86105,
+    "2027-01-01": 86304
   },
   "topics": [
     "agent",

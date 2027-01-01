@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-04",
   "fork": false,
-  "forks": 734,
+  "forks": 743,
   "full_name": "DeadInternetStudios/100x-engineer-skill",
   "homepage": null,
   "install_hint": true,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3318,
+    "gain7": 3422,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 79.7,
+    "total": 79.8,
     "trending_days_30": 0,
     "velocity": 0.82
   },
@@ -83,7 +83,8 @@
     "2026-12-28": 10999,
     "2026-12-29": 11570,
     "2026-12-30": 12300,
-    "2026-12-31": 12738
+    "2026-12-31": 12738,
+    "2027-01-01": 13164
   },
   "topics": [
     "agent-skill",

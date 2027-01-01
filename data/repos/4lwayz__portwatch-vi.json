@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-25",
   "fork": false,
-  "forks": 305,
+  "forks": 306,
   "full_name": "4lwayz/portwatch-vi",
   "homepage": "portwatch-vi.xyz",
   "install_hint": false,
@@ -89,7 +89,8 @@
     "2026-12-28": 9247,
     "2026-12-29": 9244,
     "2026-12-30": 9242,
-    "2026-12-31": 9241
+    "2026-12-31": 9241,
+    "2027-01-01": 9241
   },
   "topics": [],
   "trending": {},

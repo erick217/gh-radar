@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2027-01-01",
+    "category": "移动与桌面/桌面应用",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "有 GPL 开源代码和 v1.1.0 发行版，提供桌面启动器与 Mod 管理，仅需自备游戏文件即可安装使用。",
+    "summary": "为 Windows 游戏提供 D3D12 画质与稳定性增强运行时，集成光追、DLSS 和帧生成，以及自定义启动器。",
+    "tags": [
+      "光线追踪",
+      "DLSS",
+      "D3D12",
+      "帧生成",
+      "Windows"
+    ],
+    "usage": {
+      "completion_tokens": 388,
+      "cost_cny": 0.010208,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3539,
+      "prompt_tokens": 4179,
+      "reasoning_tokens": 271,
+      "total_tokens": 4567
+    }
+  },
+  "archived": false,
+  "contributors": 59,
+  "created_at": "2026-12-11",
+  "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
+  "details_at": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "fork": false,
+  "forks": 265,
+  "full_name": "recompdev/tequila",
+  "homepage": null,
+  "install_hint": false,
+  "language": "HLSL",
+  "last_seen": "2027-01-01",
+  "latest_release": "v1.1.0",
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-31",
+  "readme_chars": 19504,
+  "readme_hash": "0a4781c49de3",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1060,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.8,
+    "total": 68.6,
+    "trending_days_30": 0,
+    "velocity": 0.7
+  },
+  "stars": {
+    "2027-01-01": 3181
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/recompdev/tequila"
+}

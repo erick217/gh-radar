@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 12833,
+  "forks": 12860,
   "full_name": "Alishahryar1/free-claude-code",
   "homepage": null,
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1213,
+    "gain7": 1239,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 78.9,
+    "total": 79.0,
     "trending_days_30": 2,
     "velocity": 0.72
   },
@@ -91,7 +91,8 @@
     "2026-12-28": 82445,
     "2026-12-29": 82633,
     "2026-12-30": 82821,
-    "2026-12-31": 83008
+    "2026-12-31": 83008,
+    "2027-01-01": 83148
   },
   "topics": [],
   "trending": {

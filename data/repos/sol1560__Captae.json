@@ -32,7 +32,7 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-21",
   "fork": false,
-  "forks": 310,
+  "forks": 312,
   "full_name": "sol1560/Captae",
   "homepage": null,
   "install_hint": true,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 136,
+    "gain7": 137,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -68,7 +68,8 @@
     "2026-12-28": 2670,
     "2026-12-29": 2698,
     "2026-12-30": 2733,
-    "2026-12-31": 2756
+    "2026-12-31": 2756,
+    "2027-01-01": 2769
   },
   "topics": [
     "browser-extension",

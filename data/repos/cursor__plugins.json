@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-18",
   "fork": false,
-  "forks": 3546,
+  "forks": 3631,
   "full_name": "cursor/plugins",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5910,
+    "gain7": 6424,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.86,
     "practical": 0.6,
-    "total": 77.4,
+    "total": 77.7,
     "trending_days_30": 8,
-    "velocity": 0.88
+    "velocity": 0.89
   },
   "stars": {
     "2026-11-18": 17010,
@@ -95,7 +95,8 @@
     "2026-12-28": 28184,
     "2026-12-29": 28543,
     "2026-12-30": 31218,
-    "2026-12-31": 33366
+    "2026-12-31": 33366,
+    "2027-01-01": 34068
   },
   "topics": [],
   "trending": {

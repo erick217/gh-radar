@@ -32,7 +32,7 @@
   "details_at": "2026-12-31",
   "first_seen": "2026-12-31",
   "fork": false,
-  "forks": 10505,
+  "forks": 10546,
   "full_name": "coreyhaines31/marketingskills",
   "homepage": "https://marketing-skills.com",
   "install_hint": true,
@@ -58,7 +58,8 @@
     "velocity": 0.69
   },
   "stars": {
-    "2026-12-31": 70182
+    "2026-12-31": 70182,
+    "2027-01-01": 70442
   },
   "topics": [
     "agent-skills",

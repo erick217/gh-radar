@@ -40,28 +40,29 @@
   "last_seen": "2026-12-29",
   "latest_release": "v1.20.1",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-31",
+  "pushed_at": "2027-01-01",
   "readme_chars": 25247,
   "readme_hash": "b6d8af7f4590",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1531,
+    "gain7": 1181,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 79.7,
+    "total": 78.8,
     "trending_days_30": 2,
-    "velocity": 0.74
+    "velocity": 0.71
   },
   "stars": {
     "2026-12-28": 8347,
     "2026-12-29": 8864,
     "2026-12-30": 8964,
-    "2026-12-31": 9003
+    "2026-12-31": 9003,
+    "2027-01-01": 9022
   },
   "topics": [
     "cuda",

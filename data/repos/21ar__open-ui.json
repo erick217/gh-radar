@@ -32,12 +32,12 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 756,
+  "forks": 768,
   "full_name": "21ar/open-ui",
   "homepage": "https://openui.lol/",
   "install_hint": false,
   "language": "Python",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-28",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2957,
+    "gain7": 2607,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.7,
+    "total": 71.3,
     "trending_days_30": 0,
-    "velocity": 0.81
+    "velocity": 0.79
   },
   "stars": {
     "2026-12-23": 2938,
@@ -66,7 +66,8 @@
     "2026-12-28": 5670,
     "2026-12-29": 6178,
     "2026-12-30": 6440,
-    "2026-12-31": 6768
+    "2026-12-31": 6768,
+    "2027-01-01": 6964
   },
   "topics": [],
   "trending": {},

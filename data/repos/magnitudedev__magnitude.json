@@ -32,7 +32,7 @@
   "details_at": "2026-12-29",
   "first_seen": "2026-12-08",
   "fork": false,
-  "forks": 2259,
+  "forks": 2271,
   "full_name": "magnitudedev/magnitude",
   "homepage": "https://magnitude.dev",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1506,
+    "gain7": 1373,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 90.9,
+    "total": 90.5,
     "trending_days_30": 13,
-    "velocity": 0.74
+    "velocity": 0.73
   },
   "stars": {
     "2026-12-08": 12385,
@@ -79,7 +79,8 @@
     "2026-12-28": 25780,
     "2026-12-29": 25983,
     "2026-12-30": 26159,
-    "2026-12-31": 26300
+    "2026-12-31": 26300,
+    "2027-01-01": 26429
   },
   "topics": [],
   "trending": {

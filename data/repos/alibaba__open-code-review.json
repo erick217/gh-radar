@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-14",
   "fork": false,
-  "forks": 4860,
+  "forks": 4870,
   "full_name": "alibaba/open-code-review",
   "homepage": "https://open-codereview.ai",
   "install_hint": true,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1869,
+    "gain7": 1472,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.72,
     "practical": 1.0,
-    "total": 86.0,
+    "total": 85.2,
     "trending_days_30": 6,
-    "velocity": 0.76
+    "velocity": 0.74
   },
   "stars": {
     "2026-11-14": 51248,
@@ -90,7 +90,8 @@
     "2026-12-28": 62184,
     "2026-12-29": 62299,
     "2026-12-30": 62353,
-    "2026-12-31": 62416
+    "2026-12-31": 62416,
+    "2027-01-01": 62452
   },
   "topics": [
     "agent",

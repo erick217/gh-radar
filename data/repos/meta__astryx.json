@@ -23,7 +23,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-11-08",
   "fork": false,
-  "forks": 2929,
+  "forks": 2945,
   "full_name": "meta/astryx",
   "homepage": "http://astryx.atmeta.com",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-12-27",
   "latest_release": "v0.7.36",
   "license": "MIT",
-  "pushed_at": "2026-12-31",
+  "pushed_at": "2027-01-01",
   "readme_chars": 9667,
   "readme_hash": "f6e1c27f62ff",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1232,
+    "gain7": 1039,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 79.0,
+    "total": 78.4,
     "trending_days_30": 2,
-    "velocity": 0.72
+    "velocity": 0.7
   },
   "stars": {
     "2026-11-08": 14783,
@@ -96,7 +96,8 @@
     "2026-12-28": 38094,
     "2026-12-29": 38193,
     "2026-12-30": 38286,
-    "2026-12-31": 38372
+    "2026-12-31": 38372,
+    "2027-01-01": 38428
   },
   "topics": [],
   "trending": {

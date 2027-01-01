@@ -12,30 +12,30 @@
 
 | 日期 | 总 Tokens | 花费 (¥) |
 |---|---|---|
+| 2027-01-01 | 31,926 | ¥0.0716 |
 | 2026-12-31 | 29,565 | ¥0.0683 |
 | 2026-12-30 | 24,937 | ¥0.0580 |
 | 2026-12-29 | 9,040 | ¥0.0194 |
 | 2026-12-28 | 35,911 | ¥0.0773 |
 | 2026-12-27 | 36,636 | ¥0.0829 |
 | 2026-12-26 | 27,450 | ¥0.0652 |
-| 2026-12-25 | 43,104 | ¥0.0949 |
 
-> 累计已记录 329 次 DeepSeek 分类，共消耗 1,379,671 tokens，合计费用 ¥3.1043（另有 221 个早期分类未记录接口 usage）。
+> 累计已记录 337 次 DeepSeek 分类，共消耗 1,411,597 tokens，合计费用 ¥3.1760（另有 221 个早期分类未记录接口 usage）。
 
-**本周增速 Top 10**（2026-12-31 更新，共收录 475 个，[查看全部分类](docs/index.md)）
+**本周增速 Top 10**（2027-01-01 更新，共收录 481 个，[查看全部分类](docs/index.md)）
 
 | 项目 | 简介 | 分类 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 一个零 unsafe、带类型化效应与值语义的安全系统编程语言，配套自举编译器。 | 开发工具/CLI工具 | CLI工具 | C | 30.0k | +22.0k | 78 |  |
-| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 227.0k | +18.1k | 100 |  |
-| [fursonek/smooth](https://github.com/fursonek/smooth) | 用 Rust 编写的 Windows 11 桌面壳，替代任务栏、开始菜单与 Alt+Tab。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 13.6k | +13.9k | 81 |  |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 86.5k | +13.1k | 86 |  |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 把文字需求变成2D游戏角色、动作、地图乃至可玩浏览器游戏的 Agent 技能集。 | AI/Agent | 其他 | Python | 15.2k | +10.7k | 85 |  |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 45.8k | +10.7k | 98 |  |
-| [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | 用 Rust 重写 Windows 任务栏、文件管理器与搜索的轻量桌面壳。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 21.3k | +9.3k | 79 |  |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 自主红队攻击代理，用 LLM 驱动渗透测试与攻击链执行。 | 安全/安全工具 | 自托管服务 | Python | 32.5k | +9.2k | 97 |  |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 自托管 AI 多智能体渗透测试平台，用真实工具执行并保留证据。 | 安全/安全工具 | 自托管服务 | Go | 60.2k | +9.2k | 85 |  |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 给 AI Agent 加上对小红书、B站、YouTube 等多平台内容进行搜索与读取能力的免费 CLI 工具 | AI/MCP与工具集成 | CLI工具 | Python | 131.5k | +9.0k | 89 |  |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 一个零 unsafe、带类型化效应与值语义的安全系统编程语言，配套自举编译器。 | 开发工具/CLI工具 | CLI工具 | C | 33.3k | +23.1k | 78 |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 228.8k | +16.9k | 99 |  |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 用 Rust 编写的 Windows 11 桌面壳，替代任务栏、开始菜单与 Alt+Tab。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 14.4k | +12.6k | 80 |  |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 87.8k | +11.8k | 87 |  |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 46.9k | +10.3k | 98 |  |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 把文字需求变成2D游戏角色、动作、地图乃至可玩浏览器游戏的 Agent 技能集。 | AI/Agent | 其他 | Python | 16.2k | +10.1k | 86 |  |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 自主红队攻击代理，用 LLM 驱动渗透测试与攻击链执行。 | 安全/安全工具 | 自托管服务 | Python | 33.4k | +9.7k | 97 |  |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 自托管 AI 多智能体渗透测试平台，用真实工具执行并保留证据。 | 安全/安全工具 | 自托管服务 | Go | 61.2k | +9.3k | 85 |  |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | AI/Agent | 桌面应用 | TypeScript | 119.8k | +8.4k | 86 |  |
+| [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | 用 Rust 重写 Windows 任务栏、文件管理器与搜索的轻量桌面壳。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 22.0k | +8.3k | 79 |  |
 
 <!-- radar:end -->
 

@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-12-05",
   "fork": false,
-  "forks": 2082,
+  "forks": 2086,
   "full_name": "yc-software/qm",
   "homepage": "https://labs.ycombinator.com/qm",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-07",
   "latest_release": "desktop-v0.1.16",
   "license": "MIT",
-  "pushed_at": "2026-12-31",
+  "pushed_at": "2027-01-01",
   "readme_chars": 13603,
   "readme_hash": "e0e9c022eef7",
   "score": {
@@ -82,7 +82,8 @@
     "2026-12-28": 16724,
     "2026-12-29": 16734,
     "2026-12-30": 16742,
-    "2026-12-31": 16750
+    "2026-12-31": 16750,
+    "2027-01-01": 16757
   },
   "topics": [
     "ai",

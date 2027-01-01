@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 22,
+    "gain7": 21,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 62.1,
+    "total": 61.9,
     "trending_days_30": 0,
-    "velocity": 0.32
+    "velocity": 0.31
   },
   "stars": {
     "2026-11-19": 2870,
@@ -94,7 +94,8 @@
     "2026-12-28": 3185,
     "2026-12-29": 3186,
     "2026-12-30": 3189,
-    "2026-12-31": 3195
+    "2026-12-31": 3195,
+    "2027-01-01": 3197
   },
   "topics": [
     "cli",

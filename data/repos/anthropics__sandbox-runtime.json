@@ -29,7 +29,7 @@
   "contributors": 39,
   "created_at": "2025-10-20",
   "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-  "details_at": "2026-12-25",
+  "details_at": "2027-01-01",
   "first_seen": "2026-12-25",
   "fork": false,
   "forks": 787,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 359,
-    "gain7_source": "snapshot-partial",
+    "gain7": 330,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 74.6,
+    "total": 74.3,
     "trending_days_30": 2,
     "velocity": 0.59
   },
@@ -64,7 +64,8 @@
     "2026-12-28": 8651,
     "2026-12-29": 8685,
     "2026-12-30": 8784,
-    "2026-12-31": 8815
+    "2026-12-31": 8815,
+    "2027-01-01": 8837
   },
   "topics": [],
   "trending": {

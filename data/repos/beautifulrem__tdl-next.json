@@ -32,7 +32,7 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 73,
+  "forks": 74,
   "full_name": "beautifulrem/tdl-next",
   "homepage": "https://www.npmjs.com/package/tdl-next",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 38,
+    "gain7": 29,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 63.9,
+    "total": 63.0,
     "trending_days_30": 0,
-    "velocity": 0.37
+    "velocity": 0.34
   },
   "stars": {
     "2026-12-07": 2493,
@@ -80,7 +80,8 @@
     "2026-12-28": 3104,
     "2026-12-29": 3107,
     "2026-12-30": 3113,
-    "2026-12-31": 3118
+    "2026-12-31": 3118,
+    "2027-01-01": 3120
   },
   "topics": [
     "cli",

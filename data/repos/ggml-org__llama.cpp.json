@@ -23,7 +23,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 28191,
+  "forks": 28249,
   "full_name": "ggml-org/llama.cpp",
   "homepage": "https://llama.app",
   "install_hint": true,
@@ -31,22 +31,22 @@
   "last_seen": "2026-12-06",
   "latest_release": "b13718",
   "license": "MIT",
-  "pushed_at": "2026-12-31",
+  "pushed_at": "2027-01-01",
   "readme_chars": 7221,
   "readme_hash": "a062bf224553",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 918,
+    "gain7": 858,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 76.5,
+    "total": 76.3,
     "trending_days_30": 1,
-    "velocity": 0.69
+    "velocity": 0.68
   },
   "stars": {
     "2026-11-13": 134739,
@@ -91,7 +91,8 @@
     "2026-12-28": 141009,
     "2026-12-29": 141126,
     "2026-12-30": 141245,
-    "2026-12-31": 141379
+    "2026-12-31": 141379,
+    "2027-01-01": 141477
   },
   "topics": [
     "ggml"

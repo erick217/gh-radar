@@ -32,12 +32,12 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-30",
   "fork": false,
-  "forks": 652,
+  "forks": 706,
   "full_name": "shinyobjectz/raea",
   "homepage": "https://renderanything.ai",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "latest_release": "v0.3.0",
   "license": "NOASSERTION",
   "pushed_at": "2026-12-31",
@@ -46,20 +46,21 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 885,
-    "gain7_source": "trending-daily",
+    "gain7": 2488,
+    "gain7_source": "trending-weekly",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 1.0,
-    "total": 73.4,
-    "trending_days_30": 1,
-    "velocity": 0.69
+    "total": 78.4,
+    "trending_days_30": 2,
+    "velocity": 0.79
   },
   "stars": {
     "2026-12-30": 8382,
-    "2026-12-31": 8852
+    "2026-12-31": 8852,
+    "2027-01-01": 9905
   },
   "topics": [
     "3d",
@@ -85,6 +86,10 @@
   "trending": {
     "2026-12-30": {
       "daily": 295
+    },
+    "2027-01-01": {
+      "daily": 318,
+      "weekly": 2488
     }
   },
   "url": "https://github.com/shinyobjectz/raea"

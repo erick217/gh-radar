@@ -32,7 +32,7 @@
   "details_at": "2026-12-26",
   "first_seen": "2026-11-25",
   "fork": false,
-  "forks": 448,
+  "forks": 454,
   "full_name": "imxieyi/Kernarium",
   "homepage": "https://kernarium.com",
   "install_hint": false,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 145,
+    "gain7": 146,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -89,7 +89,8 @@
     "2026-12-28": 4052,
     "2026-12-29": 4065,
     "2026-12-30": 4084,
-    "2026-12-31": 4103
+    "2026-12-31": 4103,
+    "2027-01-01": 4121
   },
   "topics": [
     "andarium",

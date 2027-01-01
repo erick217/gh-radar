@@ -32,7 +32,7 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-11-23",
   "fork": false,
-  "forks": 86,
+  "forks": 90,
   "full_name": "apex-compute/ANR",
   "homepage": "https://apexcompute.com/neural-rendering",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-10",
   "latest_release": "FG-V.B20",
   "license": null,
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "readme_chars": 6921,
   "readme_hash": "346114c9410c",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 203,
+    "gain7": 316,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 58.3,
+    "total": 59.9,
     "trending_days_30": 0,
-    "velocity": 0.54
+    "velocity": 0.58
   },
   "stars": {
     "2026-11-23": 2930,
@@ -90,7 +90,8 @@
     "2026-12-28": 3475,
     "2026-12-29": 3480,
     "2026-12-30": 3508,
-    "2026-12-31": 3662
+    "2026-12-31": 3662,
+    "2027-01-01": 3780
   },
   "topics": [],
   "trending": {},

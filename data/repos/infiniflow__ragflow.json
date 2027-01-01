@@ -32,7 +32,7 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-30",
   "fork": false,
-  "forks": 11930,
+  "forks": 11958,
   "full_name": "infiniflow/ragflow",
   "homepage": "https://ragflow.io",
   "install_hint": true,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-31",
   "latest_release": "nightly",
   "license": "Apache-2.0",
-  "pushed_at": "2026-12-31",
+  "pushed_at": "2027-01-01",
   "readme_chars": 17417,
   "readme_hash": "da90ae7dbc3b",
   "score": {
@@ -59,7 +59,8 @@
   },
   "stars": {
     "2026-12-30": 96874,
-    "2026-12-31": 97381
+    "2026-12-31": 97381,
+    "2027-01-01": 97494
   },
   "topics": [
     "agent-harness",

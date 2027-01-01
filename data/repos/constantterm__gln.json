@@ -1,0 +1,68 @@
+{
+  "ai": {
+    "at": "2027-01-01",
+    "category": "其他/其他",
+    "form": "其他",
+    "is_practical": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "仅为形式化陈述的数学猜想集合，无可用软件产物，也无使用文档，普通开发者无法直接上手使用",
+    "summary": "用 Lean 形式化表述 Langlands 互反律等数学难题的挑战集",
+    "tags": [
+      "Lean",
+      "形式化证明",
+      "数学",
+      "Langlands程序",
+      "猜想"
+    ],
+    "usage": {
+      "completion_tokens": 287,
+      "cost_cny": 0.002904,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 291,
+      "prompt_tokens": 931,
+      "reasoning_tokens": 203,
+      "total_tokens": 1218
+    }
+  },
+  "archived": false,
+  "contributors": 1,
+  "created_at": "2026-12-29",
+  "description": "",
+  "details_at": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "fork": false,
+  "forks": 627,
+  "full_name": "constantterm/gln",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Lean",
+  "last_seen": "2027-01-01",
+  "latest_release": null,
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-29",
+  "readme_chars": 389,
+  "readme_hash": "4185aabed037",
+  "score": {
+    "excluded": null,
+    "flags": [
+      "新建且仅 1 名贡献者"
+    ],
+    "gain7": 3046,
+    "gain7_source": "age",
+    "health": 0.4,
+    "included": false,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.2,
+    "total": 30.4,
+    "trending_days_30": 0,
+    "velocity": 0.81
+  },
+  "stars": {
+    "2027-01-01": 3046
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/constantterm/gln"
+}

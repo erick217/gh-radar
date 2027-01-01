@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "at": "2027-01-01",
+    "category": "移动与桌面/移动开发",
+    "form": "移动应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "已发布可安装的 APK（v0.3.0），具备实际容器创建与启动流程和完整构建文档；但项目仍在开发中，仅适配部分机型与 GPU。",
+    "summary": "在普通安卓手机上以应用形式运行鸿蒙系统，无需 root 或虚拟机。",
+    "tags": [
+      "HarmonyOS",
+      "Android",
+      "兼容层",
+      "容器虚拟化",
+      "Kotlin"
+    ],
+    "usage": {
+      "completion_tokens": 625,
+      "cost_cny": 0.009778,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2376,
+      "prompt_tokens": 3016,
+      "reasoning_tokens": 518,
+      "total_tokens": 3641
+    }
+  },
+  "archived": false,
+  "contributors": 27,
+  "created_at": "2026-12-28",
+  "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+  "details_at": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "fork": false,
+  "forks": 318,
+  "full_name": "NarYuki/Droidmony",
+  "homepage": null,
+  "install_hint": false,
+  "language": "Kotlin",
+  "last_seen": "2027-01-01",
+  "latest_release": "v0.3.0",
+  "license": "AGPL-3.0",
+  "pushed_at": "2027-01-01",
+  "readme_chars": 7975,
+  "readme_hash": "e827a446c3b9",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 3425,
+    "gain7_source": "age",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.15,
+    "practical": 0.8,
+    "total": 72.8,
+    "trending_days_30": 0,
+    "velocity": 0.82
+  },
+  "stars": {
+    "2027-01-01": 3425
+  },
+  "topics": [],
+  "trending": {},
+  "url": "https://github.com/NarYuki/Droidmony"
+}

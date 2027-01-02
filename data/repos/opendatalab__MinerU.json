@@ -32,30 +32,30 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-27",
   "fork": false,
-  "forks": 7287,
+  "forks": 7314,
   "full_name": "opendatalab/MinerU",
   "homepage": "https://opendatalab.github.io/MinerU/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "latest_release": "mineru-4.5.6-released",
   "license": "NOASSERTION",
-  "pushed_at": "2027-01-01",
+  "pushed_at": "2027-01-02",
   "readme_chars": 29386,
   "readme_hash": "a6db63717f32",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 5909,
+    "gain7": 5293,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.72,
+    "persistence": 0.79,
     "practical": 1.0,
-    "total": 90.1,
-    "trending_days_30": 6,
-    "velocity": 0.88
+    "total": 91.1,
+    "trending_days_30": 7,
+    "velocity": 0.87
   },
   "stars": {
     "2026-12-27": 86567,
@@ -63,7 +63,8 @@
     "2026-12-29": 88725,
     "2026-12-30": 89186,
     "2026-12-31": 90063,
-    "2027-01-01": 90788
+    "2027-01-01": 90788,
+    "2027-01-02": 91104
   },
   "topics": [
     "ai4science",
@@ -105,6 +106,9 @@
     "2027-01-01": {
       "daily": 968,
       "weekly": 4706
+    },
+    "2027-01-02": {
+      "weekly": 5320
     }
   },
   "url": "https://github.com/opendatalab/MinerU"

@@ -32,7 +32,7 @@
   "details_at": "2026-12-31",
   "first_seen": "2026-12-17",
   "fork": false,
-  "forks": 946,
+  "forks": 978,
   "full_name": "PopostAI/popost",
   "homepage": "https://popost.ai",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3341,
+    "gain7": 3090,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 79.7,
+    "total": 79.4,
     "trending_days_30": 0,
-    "velocity": 0.82
+    "velocity": 0.81
   },
   "stars": {
     "2026-12-17": 3562,
@@ -72,7 +72,8 @@
     "2026-12-29": 12605,
     "2026-12-30": 13426,
     "2026-12-31": 13803,
-    "2027-01-01": 14132
+    "2027-01-01": 14132,
+    "2027-01-02": 14417
   },
   "topics": [
     "agent-skills",

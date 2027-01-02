@@ -32,12 +32,12 @@
   "details_at": "2027-01-01",
   "first_seen": "2026-12-25",
   "fork": false,
-  "forks": 335,
+  "forks": 336,
   "full_name": "SirilLM/siri-llm",
   "homepage": "https://github.com/SirilLM/siri-llm",
   "install_hint": false,
   "language": "JavaScript",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-20",
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 189,
+    "gain7": 177,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 62.0,
+    "total": 61.8,
     "trending_days_30": 0,
-    "velocity": 0.53
+    "velocity": 0.52
   },
   "stars": {
     "2026-12-25": 2777,
@@ -65,7 +65,8 @@
     "2026-12-29": 2917,
     "2026-12-30": 2935,
     "2026-12-31": 2954,
-    "2027-01-01": 2966
+    "2027-01-01": 2966,
+    "2027-01-02": 2991
   },
   "topics": [],
   "trending": {},

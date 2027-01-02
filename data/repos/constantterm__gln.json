@@ -32,12 +32,12 @@
   "details_at": "2027-01-01",
   "first_seen": "2027-01-01",
   "fork": false,
-  "forks": 627,
+  "forks": 663,
   "full_name": "constantterm/gln",
   "homepage": null,
   "install_hint": false,
   "language": "Lean",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "latest_release": null,
   "license": "Apache-2.0",
   "pushed_at": "2026-12-29",
@@ -48,19 +48,20 @@
     "flags": [
       "新建且仅 1 名贡献者"
     ],
-    "gain7": 3046,
+    "gain7": 3164,
     "gain7_source": "age",
     "health": 0.4,
     "included": false,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 0.2,
-    "total": 30.4,
+    "total": 30.5,
     "trending_days_30": 0,
     "velocity": 0.81
   },
   "stars": {
-    "2027-01-01": 3046
+    "2027-01-01": 3046,
+    "2027-01-02": 3164
   },
   "topics": [],
   "trending": {},

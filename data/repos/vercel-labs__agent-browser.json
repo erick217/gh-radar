@@ -20,10 +20,10 @@
   "contributors": 124,
   "created_at": "2026-01-11",
   "description": "Browser automation CLI for AI agents",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 3966,
+  "forks": 3973,
   "full_name": "vercel-labs/agent-browser",
   "homepage": "https://agent-browser.dev",
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 371,
+    "gain7": 385,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 71.9,
+    "total": 72.0,
     "trending_days_30": 0,
     "velocity": 0.6
   },
@@ -99,7 +99,8 @@
     "2026-12-29": 57006,
     "2026-12-30": 57062,
     "2026-12-31": 57124,
-    "2027-01-01": 57173
+    "2027-01-01": 57173,
+    "2027-01-02": 57233
   },
   "topics": [],
   "trending": {

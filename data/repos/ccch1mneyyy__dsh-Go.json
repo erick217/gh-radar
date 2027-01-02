@@ -23,7 +23,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-11-01",
   "fork": false,
-  "forks": 3618,
+  "forks": 3648,
   "full_name": "ccch1mneyyy/dsh-Go",
   "homepage": "go.chimneys.ai",
   "install_hint": false,
@@ -31,22 +31,22 @@
   "last_seen": "2027-01-01",
   "latest_release": "v2.3.3",
   "license": "AGPL-3.0",
-  "pushed_at": "2027-01-01",
+  "pushed_at": "2027-01-02",
   "readme_chars": 14729,
   "readme_hash": "0cd854c1a4f2",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 11835,
+    "gain7": 10799,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 86.9,
+    "total": 86.6,
     "trending_days_30": 2,
-    "velocity": 0.95
+    "velocity": 0.94
   },
   "stars": {
     "2026-11-01": 3852,
@@ -104,7 +104,8 @@
     "2026-12-29": 83930,
     "2026-12-30": 85209,
     "2026-12-31": 86518,
-    "2027-01-01": 87820
+    "2027-01-01": 87820,
+    "2027-01-02": 89220
   },
   "topics": [
     "ai-agent",

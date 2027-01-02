@@ -1,0 +1,72 @@
+{
+  "ai": {
+    "at": "2027-01-02",
+    "category": "移动与桌面/桌面应用",
+    "form": "桌面应用",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 Linux、macOS、Windows 的 alpha 下载包，可直接安装试用，虽仍不稳定但已有可用产物。",
+    "summary": "独立开发的浏览器，采用自研引擎实现现代网页渲染。",
+    "tags": [
+      "浏览器",
+      "Web引擎",
+      "Rust",
+      "跨平台"
+    ],
+    "usage": {
+      "completion_tokens": 273,
+      "cost_cny": 0.003774,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 782,
+      "prompt_tokens": 1422,
+      "reasoning_tokens": 191,
+      "total_tokens": 1695
+    }
+  },
+  "archived": false,
+  "contributors": 1547,
+  "created_at": "2024-05-30",
+  "description": "Truly independent web browser",
+  "details_at": "2027-01-02",
+  "first_seen": "2027-01-02",
+  "fork": false,
+  "forks": 3566,
+  "full_name": "LadybirdBrowser/ladybird",
+  "homepage": "https://ladybird.org",
+  "install_hint": false,
+  "language": "Rust",
+  "last_seen": "2027-01-02",
+  "latest_release": "2026.53.2",
+  "license": "BSD-2-Clause",
+  "pushed_at": "2027-01-02",
+  "readme_chars": 2516,
+  "readme_hash": "1effe5b7588f",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 483,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 71.2,
+    "trending_days_30": 1,
+    "velocity": 0.62
+  },
+  "stars": {
+    "2027-01-02": 73718
+  },
+  "topics": [
+    "browser",
+    "browser-engine"
+  ],
+  "trending": {
+    "2027-01-02": {
+      "daily": 161
+    }
+  },
+  "url": "https://github.com/LadybirdBrowser/ladybird"
+}

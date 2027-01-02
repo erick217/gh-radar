@@ -32,12 +32,12 @@
   "details_at": "2027-01-01",
   "first_seen": "2027-01-01",
   "fork": false,
-  "forks": 2215,
+  "forks": 2235,
   "full_name": "OpenBMB/MiniCPM-o",
   "homepage": null,
   "install_hint": false,
   "language": "Python",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "latest_release": "20250527",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-31",
@@ -46,19 +46,20 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 639,
+    "gain7": 1086,
     "gain7_source": "trending-daily",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 0.8,
-    "total": 68.2,
-    "trending_days_30": 1,
-    "velocity": 0.65
+    "total": 71.5,
+    "trending_days_30": 2,
+    "velocity": 0.71
   },
   "stars": {
-    "2027-01-01": 28154
+    "2027-01-01": 28154,
+    "2027-01-02": 28447
   },
   "topics": [
     "minicpm",
@@ -69,6 +70,9 @@
   "trending": {
     "2027-01-01": {
       "daily": 213
+    },
+    "2027-01-02": {
+      "daily": 362
     }
   },
   "url": "https://github.com/OpenBMB/MiniCPM-o"

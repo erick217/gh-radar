@@ -1,0 +1,78 @@
+{
+  "ai": {
+    "at": "2027-01-02",
+    "category": "安全/安全工具",
+    "form": "CLI工具",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供预编译二进制和 go install 安装方式，文档完整，可直接扫描源码、容器镜像和许可证。",
+    "summary": "基于 OSV 数据库扫描项目依赖漏洞的 Go 命令行工具",
+    "tags": [
+      "漏洞扫描",
+      "依赖安全",
+      "OSV",
+      "供应链安全",
+      "Go"
+    ],
+    "usage": {
+      "completion_tokens": 163,
+      "cost_cny": 0.0068,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 2735,
+      "prompt_tokens": 3375,
+      "reasoning_tokens": 81,
+      "total_tokens": 3538
+    }
+  },
+  "archived": false,
+  "contributors": 141,
+  "created_at": "2022-11-14",
+  "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+  "details_at": "2027-01-02",
+  "first_seen": "2027-01-02",
+  "fork": false,
+  "forks": 984,
+  "full_name": "google/osv-scanner",
+  "homepage": "https://google.github.io/osv-scanner/",
+  "install_hint": true,
+  "language": "Go",
+  "last_seen": "2027-01-02",
+  "latest_release": "v2.8.1",
+  "license": "Apache-2.0",
+  "pushed_at": "2027-01-01",
+  "readme_chars": 10983,
+  "readme_hash": "404eec58b884",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 432,
+    "gain7_source": "trending-daily",
+    "health": 1.0,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 70.9,
+    "trending_days_30": 1,
+    "velocity": 0.61
+  },
+  "stars": {
+    "2027-01-02": 12747
+  },
+  "topics": [
+    "osv",
+    "osv-scanner",
+    "osv-schema",
+    "scanner",
+    "security-audit",
+    "security-tools",
+    "vulnerability-scanner"
+  ],
+  "trending": {
+    "2027-01-02": {
+      "daily": 144
+    }
+  },
+  "url": "https://github.com/google/osv-scanner"
+}

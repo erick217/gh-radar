@@ -26,10 +26,10 @@
     }
   },
   "archived": false,
-  "contributors": 580,
+  "contributors": 583,
   "created_at": "2019-04-08",
   "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-11-19",
   "fork": false,
   "forks": 5959,
@@ -40,7 +40,7 @@
   "last_seen": "2026-12-24",
   "latest_release": "2.8.2",
   "license": "BSD-3-Clause",
-  "pushed_at": "2027-01-01",
+  "pushed_at": "2027-01-02",
   "readme_chars": 17754,
   "readme_hash": "3aceb36503f7",
   "score": {
@@ -95,7 +95,8 @@
     "2026-12-29": 59550,
     "2026-12-30": 59583,
     "2026-12-31": 59607,
-    "2027-01-01": 59632
+    "2027-01-01": 59632,
+    "2027-01-02": 59666
   },
   "topics": [
     "android",

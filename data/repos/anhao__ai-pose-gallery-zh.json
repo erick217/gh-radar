@@ -17,35 +17,35 @@
     ]
   },
   "archived": false,
-  "contributors": 10,
+  "contributors": 12,
   "created_at": "2026-10-27",
   "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-10-30",
   "fork": false,
-  "forks": 3463,
+  "forks": 3510,
   "full_name": "anhao/ai-pose-gallery-zh",
   "homepage": "https://ai-pose-gallery.anhao.app",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "latest_release": null,
   "license": "MIT",
   "pushed_at": "2026-12-29",
-  "readme_chars": 21589,
-  "readme_hash": "93aef3340482",
+  "readme_chars": 21973,
+  "readme_hash": "3eb57913de1d",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2793,
+    "gain7": 2856,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
-    "persistence": 0.44,
+    "persistence": 0.51,
     "practical": 1.0,
-    "total": 74.3,
-    "trending_days_30": 2,
+    "total": 75.8,
+    "trending_days_30": 3,
     "velocity": 0.8
   },
   "stars": {
@@ -106,7 +106,8 @@
     "2026-12-29": 12864,
     "2026-12-30": 13164,
     "2026-12-31": 13507,
-    "2027-01-01": 13825
+    "2027-01-01": 13825,
+    "2027-01-02": 14062
   },
   "topics": [
     "ai-art",
@@ -134,6 +135,9 @@
     },
     "2027-01-01": {
       "weekly": 2643
+    },
+    "2027-01-02": {
+      "weekly": 2851
     }
   },
   "url": "https://github.com/anhao/ai-pose-gallery-zh"

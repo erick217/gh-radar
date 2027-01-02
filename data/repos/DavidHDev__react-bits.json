@@ -1,0 +1,87 @@
+{
+  "ai": {
+    "at": "2027-01-02",
+    "category": "前端/UI组件",
+    "form": "库",
+    "is_practical": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reason": "提供 220+ 可直接安装的组件，支持 shadcn/jsrepo CLI 与手动复制，文档与演示齐全，可立即用于 React/Next.js 项目。",
+    "summary": "220+ 动画与交互式 React 组件库，可用 shadcn CLI 直接安装使用",
+    "tags": [
+      "React",
+      "UI组件库",
+      "动画",
+      "Tailwind CSS",
+      "shadcn"
+    ],
+    "usage": {
+      "completion_tokens": 206,
+      "cost_cny": 0.008772,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3549,
+      "prompt_tokens": 4189,
+      "reasoning_tokens": 103,
+      "total_tokens": 4395
+    }
+  },
+  "archived": false,
+  "contributors": 149,
+  "created_at": "2024-08-06",
+  "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+  "details_at": "2027-01-02",
+  "first_seen": "2027-01-02",
+  "fork": false,
+  "forks": 2970,
+  "full_name": "DavidHDev/react-bits",
+  "homepage": "https://reactbits.dev",
+  "install_hint": true,
+  "language": "JavaScript",
+  "last_seen": "2027-01-02",
+  "latest_release": null,
+  "license": "NOASSERTION",
+  "pushed_at": "2027-01-01",
+  "readme_chars": 12168,
+  "readme_hash": "a34b919164c8",
+  "score": {
+    "excluded": null,
+    "flags": [],
+    "gain7": 1191,
+    "gain7_source": "trending-daily",
+    "health": 0.7,
+    "included": true,
+    "is_resource": false,
+    "persistence": 0.22,
+    "practical": 1.0,
+    "total": 66.9,
+    "trending_days_30": 1,
+    "velocity": 0.72
+  },
+  "stars": {
+    "2027-01-02": 56967
+  },
+  "topics": [
+    "3d",
+    "animations",
+    "component-library",
+    "components",
+    "components-library",
+    "components-react",
+    "css-animations",
+    "javascript",
+    "react",
+    "react-components",
+    "reactjs",
+    "tailwind",
+    "tailwindcss",
+    "ui-components",
+    "ui-library",
+    "web"
+  ],
+  "trending": {
+    "2027-01-02": {
+      "daily": 397
+    }
+  },
+  "url": "https://github.com/DavidHDev/react-bits"
+}

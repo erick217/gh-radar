@@ -20,10 +20,10 @@
   "contributors": 3,
   "created_at": "2026-10-13",
   "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 1839,
+  "forks": 1870,
   "full_name": "HeyPuter/everything",
   "homepage": null,
   "install_hint": true,
@@ -37,14 +37,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 8005,
+    "gain7": 8270,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 78.1,
+    "total": 78.2,
     "trending_days_30": 2,
     "velocity": 0.91
   },
@@ -106,7 +106,8 @@
     "2026-12-29": 16240,
     "2026-12-30": 18188,
     "2026-12-31": 19000,
-    "2027-01-01": 19381
+    "2027-01-01": 19381,
+    "2027-01-02": 19698
   },
   "topics": [
     "adobe",

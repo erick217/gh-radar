@@ -32,7 +32,7 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-28",
   "fork": false,
-  "forks": 495,
+  "forks": 518,
   "full_name": "yushui2022/Moltskin-Browser",
   "homepage": "https://moltskin.org/zh/",
   "install_hint": true,
@@ -40,29 +40,30 @@
   "last_seen": "2026-12-31",
   "latest_release": "v1.0.20",
   "license": "MIT",
-  "pushed_at": "2027-01-01",
+  "pushed_at": "2027-01-02",
   "readme_chars": 15424,
   "readme_hash": "3da710fa0456",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3183,
+    "gain7": 2692,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 83.7,
+    "total": 83.1,
     "trending_days_30": 3,
-    "velocity": 0.81
+    "velocity": 0.8
   },
   "stars": {
     "2026-12-28": 1449,
     "2026-12-29": 1916,
     "2026-12-30": 2407,
     "2026-12-31": 2991,
-    "2027-01-01": 3268
+    "2027-01-01": 3268,
+    "2027-01-02": 3372
   },
   "topics": [
     "ai-agent",

@@ -29,7 +29,7 @@
   "contributors": 3,
   "created_at": "2026-11-10",
   "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-11-25",
   "fork": false,
   "forks": 160,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3,
+    "gain7": 2,
     "gain7_source": "snapshot",
     "health": 1.0,
-    "included": true,
+    "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 55.9,
+    "total": 54.9,
     "trending_days_30": 0,
-    "velocity": 0.14
+    "velocity": 0.11
   },
   "stars": {
     "2026-11-25": 4385,
@@ -90,7 +90,8 @@
     "2026-12-29": 4529,
     "2026-12-30": 4530,
     "2026-12-31": 4528,
-    "2027-01-01": 4528
+    "2027-01-01": 4528,
+    "2027-01-02": 4529
   },
   "topics": [
     "ai",

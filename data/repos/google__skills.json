@@ -20,10 +20,10 @@
   "contributors": 13,
   "created_at": "2026-03-31",
   "description": "Agent Skills for Google products and technologies",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 2328,
+  "forks": 2331,
   "full_name": "google/skills",
   "homepage": null,
   "install_hint": true,
@@ -32,21 +32,21 @@
   "latest_release": null,
   "license": "Apache-2.0",
   "pushed_at": "2026-12-31",
-  "readme_chars": 26035,
-  "readme_hash": "8a6ec194db78",
+  "readme_chars": 26132,
+  "readme_hash": "62e065d3a171",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 476,
+    "gain7": 402,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 68.1,
+    "total": 67.5,
     "trending_days_30": 2,
-    "velocity": 0.62
+    "velocity": 0.61
   },
   "stars": {
     "2026-11-06": 22534,
@@ -99,7 +99,8 @@
     "2026-12-29": 27920,
     "2026-12-30": 27965,
     "2026-12-31": 28023,
-    "2027-01-01": 28043
+    "2027-01-01": 28043,
+    "2027-01-02": 28083
   },
   "topics": [
     "google",

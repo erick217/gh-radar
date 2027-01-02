@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 153,
+  "contributors": 155,
   "created_at": "2024-06-13",
   "description": "Open, Multi-modal Catalog for Data & AI",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-12-19",
   "fork": false,
-  "forks": 822,
+  "forks": 823,
   "full_name": "unitycatalog/unitycatalog",
   "homepage": "https://unitycatalog.io/",
   "install_hint": true,
@@ -41,12 +41,12 @@
   "latest_release": "v0.8.0",
   "license": "Apache-2.0",
   "pushed_at": "2026-12-30",
-  "readme_chars": 13337,
-  "readme_hash": "89dfcf3f42f1",
+  "readme_chars": 13558,
+  "readme_hash": "0f415458b8c5",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 73,
+    "gain7": 72,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -71,7 +71,8 @@
     "2026-12-29": 4488,
     "2026-12-30": 4499,
     "2026-12-31": 4503,
-    "2027-01-01": 4510
+    "2027-01-01": 4510,
+    "2027-01-02": 4517
   },
   "topics": [
     "apache-iceberg",

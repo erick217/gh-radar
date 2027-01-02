@@ -29,10 +29,10 @@
   "contributors": 622,
   "created_at": "2023-10-02",
   "description": "An extremely fast Python package and project manager, written in Rust.",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-11-19",
   "fork": false,
-  "forks": 3997,
+  "forks": 4004,
   "full_name": "astral-sh/uv",
   "homepage": "https://docs.astral.sh/uv",
   "install_hint": true,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 359,
+    "gain7": 357,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -95,7 +95,8 @@
     "2026-12-29": 94021,
     "2026-12-30": 94058,
     "2026-12-31": 94101,
-    "2027-01-01": 94154
+    "2027-01-01": 94154,
+    "2027-01-02": 94198
   },
   "topics": [
     "packaging",

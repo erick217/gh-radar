@@ -32,30 +32,30 @@
   "details_at": "2026-12-31",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 1628,
+  "forks": 1706,
   "full_name": "kalil0321/reverse-api-engineer",
   "homepage": "https://reverseapi.dev",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "latest_release": "v0.20.0",
   "license": "MIT",
-  "pushed_at": "2026-12-28",
+  "pushed_at": "2027-01-01",
   "readme_chars": 1889,
   "readme_hash": "cd7fc0b9cb6b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 7096,
+    "gain7": 6723,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.93,
+    "persistence": 1.0,
     "practical": 0.8,
-    "total": 90.9,
-    "trending_days_30": 9,
-    "velocity": 0.9
+    "total": 92.1,
+    "trending_days_30": 10,
+    "velocity": 0.89
   },
   "stars": {
     "2026-12-24": 9005,
@@ -66,7 +66,8 @@
     "2026-12-29": 14941,
     "2026-12-30": 15611,
     "2026-12-31": 16357,
-    "2027-01-01": 17601
+    "2027-01-01": 17601,
+    "2027-01-02": 18605
   },
   "topics": [],
   "trending": {
@@ -100,6 +101,9 @@
     },
     "2027-01-01": {
       "weekly": 7424
+    },
+    "2027-01-02": {
+      "weekly": 7012
     }
   },
   "url": "https://github.com/kalil0321/reverse-api-engineer"

@@ -29,10 +29,10 @@
   "contributors": 11,
   "created_at": "2026-11-01",
   "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-11-25",
   "fork": false,
-  "forks": 818,
+  "forks": 820,
   "full_name": "wquguru/cicada",
   "homepage": "https://cicada.indaloop.app",
   "install_hint": false,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 146,
+    "gain7": 142,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 68.6,
+    "total": 68.5,
     "trending_days_30": 0,
     "velocity": 0.5
   },
@@ -90,7 +90,8 @@
     "2026-12-29": 4966,
     "2026-12-30": 4981,
     "2026-12-31": 5005,
-    "2027-01-01": 5022
+    "2027-01-01": 5022,
+    "2027-01-02": 5045
   },
   "topics": [
     "android",

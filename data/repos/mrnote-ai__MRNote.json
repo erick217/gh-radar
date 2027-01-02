@@ -32,7 +32,7 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-14",
   "fork": false,
-  "forks": 281,
+  "forks": 282,
   "full_name": "mrnote-ai/MRNote",
   "homepage": "https://mr-note.com",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 705,
+    "gain7": 734,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 59.2,
+    "total": 59.3,
     "trending_days_30": 0,
-    "velocity": 0.66
+    "velocity": 0.67
   },
   "stars": {
     "2026-12-14": 2799,
@@ -75,7 +75,8 @@
     "2026-12-29": 4759,
     "2026-12-30": 4860,
     "2026-12-31": 4959,
-    "2027-01-01": 5011
+    "2027-01-01": 5011,
+    "2027-01-02": 5095
   },
   "topics": [
     "ai",

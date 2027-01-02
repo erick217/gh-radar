@@ -32,7 +32,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-11-15",
   "fork": false,
-  "forks": 1291,
+  "forks": 1297,
   "full_name": "RoutineMiku/apkstart",
   "homepage": null,
   "install_hint": true,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 533,
+    "gain7": 515,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 73.2,
+    "total": 73.1,
     "trending_days_30": 0,
     "velocity": 0.63
   },
@@ -99,7 +99,8 @@
     "2026-12-29": 13984,
     "2026-12-30": 14069,
     "2026-12-31": 14143,
-    "2027-01-01": 14217
+    "2027-01-01": 14217,
+    "2027-01-02": 14273
   },
   "topics": [
     "android",

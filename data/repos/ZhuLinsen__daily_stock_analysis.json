@@ -17,13 +17,13 @@
     ]
   },
   "archived": false,
-  "contributors": 179,
+  "contributors": 181,
   "created_at": "2026-01-10",
   "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-11-10",
   "fork": false,
-  "forks": 60585,
+  "forks": 60626,
   "full_name": "ZhuLinsen/daily_stock_analysis",
   "homepage": "https://dsa.zhulinsen.tech",
   "install_hint": true,
@@ -32,21 +32,21 @@
   "latest_release": "v3.37.0",
   "license": "MIT",
   "pushed_at": "2027-01-01",
-  "readme_chars": 12891,
-  "readme_hash": "98a3c76bcbfa",
+  "readme_chars": 12635,
+  "readme_hash": "4d223db98b84",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 531,
+    "gain7": 551,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 74.6,
+    "total": 74.7,
     "trending_days_30": 1,
-    "velocity": 0.63
+    "velocity": 0.64
   },
   "stars": {
     "2026-11-10": 69318,
@@ -95,7 +95,8 @@
     "2026-12-29": 78930,
     "2026-12-30": 78963,
     "2026-12-31": 79184,
-    "2027-01-01": 79260
+    "2027-01-01": 79260,
+    "2027-01-02": 79312
   },
   "topics": [
     "a-stock",

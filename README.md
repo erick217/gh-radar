@@ -12,30 +12,30 @@
 
 | 日期 | 总 Tokens | 花费 (¥) |
 |---|---|---|
+| 2027-01-02 | 18,804 | ¥0.0393 |
 | 2027-01-01 | 31,926 | ¥0.0716 |
 | 2026-12-31 | 29,565 | ¥0.0683 |
 | 2026-12-30 | 24,937 | ¥0.0580 |
 | 2026-12-29 | 9,040 | ¥0.0194 |
 | 2026-12-28 | 35,911 | ¥0.0773 |
 | 2026-12-27 | 36,636 | ¥0.0829 |
-| 2026-12-26 | 27,450 | ¥0.0652 |
 
-> 累计已记录 337 次 DeepSeek 分类，共消耗 1,411,597 tokens，合计费用 ¥3.1760（另有 221 个早期分类未记录接口 usage）。
+> 累计已记录 342 次 DeepSeek 分类，共消耗 1,430,401 tokens，合计费用 ¥3.2153（另有 221 个早期分类未记录接口 usage）。
 
-**本周增速 Top 10**（2027-01-01 更新，共收录 481 个，[查看全部分类](docs/index.md)）
+**本周增速 Top 10**（2027-01-02 更新，共收录 487 个，[查看全部分类](docs/index.md)）
 
 | 项目 | 简介 | 分类 | 形态 | 语言 | ⭐ | 7日 | 分数 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 一个零 unsafe、带类型化效应与值语义的安全系统编程语言，配套自举编译器。 | 开发工具/CLI工具 | CLI工具 | C | 33.3k | +23.1k | 78 |  |
-| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 228.8k | +16.9k | 99 |  |
-| [fursonek/smooth](https://github.com/fursonek/smooth) | 用 Rust 编写的 Windows 11 桌面壳，替代任务栏、开始菜单与 Alt+Tab。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 14.4k | +12.6k | 80 |  |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 87.8k | +11.8k | 87 |  |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 46.9k | +10.3k | 98 |  |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 把文字需求变成2D游戏角色、动作、地图乃至可玩浏览器游戏的 Agent 技能集。 | AI/Agent | 其他 | Python | 16.2k | +10.1k | 86 |  |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 自主红队攻击代理，用 LLM 驱动渗透测试与攻击链执行。 | 安全/安全工具 | 自托管服务 | Python | 33.4k | +9.7k | 97 |  |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 自托管 AI 多智能体渗透测试平台，用真实工具执行并保留证据。 | 安全/安全工具 | 自托管服务 | Go | 61.2k | +9.3k | 85 |  |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | AI/Agent | 桌面应用 | TypeScript | 119.8k | +8.4k | 86 |  |
-| [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | 用 Rust 重写 Windows 任务栏、文件管理器与搜索的轻量桌面壳。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 22.0k | +8.3k | 79 |  |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 一个零 unsafe、带类型化效应与值语义的安全系统编程语言，配套自举编译器。 | 开发工具/CLI工具 | CLI工具 | C | 36.5k | +24.3k | 78 |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | 开源 AI Agent IDE，可编排多机器人并行工作并远程控制。 | AI/Agent | 桌面应用 | TypeScript | 230.5k | +16.5k | 99 |  |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 用 Rust 编写的 Windows 11 桌面壳，替代任务栏、开始菜单与 Alt+Tab。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 15.8k | +12.2k | 80 |  |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 装进 Android 手机，本机运行或遥控电脑。 | AI/Agent | 移动应用 | Dart | 89.2k | +10.8k | 87 |  |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 自主红队攻击代理，用 LLM 驱动渗透测试与攻击链执行。 | 安全/安全工具 | 自托管服务 | Python | 34.5k | +10.5k | 98 |  |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 用 Rust 构建的 Windows 任务管理器，提供进程、性能与历史监控。 | 移动与桌面/桌面应用 | 桌面应用 | Rust | 47.8k | +10.1k | 98 |  |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 把文字需求变成2D游戏角色、动作、地图乃至可玩浏览器游戏的 Agent 技能集。 | AI/Agent | 其他 | Python | 16.9k | +9.3k | 94 |  |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 自托管 AI 多智能体渗透测试平台，用真实工具执行并保留证据。 | 安全/安全工具 | 自托管服务 | Go | 62.1k | +9.0k | 85 |  |
+| [HeyPuter/everything](https://github.com/HeyPuter/everything) | 开源重建 Office、Photoshop、Slack 等商业软件的多应用合集 | 其他/其他 | Web应用 | JavaScript | 19.7k | +8.3k | 78 |  |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 远程控制本机 Claude Code、Codex 等编程代理的桌面与移动端工具 | AI/Agent | 桌面应用 | TypeScript | 120.8k | +8.2k | 86 |  |
 
 <!-- radar:end -->
 

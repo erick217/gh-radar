@@ -29,7 +29,7 @@
   "contributors": 9,
   "created_at": "2026-11-03",
   "description": "Entire MacOS running in your terminal.",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-11-19",
   "fork": false,
   "forks": 227,
@@ -95,7 +95,8 @@
     "2026-12-29": 3186,
     "2026-12-30": 3189,
     "2026-12-31": 3195,
-    "2027-01-01": 3197
+    "2027-01-01": 3197,
+    "2027-01-02": 3199
   },
   "topics": [
     "cli",

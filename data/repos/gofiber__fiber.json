@@ -32,7 +32,7 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 2235,
+  "forks": 2241,
   "full_name": "gofiber/fiber",
   "homepage": "https://gofiber.io",
   "install_hint": true,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 68,
+    "gain7": 70,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.44,
     "practical": 1.0,
-    "total": 68.8,
+    "total": 68.9,
     "trending_days_30": 2,
     "velocity": 0.43
   },
@@ -73,7 +73,8 @@
     "2026-12-29": 41231,
     "2026-12-30": 41242,
     "2026-12-31": 41251,
-    "2027-01-01": 41261
+    "2027-01-01": 41261,
+    "2027-01-02": 41267
   },
   "topics": [
     "express",

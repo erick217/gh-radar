@@ -32,7 +32,7 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 1654,
+  "forks": 1659,
   "full_name": "kunkundi/crossdesk",
   "homepage": "https://www.crossdesk.cn",
   "install_hint": true,
@@ -40,20 +40,20 @@
   "last_seen": "2026-12-10",
   "latest_release": "v1.7.14-1-20261228",
   "license": "GPL-3.0",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2027-01-01",
   "readme_chars": 40727,
   "readme_hash": "46aa32372336",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 321,
+    "gain7": 311,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.58,
     "practical": 1.0,
-    "total": 77.0,
+    "total": 76.9,
     "trending_days_30": 4,
     "velocity": 0.58
   },
@@ -81,7 +81,8 @@
     "2026-12-29": 15074,
     "2026-12-30": 15105,
     "2026-12-31": 15152,
-    "2027-01-01": 15183
+    "2027-01-01": 15183,
+    "2027-01-02": 15218
   },
   "topics": [
     "cli",

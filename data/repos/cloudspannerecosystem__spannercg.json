@@ -32,7 +32,7 @@
   "details_at": "2026-12-31",
   "first_seen": "2026-12-24",
   "fork": false,
-  "forks": 263,
+  "forks": 273,
   "full_name": "cloudspannerecosystem/spannercg",
   "homepage": "https://docs.cloud.google.com/spanner/docs/graph/overview",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1045,
+    "gain7": 973,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 1.0,
-    "total": 68.1,
+    "total": 67.8,
     "trending_days_30": 0,
-    "velocity": 0.7
+    "velocity": 0.69
   },
   "stars": {
     "2026-12-24": 3308,
@@ -66,7 +66,8 @@
     "2026-12-29": 4192,
     "2026-12-30": 4340,
     "2026-12-31": 4506,
-    "2027-01-01": 4620
+    "2027-01-01": 4620,
+    "2027-01-02": 4732
   },
   "topics": [
     "code-graph",

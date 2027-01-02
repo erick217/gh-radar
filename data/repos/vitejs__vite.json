@@ -32,7 +32,7 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-23",
   "fork": false,
-  "forks": 9358,
+  "forks": 9372,
   "full_name": "vitejs/vite",
   "homepage": "http://vite.dev",
   "install_hint": false,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 179,
+    "gain7": 174,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 70.8,
+    "total": 70.7,
     "trending_days_30": 1,
     "velocity": 0.52
   },
@@ -67,7 +67,8 @@
     "2026-12-29": 85116,
     "2026-12-30": 85142,
     "2026-12-31": 85178,
-    "2027-01-01": 85203
+    "2027-01-01": 85203,
+    "2027-01-02": 85225
   },
   "topics": [
     "build-tool",

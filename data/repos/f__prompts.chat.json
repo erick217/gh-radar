@@ -32,7 +32,7 @@
   "details_at": "2027-01-01",
   "first_seen": "2026-12-25",
   "fork": false,
-  "forks": 22983,
+  "forks": 22995,
   "full_name": "f/prompts.chat",
   "homepage": "https://prompts.chat",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 540,
+    "gain7": 405,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": true,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 67.1,
+    "total": 66.1,
     "trending_days_30": 1,
-    "velocity": 0.64
+    "velocity": 0.61
   },
   "stars": {
     "2026-12-25": 181364,
@@ -65,7 +65,8 @@
     "2026-12-29": 181757,
     "2026-12-30": 181823,
     "2026-12-31": 181871,
-    "2027-01-01": 181904
+    "2027-01-01": 181904,
+    "2027-01-02": 181956
   },
   "topics": [
     "ai",

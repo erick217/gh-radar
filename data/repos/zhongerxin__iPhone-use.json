@@ -20,10 +20,10 @@
   "contributors": 6,
   "created_at": "2026-10-06",
   "description": "让 Codex 通过 USB 操作真实 iPhone：引导安装、App 自动化、实时屏幕与截图回退。",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 515,
+  "forks": 513,
   "full_name": "zhongerxin/iPhone-use",
   "homepage": null,
   "install_hint": false,
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 19,
+    "gain7": 11,
     "gain7_source": "snapshot",
     "health": 0.8,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 52.6,
+    "total": 50.8,
     "trending_days_30": 0,
-    "velocity": 0.3
+    "velocity": 0.25
   },
   "stars": {
     "2026-10-29": 4760,
@@ -95,7 +95,8 @@
     "2026-12-16": 5202,
     "2026-12-17": 5204,
     "2026-12-19": 5210,
-    "2026-12-26": 5229
+    "2026-12-26": 5229,
+    "2027-01-02": 5240
   },
   "topics": [],
   "trending": {},

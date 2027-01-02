@@ -32,7 +32,7 @@
   "details_at": "2026-12-29",
   "first_seen": "2026-12-29",
   "fork": false,
-  "forks": 2378,
+  "forks": 2390,
   "full_name": "thisnick/agent-wechat",
   "homepage": "https://thisnick.me/updates/?from=github",
   "install_hint": true,
@@ -46,22 +46,23 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3311,
+    "gain7": 2497,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 83.8,
+    "total": 82.8,
     "trending_days_30": 3,
-    "velocity": 0.82
+    "velocity": 0.79
   },
   "stars": {
     "2026-12-29": 4432,
     "2026-12-30": 5545,
     "2026-12-31": 5820,
-    "2027-01-01": 5851
+    "2027-01-01": 5851,
+    "2027-01-02": 5859
   },
   "topics": [],
   "trending": {

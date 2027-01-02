@@ -32,34 +32,35 @@
   "details_at": "2026-12-31",
   "first_seen": "2026-12-31",
   "fork": false,
-  "forks": 342,
+  "forks": 416,
   "full_name": "everettjf/PocketNT",
   "homepage": "https://pocketnt.com",
   "install_hint": false,
   "language": "C++",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "latest_release": "v0.5.2",
   "license": "GPL-3.0",
-  "pushed_at": "2027-01-01",
+  "pushed_at": "2027-01-02",
   "readme_chars": 12843,
   "readme_hash": "233ad8b6e68b",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 4655,
+    "gain7": 5508,
     "gain7_source": "age",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.15,
     "practical": 1.0,
-    "total": 77.8,
+    "total": 78.4,
     "trending_days_30": 0,
-    "velocity": 0.85
+    "velocity": 0.87
   },
   "stars": {
     "2026-12-31": 3654,
-    "2027-01-01": 4655
+    "2027-01-01": 4655,
+    "2027-01-02": 5508
   },
   "topics": [
     "android",

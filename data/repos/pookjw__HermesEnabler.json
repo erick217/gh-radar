@@ -20,10 +20,10 @@
   "contributors": 15,
   "created_at": "2024-12-14",
   "description": "Enable Hermès Watch Faces on any Apple Watch devices",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-11-13",
   "fork": false,
-  "forks": 236,
+  "forks": 238,
   "full_name": "pookjw/HermesEnabler",
   "homepage": null,
   "install_hint": false,
@@ -92,7 +92,8 @@
     "2026-12-29": 3042,
     "2026-12-30": 3045,
     "2026-12-31": 3055,
-    "2027-01-01": 3061
+    "2027-01-01": 3061,
+    "2027-01-02": 3067
   },
   "topics": [],
   "trending": {

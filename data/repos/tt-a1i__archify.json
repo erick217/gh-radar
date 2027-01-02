@@ -28,11 +28,11 @@
   "archived": false,
   "contributors": 148,
   "created_at": "2026-04-15",
-  "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+  "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
   "details_at": "2026-12-30",
   "first_seen": "2026-12-09",
   "fork": false,
-  "forks": 7996,
+  "forks": 8030,
   "full_name": "tt-a1i/archify",
   "homepage": "https://archify.si",
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2459,
+    "gain7": 2780,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.65,
     "practical": 1.0,
-    "total": 85.6,
+    "total": 86.0,
     "trending_days_30": 5,
-    "velocity": 0.79
+    "velocity": 0.8
   },
   "stars": {
     "2026-12-09": 106597,
@@ -79,7 +79,8 @@
     "2026-12-29": 115156,
     "2026-12-30": 115595,
     "2026-12-31": 116077,
-    "2027-01-01": 116423
+    "2027-01-01": 116423,
+    "2027-01-02": 116953
   },
   "topics": [
     "agent-skills",
@@ -90,18 +91,18 @@
     "code-analysis",
     "codex",
     "coding-agents",
+    "cursor",
     "deepseek-harness",
     "developer-tools",
     "diagrams",
     "diagrams-as-code",
-    "dsh-plugin",
+    "excalidraw",
     "flowchart",
-    "llm",
+    "mcp-server",
     "mermaid",
     "opencode",
     "software-architecture",
-    "system-design",
-    "visualization"
+    "system-design"
   ],
   "trending": {
     "2026-12-09": {

@@ -20,15 +20,15 @@
   "contributors": 11,
   "created_at": "2026-02-03",
   "description": "Skills for Real Engineers. Straight from my .agents directory.",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-10-31",
   "fork": false,
-  "forks": 30779,
+  "forks": 30877,
   "full_name": "mattpocock/skills",
   "homepage": "https://aihero.dev/skills",
   "install_hint": true,
   "language": "Shell",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "latest_release": "v1.3.2",
   "license": "MIT",
   "pushed_at": "2026-12-28",
@@ -37,16 +37,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 6769,
+    "gain7": 7597,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 1.0,
     "practical": 1.0,
-    "total": 96.2,
-    "trending_days_30": 13,
-    "velocity": 0.89
+    "total": 96.6,
+    "trending_days_30": 14,
+    "velocity": 0.9
   },
   "stars": {
     "2026-10-31": 307680,
@@ -105,7 +105,8 @@
     "2026-12-29": 359823,
     "2026-12-30": 361372,
     "2026-12-31": 362833,
-    "2027-01-01": 363890
+    "2027-01-01": 363890,
+    "2027-01-02": 365255
   },
   "topics": [],
   "trending": {
@@ -188,6 +189,9 @@
     },
     "2027-01-01": {
       "daily": 1489
+    },
+    "2027-01-02": {
+      "daily": 1051
     }
   },
   "url": "https://github.com/mattpocock/skills"

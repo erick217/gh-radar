@@ -32,33 +32,34 @@
   "details_at": "2027-01-01",
   "first_seen": "2027-01-01",
   "fork": false,
-  "forks": 12670,
+  "forks": 12715,
   "full_name": "bytedance/deer-flow",
   "homepage": "https://deerflow.tech",
   "install_hint": false,
   "language": "Python",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "latest_release": "v2.2.0",
   "license": "MIT",
-  "pushed_at": "2027-01-01",
+  "pushed_at": "2027-01-02",
   "readme_chars": 12620,
   "readme_hash": "b988c5ff29eb",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1128,
-    "gain7_source": "trending-daily",
+    "gain7": 1784,
+    "gain7_source": "trending-weekly",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.22,
+    "persistence": 0.29,
     "practical": 1.0,
-    "total": 74.2,
-    "trending_days_30": 1,
-    "velocity": 0.71
+    "total": 77.3,
+    "trending_days_30": 2,
+    "velocity": 0.76
   },
   "stars": {
-    "2027-01-01": 88431
+    "2027-01-01": 88431,
+    "2027-01-02": 88678
   },
   "topics": [
     "agent",
@@ -83,6 +84,9 @@
   "trending": {
     "2027-01-01": {
       "daily": 376
+    },
+    "2027-01-02": {
+      "weekly": 1784
     }
   },
   "url": "https://github.com/bytedance/deer-flow"

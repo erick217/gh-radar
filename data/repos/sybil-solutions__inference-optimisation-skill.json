@@ -29,10 +29,10 @@
   "contributors": 1,
   "created_at": "2026-11-16",
   "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-11-28",
   "fork": false,
-  "forks": 366,
+  "forks": 367,
   "full_name": "sybil-solutions/inference-optimisation-skill",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 61,
+    "gain7": 59,
     "gain7_source": "snapshot",
     "health": 0.4,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 46.6,
+    "total": 46.5,
     "trending_days_30": 0,
-    "velocity": 0.42
+    "velocity": 0.41
   },
   "stars": {
     "2026-11-28": 2894,
@@ -87,7 +87,8 @@
     "2026-12-29": 3895,
     "2026-12-30": 3903,
     "2026-12-31": 3912,
-    "2027-01-01": 3920
+    "2027-01-01": 3920,
+    "2027-01-02": 3925
   },
   "topics": [
     "agent-skill",

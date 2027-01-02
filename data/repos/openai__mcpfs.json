@@ -32,7 +32,7 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-07",
   "fork": false,
-  "forks": 253,
+  "forks": 255,
   "full_name": "openai/mcpfs",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 157,
+    "gain7": 167,
     "gain7_source": "snapshot",
     "health": 0.2,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.4,
-    "total": 36.9,
+    "total": 37.1,
     "trending_days_30": 0,
-    "velocity": 0.51
+    "velocity": 0.52
   },
   "stars": {
     "2026-12-07": 2762,
@@ -81,7 +81,8 @@
     "2026-12-29": 4300,
     "2026-12-30": 4306,
     "2026-12-31": 4316,
-    "2027-01-01": 4396
+    "2027-01-01": 4396,
+    "2027-01-02": 4421
   },
   "topics": [],
   "trending": {},

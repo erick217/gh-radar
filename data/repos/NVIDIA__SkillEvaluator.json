@@ -32,30 +32,30 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-11-16",
   "fork": false,
-  "forks": 486,
+  "forks": 532,
   "full_name": "NVIDIA/SkillEvaluator",
   "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
   "install_hint": true,
   "language": "Python",
-  "last_seen": "2026-11-19",
+  "last_seen": "2027-01-02",
   "latest_release": "v1.5.0",
   "license": "Apache-2.0",
-  "pushed_at": "2027-01-01",
+  "pushed_at": "2027-01-02",
   "readme_chars": 16178,
   "readme_hash": "ba0787789e7e",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 204,
+    "gain7": 908,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.3,
+    "persistence": 0.37,
     "practical": 1.0,
-    "total": 69.8,
-    "trending_days_30": 0,
-    "velocity": 0.54
+    "total": 76.5,
+    "trending_days_30": 1,
+    "velocity": 0.69
   },
   "stars": {
     "2026-11-16": 2020,
@@ -98,7 +98,8 @@
     "2026-12-29": 5198,
     "2026-12-30": 5212,
     "2026-12-31": 5220,
-    "2027-01-01": 5361
+    "2027-01-01": 5361,
+    "2027-01-02": 6070
   },
   "topics": [
     "agent-evaluation",
@@ -131,6 +132,9 @@
     },
     "2026-11-19": {
       "daily": 312
+    },
+    "2027-01-02": {
+      "daily": 177
     }
   },
   "url": "https://github.com/NVIDIA/SkillEvaluator"

@@ -32,7 +32,7 @@
   "details_at": "2026-12-28",
   "first_seen": "2026-12-21",
   "fork": false,
-  "forks": 2008,
+  "forks": 2012,
   "full_name": "SnailSploit/Claude-Red",
   "homepage": null,
   "install_hint": false,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 205,
+    "gain7": 199,
     "gain7_source": "snapshot",
     "health": 0.8,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.8,
-    "total": 62.2,
+    "total": 62.1,
     "trending_days_30": 1,
-    "velocity": 0.54
+    "velocity": 0.53
   },
   "stars": {
     "2026-12-21": 13122,
@@ -69,7 +69,8 @@
     "2026-12-29": 13695,
     "2026-12-30": 13717,
     "2026-12-31": 13748,
-    "2027-01-01": 13767
+    "2027-01-01": 13767,
+    "2027-01-02": 13781
   },
   "topics": [
     "claude-ai",

@@ -32,7 +32,7 @@
   "details_at": "2027-01-01",
   "first_seen": "2026-12-25",
   "fork": false,
-  "forks": 760,
+  "forks": 769,
   "full_name": "google-gemini/demolab",
   "homepage": null,
   "install_hint": true,
@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2688,
+    "gain7": 2186,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
     "persistence": 0.58,
     "practical": 1.0,
-    "total": 77.0,
+    "total": 76.3,
     "trending_days_30": 4,
-    "velocity": 0.8
+    "velocity": 0.78
   },
   "stars": {
     "2026-12-25": 9643,
@@ -65,7 +65,8 @@
     "2026-12-29": 11732,
     "2026-12-30": 11961,
     "2026-12-31": 12162,
-    "2027-01-01": 12331
+    "2027-01-01": 12331,
+    "2027-01-02": 12534
   },
   "topics": [],
   "trending": {

@@ -29,33 +29,33 @@
   "contributors": 183,
   "created_at": "2024-04-15",
   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-11-20",
   "fork": false,
-  "forks": 11874,
+  "forks": 11935,
   "full_name": "firecrawl/firecrawl",
   "homepage": "https://firecrawl.dev",
   "install_hint": true,
   "language": "TypeScript",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "latest_release": "v2.11.0",
   "license": "AGPL-3.0",
-  "pushed_at": "2026-12-31",
+  "pushed_at": "2027-01-02",
   "readme_chars": 21389,
   "readme_hash": "6628025ebe3a",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 3799,
+    "gain7": 4568,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.51,
+    "persistence": 0.58,
     "practical": 1.0,
-    "total": 84.3,
-    "trending_days_30": 3,
-    "velocity": 0.83
+    "total": 86.4,
+    "trending_days_30": 4,
+    "velocity": 0.85
   },
   "stars": {
     "2026-11-20": 204596,
@@ -94,7 +94,8 @@
     "2026-12-29": 225184,
     "2026-12-30": 225661,
     "2026-12-31": 226723,
-    "2027-01-01": 227623
+    "2027-01-01": 227623,
+    "2027-01-02": 228648
   },
   "topics": [
     "ai",
@@ -156,6 +157,9 @@
     },
     "2027-01-01": {
       "daily": 1189
+    },
+    "2027-01-02": {
+      "daily": 909
     }
   },
   "url": "https://github.com/firecrawl/firecrawl"

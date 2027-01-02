@@ -29,7 +29,7 @@
   "contributors": 34,
   "created_at": "2021-06-27",
   "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-12-05",
   "fork": false,
   "forks": 1749,
@@ -46,14 +46,14 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 31,
+    "gain7": 30,
     "gain7_source": "snapshot",
     "health": 0.3,
     "included": false,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 0.8,
-    "total": 43.1,
+    "total": 43.0,
     "trending_days_30": 1,
     "velocity": 0.35
   },
@@ -83,7 +83,8 @@
     "2026-12-29": 21687,
     "2026-12-30": 21692,
     "2026-12-31": 21700,
-    "2027-01-01": 21703
+    "2027-01-01": 21703,
+    "2027-01-02": 21704
   },
   "topics": [
     "awesome-list",

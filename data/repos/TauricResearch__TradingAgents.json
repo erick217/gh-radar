@@ -20,10 +20,10 @@
   "contributors": 24,
   "created_at": "2024-12-28",
   "description": "TradingAgents: Towards Agentic Finance Research",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-10-29",
   "fork": false,
-  "forks": 24352,
+  "forks": 24365,
   "full_name": "TauricResearch/TradingAgents",
   "homepage": "https://tauric.ai",
   "install_hint": true,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 836,
+    "gain7": 848,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -107,7 +107,8 @@
     "2026-12-29": 127740,
     "2026-12-30": 127914,
     "2026-12-31": 128041,
-    "2027-01-01": 128135
+    "2027-01-01": 128135,
+    "2027-01-02": 128236
   },
   "topics": [
     "agent",

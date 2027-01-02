@@ -32,30 +32,32 @@
   "details_at": "2027-01-01",
   "first_seen": "2026-12-25",
   "fork": false,
-  "forks": 1380,
+  "forks": 1410,
   "full_name": "yetone/alma",
   "homepage": "https://alma.now",
   "install_hint": false,
   "language": "Go",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "latest_release": null,
   "license": "MIT",
-  "pushed_at": "2027-01-01",
+  "pushed_at": "2027-01-02",
   "readme_chars": 4287,
   "readme_hash": "e9f28c1a0983",
   "score": {
     "excluded": null,
-    "flags": [],
-    "gain7": 5710,
+    "flags": [
+      "单日暴涨"
+    ],
+    "gain7": 3210,
     "gain7_source": "snapshot",
     "health": 0.7,
     "included": true,
     "is_resource": false,
-    "persistence": 0.3,
+    "persistence": 0.0,
     "practical": 1.0,
-    "total": 74.1,
+    "total": 56.0,
     "trending_days_30": 0,
-    "velocity": 0.87
+    "velocity": 0.82
   },
   "stars": {
     "2026-12-25": 2809,
@@ -65,7 +67,8 @@
     "2026-12-29": 7880,
     "2026-12-30": 8153,
     "2026-12-31": 8368,
-    "2027-01-01": 8519
+    "2027-01-01": 8519,
+    "2027-01-02": 8646
   },
   "topics": [],
   "trending": {},

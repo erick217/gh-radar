@@ -32,7 +32,7 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 2567,
+  "forks": 2570,
   "full_name": "KKKKhazix/khazix-skills",
   "homepage": null,
   "install_hint": false,
@@ -46,7 +46,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 360,
+    "gain7": 355,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
@@ -73,7 +73,8 @@
     "2026-12-29": 24932,
     "2026-12-30": 24973,
     "2026-12-31": 24998,
-    "2027-01-01": 25015
+    "2027-01-01": 25015,
+    "2027-01-02": 25039
   },
   "topics": [
     "agent-skills",

@@ -46,16 +46,16 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 171,
+    "gain7": 163,
     "gain7_source": "snapshot",
     "health": 0.5,
     "included": false,
     "is_resource": false,
     "persistence": 0.3,
     "practical": 0.8,
-    "total": 52.7,
+    "total": 52.5,
     "trending_days_30": 0,
-    "velocity": 0.52
+    "velocity": 0.51
   },
   "stars": {
     "2026-11-23": 3722,
@@ -91,7 +91,8 @@
     "2026-12-29": 12059,
     "2026-12-30": 12115,
     "2026-12-31": 12136,
-    "2027-01-01": 12146
+    "2027-01-01": 12146,
+    "2027-01-02": 12158
   },
   "topics": [
     "browser-automation",

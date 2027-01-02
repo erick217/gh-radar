@@ -26,13 +26,13 @@
     }
   },
   "archived": false,
-  "contributors": 236,
+  "contributors": 269,
   "created_at": "2026-01-23",
   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-11-17",
   "fork": false,
-  "forks": 7965,
+  "forks": 7989,
   "full_name": "mvanhorn/last30days-skill",
   "homepage": null,
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-10",
   "latest_release": "v5.1.2",
   "license": "MIT",
-  "pushed_at": "2027-01-01",
-  "readme_chars": 40702,
-  "readme_hash": "be6ff221f1a0",
+  "pushed_at": "2027-01-02",
+  "readme_chars": 42157,
+  "readme_hash": "fefac4f24fbe",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1784,
+    "gain7": 1719,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.79,
     "practical": 1.0,
-    "total": 87.3,
+    "total": 87.1,
     "trending_days_30": 7,
-    "velocity": 0.76
+    "velocity": 0.75
   },
   "stars": {
     "2026-11-17": 68437,
@@ -97,7 +97,8 @@
     "2026-12-29": 88562,
     "2026-12-30": 88866,
     "2026-12-31": 89083,
-    "2027-01-01": 89228
+    "2027-01-01": 89228,
+    "2027-01-02": 89399
   },
   "topics": [
     "agent-skills",

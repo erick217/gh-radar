@@ -26,35 +26,35 @@
     }
   },
   "archived": false,
-  "contributors": 41,
+  "contributors": 54,
   "created_at": "2026-09-21",
   "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-12-26",
   "fork": false,
-  "forks": 432,
+  "forks": 442,
   "full_name": "Gamer92000/echo-dot-assist",
   "homepage": null,
   "install_hint": false,
   "language": "C",
-  "last_seen": "2027-01-01",
-  "latest_release": "v2026.12.26.000052-beta",
+  "last_seen": "2027-01-02",
+  "latest_release": "v2027.01.02.005342-beta",
   "license": "MIT",
-  "pushed_at": "2026-12-31",
-  "readme_chars": 23458,
-  "readme_hash": "9d858fcf97ca",
+  "pushed_at": "2027-01-02",
+  "readme_chars": 24215,
+  "readme_hash": "092cfad636c3",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 1172,
-    "gain7_source": "snapshot-partial",
+    "gain7": 1123,
+    "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.65,
+    "persistence": 0.72,
     "practical": 0.4,
-    "total": 71.0,
-    "trending_days_30": 5,
+    "total": 72.2,
+    "trending_days_30": 6,
     "velocity": 0.71
   },
   "stars": {
@@ -64,7 +64,8 @@
     "2026-12-29": 4438,
     "2026-12-30": 4591,
     "2026-12-31": 4734,
-    "2027-01-01": 4857
+    "2027-01-01": 4857,
+    "2027-01-02": 4975
   },
   "topics": [
     "assist",
@@ -90,6 +91,9 @@
     },
     "2027-01-01": {
       "weekly": 1532
+    },
+    "2027-01-02": {
+      "weekly": 1356
     }
   },
   "url": "https://github.com/Gamer92000/echo-dot-assist"

@@ -32,15 +32,15 @@
   "details_at": "2026-12-31",
   "first_seen": "2026-12-31",
   "fork": false,
-  "forks": 572,
+  "forks": 668,
   "full_name": "physicsdolphin/nv-uefi-unlocker",
   "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
   "install_hint": false,
   "language": "Rust",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "latest_release": "v2.3.0-rc7",
   "license": "GPL-2.0",
-  "pushed_at": "2027-01-01",
+  "pushed_at": "2027-01-02",
   "readme_chars": 55499,
   "readme_hash": "1c63e76805c5",
   "score": {
@@ -51,15 +51,16 @@
     "health": 1.0,
     "included": true,
     "is_resource": false,
-    "persistence": 0.29,
+    "persistence": 0.36,
     "practical": 1.0,
-    "total": 81.1,
-    "trending_days_30": 2,
+    "total": 82.5,
+    "trending_days_30": 3,
     "velocity": 0.87
   },
   "stars": {
     "2026-12-31": 6508,
-    "2027-01-01": 8163
+    "2027-01-01": 8163,
+    "2027-01-02": 10065
   },
   "topics": [
     "ad10x",
@@ -87,6 +88,9 @@
     },
     "2027-01-01": {
       "daily": 1774
+    },
+    "2027-01-02": {
+      "daily": 1564
     }
   },
   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"

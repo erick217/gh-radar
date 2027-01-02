@@ -32,7 +32,7 @@
   "details_at": "2026-12-30",
   "first_seen": "2026-12-16",
   "fork": false,
-  "forks": 3256,
+  "forks": 3261,
   "full_name": "vllm-project/vllm-ascend",
   "homepage": "https://docs.vllm.ai/projects/ascend",
   "install_hint": false,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-19",
   "latest_release": "v0.35.0rc1",
   "license": "Apache-2.0",
-  "pushed_at": "2027-01-01",
+  "pushed_at": "2027-01-02",
   "readme_chars": 12183,
   "readme_hash": "140abacb86da",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 29,
+    "gain7": 24,
     "gain7_source": "snapshot",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.51,
     "practical": 1.0,
-    "total": 67.2,
+    "total": 66.6,
     "trending_days_30": 3,
-    "velocity": 0.34
+    "velocity": 0.33
   },
   "stars": {
     "2026-12-16": 3298,
@@ -73,7 +73,8 @@
     "2026-12-29": 3608,
     "2026-12-30": 3611,
     "2026-12-31": 3613,
-    "2027-01-01": 3617
+    "2027-01-01": 3617,
+    "2027-01-02": 3617
   },
   "topics": [
     "inference",

@@ -20,10 +20,10 @@
   "contributors": 24,
   "created_at": "2026-10-27",
   "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
-  "details_at": "2026-12-26",
+  "details_at": "2027-01-02",
   "first_seen": "2026-11-06",
   "fork": false,
-  "forks": 831,
+  "forks": 832,
   "full_name": "haydenschmitty/floorplan",
   "homepage": "https://haydenschmitty.github.io/floorplan-demo/",
   "install_hint": false,
@@ -37,7 +37,7 @@
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 120,
+    "gain7": 119,
     "gain7_source": "snapshot",
     "health": 0.8,
     "included": true,
@@ -99,7 +99,8 @@
     "2026-12-29": 8755,
     "2026-12-30": 8775,
     "2026-12-31": 8784,
-    "2027-01-01": 8803
+    "2027-01-01": 8803,
+    "2027-01-02": 8815
   },
   "topics": [
     "ai-coding",

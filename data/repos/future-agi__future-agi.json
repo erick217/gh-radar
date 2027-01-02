@@ -32,7 +32,7 @@
   "details_at": "2026-12-27",
   "first_seen": "2026-12-27",
   "fork": false,
-  "forks": 845,
+  "forks": 847,
   "full_name": "future-agi/future-agi",
   "homepage": "https://futureagi.com",
   "install_hint": true,
@@ -40,22 +40,22 @@
   "last_seen": "2026-12-27",
   "latest_release": "v1.68.2",
   "license": "Apache-2.0",
-  "pushed_at": "2027-01-01",
+  "pushed_at": "2027-01-02",
   "readme_chars": 37419,
   "readme_hash": "e63a733bbcfc",
   "score": {
     "excluded": null,
     "flags": [],
-    "gain7": 2614,
+    "gain7": 2350,
     "gain7_source": "snapshot-partial",
     "health": 1.0,
     "included": true,
     "is_resource": false,
     "persistence": 0.37,
     "practical": 1.0,
-    "total": 80.2,
+    "total": 79.8,
     "trending_days_30": 1,
-    "velocity": 0.79
+    "velocity": 0.78
   },
   "stars": {
     "2026-12-27": 6653,
@@ -63,7 +63,8 @@
     "2026-12-29": 7490,
     "2026-12-30": 7952,
     "2026-12-31": 8324,
-    "2027-01-01": 8520
+    "2027-01-01": 8520,
+    "2027-01-02": 8667
   },
   "topics": [
     "agent-evaluation",
